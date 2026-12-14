@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">เลือกสิทธิ์เข้าถึง Root โดยตรงเพื่อปรับใช้การตั้งค่านี้</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">คำสั่งนี้อยู่นอกแค็ตตาล็อกที่อนุญาต</string>
+    <string name="detection_message_current_profile_14" formatted="false">โปรไฟล์ปัจจุบัน</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">เข้าถึงได้เฉพาะโปรไฟล์ปัจจุบันเท่านั้น โปรไฟล์งาน แอปคู่ พื้นที่ส่วนตัว และผู้ใช้อื่นต้องใช้สิทธิ์ระดับระบบหรือการจัดการองค์กร</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager ไม่พร้อมใช้งาน</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">ไม่สามารถอ่านกิจกรรมได้</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">ระบบไม่ส่งคืนเหตุการณ์การใช้งานใดๆ</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">ไม่สามารถยืนยันแอปเบื้องหน้าได้ เหตุการณ์ขาดหายไป หรือไม่สามารถแยกความแตกต่างระหว่างหลายกิจกรรมหรืออินสแตนซ์ได้</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager ไม่พร้อมใช้งาน</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">ไม่มีเครือข่ายที่ใช้งานอยู่หรือเกิดข้อขัดแย้งของ VPN</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">ไม่สามารถอ่าน NetworkCapabilities</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">ไม่พบ VPN บนเครือข่ายเริ่มต้น</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"มี VPN ทำงานอยู่บนเครือข่ายเริ่มต้น "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"VPN จากภายนอกอาจส่งผลต่อ DNS ส่วนตัว, Ping และความหน่วง "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">คุณเป็นผู้ตัดสินใจว่าจะเปลี่ยนเครือข่ายหรือไม่</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">ไม่พบพื้นผิวแสดงผลของเกม</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">ไม่มีข้อมูลเวลาประทับ</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">บัฟเฟอร์ไม่สมบูรณ์</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ช่องทาง ADB uid=2000 ยังไม่ได้เชื่อมต่อ โปรดจับคู่ ADB และรอสถานะพร้อมใช้งาน</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ช่องทาง ADB ไม่รองรับการรันแบบระบุชนิด โปรดเชื่อมต่อใหม่</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ช่องทาง ADB ไม่ตอบสนองภายในเวลาที่กำหนด</string>
+    <string name="detection_adb_tunnel_unavailable">ช่องทาง ADB ไม่พร้อมใช้งาน: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">ไม่มีรายละเอียด</string>
+    <string name="detection_auth_root_verified" formatted="false">เพิ่งยืนยัน Root ด้วย UID 0 ระบบจะตรวจสอบสิทธิ์ซ้ำในแต่ละการทำงาน</string>
+    <string name="detection_auth_shell_legacy_ready">RSA ADB แบบดั้งเดิมและช่องทางระบุชนิดพร้อมใช้งาน; shell UID 2000 บนพอร์ต %1$d (เปิด TCP/IP ภายนอก)</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS และช่องทางระบุชนิดพร้อมใช้งานกับ shell UID 2000 บนพอร์ต %1$d (ตรวจสอบซ้ำเมื่อสั่งทำงาน)</string>
+    <string name="detection_auth_root_unavailable" formatted="false">ไม่ได้รับอนุญาต Root หรือไม่พร้อมใช้งาน (โหมดปกติที่ปลอดภัย)</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS หรือช่องทางระบุชนิดไม่พร้อมใช้งาน (โหมดปกติที่ปลอดภัย)</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">ADB แบบดั้งเดิมหรือช่องทางระบุชนิดไม่พร้อมใช้งาน (โหมดปกติที่ปลอดภัย)</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">ไม่มีช่องทางสิทธิพิเศษที่ยืนยันแล้ว โหมดปกติ (ไม่มีสิทธิ์พิเศษ)</string>
+    <string name="detection_auth_normal_selected" formatted="false">เลือกโหมดปกติแล้ว</string>
+    <string name="detection_auth_unverified" formatted="false">ไม่มีช่องทางสิทธิพิเศษที่ยืนยันแล้ว</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">ช่องทางที่เลือกไม่พร้อมใช้งาน โปรดยืนยัน ADB Shell หรือเลือก Root</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS ยังไม่ได้เชื่อมต่อ</string>
+</resources>

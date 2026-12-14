@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">앱 허용 목록</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit 후 재읽기 검증</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">먼저 게임 프로필을 선택하고 저장하세요.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">프로필 설정</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">프리셋을 저장했습니다. 선택한 모드로 세션이 시작될 때 적용됩니다.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\n설정을 저장했습니다. 권한이 필요한 설정은 아직 적용되지 않았습니다. 온도 프리셋은 현재 측정값을 사용합니다.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">알려진 녹화 앱 보호</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">영구 제외 목록. 녹화가 중단되지 않고 계속됩니다.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">대기 중인 복구 저널: %1$s. 서비스는 세션 종료 시 설정을 복원하고 시작 시 다시 시도합니다. 강제 종료하면 복원이 지연될 수 있습니다.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">필수 안전장치가 활성화되어 있습니다. 활성화된 쓰기 작업은 스냅샷, 재읽기 및 복구 절차를 사용합니다. 이 보호 기능은 모든 모드에 적용됩니다.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">설정을 열었습니다. 비행기 탑승 모드를 수동으로 변경할 수 있습니다. GameBooster는 이를 변경하지 않았으며 자동으로 복원하지도 않습니다.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Android 발열 상태: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">세션 보호 상태를 평가했습니다. 복구 보고서를 확인하세요.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">단일 측정값입니다. CPU 온도를 측정하거나 성능 향상을 입증하지는 않습니다.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">활성 네트워크를 읽을 수 없습니다.</string>
+    <string name="actions_message_mobile_15" formatted="false">모바일 데이터</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"전송=%1$s; 인터넷=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">검증됨=%1$s. 이는 핑(Ping)을 측정하지 않습니다.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">사용 정보 접근=%1$s; 방해 금지=%2$s; 오버레이=%3$s. 권한이나 Root 접근을 요청하지 않았습니다.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"설치됨=true; 실행 가능=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">게임 카테고리=%1$s. 이 카테고리가 게임 모드 지원을 보장하지는 않습니다.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">알 수 없는 진단 항목입니다.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">카탈로그 조회</string>
+    <string name="actions_message_public_android_api_23" formatted="false">공개 Android API</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">설정 변경을 확인하지 못했습니다.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">오버레이 중지</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop 및 서비스 확인</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">오버레이 권한</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">권한을 허용한 뒤 다시 적용해 보세요.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">오버레이 설정을 저장하지 못했습니다.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">오버레이 설정</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">환경설정 및 OverlayService 확인</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS는 실측 데이터가 있을 때만 표시됩니다. 네트워크 측정값은 게임 서버가 아닌 1.1.1.1:443으로의 TCP 연결을 측정합니다.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">전체 개인 DNS 상태를 읽지 못했습니다. 설정은 변경되지 않았습니다.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Settings.Global.%1$s을(를) 읽을 수 없습니다.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Settings.Global에서 읽기.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">\'unknown\' 모드는 유효한 대상이 아닙니다.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">개인 DNS용 정규화된 도메인 이름(예: dns.example.com)을 입력하세요.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">이전 호스트 이름을 안전하게 복원할 수 없습니다.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Settings.Global을 수정하려면 검증된 Root 권한이 필요합니다.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Settings.Global을 복원하려면 검증된 Root 권한이 필요합니다.</string>
+</resources>

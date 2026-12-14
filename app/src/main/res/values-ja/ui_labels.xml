@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">ツールを検索</string>
+    <string name="ui_take_break">休憩をとる</string>
+    <string name="ui_break_minutes">間隔（分）</string>
+    <string name="ui_break_range">1〜240 の範囲です。「保存」をタップしてリマインダーを有効にします。</string>
+    <string name="ui_break_policy">リマインダーはセッション中に動作し、サイレントモードと Android の設定に従います。</string>
+    <string name="ui_search_game">ゲームを検索</string>
+    <string name="ui_refresh_library">ライブラリを更新</string>
+    <string name="ui_remove_from_collection">コレクションから削除</string>
+    <string name="ui_add_game">ゲームを追加</string>
+    <string name="ui_choose_installed_app">インストール済みアプリを選択します。</string>
+    <string name="ui_search_app">アプリを検索</string>
+    <string name="ui_package_name">パッケージ名</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">コレクションに追加</string>
+    <string name="ui_permissions_revocable">各権限は Android の設定から確認または取り消しできます。</string>
+    <string name="ui_recover_profiles">プロファイルを復元</string>
+    <string name="ui_recover_profiles_explanation">破損したファイルのコピーが保持され、空のプロファイル一覧が作成されます。システム設定は変更されません。</string>
+    <string name="ui_backup_and_reset">コピーを保存してリセット</string>
+    <string name="ui_profile_autosave">以下のオプションは変更時に自動保存されます。保存しただけではシステム設定は適用されません。</string>
+    <string name="ui_competitive_profile_request" formatted="false">120 Hz、85% スケール、Cloudflare DNS、サイレントモードを要求します。対応可否はパネルとゲームに依存します。</string>
+    <string name="ui_low_load_profile_request">グラフィックスと発熱負荷を抑えるため 60 Hz と低解像度を要求します。</string>
+    <string name="ui_frames_resolution">フレームタイミングと解像度</string>
+    <string name="ui_requested_game_mode">要求するゲームモード</string>
+    <string name="ui_preferred_refresh_hz">希望リフレッシュレート (Hz)</string>
+    <string name="ui_unchanged">変更なし</string>
+    <string name="ui_requested_fps_limit">要求する FPS 上限</string>
+    <string name="ui_no_extra_limit">追加制限なし</string>
+    <string name="ui_game_resolution">ゲーム解像度</string>
+    <string name="ui_resolution_tradeoff">解像度を下げると鮮明さと GPU 負荷が変わります。計測で効果を確認してください。ゲーム側がこの設定を無視する場合があります。</string>
+    <string name="ui_network_focus">ネットワークと集中</string>
+    <string name="ui_profile_private_dns">プロファイルのプライベート DNS</string>
+    <string name="ui_dnd_session">セッション中のサイレントモード</string>
+    <string name="ui_dnd_permission_explanation">サイレントモードへのアクセス権が必要です。Android が許可する優先通知は維持されます。</string>
+    <string name="ui_overlay_position">モニター位置</string>
+    <string name="ui_consent_form_explanation">該当する場合、同意オプションは Google のフォーム経由で管理されます。</string>
+    <string name="ui_available_time">利用可能時間</string>
+    <string name="ui_reward_history_explanation">確認済みの報酬と検証待ちの試行が含まれます。</string>
+    <string name="ui_more_game_options">ゲームのその他のオプション</string>
+    <string name="ui_device_options_explanation">端末で対応している場合のディスプレイ設定、グラフィックス設定、および CPU/GPU 制御。</string>
+    <string name="ui_vip_not_permission">このパスは Root 権限を付与したりワイヤレスデバッグを有効にしたりしません。それぞれ個別に認可してください。</string>
+    <string name="ui_reward_confirmation">報酬の付与方法</string>
+    <string name="ui_reward_pending_explanation">確認が遅れている場合は、次の広告を見る前に残高を更新してください。</string>
+    <string name="ui_ads_privacy">広告のプライバシー</string>
+    <string name="ui_reward_ads_opt_in">リワード広告はユーザーがリクエストしたときにのみ表示されます。</string>
+    <string name="ui_consent_not_automatic">これを有効にしてもあなたの代わりに同意するわけではありません。SDK が選択内容を再確認します。</string>
+    <string name="ui_app_package_example">アプリパッケージ（例: com.example.app）</string>
+</resources>

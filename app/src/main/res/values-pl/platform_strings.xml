@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">Oczekiwanie na kolejny interwał próbkowania zapasu termicznego.</string>
+    <string name="platform_adpf_title">ADPF dla tej aplikacji</string>
+    <string name="platform_freezer_title">Wykrywanie zamrażarki aplikacji</string>
+    <string name="platform_oem_title">Wykrywanie ładowania i zasilania bezpośredniego OEM</string>
+    <string name="platform_scope">Możliwości platformy zaobserwowane na kanale %1$s</string>
+    <string name="platform_game">Tryb gry dla GameBooster: %1$s. Obsługa innych pakietów wymaga sprawdzenia dla każdej gry osobno.</string>
+    <string name="platform_adpf">Preferowana szybkość podpowiedzi ADPF (ns): %1$s. To API dotyczy aplikacji wywołującej.</string>
+    <string name="platform_thermal">Zapas termiczny: %1$s. Stan termiczny: %2$s</string>
+    <string name="platform_dns_freezer">Ustawienie prywatnego DNS: %1$s. Ustawienie zamrażania aplikacji w pamięci podręcznej: %2$s</string>
+    <string name="platform_candidates">Kandydujące węzły jądra i OEM. Węzły do odczytu lub zapisu nie potwierdzają ominięcia ładowania ani nie autoryzują zmian.</string>
+    <string name="platform_node">%1$s — %2$s. Odczytana wartość: %3$s. Zgłoszony dostęp zapisu: %4$s</string>
+    <string name="platform_root">Implementacja Root: %1$s. Potwierdzenie wersji: %2$s</string>
+    <string name="compat_gate_title">Sprawdzanie zgodności</string>
+    <string name="compat_gate_unknown">Nie udało się zweryfikować operacji ani możliwości urządzenia.</string>
+    <string name="compat_gate_channel">Wybrany kanał jest niedostępny lub zmienił się jego UID. Autoryzuj go ponownie.</string>
+    <string name="compat_gate_permission">Przyznaj uprawnienie wymagane przez tę funkcję przed jej zastosowaniem.</string>
+    <string name="compat_gate_selection">Żądana wartość nie jest ogłaszana jako obsługiwana przez to urządzenie.</string>
+</resources>

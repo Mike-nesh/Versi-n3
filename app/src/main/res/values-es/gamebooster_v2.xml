@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Mostrar más opciones</string>
+    <string name="gb2_hide_advanced">Ocultar más opciones</string>
+    <string name="gb2_mode_explanation">Normal no requiere ROOT. ADB Shell y ROOT solo funcionan cuando están autorizados en este dispositivo.</string>
+    <string name="gb2_permissions">Permisos opcionales</string>
+    <string name="gb2_assist_title">Controles de accesibilidad (opcional)</string>
+    <string name="gb2_assist_description">Botones flotantes para Atrás, Inicio y notificaciones, útiles para asistencia motriz. No mejoran FPS.</string>
+    <string name="gb2_access_enabled">Servicio de accesibilidad habilitado</string>
+    <string name="gb2_access_disabled">Servicio de accesibilidad deshabilitado</string>
+    <string name="gb2_access_limitations">Se activan solo con tu permiso y puedes ocultarlos cuando quieras. Ninguna función de rendimiento necesita este permiso.</string>
+    <string name="gb2_access_review">Revisar permiso y consentimiento</string>
+    <string name="gb2_access_open_settings">Configurar accesibilidad en Android</string>
+    <string name="gb2_assist_show_controls">Mostrar botones flotantes</string>
+    <string name="gb2_access_revoke_consent">Retirar consentimiento y ocultar botones</string>
+    <string name="gb2_access_disclosure_title">Consentimiento para accesibilidad</string>
+    <string name="gb2_access_disclosure">GameBooster solicita Accesibilidad exclusivamente para mostrar botones flotantes de asistencia: Atrás, Inicio y notificaciones. Al tocarlos, Android ejecuta la acción elegida. El permiso es sensible y puede dar acceso a información de la pantalla, pero nuestro servicio no lee el contenido de otras aplicaciones, no registra textos ni gestos, y no comparte datos mediante este servicio. Puedes rechazarlo y seguir usando GameBooster. Puedes ocultar los botones aquí y desactivar el permiso en Ajustes de Android en cualquier momento.</string>
+    <string name="gb2_access_accept">Acepto y abrir ajustes</string>
+    <string name="gb2_access_service_description">Controles flotantes opcionales de asistencia motriz: Atrás, Inicio y notificaciones.</string>
+    <string name="common_back">Atrás</string>
+    <string name="gb2_assist_home">Inicio</string>
+    <string name="gb2_assist_notifications">Avisos</string>
+    <string name="vpn_error_permission_required">Se requiere permiso de VPN. Concédelo desde Ajustes.</string>
+    <string name="vpn_error_other_vpn">Hay otra VPN activa. Desactívala antes de usar Escudo.</string>
+    <string name="vpn_error_establish_failed">Android rechazó establecer el túnel del cortafuegos.</string>
+    <string name="vpn_error_generic">No se pudo iniciar el cortafuegos.</string>
+</resources>

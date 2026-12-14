@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Không tìm thấy tệp nhị phân su trong PATH hệ thống.</string>
+    <string name="root_probe_1">Tệp su có tồn tại nhưng bị từ chối truy cập hoặc hết thời gian chờ.</string>
+    <string name="root_probe_2">Root khả dụng (UID 0).</string>
+    <string name="root_probe_3">Lệnh trả về UID hiệu lực %1$d.</string>
+    <string name="root_probe_4">Root Shell đã xác minh UID 0, nhưng RootService Binder định kiểu chưa xác minh UID 0.</string>
+    <string name="root_engine_not_requested">Root chưa được yêu cầu.</string>
+    <string name="root_engine_verifying">Đang xác minh ủy quyền Root và UID 0.</string>
+    <string name="root_engine_released">Đã giải phóng phiên Root.</string>
+    <string name="root_engine_release_cancelled">Việc giải phóng phiên Root đã bị hủy trước khi được xác nhận.</string>
+    <string name="root_engine_release_failed">Không thể xác nhận đã giải phóng phiên Root.</string>
+    <string name="root_engine_verification_cancelled">Đã hủy xác minh Root.</string>
+    <string name="root_engine_verification_failed">Xác minh Root thất bại.</string>
+    <string name="root_engine_invalid_timeout">Thời gian chờ lệnh Root nằm ngoài phạm vi cho phép.</string>
+    <string name="root_engine_operation_not_allowed">Thao tác không nằm trong danh mục Root định kiểu.</string>
+    <string name="integrity_0">Lệnh trống.</string>
+    <string name="integrity_1">Lệnh nhắm vào các tệp trò chơi trong %1$s.</string>
+    <string name="integrity_2">Lệnh chứa thao tác bị cấm %1$s.</string>
+    <string name="integrity_3">Lệnh giữ nguyên tệp trò chơi và cơ chế can thiệp.</string>
+    <string name="integrity_4">Gói đích trống.</string>
+    <string name="integrity_5">GameBooster không thể tự nhắm vào chính mình bằng các thao tác phá hủy.</string>
+    <string name="integrity_6">Gói đích hợp lệ.</string>
+    <string name="command_result_0">Hết thời gian sau %1$s ms</string>
+    <string name="command_result_1">Mã thoát %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

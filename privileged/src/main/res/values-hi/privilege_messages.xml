@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">सिस्टम PATH पर su बाइनरी नहीं मिली।</string>
+    <string name="root_probe_1">su बाइनरी मौजूद है, लेकिन पहुंच अस्वीकार कर दी गई या समय समाप्त हो गया।</string>
+    <string name="root_probe_2">Root उपलब्ध है (UID 0)।</string>
+    <string name="root_probe_3">कमांड ने प्रभावी UID %1$d लौटाया।</string>
+    <string name="root_probe_4">Root Shell ने UID 0 सत्यापित किया, लेकिन टाइप्ड RootService Binder ने UID 0 सत्यापित नहीं किया।</string>
+    <string name="root_engine_not_requested">Root का अनुरोध नहीं किया गया है।</string>
+    <string name="root_engine_verifying">Root प्राधिकरण और UID 0 सत्यापित किया जा रहा है।</string>
+    <string name="root_engine_released">Root सत्र मुक्त हो गया।</string>
+    <string name="root_engine_release_cancelled">पुष्टि से पहले Root सत्र रिलीज़ रद्द कर दिया गया।</string>
+    <string name="root_engine_release_failed">Root सत्र के मुक्त होने की पुष्टि नहीं हो सकी।</string>
+    <string name="root_engine_verification_cancelled">Root सत्यापन रद्द किया गया।</string>
+    <string name="root_engine_verification_failed">Root सत्यापन विफल रहा।</string>
+    <string name="root_engine_invalid_timeout">Root कमांड समय सीमा अनुमत सीमा से बाहर है।</string>
+    <string name="root_engine_operation_not_allowed">कार्रवाई टाइप्ड Root कैटलॉग में नहीं है।</string>
+    <string name="integrity_0">खाली कमांड।</string>
+    <string name="integrity_1">कमांड %1$s के अंतर्गत गेम फ़ाइलों को लक्षित करता है।</string>
+    <string name="integrity_2">कमांड में निषिद्ध कार्रवाई %1$s शामिल है।</string>
+    <string name="integrity_3">कमांड गेम फ़ाइलों और इंजेक्शन तंत्र को अछूता रखता है।</string>
+    <string name="integrity_4">खाली लक्ष्य पैकेज।</string>
+    <string name="integrity_5">GameBooster विनाशकारी कार्यों से स्वयं को लक्षित नहीं कर सकता।</string>
+    <string name="integrity_6">मान्य लक्ष्य पैकेज।</string>
+    <string name="command_result_0">%1$s ms के बाद समय समाप्त</string>
+    <string name="command_result_1">निकास कोड %1$s: %2$s</string>
+    <string name="command_result_2">ठीक है</string>
+</resources>

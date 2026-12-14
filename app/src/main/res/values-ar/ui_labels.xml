@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">البحث عن أدوات</string>
+    <string name="ui_take_break">خذ استراحة</string>
+    <string name="ui_break_minutes">الفاصل بالدقائق</string>
+    <string name="ui_break_range">بين 1 و240. اضغط على حفظ لتفعيل التذكير.</string>
+    <string name="ui_break_policy">تعمل التذكيرات أثناء الجلسة وتحترم وضع عدم الإزعاج وتفضيلات Android.</string>
+    <string name="ui_search_game">البحث عن ألعاب</string>
+    <string name="ui_refresh_library">تحديث المكتبة</string>
+    <string name="ui_remove_from_collection">إزالة من مجموعتي</string>
+    <string name="ui_add_game">إضافة لعبة</string>
+    <string name="ui_choose_installed_app">اختر تطبيقاً مثبّتاً.</string>
+    <string name="ui_search_app">البحث عن تطبيقات</string>
+    <string name="ui_package_name">اسم الحزمة</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">إضافة إلى مجموعتي</string>
+    <string name="ui_permissions_revocable">يمكنك مراجعة كل إذن أو سحبه في إعدادات Android.</string>
+    <string name="ui_recover_profiles">استعادة الملفات الشخصية</string>
+    <string name="ui_recover_profiles_explanation">سيتم الاحتفاظ بنسخة من الملف التالف وإنشاء قائمة ملفات شخصية فارغة. لن تتغير إعدادات النظام.</string>
+    <string name="ui_backup_and_reset">حفظ نسخة وإعادة تعيين</string>
+    <string name="ui_profile_autosave">تُحفظ الخيارات أدناه تلقائياً عند تغييرها. الحفظ لا يطبّق إعدادات النظام بعد.</string>
+    <string name="ui_competitive_profile_request" formatted="false">يطلب 120 Hz ومقياس 85% وCloudflare DNS وعدم الإزعاج. يعتمد الدعم على الشاشة واللعبة.</string>
+    <string name="ui_low_load_profile_request">يطلب 60 Hz ودقة أقل لتقليل عبء الرسوميات والحرارة.</string>
+    <string name="ui_frames_resolution">توقيت الإطارات والدقة</string>
+    <string name="ui_requested_game_mode">وضع اللعب المطلوب</string>
+    <string name="ui_preferred_refresh_hz">معدل التحديث المفضل (Hz)</string>
+    <string name="ui_unchanged">دون تغيير</string>
+    <string name="ui_requested_fps_limit">حد FPS المطلوب</string>
+    <string name="ui_no_extra_limit">بلا حد إضافي</string>
+    <string name="ui_game_resolution">دقة اللعبة</string>
+    <string name="ui_resolution_tradeoff">الدقة الأقل تغيّر الحدة وحمل الرسوميات. تحقق من تأثيرها بالقياس؛ قد تتجاهل اللعبة هذا التفضيل.</string>
+    <string name="ui_network_focus">الشبكة والتركيز</string>
+    <string name="ui_profile_private_dns">نظام DNS الخاص للملف الشخصي</string>
+    <string name="ui_dnd_session">عدم الإزعاج أثناء الجلسة</string>
+    <string name="ui_dnd_permission_explanation">يتطلب إذن الوصول إلى عدم الإزعاج. يحترم المقاطعات ذات الأولوية المسموح بها في Android.</string>
+    <string name="ui_overlay_position">موضع المراقب</string>
+    <string name="ui_consent_form_explanation">تُدار خيارات الموافقة عبر نموذج Google عند الاقتضاء.</string>
+    <string name="ui_available_time">وقتك المتاح</string>
+    <string name="ui_reward_history_explanation">يشمل المكافآت المؤكدة والمحاولات التي تنتظر التحقق.</string>
+    <string name="ui_more_game_options">المزيد من الخيارات للعبتك</string>
+    <string name="ui_device_options_explanation">إعدادات الشاشة وتفضيلات الرسوميات وعناصر التحكم في CPU/GPU عندما يدعمها جهازك.</string>
+    <string name="ui_vip_not_permission">لا تمنح البطاقة صلاحيات Root ولا تفعّل التصحيح اللاسلكي. فوّضهما بشكل منفصل.</string>
+    <string name="ui_reward_confirmation">كيفية احتساب المكافآت</string>
+    <string name="ui_reward_pending_explanation">إذا تأخر التأكيد، حدّث رصيدك قبل مشاهدة إعلان آخر.</string>
+    <string name="ui_ads_privacy">خصوصية الإعلانات</string>
+    <string name="ui_reward_ads_opt_in">تُعرض إعلانات المكافآت عندما تطلبها أنت.</string>
+    <string name="ui_consent_not_automatic">تفعيل هذا لا يمنح الموافقة نيابةً عنك. سيعيد الـ SDK فحص اختياراتك.</string>
+    <string name="ui_app_package_example">حزمة التطبيق، مثل com.example.app</string>
+</resources>

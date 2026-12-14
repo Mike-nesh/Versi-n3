@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_message_generic_android_0" formatted="false">Generic Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">Privileged channel detected (%1$s). Each setting requires checking compatibility and the result.</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">Normal mode is active. Set up and connect verified ADB Shell, or explicitly authorize Root, to use system controls.</string>
+    <string name="generic_message_enabled_through_1_s_3">Enabled through %1$s.</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">A public API or diagnostic capability is available.</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">Connect and verify ADB Shell, or authorize Root explicitly.</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">This feature requires verified Root access.</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">Grant the special permission in Permissions.</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android does not expose a safe method for this feature.</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">No verified ADB Shell connection is available.</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">Root is unavailable on this device.</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">No verified method is available in the current mode.</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">System API or active privileged channel.</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">Check the ADB connection, authorization, and verified shell UID.</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Verify Root access.</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">Check special permission.</string>
+    <string name="generic_message_not_applicable_17" formatted="false">Not applicable.</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">Check ADB pairing, TLS identity, and shell UID verification.</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">Check the su binary and uid=0.</string>
+    <string name="generic_message_verification_pending_20" formatted="false">Verification pending.</string>
+</resources>

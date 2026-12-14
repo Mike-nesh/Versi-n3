@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_focus_0" formatted="false">Фокус</string>
+    <string name="catalog_profiles_1" formatted="false">Профили</string>
+    <string name="catalog_resolution_2" formatted="false">Разрешение</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS и плавность</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">Частота обновления экрана</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">Графика ГП</string>
+    <string name="catalog_cpu_6" formatted="false">ЦП</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">Память и приложения</string>
+    <string name="catalog_network_and_latency_8" formatted="false">Сеть и задержка</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">Батарея и нагрев</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">Управление и удобство</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">Хранилище и ввод-вывод</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">Производители (OEM)</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">Безопасность и восстановление</string>
+    <string name="catalog_diagnostics_14" formatted="false">Состояние системы</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">Не беспокоить во время игры</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">Сессионное правило AutomaticZenRule с фильтром приоритета или будильников и восстановлением по завершении.</string>
+    <string name="catalog_priority_notifications_17" formatted="false">Приоритетные уведомления</string>
+    <string name="catalog_alarms_only_18" formatted="false">Только будильники</string>
+    <string name="catalog_silence_selected_apps_19" formatted="false">Отключить звук выбранных приложений</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">NotificationListenerService с явным выбором пакетов.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">Служба прослушивания уведомлений с фильтрацией по пакетам не реализована.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">Блокировать уведомления неигровых приложений</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">NotificationListenerService со списком исключённых игр.</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">Слушатель с таким фильтром не реализован; режим «Не беспокоить» не фильтрует по приложениям.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">Скрыть баннеры и всплывающие уведомления</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">Settings.Global heads_up_notifications_enabled со снимком состояния и контрольным чтением.</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">Напоминание о перерыве для здоровья</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">Постоянный параметр и таймер службы сессии; 45 минут.</string>
+    <string name="catalog_pause_account_synchronization_29" formatted="false">Приостановить синхронизацию аккаунтов</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">Общая синхронизация ContentResolver по пользователю со снимком и восстановлением.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">Отсутствует привилегированный адаптер с контрольным чтением и откатом по пользователю.</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">Отключать Bluetooth во время игры</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable считывает реальное состояние ВКЛ/ВЫКЛ, ожидает переключения и возвращает исходное состояние.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">Глобальное изменение системы. Может повлиять на энергопотребление, задержку или стабильность. Прежнее состояние сохраняется и восстанавливается после завершения. Исключено из автопрофилей.</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">Отключать NFC во время игры</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">cmd nfc status/disable-nfc/enable-nfc, если прошивка поддерживает эти команды, со снимком и проверкой.</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">Автоматические профили для каждой игры</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">Постоянный профиль на пакет, применяемый SessionCoordinator при старте сессии.</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">Настроить профиль игры</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">Сохраняет редактируемые пресеты: соревновательный, сбалансированный, энергосбережение или температурный; привилегированные параметры применяются только при старте сессии.</string>
+    <string name="catalog_competitive_41" formatted="false">Соревновательный</string>
+    <string name="catalog_balanced_42" formatted="false">Сбалансированный</string>
+    <string name="catalog_battery_saving_43" formatted="false">Энергосбережение</string>
+    <string name="catalog_temperature_44" formatted="false">Температура</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">Настроить профиль по жанру игры</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">Сохраняет явные значения FPS, разрешения и «Не беспокоить» по жанру; не обещает прироста и допускает последующее изменение.</string>
+    <string name="catalog_shooter_47" formatted="false">ШУТЕР</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">КОРОЛЕВСКАЯ БИТВА</string>
+    <string name="catalog_racing_50" formatted="false">ГОНКИ</string>
+    <string name="catalog_game_mode_51" formatted="false">Игровой режим</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes и cmd game mode; режим производительности или батареи при поддержке игрой.</string>
+    <string name="catalog_performance_53" formatted="false">Производительность</string>
+    <string name="catalog_battery_54" formatted="false">Батарея</string>
+    <string name="catalog_game_state_55" formatted="false">Состояние игры</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState требует интеграции внутри самой игры.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">Ускоритель не может достоверно объявлять состояния загрузки, меню, геймплея или итогов другой игры.</string>
+    <string name="catalog_game_resolution_58" formatted="false">Разрешение игры</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; 100%, 85% или 75%; требует перезапуска игры.</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">Игровое вмешательство профиля</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">Объединяет снижение разрешения и FPS из сохранённого профиля в одной транзакции; сохраняет прочие режимы.</string>
+    <string name="catalog_target_fps_65" formatted="false">Целевой FPS</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">Вмешательство FPS Игрового режима: 30, 45, 60, 90 или 120 FPS; запрашиваемый предел без гарантий.</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">Адаптивный ограничитель FPS</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">Снижает предел по недавним замерам SurfaceFlinger, трём совпадающим решениям и паузе 30 с между изменениями; никогда не повышает цель.</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">Начальный предел: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">Начальный предел: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">Начальный предел: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">Начальный предел: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">Начальный предел: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">Контроль стабильности кадров</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">Снижает цель, когда измеренные интервалы показывают паузы свыше трёх средних значений; не обещает полного устранения рывков.</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">Метрики SurfaceFlinger</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">Фиксирует реальные метки времени поверхности игры и вычисляет время кадра, FPS, P95 и P99.</string>
+    <string name="catalog_refresh_rate_83" formatted="false">Частота обновления</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate и min_refresh_rate; только значения, заявленные дисплеем.</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Гц</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Гц</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Гц</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">Регулятор производительности ГП</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">devfreq governor=performance только на узле ГП с подтверждённой идентификацией и поддержкой регулятора.</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: упрощённый алгоритм ГП</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">Специфический узел драйвера KGSL с предварительным чтением.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">Для этого параметра нет проверенного адаптера драйвера.</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: удерживать линии питания активными</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">KGSL force_rail_on=1 только после проверки идентификатора ГП; не изменяет тепловые лимиты.</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: политика сна ГП</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 предотвращает переход в сон; не отключает троттлинг и не гарантирует прироста.</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: разделение шины</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">KGSL bus_split=1 со снимком состояния и контрольным чтением узла драйвера.</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: политика DVFS</string>
+</resources>

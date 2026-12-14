@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">Sảnh trò chơi</string>
+    <string name="deck_pick">Chọn trò chơi từ thư viện của bạn để thiết lập phiên.</string>
+    <string name="deck_ready">Điều chỉnh cài đặt phiên rồi khởi chạy trò chơi.</string>
+</resources>

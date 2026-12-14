@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Diğer uygulamaların üzerinde göster</string>
+    <string name="permission_overlay_description">Yalnızca kayan izleme yer paylaşımı için gereklidir. Sizin işleminiz olmadan asla etkinleştirilmez.</string>
+    <string name="permission_usage_access_title">Kullanım erişimi</string>
+    <string name="permission_usage_access_description">Yalnızca ön planda hangi oyunun olduğunu algılamak için gereklidir.</string>
+    <string name="permission_dnd_title">Rahatsız Etmeyin erişimi</string>
+    <string name="permission_dnd_description">Yalnızca bir oturum sırasında Rahatsız Etmeyin modunu açmayı seçerseniz gereklidir.</string>
+    <string name="overlay_notification_title">Kayan izleyici etkin</string>
+    <string name="overlay_notification_text">Oturum izleyicisi etkin. Metrikler kullanılabilir izinlere ve kaynaklara bağlıdır.</string>
+    <string name="overlay_notification_stop">Durdur</string>
+    <string name="overlay_notification_channel_name">Kayan izleyici</string>
+    <string name="overlay_notification_channel_description">Kalıcı performans izleyicisi bildirimi.</string>
+    <string name="controls_activate">Etkinleştir</string>
+    <string name="controls_failed">Başarısız</string>
+    <string name="controls_requirement">Gereksinim</string>
+    <string name="controls_working">İşleniyor…</string>
+    <string name="controls_unlock_vip_ad">Reklam izleyerek VIP aç</string>
+    <string name="screen_watch_ad_hour">Reklam izle (+ VIP süresi)</string>
+    <string name="permission_battery_opt_title">Kısıtlamasız pil / arka planda tutma</string>
+    <string name="permission_battery_opt_description">MIUI/HyperOS, OneUI, ColorOS veya EMUI sistemlerinin oyun sırasında yerel VPN güvenlik duvarını veya kablosuz ADB oturumunu kapatmasını önler.</string>
+    <string name="diag_oem_keepalive_hint">Agresif pil yöneticileri (MIUI/HyperOS, OneUI, ColorOS, EMUI) maç sırasında yerel VPN veya ADB oturumunu durdurabilir. Game Booster uygulamasını pil optimizasyonundan muaf tutun.</string>
+    <string name="diag_battery_opt_action">Kısıtlama yok izni ver</string>
+    <string name="diag_battery_opt_exempt">Kısıtlamasız</string>
+</resources>

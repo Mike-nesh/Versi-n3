@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">En attente du prochain intervalle de mesure de la marge thermique.</string>
+    <string name="platform_adpf_title">ADPF pour cette application</string>
+    <string name="platform_freezer_title">Détection du congélateur d\'apps</string>
+    <string name="platform_oem_title">Détection de charge et dérivation constructeur</string>
+    <string name="platform_scope">Capacités de la plateforme observées sur le canal %1$s</string>
+    <string name="platform_game">Mode jeu pour GameBooster : %1$s. La prise en charge des autres paquets nécessite une vérification par jeu.</string>
+    <string name="platform_adpf">Fréquence d\'indication ADPF préférée (ns) : %1$s. Cette API cible l\'application appelante.</string>
+    <string name="platform_thermal">Marge thermique : %1$s. État thermique : %2$s</string>
+    <string name="platform_dns_freezer">Réglage DNS privé : %1$s. Congélateur d\'apps en cache : %2$s</string>
+    <string name="platform_candidates">Candidats noyau et constructeur. Des nœuds lisibles ou modifiables ne confirment pas la charge directe et n\'autorisent aucune modification.</string>
+    <string name="platform_node">%1$s — %2$s. Valeur lue : %3$s. Accès en écriture signalé : %4$s</string>
+    <string name="platform_root">Implémentation Root : %1$s. Preuve de version : %2$s</string>
+    <string name="compat_gate_title">Vérification de compatibilité</string>
+    <string name="compat_gate_unknown">L\'opération ou la capacité de l\'appareil n\'a pas pu être vérifiée.</string>
+    <string name="compat_gate_channel">Le canal sélectionné est indisponible ou son UID a changé. Autorisez-le à nouveau.</string>
+    <string name="compat_gate_permission">Accordez l\'autorisation requise par cette fonctionnalité avant de l\'appliquer.</string>
+    <string name="compat_gate_selection">La valeur demandée n\'est pas annoncée par cet appareil.</string>
+</resources>

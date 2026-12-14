@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">صالة الألعاب</string>
+    <string name="deck_pick">اختر لعبة من مكتبتك لإعداد جلستك.</string>
+    <string name="deck_ready">اضبط إعدادات الجلسة ثم شغّل لعبتك.</string>
+</resources>

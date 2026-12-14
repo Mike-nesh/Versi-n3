@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">اكتشاف واجهة الشبكة الخلفية</string>
+    <string name="probe_none">غير مهيّأ</string>
+    <string name="probe_observed">مرصود</string>
+    <string name="probe_authorization">معرّف ADB Shell UID: %1$s. تم فحص Root: %2$s. معرّف Root UID: %3$s. مسار su: %4$s</string>
+    <string name="probe_network_scope">ملاحظات للقراءة فقط للمستخدم الحالي والقناة المحددة. تعليمات الأوامر وإصدارات الملفات التنفيذية لا تثبت صلاحية الكتابة لجدار الحماية. قد يخفي Android شبكات VPN لمستخدمين آخرين.</string>
+    <string name="probe_vpn">VPN مرئي: %1$s. UID المالك: %2$s</string>
+    <string name="probe_lockdown">VPN دائم: %1$s. وضع الإغلاق الصارم: %2$s</string>
+    <string name="probe_dns">DNS الخاص النشط: %1$s. اسم المضيف: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. بيانات الجوال: %2$s</string>
+    <string name="probe_packages">تعداد الحزم: %1$s. الإجمالي: %2$s. حزم النظام: %3$s</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">즉시 거부된 연결</string>
+    <string name="neo_vpn_stat_apps">차단된 앱</string>
+    <string name="neo_vpn_stat_monitored">모니터링 중인 앱</string>
+    <string name="neo_vpn_stat_dropped">차단된 패킷</string>
+    <string name="neo_vpn_stat_mode">표시 모드</string>
+    <string name="neo_vpn_tier_lite">라이트</string>
+    <string name="neo_vpn_tier_balanced">균형</string>
+    <string name="neo_vpn_tier_ultra">울트라</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d 코어</string>
+    <string name="neo_vpn_oem_title">%1$s이(가) 백그라운드에서 VPN을 종료할 수 있습니다</string>
+    <string name="neo_vpn_oem_body">화면이 꺼진 상태에서도 방화벽이 계속 작동하도록 이 앱의 자동 시작 및 제한 없는 배터리 사용을 허용하세요.</string>
+    <string name="neo_vpn_oem_action">백그라운드 설정 열기</string>
+    <string name="neo_vpn_inspected_bytes">검사한 트래픽: %1$s</string>
+    <string name="neo_vpn_inspected_packets">검사한 패킷 · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

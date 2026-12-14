@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Yenileme hızı kilidi algılanmadı.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Pil tasarrufu etkin. Ekran %1$s Hz hızında çalışıyor ve %2$s Hz değerine kadar destekliyor.</string>
+    <string name="display_lock_battery_active">Pil tasarrufu etkin. Bazı üreticiler bu modda yenileme hızını sınırlar.</string>
+    <string name="display_lock_thermal">Sistem termal durumu %1$s (orta veya üzeri). Android ya da üretici cihazı soğutmak için yenileme hızını düşürebilir.</string>
+    <string name="display_lock_peak">Settings.System.%1$s değeri %2$s Hz; ekranın en yüksek değerinin (%3$s Hz) altında.</string>
+    <string name="display_lock_minimum">Settings.System.%1$s değeri %2$s Hz; desteklenen en düşük yenileme hızının (%3$s Hz) üzerinde.</string>
+    <string name="display_lock_oem">%1$s ayarı %2$s = %3$s bulundu. Anlamı üreticiye bağlıdır. Geçerli hız %4$s Hz ve en yüksek hız %5$s Hz.</string>
+    <string name="display_lock_variable">Ekran değişken yenileme hızını destekliyor olabilir, bu nedenle normal bir durum olabilir.</string>
+    <string name="display_lock_adaptive">İçerik daha yüksek kare hızı gerektirmediğinde bu normal olabilir.</string>
+    <string name="display_lock_below">Geçerli hız (%1$s Hz), desteklenen en yüksek değerin (%2$s Hz) altında. %3$s</string>
+</resources>

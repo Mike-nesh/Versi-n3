@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">กำลังรอช่วงเวลาสุ่มวัดขีดจำกัดความร้อนถัดไป</string>
+    <string name="platform_adpf_title">ADPF สำหรับแอปนี้</string>
+    <string name="platform_freezer_title">การตรวจจับตัวแช่แข็งแอป</string>
+    <string name="platform_oem_title">การตรวจจับการชาร์จและชาร์จตรง OEM</string>
+    <string name="platform_scope">ความสามารถของแพลตฟอร์มที่พบในช่องทาง %1$s</string>
+    <string name="platform_game">Game Mode สำหรับ GameBooster: %1$s การรองรับของแพ็กเกจอื่นต้องตรวจสอบแยกตามเกม</string>
+    <string name="platform_adpf">อัตราเฟรมแนะนำของ ADPF (ns): %1$s API นี้กำหนดเป้าหมายที่แอปผู้เรียกใช้</string>
+    <string name="platform_thermal">ระยะขอบความร้อน: %1$s สถานะความร้อน: %2$s</string>
+    <string name="platform_dns_freezer">การตั้งค่า DNS ส่วนตัว: %1$s การตั้งค่าแช่แข็งแอปที่แคช: %2$s</string>
+    <string name="platform_candidates">โหนดเคอร์เนลและ OEM ที่เข้าข่าย โหนดที่อ่านหรือเขียนได้ไม่ได้ยืนยันการชาร์จตรงหรืออนุญาตการเปลี่ยนแปลง</string>
+    <string name="platform_node">%1$s — %2$s ค่าที่อ่าน: %3$s สิทธิ์เขียนที่รายงาน: %4$s</string>
+    <string name="platform_root">ตัวจัดการ Root: %1$s หลักฐานเวอร์ชัน: %2$s</string>
+    <string name="compat_gate_title">ตรวจสอบความเข้ากันได้</string>
+    <string name="compat_gate_unknown">ไม่สามารถยืนยันการทำงานหรือความสามารถของอุปกรณ์</string>
+    <string name="compat_gate_channel">ช่องทางที่เลือกไม่พร้อมใช้งานหรือ UID เปลี่ยนแปลง โปรดอนุญาตอีกครั้ง</string>
+    <string name="compat_gate_permission">อนุญาตสิทธิ์ที่จำเป็นสำหรับฟีเจอร์นี้ก่อนปรับใช้</string>
+    <string name="compat_gate_selection">ค่าที่ร้องขอไม่ได้รับการประกาศรองรับบนอุปกรณ์นี้</string>
+</resources>

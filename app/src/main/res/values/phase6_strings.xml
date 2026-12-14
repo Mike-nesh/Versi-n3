@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="phase6_root_action_title">Root feature #%1$d</string>
+    <string name="phase6_reason_confirm_warning">Confirm the system warning before applying a Root setting.</string>
+    <string name="phase6_reason_node_incompatible">Not supported on this device: the kernel does not expose the verified node.</string>
+
+    <string name="p6_unsupported_device">Not supported on this device</string>
+    <string name="p6_clear_search">Clear</string>
+
+    <string name="p6_dns_system_title">System Private DNS (DoT)</string>
+    <string name="p6_dns_system_subtitle">Encrypted DNS-over-TLS resolver read and applied via Android global settings.</string>
+    <string name="p6_dns_unsupported_android">Android 9 or newer is required for system Private DNS (DoT). You can still use the firewall DNS domain filter on this device.</string>
+    <string name="p6_dns_current_label">Current system state</string>
+    <string name="p6_dns_mode_auto">Automatic</string>
+    <string name="p6_dns_mode_hostname">Provider hostname</string>
+    <string name="p6_dns_mode_unknown">Unknown</string>
+    <string name="p6_dns_hostname_label">Private DNS provider hostname</string>
+    <string name="p6_dns_apply_action">APPLY PRIVATE DNS</string>
+    <string name="p6_dns_restore_previous">RESTORE PREVIOUS DNS</string>
+    <string name="p6_dns_open_system_settings">ANDROID NETWORK SETTINGS</string>
+    <string name="p6_dns_applied_ok">Private DNS updated: %1$s</string>
+    <string name="p6_dns_restored_ok">Previous Private DNS restored: %1$s</string>
+    <string name="p6_dns_apply_failed">Could not apply the Private DNS setting.</string>
+    <string name="p6_dns_verify_failed">Command ran, but Android did not confirm the new Private DNS state.</string>
+
+    <string name="p6_overlay_metrics_title">Visible metrics</string>
+    <string name="p6_overlay_metrics_hint">Keep at least one metric active while the floating monitor is running.</string>
+    <string name="p6_overlay_metric_ram">RAM</string>
+    <string name="p6_overlay_metric_ping">Ping &amp; jitter</string>
+    <string name="p6_overlay_interval_title">Refresh interval</string>
+    <string name="p6_overlay_interval_fast">0.5 s</string>
+    <string name="p6_overlay_interval_normal">1 s</string>
+    <string name="p6_overlay_interval_eco">2 s</string>
+    <string name="p6_overlay_text_size_title">Text size</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">HUD color</string>
+    <string name="p6_overlay_color_ice">Ice white</string>
+    <string name="p6_overlay_color_green">Cyber green</string>
+    <string name="p6_overlay_color_cyan">Neon cyan</string>
+    <string name="p6_overlay_color_amber">Amber</string>
+
+    <string name="p6_vpn_apps_section_title">Per-app firewall rules</string>
+    <string name="p6_vpn_apps_showing_count" tools:ignore="PluralsCandidate">Showing %1$d apps · %2$d active rules</string>
+    <string name="p6_vpn_filter_all">All</string>
+    <string name="p6_vpn_filter_active">Active rules</string>
+    <string name="p6_vpn_filter_blocked">Blocked</string>
+    <string name="p6_vpn_filter_throttled">Throttled</string>
+    <string name="p6_vpn_no_apps_match">No apps match the current search or filter.</string>
+    <string name="p6_vpn_hybrid_flows_short">Active flows</string>
+    <string name="p6_vpn_hybrid_dns_short">Local DNS</string>
+
+    <string name="p6_vip_quota_label">Daily reward ads</string>
+    <string name="p6_vip_cap_label">Maximum balance</string>
+    <string name="p6_vip_cap_value">24 h</string>
+    <string name="p6_vip_dns_blocked_title">Private DNS blocked the reward ad</string>
+    <string name="p6_vip_dns_blocked_body">Active provider (%1$s) appears to block ad domains. You can temporarily pause it for this reward and restore it automatically, or adjust Android network settings.</string>
+    <string name="p6_vip_dns_pause_and_watch">PAUSE DNS &amp; WATCH AD</string>
+
+    <string name="p6_diag_display_rate">Refresh rate</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">Display &amp; kernel status</string>
+    <string name="p6_diag_supported_rates">Supported rates: %1$s</string>
+    <string name="p6_diag_search_checks">Search compatibility checks</string>
+</resources>

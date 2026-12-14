@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preset_unknown">Predefinição desconhecida</string>
+    <string name="outcome_not_executed">Não executado</string>
+    <string name="outcome_applied">Aplicado</string>
+    <string name="outcome_partial">Aplicado parcialmente</string>
+    <string name="outcome_failed">Falhou</string>
+</resources>

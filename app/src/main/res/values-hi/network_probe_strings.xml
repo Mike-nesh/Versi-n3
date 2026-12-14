@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">नेटवर्क बैकएंड पहचान</string>
+    <string name="probe_none">कोई कॉन्फ़िगर नहीं है</string>
+    <string name="probe_observed">देखा गया</string>
+    <string name="probe_authorization">ADB Shell UID: %1$s। Root जांचा गया: %2$s। Root UID: %3$s। su पथ: %4$s</string>
+    <string name="probe_network_scope">वर्तमान उपयोगकर्ता और चयनित चैनल के लिए केवल-पठन अवलोकन। कमांड सहायता और बाइनरी संस्करण फ़ायरवॉल लिखने की पहुंच सिद्ध नहीं करते। Android अन्य उपयोगकर्ताओं के VPN छिपा सकता है।</string>
+    <string name="probe_vpn">दृश्यमान VPN: %1$s। स्वामी UID: %2$s</string>
+    <string name="probe_lockdown">हमेशा-चालू VPN: %1$s। लॉकडाउन: %2$s</string>
+    <string name="probe_dns">सक्रिय निजी DNS: %1$s। होस्टनाम: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s। मोबाइल डेटा: %2$s</string>
+    <string name="probe_packages">पैकेज गणना: %1$s। कुल: %2$s। सिस्टम पैकेज: %3$s</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">保护录屏与直播</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">将已知录屏软件添加到排除列表；可在应用白名单中编辑。</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">关闭触觉反馈</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0；不控制游戏内马达震动。</string>
+    <string name="catalog_touch_boost_204" formatted="false">触控加速</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">厂商定制触控响应控制。</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">缺少已验证的 OEM 适配器；multi_press_timeout 并非触控加速。</string>
+    <string name="catalog_touch_sampling_207" formatted="false">触控采样率</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM 触控芯片采样频率。</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">缺少已验证的 OEM 适配器；long_press_timeout 不会改变触控采样率。</string>
+    <string name="catalog_edge_gestures_210" formatted="false">边缘防误触手势</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">OEM 手势热区配置。</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">不存在经过验证的通用全局设置。</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">三指截屏</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">OEM 手势服务配置。</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">缺少针对具体版本和机型的适配器。</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">关闭触摸提示音</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">带快照与回读的 Settings.System sound_effects_enabled=0。</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM 用于回收空闲存储块。</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">无法通过设置快照逆转；会话期间不可用。</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">清理着色器缓存</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">删除显卡驱动与游戏缓存文件。</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">没有可恢复副本与明确文件清单时不会删除数据；已禁用。</string>
+    <string name="catalog_aot_compilation_224" formatted="false">AOT 预先编译</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">使用 speed 或 speed-profile 编译模式执行 cmd package compile。</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">编译产物的精确回滚不可用；已从可逆会话中排除。</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO：Game Turbo 触控</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo 服务触控参数配置。</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">缺少经验证的适配器；不会用按键长按计时设置来替代。</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI：高刷新率</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">One UI 专用刷新率策略。</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">缺少版本专属适配器；标准刷新率调节位于“屏幕刷新率”内。</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo：性能模式</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">OEM 服务性能配置文件。</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">缺少针对当前机型与固件验证过的适配器。</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola：Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Game Time 服务配置文件。</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">会话与重启恢复状态</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">读取待处理日志；会话结束时自动恢复，并在应用启动/开机时重试。</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">检查可逆安全模式</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">读取强制性快照、校验与回滚策略；无法关闭。</string>
+    <string name="catalog_global_restoration_242" formatted="false">全局恢复</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator 结束会话并恢复待处理日志；无需 VIP 即可使用。</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">连接检查</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager：活动传输方式、互联网能力与系统验证状态。</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">权限检查</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">使用情况访问、勿扰通知策略与悬浮窗；仅读取而不申请权限。</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">游戏兼容性检查</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager 检查安装状态、可启动性及游戏分类标记。</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">温度检查</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus；不通过电池温度推算 CPU 温度。</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">nice 与 oom_score_adj 进程优先级</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">从 /proc 读取游戏进程信息；操作前后校验 starttime 以防 PID 复用。</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">目录外项目</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">无直接执行入口的历史标识符。</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">请在目录中选择对应的统一功能项。</string>
+</resources>

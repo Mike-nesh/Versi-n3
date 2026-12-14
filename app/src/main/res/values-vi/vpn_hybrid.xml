@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">Chính sách theo ứng dụng</string>
+    <string name="vpn_hybrid_policy_explanation">Hiện tại BLOCK là công cụ VPN duy nhất đang hoạt động. BYPASS và ALLOW dùng mạng bình thường của bạn; THROTTLE lưu giới hạn mong muốn cho tới khi hoàn tất kiểm chứng proxy đầy đủ.</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK, ALLOW, THROTTLE và BYPASS đã sẵn sàng. Khởi động VPN lai để chuyển tiếp ALLOW, giới hạn tốc độ THROTTLE và chặn BLOCK; BYPASS nằm ngoài đường hầm.</string>
+    <string name="vpn_hybrid_hybrid_active">Đường hầm lai đã xác minh đang bật: BLOCK chặn, ALLOW chuyển tiếp, THROTTLE áp dụng giới hạn theo UID và BYPASS đi qua mạng trực tiếp.</string>
+    <string name="vpn_hybrid_hybrid_allow">Lưu lượng được chuyển tiếp qua đường hầm lai đã xác minh.</string>
+    <string name="vpn_hybrid_hybrid_throttle">Giới hạn băng thông theo UID đang bật trong đường hầm lai đã xác minh.</string>
+    <string name="vpn_hybrid_dns_active">Bộ lọc tên miền DNS cục bộ đang bật trong đường hầm lai; các truy vấn mã hóa DoT/DoH không bị chặn bắt.</string>
+    <string name="vpn_hybrid_mode_bypass">Bỏ qua</string>
+    <string name="vpn_hybrid_mode_allow">Cho phép</string>
+    <string name="vpn_hybrid_mode_throttle">Giới hạn</string>
+    <string name="vpn_hybrid_mode_block">Chặn</string>
+    <string name="vpn_hybrid_mode_bypass_detail">Kết nối trực tiếp; được loại trừ khỏi VPN cục bộ.</string>
+    <string name="vpn_hybrid_mode_allow_detail">Hiện kết nối trực tiếp. Proxy ALLOW đang chờ kiểm chứng.</string>
+    <string name="vpn_hybrid_mode_allow_certified">Được định tuyến qua đường hầm lai đã xác minh khi VPN lai hoạt động.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">Đã lưu tốc độ. Bộ giới hạn băng thông chưa hoạt động.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">Đã lưu giới hạn băng thông; áp dụng theo từng UID khi VPN lai hoạt động.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">Các quy tắc THROTTLE sẽ có hiệu lực sau khi bạn khởi động VPN lai.</string>
+    <string name="vpn_hybrid_mode_block_detail">Tường lửa cục bộ: ứng dụng đã chọn không có quyền truy cập Internet.</string>
+    <string name="vpn_hybrid_rate_label">Giới hạn băng thông yêu cầu</string>
+    <string name="vpn_hybrid_custom_rate">Byte mỗi giây (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">Lưu tốc độ</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">Tùy chỉnh</string>
+    <string name="vpn_hybrid_dns_header">DNS cục bộ và quyền riêng tư</string>
+    <string name="vpn_hybrid_dns_explanation_certified">Lưu tên miền cần chặn cục bộ cho các ứng dụng bên trong VPN lai. Không thay đổi DNS riêng tư Android hay chặn bắt DoH/DoT được mã hóa.</string>
+    <string name="vpn_hybrid_dns_toggle">Bật chặn tên miền</string>
+    <string name="vpn_hybrid_dns_domains">Tên miền, mỗi dòng một tên (vd: tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">Tên miền đã lưu: %1$d. Bộ lọc DNS cục bộ áp dụng khi VPN lai khởi động.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">Tên miền đã lưu: %1$d. Lọc DNS cục bộ chỉ hoạt động cho các ứng dụng đi qua đường hầm VPN.</string>
+    <string name="vpn_hybrid_dns_save">Lưu tùy chọn DNS</string>
+    <string name="vpn_hybrid_saving">Đang lưu…</string>
+    <string name="vpn_hybrid_block_switch">Chặn</string>
+</resources>

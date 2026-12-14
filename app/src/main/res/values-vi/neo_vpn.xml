@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">Kết nối bị từ chối tức thì</string>
+    <string name="neo_vpn_stat_apps">Ứng dụng bị chặn</string>
+    <string name="neo_vpn_stat_monitored">Ứng dụng được giám sát</string>
+    <string name="neo_vpn_stat_dropped">Gói tin bị loại bỏ</string>
+    <string name="neo_vpn_stat_mode">Chế độ hiển thị</string>
+    <string name="neo_vpn_tier_lite">Nhẹ</string>
+    <string name="neo_vpn_tier_balanced">Cân bằng</string>
+    <string name="neo_vpn_tier_ultra">Tối đa</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d nhân</string>
+    <string name="neo_vpn_oem_title">%1$s có thể đóng VPN ở chế độ nền</string>
+    <string name="neo_vpn_oem_body">Cho phép tự khởi chạy và sử dụng pin không hạn chế cho ứng dụng này để tường lửa tiếp tục hoạt động khi tắt màn hình.</string>
+    <string name="neo_vpn_oem_action">Mở cài đặt nền</string>
+    <string name="neo_vpn_inspected_bytes">Lưu lượng đã kiểm tra: %1$s</string>
+    <string name="neo_vpn_inspected_packets">Gói đã kiểm tra · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

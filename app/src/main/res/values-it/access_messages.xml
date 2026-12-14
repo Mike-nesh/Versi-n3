@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Non disturbare non è disponibile.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">Concedi l\'accesso a Non disturbare in Autorizzazioni.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: concentrazione (solo sveglie)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: sessione di gioco</string>
+    <string name="access_message_gaming_session_16" formatted="false">Sessione di gioco</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Regola Non disturbare di sessione attivata e verificata. Verrà ripristinata al termine della sessione.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Impossibile verificare la regola Non disturbare. Ripristino in sospeso.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Nessuna regola di sessione in attesa di ripristino.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager non è disponibile.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Concedi l\'accesso a Non disturbare per rimuovere la regola in sospeso.</string>
+    <string name="access_message_session_ended_22" formatted="false">Sessione terminata</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Regola di sessione rimossa. Le altre regole sono state conservate.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Ripristino di Non disturbare in sospeso.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Il gioco non è installato o non può essere aperto.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Ripristina le impostazioni in sospeso prima di avviare un\'altra sessione.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android non ha consentito l\'avvio del servizio di sessione.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Ripristino in sospeso: %1$s. Il registro è stato conservato.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">In attesa dell\'operazione e ripristino delle impostazioni…</string>
+    <string name="access_message_recovery_pending_1_s_39">Ripristino in sospeso. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Arresto in sospeso. Tempo scaduto durante l\'attesa o il ripristino. I registri sono stati conservati. Riprova.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Ripristino in sospeso: %1$s. I registri sono stati conservati.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">Il ripristino di Non disturbare o della VPN temporanea è ancora in sospeso.</string>
+</resources>

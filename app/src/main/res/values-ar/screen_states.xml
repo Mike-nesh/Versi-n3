@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">مجموعتك تبدأ هنا</string>
+    <string name="screen_no_matches">لا توجد نتائج مطابقة</string>
+    <string name="screen_collection_hint">أضف ألعابك المثبّتة للعثور عليها في مكان واحد.</string>
+    <string name="screen_search_hint">جرّب اسماً آخر أو أضف اللعبة يدوياً.</string>
+    <string name="screen_added_manually">أضفته أنت</string>
+    <string name="screen_installed_game">لعبة مثبّتة</string>
+    <string name="screen_battery_temp_short">حرارة البطارية</string>
+    <string name="screen_free_ram">الذاكرة المتاحة</string>
+    <string name="screen_no_reading">لا توجد قراءة</string>
+    <string name="screen_granted">ممنوح</string>
+    <string name="screen_not_granted">غير ممنوح</string>
+    <string name="screen_attention_needed">يحتاج إلى انتباهك</string>
+    <string name="screen_review_permission">مراجعة الإذن</string>
+    <string name="screen_open_settings">فتح الإعدادات</string>
+    <string name="screen_requires_root">يتطلب Root</string>
+    <string name="screen_requires_verified_shell_or_root">يتطلب ADB Shell متحققاً منه أو Root</string>
+    <string name="screen_requires_game">يتطلب لعبة محددة</string>
+    <string name="screen_top_left">أعلى اليسار</string>
+    <string name="screen_top_right">أعلى اليمين</string>
+    <string name="screen_bottom_left">أسفل اليسار</string>
+    <string name="screen_bottom_right">أسفل اليمين</string>
+    <string name="screen_vip_active">VIP نشط</string>
+    <string name="screen_no_active_time">لا يوجد وقت نشط</string>
+    <string name="screen_preparing_ad">جارٍ تحضير الإعلان…</string>
+    <string name="screen_hide_options">إخفاء الخيارات</string>
+    <string name="screen_manage_preferences">إدارة التفضيلات</string>
+    <string name="screen_no_changes">دون تغييرات</string>
+    <string name="screen_game_fps">معدل FPS للعبة</string>
+    <string name="screen_original_resolution">الدقة الأصلية</string>
+    <string name="screen_selected">محدد</string>
+    <string name="screen_use_profile">استخدام هذا الملف الشخصي</string>
+    <string name="screen_floating_monitor">المراقب العائم</string>
+    <string name="screen_readings_while_playing">عرض القراءات أثناء اللعب.</string>
+    <string name="screen_permission_granted">تم منح الإذن</string>
+    <string name="screen_overlay_permission_needed">يتطلب إذن التراكب</string>
+    <string name="screen_requires_vip">يتطلب VIP</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">ไม่พบไฟล์ไบนารี su ใน PATH ของระบบ</string>
+    <string name="root_probe_1">พบไฟล์ไบนารี su แต่ถูกปฏิเสธการเข้าถึงหรือคำขอหมดเวลา</string>
+    <string name="root_probe_2">Root พร้อมใช้งาน (UID 0)</string>
+    <string name="root_probe_3">คำสั่งส่งคืนค่า effective UID %1$d</string>
+    <string name="root_probe_4">Root Shell ยืนยัน UID 0 แล้ว แต่ RootService Binder แบบระบุชนิดไม่ยืนยัน UID 0</string>
+    <string name="root_engine_not_requested">ยังไม่ได้ร้องขอ Root</string>
+    <string name="root_engine_verifying">กำลังตรวจสอบการอนุญาต Root และ UID 0</string>
+    <string name="root_engine_released">ปลดปล่อยเซสชัน Root แล้ว</string>
+    <string name="root_engine_release_cancelled">ยกเลิกการปลดปล่อยเซสชัน Root ก่อนได้รับการยืนยัน</string>
+    <string name="root_engine_release_failed">ไม่สามารถยืนยันการปลดปล่อยเซสชัน Root ได้</string>
+    <string name="root_engine_verification_cancelled">ยกเลิกการตรวจสอบ Root แล้ว</string>
+    <string name="root_engine_verification_failed">การตรวจสอบ Root ล้มเหลว</string>
+    <string name="root_engine_invalid_timeout">ระยะเวลาหมดเวลาของคำสั่ง Root อยู่นอกช่วงที่อนุญาต</string>
+    <string name="root_engine_operation_not_allowed">การดำเนินการไม่อยู่ในแคตตาล็อก Root แบบระบุชนิด</string>
+    <string name="integrity_0">คำสั่งว่างเปล่า</string>
+    <string name="integrity_1">คำสั่งกำหนดเป้าหมายไปที่ไฟล์เกมภายใต้ %1$s</string>
+    <string name="integrity_2">คำสั่งมีการดำเนินการต้องห้าม %1$s</string>
+    <string name="integrity_3">คำสั่งไม่แตะต้องไฟล์เกมและกลไกการแทรกโค้ด</string>
+    <string name="integrity_4">แพ็กเกจเป้าหมายว่างเปล่า</string>
+    <string name="integrity_5">GameBooster ไม่สามารถกำหนดเป้าหมายเป็นตนเองด้วยการดำเนินการที่ทำลายระบบได้</string>
+    <string name="integrity_6">แพ็กเกจเป้าหมายถูกต้อง</string>
+    <string name="command_result_0">หมดเวลาหลังจาก %1$s ms</string>
+    <string name="command_result_1">รหัสออก %1$s: %2$s</string>
+    <string name="command_result_2">ตกลง</string>
+</resources>

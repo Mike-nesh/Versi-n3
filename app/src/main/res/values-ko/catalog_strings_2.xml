@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">녹화 및 스트리밍 보호</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">알려진 녹화 앱을 제외 목록에 추가합니다. 앱 허용 목록에서 편집할 수 있습니다.</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">촉각 피드백 끄기</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; 게임 내부 진동은 제어하지 않습니다.</string>
+    <string name="catalog_touch_boost_204" formatted="false">터치 부스트</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">OEM 전용 터치 응답 제어.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">검증된 OEM 어댑터가 없습니다. multi_press_timeout은 터치 부스트가 아닙니다.</string>
+    <string name="catalog_touch_sampling_207" formatted="false">터치 샘플링</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM 터치 컨트롤러 샘플링 주파수.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">검증된 OEM 어댑터가 없습니다. long_press_timeout은 터치 샘플링 주파수를 바꾸지 않습니다.</string>
+    <string name="catalog_edge_gestures_210" formatted="false">가장자리 제스처</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">OEM 제스처 영역 구성.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">검증된 범용 전역 설정이 존재하지 않습니다.</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">세 손가락 스크린샷</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">OEM 제스처 서비스 구성.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">버전 및 모델 전용 어댑터가 누락되었습니다.</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">터치 소리 끄기</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">스냅샷 및 재읽기가 포함된 Settings.System sound_effects_enabled=0.</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM은 여유 저장소 블록을 정리합니다.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">설정 스냅샷으로 되돌릴 수 없어 세션 중에는 사용할 수 없습니다.</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">셰이더 캐시 지우기</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">드라이버 및 게임 캐시 파일을 삭제합니다.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">복원 가능한 사본과 식별된 파일 없이는 데이터를 삭제하지 않습니다. 비활성화됨.</string>
+    <string name="catalog_aot_compilation_224" formatted="false">AOT 컴파일</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed 또는 speed-profile 필터를 사용하는 cmd package compile.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">컴파일된 산출물의 정확한 롤백을 사용할 수 없어 가역 세션에서 제외됩니다.</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: Game Turbo 터치</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo 서비스 터치 구성.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">검증된 어댑터가 없습니다. 누름 시간 설정으로 대체되지 않습니다.</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: 고주사율</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">One UI 전용 화면 재생률 정책.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">버전 전용 어댑터가 없습니다. 표준 재생률은 디스플레이 화면 재생률 아래에 있습니다.</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: 성능</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">OEM 서비스 성능 프로필.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">해당 모델과 펌웨어에 대해 검증된 어댑터가 없습니다.</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Game Time 서비스 프로필.</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">세션 및 부팅 복구 상태</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">대기 중인 저널을 읽습니다. 세션 종료 시 자동 복구 및 시작/부팅 시 재시도.</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">가역 안전 모드 확인</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">필수 스냅샷, 검증 및 롤백 정책을 읽습니다. 비활성화할 수 없습니다.</string>
+    <string name="catalog_global_restoration_242" formatted="false">전체 복원</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator가 세션을 종료하고 대기 중인 저널을 복구합니다. VIP 없이 사용 가능합니다.</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">연결 점검</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: 활성 전송, 인터넷 기능 및 시스템 검증.</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">권한 점검</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">사용 정보 접근, 알림 정책 및 오버레이; 권한 요청 없이 읽습니다.</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">게임 호환성 점검</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager가 설치 여부, 실행 가능 여부 및 게임 카테고리를 확인합니다.</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">온도 점검</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; 배터리 온도로 CPU 온도를 추정하지 않습니다.</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">nice 및 oom_score_adj 우선순위</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc에서 게임 프로세스를 읽고 전후 starttime을 확인해 PID 재사용을 감지합니다.</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">카탈로그 외 항목</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">직접 실행 없는 과거 식별자.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">카탈로그에서 해당하는 통합 기능을 선택하세요.</string>
+</resources>

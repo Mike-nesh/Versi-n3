@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root Engine</string>
+    <string name="root_engine_description">การเข้าถึง Root ทั่วไปผ่าน Root และคำสั่ง RootService แบบกำหนดชนิด ระบบจะร้องขอ Root เฉพาะเมื่อคุณเลือกยืนยันเท่านั้น</string>
+    <string name="root_engine_disconnected">ตัดการเชื่อมต่อ ROOT แล้ว</string>
+    <string name="root_engine_connecting">กำลังเชื่อมต่อ ROOT</string>
+    <string name="root_engine_verified">ยืนยัน ROOT แล้ว · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT ไม่พร้อมใช้งาน</string>
+    <string name="root_engine_authorization_required">ต้องได้รับอนุญาต ROOT</string>
+    <string name="root_engine_wrong_uid">ปฏิเสธ ROOT · ไม่ยืนยัน UID 0</string>
+    <string name="root_engine_service_unavailable">บริการ ROOT ไม่พร้อมใช้งาน</string>
+    <string name="root_engine_error">ข้อผิดพลาด ROOT</string>
+    <string name="root_engine_request">ขออนุญาตใช้สิทธิ์ ROOT</string>
+    <string name="root_engine_verify">ยืนยัน ROOT</string>
+    <string name="root_engine_release">ปล่อยเซสชัน ROOT</string>
+    <string name="root_engine_uid">UID ที่มีผล</string>
+    <string name="root_engine_provider">ผู้ให้บริการ</string>
+    <string name="root_engine_provider_unknown">ผู้ให้บริการ su ที่ได้รับอนุญาต (ไม่ระบุชื่อ)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">ความสามารถที่ยืนยันแล้ว</string>
+    <string name="root_engine_capability_uid">ยืนยัน UID 0 แล้ว</string>
+    <string name="root_engine_capability_shell">การวินิจฉัย Root Shell</string>
+    <string name="root_engine_capability_service">RootService Binder แบบกำหนดชนิด</string>
+    <string name="root_engine_capability_selinux">อ่านสถานะ SELinux ได้</string>
+</resources>

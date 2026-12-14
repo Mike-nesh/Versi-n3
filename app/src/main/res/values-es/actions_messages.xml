@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">Lista blanca</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit y lectura posterior</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">Selecciona y guarda primero un perfil de juego.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">Configurar perfil</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">Preset explícito guardado; se aplica al iniciar la sesión con el modo elegido</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nSolo configuración guardada; no se han aplicado privilegios. El preset de temperatura usa la lectura actual.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">Proteger grabadores conocidos</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">Lista de exclusión persistente; no detiene grabaciones</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">Diario de recuperación pendiente=%1$s. El servicio restaura al terminar y la app reintenta al iniciar; force-stop puede impedir recuperación inmediata.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">Política obligatoria activa: las escrituras habilitadas pasan por snapshot, lectura posterior y recuperación. No existe un modo que quite estas protecciones.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">Ajustes abiertos. Cambia modo avión manualmente; no se ha cambiado ni se restaurará automáticamente.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Estado térmico Android: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">Se evaluó la guardia de sesión; consulta los informes de recuperación.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">Consulta puntual; no mide temperatura de CPU ni acredita una mejora.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">Sin red activa legible.</string>
+    <string name="actions_message_mobile_15" formatted="false">Móvil</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"Transporte=%1$s; Internet=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">validada=%1$s. No es una medida de ping.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">Acceso de Uso=%1$s; No molestar=%2$s; overlay=%3$s. No se han solicitado permisos ni Root.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"Instalado=true; lanzable=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">categoría juego=%1$s. La categoría no garantiza soporte de Game Mode.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">Diagnóstico desconocido.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">Consulta de catálogo</string>
+    <string name="actions_message_public_android_api_23" formatted="false">API pública Android</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">No se confirmó el cambio de configuración.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">Detener overlay</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop y confirmación del servicio</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">Permiso de superposición</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">Concede el permiso y vuelve a aplicar.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">No se guardó la configuración del overlay.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">Configurar overlay</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">Preferencias y confirmación de OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS solo con datos reales disponibles; red mide conexión TCP a 1.1.1.1:443, no el servidor del juego.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">No se pudo leer el estado completo del DNS privado; no se modifica.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">No se pudo leer Settings.Global.%1$s.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Leído desde Settings.Global.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">El modo \'unknown\' no es un objetivo válido.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">El hostname de DNS privado debe ser un FQDN válido (por ejemplo dns.example.com).</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">El hostname previo no se puede restaurar con seguridad.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Se requiere acceso Root verificado para modificar Settings.Global.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Se requiere acceso Root verificado para restaurar Settings.Global.</string>
+</resources>

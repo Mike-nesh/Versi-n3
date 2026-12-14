@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Privacy Policy &amp; Terms</string>
+    <string name="legal_version_badge">Version %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% On-Device · Zero Personal Data Collected</string>
+    <string name="legal_update_notice">App updated to %1$s (%2$d). Please confirm the updated Privacy Policy and Terms for this version.</string>
+    <string name="legal_tab_privacy">Privacy Policy</string>
+    <string name="legal_tab_terms">Terms of Service</string>
+
+    <string name="legal_privacy_section_1_title">1. Zero Data Collection Guarantee</string>
+    <string name="legal_privacy_section_1_body">GameBooster does not collect, upload, store on remote servers, sell, or share your personal information, contacts, messages, location, usage history, or network packet contents. Everything runs exclusively on your device.</string>
+    <string name="legal_privacy_section_2_title">2. 100% Local Network, ADB, Root &amp; Daemon Processing</string>
+    <string name="legal_privacy_section_2_body">VPN firewall and DNS domain rules filter traffic purely through Android\'s local TUN interface on your device. Wireless/classic ADB debugging, Root controls, and Master Daemon (gb_masterd) IPC remain strictly inside local loopback or device sockets initiated only by your explicit actions.</string>
+    <string name="legal_privacy_section_3_title">3. Device Permissions &amp; Transparency</string>
+    <string name="legal_privacy_section_3_body">Optional system permissions (Overlay, Usage Access, Do Not Disturb, Accessibility game-launch detection without reading screen text or keystrokes, Notifications, and Android 17 Local Network for local ADB discovery) are used strictly on-device to deliver the controls you enable.</string>
+    <string name="legal_privacy_section_4_title">4. Version Sync &amp; Local Preferences</string>
+    <string name="legal_privacy_section_4_body">This policy automatically synchronizes with installed app version %1$s (%2$d). Only your local app preferences, profiles, rules, and acceptance record for this version are stored privately on your device.</string>
+
+    <string name="legal_terms_section_1_title">1. Local Utility Scope</string>
+    <string name="legal_terms_section_1_body">GameBooster provides local device diagnostics, game session tuning, network filtering, ADB shell bridging, Root controls, and native daemon diagnostics for authorized use on your own Android device.</string>
+    <string name="legal_terms_section_2_title">2. User Freedom &amp; Responsibility</string>
+    <string name="legal_terms_section_2_body">In the VPN firewall, system apps and services are unlocked so you decide freely which apps or services to allow, throttle, or block. Blocking essential Android OS or Google Play services may temporarily pause system connectivity until you disable or adjust the rule. Root and ADB hardware/system operations are applied only under your explicit direction.</string>
+    <string name="legal_terms_section_3_title">3. Reversibility &amp; Updates</string>
+    <string name="legal_terms_section_3_body">Session optimizations include local snapshot recovery where supported. Each application update automatically synchronizes the active version number %1$s (%2$d) and tracks your confirmation for that version.</string>
+
+    <string name="legal_accept_checkbox">I confirm that I have read and accept the Privacy Policy and Terms of Service for version %1$s (%2$d), and I acknowledge that GameBooster operates locally without collecting my personal data.</string>
+    <string name="legal_accept_continue">Accept &amp; Continue</string>
+    <string name="legal_decline_exit">Decline &amp; Exit</string>
+    <string name="legal_open_privacy_terms">Privacy Policy &amp; Terms</string>
+    <string name="legal_status_accepted_for">Accepted for version %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">Confirmation required for version %1$s (%2$d)</string>
+</resources>

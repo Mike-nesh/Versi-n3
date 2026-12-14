@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">عدم التحسين مطلقاً</string>
+    <string name="games_never_optimize_hint">يفتح هذه اللعبة كما هي دون تغيير إعدادات النظام.</string>
+    <string name="games_profile">ملف تعريف اللعبة</string>
+    <string name="games_launched_plain">تم فتح اللعبة دون تحسين لأن خيار عدم التحسين مطلقاً مفعّل.</string>
+    <string name="games_never_optimize_failed">تعذر حفظ خيار عدم التحسين مطلقاً.</string>
+    <string name="games_open_game">فتح اللعبة</string>
+    <string name="games_open_failed">تعذر فتح %1$s. ربما تمت إزالته أو لا يحتوي على مشغّل.</string>
+    <string name="games_in_foreground">في المقدمة</string>
+    <string name="games_delete_profile">حذف ملف التعريف</string>
+    <string name="games_delete_profile_title">حذف ملف التعريف هذا؟</string>
+    <string name="games_delete_profile_message">سيتم حذف الإعدادات المحفوظة لـ %1$s وستعود اللعبة إلى القيم الافتراضية. يُنشأ ملف التعريف من جديد عند فتح اللعبة في المرة التالية. لا يتغير خيار «عدم التحسين مطلقاً».</string>
+    <string name="games_delete_profile_confirm">حذف</string>
+    <string name="games_delete_profile_busy">توجد جلسة نشطة أو قيد الإنهاء لـ %1$s. أنهِ الجلسة قبل حذف ملف التعريف.</string>
+    <string name="games_profile_deleted">تم حذف ملف تعريف %1$s.</string>
+    <string name="games_delete_profile_failed">تعذر حذف ملف تعريف %1$s.</string>
+    <string name="home_optimize_never">تم ضبط هذه اللعبة على عدم التحسين مطلقاً. أوقفه من قسم الألعاب لتحسينها.</string>
+    <string name="profiles_default_title">الملف الشخصي الافتراضي</string>
+    <string name="profiles_default_notice">لم تُحدد لعبة. تمثل هذه القيم القالب الافتراضي للألعاب الجديدة.</string>
+    <string name="profiles_change_game">اختر لعبة أخرى</string>
+    <string name="profiles_enable_shell">وصّل ADB لتفعيل هذا الخيار.</string>
+    <string name="profiles_enable_root">يتطلب هذا الخيار صلاحيات Root على هذا الهاتف.</string>
+    <string name="profiles_enable_unverified">تعذر التحقق من هذا الخيار على هذا الهاتف.</string>
+    <string name="profiles_enable_none">هذا الخيار غير متوفر على هذا الهاتف.</string>
+    <string name="profiles_network_title">الشبكة وجدار الحماية</string>
+    <string name="profiles_network_hint">تُدار قيود الشبكة لكل لعبة من شاشة جدار الحماية / VPN ولا تعد جزءاً من ملف تعريف اللعبة.</string>
+</resources>

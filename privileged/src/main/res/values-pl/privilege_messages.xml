@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Nie znaleziono pliku binarnego su w zmiennej PATH systemu.</string>
+    <string name="root_probe_1">Plik su istnieje, ale odmówiono dostępu lub upłynął limit czasu.</string>
+    <string name="root_probe_2">Root jest dostępny (UID 0).</string>
+    <string name="root_probe_3">Polecenie zwróciło efektywny UID %1$d.</string>
+    <string name="root_probe_4">Powłoka Root potwierdziła UID 0, ale RootService Binder nie potwierdził UID 0.</string>
+    <string name="root_engine_not_requested">Nie zażądano dostępu Root.</string>
+    <string name="root_engine_verifying">Weryfikowanie autoryzacji Root i UID 0.</string>
+    <string name="root_engine_released">Sesja Root została zwolniona.</string>
+    <string name="root_engine_release_cancelled">Zwalnianie sesji Root anulowane przed potwierdzeniem.</string>
+    <string name="root_engine_release_failed">Nie udało się potwierdzić zwolnienia sesji Root.</string>
+    <string name="root_engine_verification_cancelled">Anulowano weryfikację Root.</string>
+    <string name="root_engine_verification_failed">Weryfikacja Root nie powiodła się.</string>
+    <string name="root_engine_invalid_timeout">Limit czasu polecenia Root wykracza poza dozwolony zakres.</string>
+    <string name="root_engine_operation_not_allowed">Operacja nie znajduje się w typowanym katalogu Root.</string>
+    <string name="integrity_0">Puste polecenie.</string>
+    <string name="integrity_1">Polecenie wskazuje na pliki gry w %1$s.</string>
+    <string name="integrity_2">Polecenie zawiera zabronioną operację %1$s.</string>
+    <string name="integrity_3">Polecenie nie narusza plików gry ani mechanizmów wstrzykiwania.</string>
+    <string name="integrity_4">Pusty pakiet docelowy.</string>
+    <string name="integrity_5">GameBooster nie może wskazywać na samego siebie przy destrukcyjnych operacjach.</string>
+    <string name="integrity_6">Prawidłowy pakiet docelowy.</string>
+    <string name="command_result_0">Przekroczono czas po %1$s ms</string>
+    <string name="command_result_1">Kod wyjścia %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Quyền riêng tư &amp; Điều khoản</string>
+    <string name="legal_version_badge">Phiên bản %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% trên thiết bị · Không thu thập dữ liệu cá nhân</string>
+    <string name="legal_update_notice">Ứng dụng đã cập nhật lên %1$s (%2$d). Vui lòng xác nhận Chính sách quyền riêng tư và Điều khoản cho phiên bản này.</string>
+    <string name="legal_tab_privacy">Quyền riêng tư</string>
+    <string name="legal_tab_terms">Điều khoản dịch vụ</string>
+
+    <string name="legal_privacy_section_1_title">1. Cam kết không thu thập dữ liệu</string>
+    <string name="legal_privacy_section_1_body">GameBooster không thu thập, tải lên, lưu trữ trên máy chủ từ xa, bán hoặc chia sẻ thông tin cá nhân, danh bạ, tin nhắn, vị trí, lịch sử sử dụng hay nội dung gói mạng của bạn. Mọi thứ chỉ chạy trên thiết bị của bạn.</string>
+    <string name="legal_privacy_section_2_title" formatted="false">2. Xử lý mạng, ADB, Root &amp; Daemon 100% cục bộ</string>
+    <string name="legal_privacy_section_2_body">Tường lửa VPN và quy tắc DNS lọc lưu lượng thuần túy qua giao diện TUN cục bộ của Android trên thiết bị. ADB không dây/cổ điển, điều khiển Root và IPC daemon chính (gb_masterd) chỉ hoạt động trong socket cục bộ do thao tác rõ ràng của bạn khởi tạo.</string>
+    <string name="legal_privacy_section_3_title">3. Quyền thiết bị &amp; Minh bạch</string>
+    <string name="legal_privacy_section_3_body">Các quyền hệ thống tùy chọn (Lớp phủ, Truy cập sử dụng, Không làm phiền, Hỗ trợ tiếp cận để nhận diện mở game mà không đọc văn bản màn hình hay phím bấm, Thông báo và Mạng cục bộ Android 17 để tìm ADB cục bộ) chỉ được dùng trên thiết bị cho tính năng bạn bật.</string>
+    <string name="legal_privacy_section_4_title">4. Đồng bộ phiên bản &amp; Tùy chọn cục bộ</string>
+    <string name="legal_privacy_section_4_body">Chính sách này tự động đồng bộ với phiên bản ứng dụng đã cài đặt %1$s (%2$d). Chỉ tùy chọn cục bộ, hồ sơ, quy tắc và xác nhận cho phiên bản này được lưu riêng trên thiết bị của bạn.</string>
+
+    <string name="legal_terms_section_1_title">1. Phạm vi tiện ích cục bộ</string>
+    <string name="legal_terms_section_1_body">GameBooster cung cấp trạng thái hệ thống cục bộ, tối ưu phiên chơi game, lọc mạng, cầu nối ADB Shell, điều khiển Root và trạng thái daemon gốc để sử dụng hợp lệ trên thiết bị Android của chính bạn.</string>
+    <string name="legal_terms_section_2_title">2. Quyền tự do &amp; Trách nhiệm người dùng</string>
+    <string name="legal_terms_section_2_body">Trong tường lửa VPN, ứng dụng và dịch vụ hệ thống được mở khóa để bạn tự do quyết định cho phép, giới hạn hay chặn. Chặn dịch vụ Android cốt lõi hoặc Google Play có thể tạm dừng kết nối cho tới khi bạn sửa quy tắc. Thao tác Root và ADB chỉ áp dụng theo chỉ dẫn rõ ràng của bạn.</string>
+    <string name="legal_terms_section_3_title">3. Khả năng hoàn tác &amp; Cập nhật</string>
+    <string name="legal_terms_section_3_body">Tối ưu phiên bao gồm khôi phục ảnh chụp cục bộ khi được hỗ trợ. Mỗi bản cập nhật tự động đồng bộ số phiên bản %1$s (%2$d) và lưu xác nhận của bạn cho phiên bản đó.</string>
+
+    <string name="legal_accept_checkbox">Tôi xác nhận đã đọc và đồng ý Chính sách quyền riêng tư và Điều khoản dịch vụ cho phiên bản %1$s (%2$d), đồng thời biết rằng GameBooster hoạt động cục bộ không thu thập dữ liệu cá nhân.</string>
+    <string name="legal_accept_continue">Chấp nhận &amp; Tiếp tục</string>
+    <string name="legal_decline_exit">Từ chối &amp; Thoát</string>
+    <string name="legal_open_privacy_terms">Quyền riêng tư &amp; Điều khoản</string>
+    <string name="legal_status_accepted_for">Đã chấp nhận cho phiên bản %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">Cần xác nhận cho phiên bản %1$s (%2$d)</string>
+</resources>

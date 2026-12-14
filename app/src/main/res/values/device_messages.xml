@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">Only one refresh rate is available at %1$s. Variable refresh is unconfirmed.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"Display modes range from %1$s Hz to %2$s Hz at %3$s. These modes are consistent with "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO, but the public Android API cannot confirm the panel type.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">Several fixed rates (%1$s) are available at %2$s. This does not establish LTPO support.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() requires Android 11 (API 30) or later.</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager is unavailable.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">The system rejected the thermal headroom reading.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">The device returned an invalid thermal headroom value.</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"Active recording detected (channels: %1$s). "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">Capture processes will be protected to avoid interruptions.</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">No active microphone or internal audio capture was detected.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">No valid APK signing certificate found.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">Package identity mismatch (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">Multiple unauthorized APK signers detected.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">This version has no valid official SHA-256 fingerprint configured. Verification is unavailable.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">The APK SHA-256 signature differs from the configured official signature.</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">APK identity and SHA-256 certificate verified (%1$s…).</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK signature verification failed: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Installed from Google Play (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Installed from Amazon Appstore (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"Manual installation detected (%1$s). "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">Access is allowed when the original APK signature is valid.</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">The connection is unvalidated. Check Wi-Fi, mobile data or the sign-in portal.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"Ads could not load. Possible causes include ad availability, connectivity, a VPN or filtering. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">An ad blocker is unconfirmed. Free mode and previously confirmed VIP access remain available.</string>
+</resources>

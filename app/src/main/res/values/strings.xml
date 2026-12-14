@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Display over other apps</string>
+    <string name="permission_overlay_description">Needed only for the floating monitoring overlay. Never enabled without your action.</string>
+    <string name="permission_usage_access_title">Usage access</string>
+    <string name="permission_usage_access_description">Needed only to detect which game is in the foreground.</string>
+    <string name="permission_dnd_title">Do Not Disturb access</string>
+    <string name="permission_dnd_description">Needed only if you choose to enable Do Not Disturb during a session.</string>
+    <string name="overlay_notification_title">Floating monitor active</string>
+    <string name="overlay_notification_text">Session monitor active. Metrics depend on available permissions and sources.</string>
+    <string name="overlay_notification_stop">Stop</string>
+    <string name="overlay_notification_channel_name">Floating monitor</string>
+    <string name="overlay_notification_channel_description">Persistent performance monitor notification.</string>
+
+    <string name="controls_activate">Activate</string>
+    <string name="controls_failed">Failed</string>
+    <string name="controls_requirement">Requirement</string>
+    <string name="controls_working">Working…</string>
+    <string name="controls_unlock_vip_ad">Unlock VIP by watching an ad</string>
+    <string name="screen_watch_ad_hour">Watch ad (+ VIP time)</string>
+    <string name="permission_battery_opt_title">Unrestricted battery / keep-alive</string>
+    <string name="permission_battery_opt_description">Prevents MIUI/HyperOS, OneUI, ColorOS, or EMUI from closing the local VPN firewall or wireless ADB session during gameplay.</string>
+    <string name="diag_oem_keepalive_hint">Aggressive OEM battery managers (MIUI/HyperOS, OneUI, ColorOS, EMUI) can kill the local VPN firewall or wireless ADB session mid-game. Exempt Game Booster from battery optimization.</string>
+    <string name="diag_battery_opt_action">Allow unrestricted battery</string>
+    <string name="diag_battery_opt_exempt">Unrestricted</string>
+</resources>

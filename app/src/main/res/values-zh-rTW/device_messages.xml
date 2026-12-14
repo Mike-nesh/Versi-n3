@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s 下僅提供單一螢幕更新率。可變更新率尚未確認。</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"在 %3$s 下顯示模式範圍為 %1$s Hz 至 %2$s Hz。這些模式符合 "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO 特性，但公開 Android API 無法確認面板類型。</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s 下提供多種固定更新率 (%1$s)。這並不代表支援 LTPO。</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() 需要 Android 11 (API 30) 或更新版本。</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager 無法使用。</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">系統拒絕讀取溫控餘量。</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">裝置傳回無效的溫控餘量數值。</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"偵測到進行中的錄製（聲道：%1$s）。"</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">擷取處理程序將受到保護以避免中斷。</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">未偵測到作用中的麥克風或內部音訊擷取。</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">找不到有效的 APK 簽章憑證。</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">套件身分不符 (pkg=%1$s, versionCode=%2$s)。</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">偵測到多個未經授權的 APK 簽署者。</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">此版本未設定有效的官方 SHA-256 指紋。無法進行驗證。</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK 的 SHA-256 簽章與設定的官方簽章不同。</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">已驗證 APK 身分與 SHA-256 憑證 (%1$s…)。</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK 簽章驗證失敗：%1$s。</string>
+    <string name="device_message_installed_from_google_play_1_s_73">從 Google Play 安裝 (%1$s)。</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">從 Amazon Appstore 安裝 (%1$s)。</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"偵測到手動安裝 (%1$s)。"</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">當原始 APK 簽章有效時才允許存取。</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">連線尚未驗證。請檢查 Wi-Fi、行動數據或登入入口網站。</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"無法載入廣告。可能的原因包括廣告庫存、網路連線、VPN 或過濾機制。"</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">廣告攔截器尚未確認。免費模式與先前已確認的 VIP 存取權限仍可使用。</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">Izin tampilkan di atas aplikasi lain telah diberikan.</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">Berikan izin Tampilkan di atas aplikasi lain di menu Izin.</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">Akses Penggunaan telah diberikan untuk mendeteksi game di latar depan.</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">Berikan Akses Penggunaan di menu Izin.</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">Akses kebijakan Jangan Ganggu telah diberikan.</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">Berikan akses Jangan Ganggu di menu Izin.</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">Resolusi saat ini: %1$s pada %2$s Hz (maksimum %3$s Hz).</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager tidak mengembalikan mode tampilan apa pun.</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">Periksa /sys/block/zram0</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">Mengubah disksize/comp_algorithm ZRAM di /sys/block/zram0 memerlukan Root langsung.</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">Periksa /sys/devices/system/cpu/cpu0/cpufreq</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">Mengubah governor CPU memerlukan akses Root.</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">Periksa node di bawah /sys/block</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">Menulis ke /sys/block/*/queue/scheduler memerlukan akses Root.</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">Penyetelan GPU memerlukan Root serta pemeriksaan devfreq dan governor yang tersedia. ADB Shell saja tidak membuktikan akses tulis.</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">Setiap pengaturan memerlukan pembacaan ulang setelah operasi yang kompatibel.</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">Operasi lama ini tidak memiliki transaksi persisten untuk pemulihan.</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">Dikecualikan dari katalog aktif. Kueri status tetap tersedia.</string>
+</resources>

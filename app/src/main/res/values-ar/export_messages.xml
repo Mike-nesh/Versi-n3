@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_message_gamebooster_compatibility_report_0" formatted="false">=== تقرير التوافق GAMEBOOSTER ===</string>
+    <string name="export_message_timestamp_1_s_1">الطابع الزمني: %1$s</string>
+    <string name="export_message_device_2" formatted="false">== الجهاز ==</string>
+    <string name="export_message_device_1_s_3">الجهاز: %1$s</string>
+    <string name="export_message_brand_product_1_s_2_s_3_s_4">العلامة / المنتج: %1$s / %2$s (%3$s)</string>
+    <string name="export_message_android_1_s_5">Android: %1$s</string>
+    <string name="export_message_rom_1_s_6">النظام (ROM): %1$s</string>
+    <string name="export_message_soc_1_s_7">المعالج (SoC): %1$s</string>
+    <string name="export_message_gpu_1_s_8">معالج الرسوميات (GPU): %1$s</string>
+    <string name="export_message_kernel_1_s_9">النواة (Kernel): %1$s</string>
+    <string name="export_message_total_ram_1_s_low_ram_2_s_10">إجمالي RAM: %1$s (ذاكرة منخفضة: %2$s)</string>
+    <string name="export_message_abis_1_s_11">معماريات ABI: %1$s</string>
+    <string name="export_message_display_12" formatted="false">== الشاشة ==</string>
+    <string name="export_message_active_resolution_1_s_13">الدقة النشطة: %1$s</string>
+    <string name="export_message_current_maximum_refresh_rate_1_s_hz_2_s_hz_14">معدل التحديث الحالي / الأقصى: %1$s Hz / %2$s Hz</string>
+    <string name="export_message_supported_refresh_rates_1_s_15">معدلات التحديث المدعومة: %1$s</string>
+    <string name="export_message_ltpo_assessment_1_s_16">تقييم LTPO: %1$s</string>
+    <string name="export_message_refresh_rate_locks_1_s_17">قيود معدل التحديث: %1$s</string>
+    <string name="export_message_authorization_and_kernel_18" formatted="false">== التفويض والنواة ==</string>
+    <string name="export_message_mode_1_s_19">الوضع: %1$s</string>
+    <string name="export_message_details_1_s_20">التفاصيل: %1$s</string>
+    <string name="export_message_kernel_locks_1_s_21">قيود النواة: %1$s</string>
+    <string name="export_message_oem_adapter_22" formatted="false">== محوّل المصنّع ==</string>
+    <string name="export_message_adapter_1_s_2_s_23">المحوّل: %1$s (%2$s)</string>
+    <string name="export_message_verification_1_s_24">التحقق: %1$s</string>
+    <string name="export_message_1_s_25">- %1$s</string>
+    <string name="export_message_feature_matrix_1_s_2_s_supported_26">== مصفوفة الميزات (%1$s/%2$s مدعومة) ==</string>
+    <string name="export_message_1_s_2_s_27">* %1$s: [%2$s]</string>
+    <string name="export_message_reason_1_s_28">"  السبب: %1$s"</string>
+    <string name="export_message_method_1_s_29">"  الأسلوب: %1$s"</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">تقرير التوافق — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">تصدير تقرير التوافق</string>
+</resources>

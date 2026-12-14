@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">प्रति-ऐप नीति</string>
+    <string name="vpn_hybrid_policy_explanation">अभी BLOCK ही एकमात्र सक्रिय VPN इंजन है। BYPASS और ALLOW आपके सामान्य नेटवर्क का उपयोग करते हैं; पूर्ण प्रॉक्सी सत्यापन पूरा होने तक THROTTLE आपकी पसंदीदा सीमा सहेजता है।</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK, ALLOW, THROTTLE और BYPASS तैयार हैं। ALLOW को अग्रेषित करने, THROTTLE की दर सीमित करने और BLOCK को अवरुद्ध करने के लिए हाइब्रिड VPN शुरू करें; BYPASS टनल से बाहर रहता है।</string>
+    <string name="vpn_hybrid_hybrid_active">सत्यापित हाइब्रिड टनल सक्रिय: BLOCK अवरुद्ध करता है, ALLOW अग्रेषित करता है, THROTTLE प्रति-UID सीमाएँ लागू करता है, और BYPASS प्रत्यक्ष नेटवर्क का उपयोग करता है।</string>
+    <string name="vpn_hybrid_hybrid_allow">सत्यापित हाइब्रिड टनल के माध्यम से ट्रैफ़िक अग्रेषित।</string>
+    <string name="vpn_hybrid_hybrid_throttle">सत्यापित हाइब्रिड टनल में प्रति-UID बैंडविड्थ सीमा सक्रिय।</string>
+    <string name="vpn_hybrid_dns_active">हाइब्रिड टनल के भीतर स्थानीय DNS डोमेन फ़िल्टर सक्रिय; एन्क्रिप्टेड DoT/DoH क्वेरी अवरोधित नहीं होतीं।</string>
+    <string name="vpn_hybrid_mode_bypass">बायपास</string>
+    <string name="vpn_hybrid_mode_allow">अनुमति</string>
+    <string name="vpn_hybrid_mode_throttle">सीमा</string>
+    <string name="vpn_hybrid_mode_block">ब्लॉक</string>
+    <string name="vpn_hybrid_mode_bypass_detail">प्रत्यक्ष कनेक्शन; स्थानीय VPN से बाहर रखा गया।</string>
+    <string name="vpn_hybrid_mode_allow_detail">फ़िलहाल प्रत्यक्ष कनेक्शन। ALLOW प्रॉक्सी का सत्यापन लंबित है।</string>
+    <string name="vpn_hybrid_mode_allow_certified">हाइब्रिड VPN सक्रिय होने पर सत्यापित हाइब्रिड टनल से रूट किया जाता है।</string>
+    <string name="vpn_hybrid_mode_throttle_detail">दर सहेजी गई। बैंडविड्थ लिमिटर अभी सक्रिय नहीं है।</string>
+    <string name="vpn_hybrid_mode_throttle_certified">बैंडविड्थ सीमा सहेजी गई; हाइब्रिड VPN सक्रिय रहने पर प्रति UID लागू।</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">हाइब्रिड VPN शुरू करने पर THROTTLE नियम लागू होंगे।</string>
+    <string name="vpn_hybrid_mode_block_detail">स्थानीय फ़ायरवॉल: चयनित ऐप के पास इंटरनेट पहुंच नहीं है।</string>
+    <string name="vpn_hybrid_rate_label">अनुरोधित बैंडविड्थ सीमा</string>
+    <string name="vpn_hybrid_custom_rate">बाइट्स प्रति सेकंड (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">दर सहेजें</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">कस्टम</string>
+    <string name="vpn_hybrid_dns_header">स्थानीय DNS और गोपनीयता</string>
+    <string name="vpn_hybrid_dns_explanation_certified">हाइब्रिड VPN के भीतर ऐप्स के लिए स्थानीय रूप से अवरुद्ध करने हेतु डोमेन सहेजें। यह Android के निजी DNS को नहीं बदलता और न ही एन्क्रिप्टेड DoH/DoT को अवरोधित करता है।</string>
+    <string name="vpn_hybrid_dns_toggle">डोमेन अवरोधन सक्षम करें</string>
+    <string name="vpn_hybrid_dns_domains">डोमेन, प्रति पंक्ति एक (जैसे tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">सहेजे गए डोमेन: %1$d। हाइब्रिड VPN शुरू होने पर स्थानीय DNS फ़िल्टर लागू होगा।</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">सहेजे गए डोमेन: %1$d। स्थानीय DNS फ़िल्टरिंग केवल VPN टनल में कैप्चर किए गए ऐप्स के लिए सक्रिय है।</string>
+    <string name="vpn_hybrid_dns_save">DNS प्राथमिकताएँ सहेजें</string>
+    <string name="vpn_hybrid_saving">सहेजा जा रहा है…</string>
+    <string name="vpn_hybrid_block_switch">ब्लॉक करें</string>
+</resources>

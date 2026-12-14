@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">已授予「顯示在其他應用程式上層」權限。</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">請在「權限」中授予「顯示在其他應用程式上層」。</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">已授予用於偵測前景遊戲的使用情況存取權限。</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">請在「權限」中授予使用情況存取權限。</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">已授予勿擾原則存取權限。</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">請在「權限」中授予勿擾存取權限。</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">目前解析度：%1$s @ %2$s Hz（最高 %3$s Hz）。</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager 未傳回任何顯示模式。</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">檢查 /sys/block/zram0</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">變更 /sys/block/zram0 中的 ZRAM disksize/comp_algorithm 需要直接 Root 權限。</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">檢查 /sys/devices/system/cpu/cpu0/cpufreq</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">變更 CPU 調速器需要 Root 存取權限。</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">檢查 /sys/block 底下的節點</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">寫入 /sys/block/*/queue/scheduler 需要 Root 存取權限。</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU 微調需要 Root 與檢查 devfreq 及可用調速器。僅有 ADB Shell 無法證明寫入權限。</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">每項設定在相容操作之後皆需要回讀驗證。</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">此舊版操作缺少用於復原的永久交易記錄。</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">已從使用中目錄排除。狀態查詢仍可使用。</string>
+</resources>

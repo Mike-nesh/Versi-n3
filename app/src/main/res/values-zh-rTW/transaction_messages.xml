@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">已淘汰的設定；僅允許復原先前的快照</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">歷史機碼僅允許用於復原</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">日誌已損毀；設定將不會寫入：%1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">請先還原先前的設定。</string>
+    <string name="transaction_message_could_not_read_1_s_4">無法讀取：%1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">無法復原先前的狀態：%1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">設定已相符；未執行任何修改。</string>
+    <string name="transaction_message_external_change_1_s_7">外部變更：%1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">寫入未經確認：%1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">回讀數值不相符：%1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">組態已讀取並驗證。這並不證明可提升 FPS。</string>
+    <string name="transaction_message_recovery_pending_1_s_11">復原待處理：%1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">套用未完成：%1$s。%2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">狀態未確認；復原待處理</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">復原記錄已損毀；已保留用於診斷：%1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">無法讀取的記錄；已保留：%1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">記錄已損毀；復原待處理：%1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">不完整的 ANGLE 記錄；需要手動復原。</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE 發生外部變更或讀取失敗。</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE 寫入失敗。</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE 待處理：%1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">未知開機週期：%1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">沒有讀數：%1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s：已保留外部變更。</string>
+    <string name="transaction_message_recovery_pending_1_s_24">復原待處理：%1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">來自另一次開機的設定；已保留本次開機設定。</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s：待處理 (%2$s)。</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">還原已驗證。</string>
+</resources>

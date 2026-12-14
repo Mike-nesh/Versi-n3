@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">Bu ayarı uygulamak için doğrudan Root erişimini seçin.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">Bu komut izin verilen katalog dışındadır.</string>
+    <string name="detection_message_current_profile_14" formatted="false">Geçerli profil</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">Yalnızca geçerli profile erişilebilir. İş profilleri, Çift Uygulamalar, özel alanlar ve diğer kullanıcılar sistem veya kurumsal yönetim izinleri gerektirir.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager kullanılamıyor.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">Etkinlik okunamadı.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">Sistem hiçbir kullanım olayı döndürmedi.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Ön plandaki uygulama doğrulanamadı. Olaylar eksik veya birden fazla etkinlik ya da örnek ayırt edilemiyor.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager kullanılamıyor.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">Etkin ağ yok veya VPN çakışması var.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">NetworkCapabilities okunamadı.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">Varsayılan ağda VPN algılanmadı.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"Varsayılan ağda bir VPN etkin. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"Üçüncü taraf bir VPN özel DNS, ping ve gecikmeyi etkileyebilir. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">Ağı değiştirip değiştirmeyeceğinize siz karar verirsiniz.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">Oyun yüzeyi bulunamadı.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Zaman damgası yok</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Eksik arabellek</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ADB uid=2000 tüneli bağlı değil. ADB eşleştirin ve Hazır durumunu bekleyin.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ADB tüneli tipli yürütmeyi desteklemiyor. Yeniden bağlayın.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ADB tüneli beklenen süre içinde yanıt vermedi.</string>
+    <string name="detection_adb_tunnel_unavailable">ADB tüneli kullanılamıyor: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">ayrıntı yok</string>
+    <string name="detection_auth_root_verified" formatted="false">Root yakın zamanda UID 0 ile doğrulandı. İzinler her işlemde yeniden doğrulanır.</string>
+    <string name="detection_auth_shell_legacy_ready">Klasik RSA ADB ve tipli tünel etkin; %1$d bağlantı noktasında shell UID 2000. Harici TCP/IP etkinleştirildi.</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS ve tipli tünel %1$d bağlantı noktasında shell UID 2000 ile etkin. Çalıştırırken yeniden doğrulanır.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root yetkisiz veya kullanılamıyor. Güvenli Normal mod.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS veya tipli tüneli çalışmıyor. Güvenli Normal mod.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">Klasik ADB veya tipli tüneli çalışmıyor. Güvenli Normal mod.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">Doğrulanmış ayrıcalıklı kanal yok. Özel izin gerektirmeyen Normal mod.</string>
+    <string name="detection_auth_normal_selected" formatted="false">Normal mod seçildi.</string>
+    <string name="detection_auth_unverified" formatted="false">Doğrulanmış ayrıcalıklı kanal yok.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">Seçilen kanal kullanılamıyor. ADB Shell\'i doğrulayın veya Root seçin.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS bağlı değil.</string>
+</resources>

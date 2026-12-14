@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_message_gaming_session_0" formatted="false">游戏会话</string>
+    <string name="service_message_preparing_session_1" formatted="false">正在准备会话</string>
+    <string name="service_message_active_session_3" formatted="false">活动会话</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">游戏可见性不确定</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">无法确认游戏处于可见状态</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · 会话进行中</string>
+    <string name="service_message_end_and_restore_7" formatted="false">结束并恢复</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android 未允许启动监测服务。</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android 未允许启动悬浮监测器。</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">无法更改监测器设置。</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">无法请求停止监测器。</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">请授予在其他应用上层显示监测器的权限。</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android 窗口服务不可用。</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android 未允许显示悬浮监测器。</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">无法更新监测器位置。</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">悬浮监测器权限已被撤销。</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">无法更新监测器。请重新启用。%1$s</string>
+</resources>

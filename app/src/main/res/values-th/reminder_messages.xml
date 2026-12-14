@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">เกม</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">ไม่มีคำขอแจ้งเตือน</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">เลือก 1 ถึง 240 นาที หรือ 0 เพื่อปิดการเตือน</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">ไม่สามารถบันทึกการตั้งค่า</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">ปิดการเตือนและยกเลิกตัวจับเวลาแล้ว</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">บันทึกรอบเวลาแล้ว โปรดอนุญาตการแจ้งเตือนและตรวจสอบการตั้งค่าช่องทางเพื่อรับการเตือน</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">ตัวจับเวลาทำงานทุก %1$d นาทีระหว่างเซสชันที่ใช้งานอยู่ ยังไม่ได้ยืนยันการส่งการแจ้งเตือน</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">บันทึกรอบเวลาสำหรับเซสชันถัดไปแล้ว ขณะนี้ยังไม่มีตัวจับเวลาเซสชันทำงานอยู่</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">การเตือนให้พัก</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">การแจ้งเตือนเสริมระหว่างเซสชันการเล่นเกม</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">ได้เวลาพักแล้ว</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">คุณเล่นผ่านไปอีกรอบเวลาใน %1$s ลองพักสายตาสักครู่</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">ส่งคำขอแจ้งเตือนแล้ว การแสดงผลขึ้นอยู่กับการตั้งค่าแจ้งเตือนของ Android และโหมดห้ามรบกวน</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">ไม่สามารถส่งคำขอแจ้งเตือนได้: %1$s</string>
+</resources>

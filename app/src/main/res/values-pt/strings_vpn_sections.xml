@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vpn_section_firewall">Firewall / VPN</string>
+    <string name="vpn_section_apps">Aplicativos</string>
+    <string name="vpn_section_dns">DNS</string>
+</resources>

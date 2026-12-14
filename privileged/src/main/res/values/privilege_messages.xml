@@ -1,0 +1,26 @@
+<resources>
+    <string name="root_probe_0">The su binary was not found on the system PATH.</string>
+    <string name="root_probe_1">The su binary exists, but access was denied or the request timed out.</string>
+    <string name="root_probe_2">Root is available (UID 0).</string>
+    <string name="root_probe_3">The command returned effective UID %1$d.</string>
+    <string name="root_probe_4">Root Shell verified UID 0, but the typed RootService Binder did not verify UID 0.</string>
+    <string name="root_engine_not_requested">Root has not been requested.</string>
+    <string name="root_engine_verifying">Verifying Root authorization and UID 0.</string>
+    <string name="root_engine_released">Root session released.</string>
+    <string name="root_engine_release_cancelled">Root session release was cancelled before it could be confirmed.</string>
+    <string name="root_engine_release_failed">Root session could not be confirmed as released.</string>
+    <string name="root_engine_verification_cancelled">Root verification cancelled.</string>
+    <string name="root_engine_verification_failed">Root verification failed.</string>
+    <string name="root_engine_invalid_timeout">Root command timeout is outside the allowed range.</string>
+    <string name="root_engine_operation_not_allowed">Operation is not in the typed Root catalog.</string>
+    <string name="integrity_0">Empty command.</string>
+    <string name="integrity_1">The command targets game files under %1$s.</string>
+    <string name="integrity_2">The command contains prohibited operation %1$s.</string>
+    <string name="integrity_3">The command leaves game files and injection mechanisms untouched.</string>
+    <string name="integrity_4">Empty target package.</string>
+    <string name="integrity_5">GameBooster cannot target itself with destructive operations.</string>
+    <string name="integrity_6">Valid target package.</string>
+    <string name="command_result_0">Timed out after %1$s ms</string>
+    <string name="command_result_1">Exit code %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

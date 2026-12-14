@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">하이브리드 TCP/UDP VPN</string>
+    <string name="vpn_hybrid_launch_ready">로컬 하이브리드 전송이 구성된 검증 게이트를 통과했습니다. Android VPN 동의 후에만 시작하세요. 모드를 전환하려면 이전 터널을 중지해야 합니다.</string>
+    <string name="vpn_hybrid_launch_local_scope">로컬 기기 전용: 선택한 앱의 트래픽만 여기서 처리되며 허용된 트래픽은 현재 네트워크를 사용합니다. 원격 VPN 서버, 암호화된 원격 터널 또는 공인 IP 변경은 없습니다. 익명성 VPN이 아닌 방화벽/트래픽 제어 기능입니다.</string>
+    <string name="vpn_hybrid_launch_action">검증된 로컬 하이브리드 모드 시작</string>
+    <string name="vpn_hybrid_stop_action">하이브리드 VPN 중지</string>
+    <string name="vpn_hybrid_active_badge">하이브리드 VPN 활성</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">모니터링됨: %1$d · 차단됨: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">하이브리드 VPN을 시작하기 전에 앱 규칙(ALLOW, THROTTLE 또는 BLOCK)을 하나 이상 구성하세요.</string>
+    <string name="vpn_hybrid_prereq_stop_other">하이브리드 모드로 전환하기 전에 활성 VPN 터널을 중지하거나 게임 세션을 종료하세요.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">실시간 연결: TCP %1$d · UDP %2$d · 제한된 UID %3$d</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: 캐시 적중 %1$d · 차단된 도메인 %2$d</string>
+    <string name="vpn_hybrid_stats_shaping">할당량 조절 소켓 트래픽: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">하이브리드 VPN 활성: 앱별 규칙을 수정하려면 하이브리드 세션을 중지하세요.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">Android 7–9에서는 허용 및 차단 규칙을 혼합할 때 일부 ROM이 UID별 /proc/net 읽기를 제한합니다.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d 차단 · %2$d 제한 · %3$d 허용</string>
+    <string name="vpn_hybrid_certified_badge">인증됨</string>
+    <string name="vpn_hybrid_not_certified_notice">이 네트워크에서 런타임 검증에 실패했습니다. 속도 제한은 차단 또는 허용으로 안전하게 전환됩니다.</string>
+</resources>

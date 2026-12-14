@@ -1,0 +1,26 @@
+<resources>
+    <string name="root_probe_0">No se encontró el binario \'su\' en el PATH del sistema.</string>
+    <string name="root_probe_1">El binario \'su\' existe pero el usuario no autorizó Root o la operación expiró.</string>
+    <string name="root_probe_2">Root disponible y operativo (uid=0).</string>
+    <string name="root_probe_3">El comando respondió pero el UID efectivo es %1$d.</string>
+    <string name="root_probe_4">El Shell Root verificó UID 0, pero el Binder RootService tipado no confirmó UID 0.</string>
+    <string name="root_engine_not_requested">No se ha solicitado Root.</string>
+    <string name="root_engine_verifying">Verificando la autorización Root y el UID 0.</string>
+    <string name="root_engine_released">Sesión Root liberada.</string>
+    <string name="root_engine_release_cancelled">La liberación Root se canceló antes de poder confirmarse.</string>
+    <string name="root_engine_release_failed">No se pudo confirmar la liberación de la sesión Root.</string>
+    <string name="root_engine_verification_cancelled">Verificación Root cancelada.</string>
+    <string name="root_engine_verification_failed">No se pudo verificar Root.</string>
+    <string name="root_engine_invalid_timeout">El tiempo límite del comando Root está fuera del rango permitido.</string>
+    <string name="root_engine_operation_not_allowed">La operación no pertenece al catálogo tipado Root.</string>
+    <string name="integrity_0">Comando vacío; no se puede evaluar.</string>
+    <string name="integrity_1">El comando intenta acceder a \'%1$s\', una ruta de artefactos de juego.</string>
+    <string name="integrity_2">El comando contiene la operación prohibida \'%1$s\'.</string>
+    <string name="integrity_3">El comando no toca artefactos ni mecanismos de inyección.</string>
+    <string name="integrity_4">Paquete objetivo vacío.</string>
+    <string name="integrity_5">GameBooster no puede apuntar operaciones destructivas a sí mismo.</string>
+    <string name="integrity_6">Paquete objetivo válido.</string>
+    <string name="command_result_0">Timeout después de %1$s ms</string>
+    <string name="command_result_1">Exit code %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

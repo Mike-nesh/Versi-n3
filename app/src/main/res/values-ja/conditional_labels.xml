@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">プロファイルを適用してプレイ</string>
+    <string name="ui_choose_game">ゲームを選択</string>
+    <string name="ui_game_profile">ゲームプロファイル</string>
+    <string name="ui_hide_manual_entry">手動入力を隠す</string>
+    <string name="ui_add_package">パッケージ名で追加</string>
+    <string name="ui_battery_mode">バッテリー節約</string>
+    <string name="ui_performance_mode">パフォーマンス</string>
+    <string name="ui_original_scale">元の解像度</string>
+    <string name="ui_hide_result">結果を隠す</string>
+    <string name="ui_show_result">結果を表示</string>
+    <string name="ui_reminders_off">リマインダー無効</string>
+    <string name="ui_saving_reminder">保存中…</string>
+    <string name="ui_save_reminder">リマインダーを保存</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">%1$d 分ごとにリマインダー</item>
+    </plurals>
+</resources>

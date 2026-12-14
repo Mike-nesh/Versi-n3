@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Sistem PATH yolunda su ikili dosyası bulunamadı.</string>
+    <string name="root_probe_1">su ikili dosyası mevcut ancak erişim reddedildi veya istek zaman aşımına uğradı.</string>
+    <string name="root_probe_2">Root kullanılabilir (UID 0).</string>
+    <string name="root_probe_3">Komut geçerli UID %1$d döndürdü.</string>
+    <string name="root_probe_4">Root Shell UID 0 değerini doğruladı ancak tipli RootService Binder doğrulamadı.</string>
+    <string name="root_engine_not_requested">Root istenmedi.</string>
+    <string name="root_engine_verifying">Root yetkilendirmesi ve UID 0 doğrulanıyor.</string>
+    <string name="root_engine_released">Root oturumu serbest bırakıldı.</string>
+    <string name="root_engine_release_cancelled">Root oturumunu serbest bırakma işlemi onaylanmadan iptal edildi.</string>
+    <string name="root_engine_release_failed">Root oturumunun serbest bırakıldığı doğrulanamadı.</string>
+    <string name="root_engine_verification_cancelled">Root doğrulaması iptal edildi.</string>
+    <string name="root_engine_verification_failed">Root doğrulaması başarısız oldu.</string>
+    <string name="root_engine_invalid_timeout">Root komut zaman aşımı izin verilen aralığın dışında.</string>
+    <string name="root_engine_operation_not_allowed">İşlem tipli Root kataloğunda yer almıyor.</string>
+    <string name="integrity_0">Boş komut.</string>
+    <string name="integrity_1">Komut %1$s altındaki oyun dosyalarını hedefliyor.</string>
+    <string name="integrity_2">Komut yasaklanmış %1$s işlemini içeriyor.</string>
+    <string name="integrity_3">Komut oyun dosyalarına ve enjeksiyon mekanizmalarına dokunmaz.</string>
+    <string name="integrity_4">Boş hedef paket.</string>
+    <string name="integrity_5">GameBooster yıkıcı işlemlerle kendisini hedefleyemez.</string>
+    <string name="integrity_6">Geçerli hedef paket.</string>
+    <string name="command_result_0">%1$s ms sonra zaman aşımı</string>
+    <string name="command_result_1">Çıkış kodu %1$s: %2$s</string>
+    <string name="command_result_2">Tamam</string>
+</resources>

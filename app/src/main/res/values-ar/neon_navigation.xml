@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">الرئيسية</string>
+    <string name="neon_nav_games">الألعاب</string>
+    <string name="neon_nav_tools">الأدوات</string>
+    <string name="neon_nav_rewards">المكافآت</string>
+    <string name="shell_title_settings">الإعدادات</string>
+    <string name="shell_title_adb">ADB اللاسلكي</string>
+    <string name="shell_title_monitoring">المراقبة</string>
+    <string name="shell_title_catalog">الفهرس المتقدم</string>
+    <string name="shell_title_permissions">الأذونات</string>
+    <string name="shell_title_diagnostics">حالة النظام</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">الوضع النشط: %1$s</string>
+    <string name="shell_tools_subtitle">جميع الأدوات في مكان واحد. لا تعمل أوضاع Root وADB وVPN وVIP إلا عندما يسمح الجهاز وأذوناته بذلك.</string>
+    <string name="shell_tools_select">اختر أداة</string>
+    <string name="shell_tools_select_hint">اختر واحدة من القائمة لفتحها هنا.</string>
+    <string name="shell_tool_adb_desc">الاقتران عبر Wi-Fi والتحقق من النفق.</string>
+    <string name="shell_tool_monitoring_desc">الحرارة والذاكرة والمعالج وحالة الجلسة مباشرة.</string>
+    <string name="shell_tool_catalog_desc">كل عملية متحقق منها مع متطلباتها.</string>
+    <string name="shell_tool_permissions_desc">فحص ومنح ما يحتاجه التطبيق.</string>
+    <string name="shell_tool_diagnostics_desc">تقرير التوافق وقياسات الجهاز.</string>
+    <string name="neon_nav_network">الشبكة</string>
+    <string name="tool_status_adb_ready">ADB نشط</string>
+    <string name="tool_status_adb_idle">استعداد</string>
+    <string name="tool_status_overlay_on">التراكب نشط</string>
+    <string name="tool_status_overlay_off">التراكب متوقف</string>
+    <string name="tool_status_catalog_count">%1$d إجراء</string>
+    <string name="tool_status_system_ready">التقرير جاهز</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d ممنوحة</string>
+</resources>

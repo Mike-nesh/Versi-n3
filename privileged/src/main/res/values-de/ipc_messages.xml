@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Knoten nicht vorhanden: %1$s</string>
+    <string name="ipc_diagnostic_1">Knotenpfad abgelehnt</string>
+    <string name="ipc_diagnostic_2">Knoten nicht lesbar</string>
+    <string name="ipc_diagnostic_3">Knoten nicht beschreibbar</string>
+    <string name="ipc_diagnostic_4">Verzeichnis fehlt</string>
+    <string name="ipc_diagnostic_5">Verzeichnispfad abgelehnt</string>
+    <string name="ipc_diagnostic_6">Verzeichnisliste überschreitet das Limit</string>
+    <string name="ipc_diagnostic_7">Wert vom Treiber nicht bereitgestellt</string>
+    <string name="ipc_diagnostic_8">Angeforderte Frequenz überschreitet das konfigurierte Limit</string>
+    <string name="ipc_diagnostic_9">Treiberoptionen nicht lesbar</string>
+    <string name="ipc_diagnostic_10">Prozessausgabe hat das Limit überschritten.</string>
+    <string name="ipc_unauthorized">Unbefugter IPC-Aufrufer</string>
+    <string name="ipc_root_required">Erfordert Root</string>
+    <string name="ipc_timeout">Zeitüberschreitung bei Ausführung</string>
+    <string name="ipc_failed">IPC fehlgeschlagen</string>
+    <string name="ipc_null_binding">Leere Dienstbindung</string>
+    <string name="ipc_service_died">Dienst beendet</string>
+</resources>

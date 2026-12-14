@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">已檢視隱私權選項。若要再次請求廣告，請選擇「啟用自願廣告」。</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">無法儲存偏好設定：%1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">自願廣告已啟用。請求下一則廣告時請完成隱私權表單。</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">無法啟用廣告：%1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">廣告已停用且偏好設定已儲存。</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">此工作階段已停用廣告。無法儲存偏好設定：%1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">正在檢查獎勵並請求廣告…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">私人 DNS 已啟用</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">無法完成請求。輕觸「重新整理」以檢查是否有待處理獎勵。</string>
+</resources>

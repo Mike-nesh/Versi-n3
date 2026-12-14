@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">游戏</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">未请求提醒</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">请选择 1 到 240 分钟，或选择 0 关闭提醒。</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">无法保存设置。</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">提醒已禁用，计时器已取消。</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">间隔已保存。请允许通知并检查通知渠道设置以接收提醒。</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">活动会话期间计时器每 %1$d 分钟运行一次。通知送达状态未验证。</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">已为下一次受监控会话保存间隔。当前无活动会话计时器。</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">休息提醒</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">游戏会话期间的可选提醒</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">该休息一下了</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">您在 %1$s 中又游玩了一个时段，建议稍作休息。</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">已请求通知。可见性取决于 Android 通知设置和勿扰模式。</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">无法请求提醒：%1$s</string>
+</resources>

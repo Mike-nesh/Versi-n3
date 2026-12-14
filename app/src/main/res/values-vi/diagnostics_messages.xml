@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_charging_38" formatted="false">Đang sạc</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">Đang xả pin</string>
+    <string name="diagnostics_message_full_40" formatted="false">Đầy</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">Không sạc</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">Không xác định</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">Không xác định</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">Không khả dụng</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager không báo cáo chế độ hiển thị nào.</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"Màn hình: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(tối đa %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">Phát hiện khóa tần số quét: %1$s</string>
+</resources>

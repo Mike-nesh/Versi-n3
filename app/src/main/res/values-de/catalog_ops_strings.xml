@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">Ausgewählte Apps stummschalten</string>
+    <string name="cat_title_pause_account_sync" formatted="false">Kontosynchronisierung pausieren</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">Spieldaten priorisieren</string>
+    <string name="catalog_mute_5m_257" formatted="false">5 Min.</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 Min.</string>
+    <string name="catalog_mute_30m_259" formatted="false">30 Min.</string>
+    <string name="catalog_mute_60m_260" formatted="false">60 Min.</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">Max. 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">Max. 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">Stufe 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">Stufe 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">Stufe 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">Einmalige Aktion: Geleerte Caches oder Wartungsänderungen lassen sich nicht über den Snapshot zurücksetzen.</string>
+    <string name="catalog_reset_269" formatted="false">Standard</string>
+    <string name="catalog_value_90_270" formatted="false">90 %</string>
+    <string name="catalog_angle_271" formatted="false">ANGLE-Treiber</string>
+    <string name="catalog_native_gl_272" formatted="false">Nativer GL-Treiber</string>
+    <string name="catalog_system_default_opt_273" formatted="false">Systemstandard</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">RAM-Fokus (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">Ausgewogen (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">ZRAM-Fokus (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">Zeitgesteuertes Nicht stören</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">Sitzungsregel für 30, 60 oder 120 Min., wird beim Beenden entfernt.</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">Nicht stören um 5 Min. verlängern</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">Speichert die Nachlaufzeit, damit Benachrichtigungen kurz ruhig bleiben.</string>
+    <string name="catalog_query_game_manager_292" formatted="false">GameManager abfragen (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">Liest den Android 12+ GameManager-Modus ohne Systemänderungen aus.</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">App-Vollbildmodus</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">Blendet Systemleisten innerhalb der App per WindowInsetsController aus.</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">Inaktive Hintergrund-Apps beenden</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">Beendet Hintergrundprozesse unter Schutz von Whitelist und aktivem Spiel.</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">Sitzungsschutz vor Beendigung</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">Prüft die Akku-Ausnahme für stabilen Vordergrunddienst während des Spiels.</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">Sitzungsverlauf und Messwerte</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">Liest gespeicherte Optimierungsprotokolle ohne Hardwareänderung.</string>
+    <string name="catalog_before_after_delta_302" formatted="false">Vorher / Nachher-Vergleich</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">Vergleicht die gespeicherte Ausgangslage mit dem aktuellen Gerätezustand.</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">Proportionale DPI-Skalierung</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">Skaliert wm density (90 % / 85 % / Standard) mit automatischer Rücksetzung.</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">System-Vollbild (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Nutzt policy_control unter Android 7–10 (ab Android 11 entfernt).</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">75 % Skalierung + 90 FPS</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">Setzt game_overlay auf Skalierung 0,75 und 90 FPS mit Rücksetzung.</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">ANGLE-Grafiktreiber je App</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">Konfiguriert angle_gl_driver_selection für das Spiel mit Snapshot.</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">Systemanimationen 0,5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">Setzt Fenster-, Übergangs- und Animationsdauer auf 0,5x.</string>
+    <string name="catalog_global_animations_off_314" formatted="false">Systemanimationen aus (0,0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">Setzt alle drei Animationsskalen auf 0,0x mit automatischer Rücksetzung.</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">Spiel-Code-/Shader-Cache leeren</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">Bereinigt code_cache des gewählten Spiels über ADB oder Root.</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">Manuelle Helligkeitsgrenze</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">Deaktiviert adaptive Helligkeit und begrenzt sie auf 50 %, 75 % oder 100 %.</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">Display-Timeout verlängern (10 Min.)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">Setzt screen_off_timeout vorübergehend auf 600.000 ms zurücksetzbar.</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">Aktives Spiel von Doze ausnehmen</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">Fügt das Spiel temporär zur deviceidle-Whitelist hinzu und entfernt es danach.</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">Hintergrund-App in Rare-Standby</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">Setzt ein gewähltes Hintergrundpaket reversibel in Bucket Rare (40).</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">CPU-Mindestfrequenz auf 60 % anheben</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">Setzt scaling_min_freq über Daemon oder 9-Step-Rollback auf ~60 %.</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">Top-App-uclamp-Untergrenze (60 %)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">Setzt cpu.uclamp.min auf 60,00 sofern durch uclamp.max erlaubt.</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">ZRAM-LZ4-Kompression</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">Prüft comp_algorithm von zram0 und wählt lz4 sofern vom Kernel unterstützt.</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">vm.swappiness anpassen</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">Schreibt /proc/sys/vm/swappiness mit sicherer Wiederherstellung.</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">vfs_cache_pressure auf 50</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">Setzt /proc/sys/vm/vfs_cache_pressure auf 50 mit Rücksetzung.</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">VM Dirty-Ratios optimieren (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">Setzt dirty_ratio auf 15 und dirty_background_ratio auf 5.</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">Sauberen Page-Cache leeren</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">Schreibt 1 in /proc/sys/vm/drop_caches über den Root-Daemon.</string>
+    <string name="catalog_io_scheduler_340" formatted="false">Speicher-I/O-Scheduler</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">Wählt einen unterstützten Block-Scheduler mit Snapshot-Wiederherstellung.</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">Block-Read-Ahead (KB)</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">Setzt queue/read_ahead_kb mit automatischer Wiederherstellung.</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">I/O-Warteschlange erhöhen (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">Setzt queue/nr_requests physischer Laufwerke reversibel auf 256.</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">Block-iostats-Overhead reduzieren</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">Schreibt 0 in queue/iostats physischer Geräte mit Rücksetzung.</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">TCP-Staukontrolle</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">Wählt BBR oder CUBIC über /proc/sys/net/ipv4/tcp_congestion_control.</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">TCP-Modus niedrige Latenz</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">Schreibt 1 in /proc/sys/net/ipv4/tcp_low_latency sofern vorhanden.</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">TCP Fast Open aktivieren (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">Aktiviert Fast Open unter /proc/sys/net/ipv4/tcp_fastopen mit Backup.</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">Präzise TCP-Timestamps</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">Setzt tcp_timestamps auf 1 für genauere RTT-Berechnung.</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">TCP SACK &amp; DSACK aktivieren</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">Aktiviert tcp_sack=1 und tcp_dsack=1 zur schnellen Verlustkorrektur.</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">TCP-Bufferbloat begrenzen (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">Begrenzt /proc/sys/net/ipv4/tcp_notsent_lowat auf 16384 Byte.</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">Ausführliche Kernel-Logs reduzieren</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">Setzt /proc/sys/kernel/printk auf \'3 4 1 3\' mit Rücksetzung.</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">Kernel-Panic-Neustart nach 5 s</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">Setzt /proc/sys/kernel/panic auf 5 Sekunden mit Backup.</string>
+    <string name="catalog_airplane_settings_364" formatted="false">Flugmodus-Einstellungen öffnen</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">Öffnet direkt den Android-Flugmodus-Dialog zur manuellen Steuerung.</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Root-Auflösungsskalierung je Spiel</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">Wendet 100 %, 85 % oder 75 % game_overlay-Skalierung mit Backup an.</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">Schwere Hintergrund-Apps einfrieren</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">Nutzt AppOps oder CgroupFreezerDaemon mit automatischer Rücksetzung.</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Root-Gaming-Netzwerkprofil</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">Kombiniert TCP Fast Open, geringe Warteschlange und Game-UID DSCP QoS.</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">Deaktiviert: Android schränkt diese System-API ein oder hat sie entfernt.</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">Aus Sicherheitsgründen blockiert: schützt vor Kernel-Abstürzen und Überhitzung.</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">Bereits aktiv bzw. in Sammelaktionen (#16, #76, #153) integriert.</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">Nicht-prioritäre Anrufe filtern</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">Streamer-Popup-Schutz</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">Interne App-Animation</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">Hardware-GPU-UI-Rendering</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">Hintergrundprozesse (Normal-Modus)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">GameState melden (Android 13+)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">Solides OLED-Dunkeldesign</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">Kompakter schwebender HUD</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">Post-Boost-Cache-Bereinigung</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">Network Scoring deaktivieren</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">Vulkan-Schicht je Paket</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">2D-GPU-Beschleunigung erzwingen</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">HW-Overlays deaktivieren</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">Adaptiver Akku für Spiel</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">BT-Audio mit niedriger Latenz</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">SurfaceFlinger-Timings</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: Joyose-Begrenzung</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: Powerkeeper-Profil</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: GOS-Minderung</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">Big/Prime-Kerne aktiv halten</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">Effizienz-Cluster drosseln</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">ZRAM im Betrieb auf 4 GB ändern</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">Kernel-Speicherkompaktierung</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">Kernel-LMK-minfree-Schwellen</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">Passiven Thermopunkt verschieben</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">SurfaceFlinger GPU-Backpressure</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">SurfaceFlinger Latch-Unsignaled</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">SurfaceFlinger VSync-Offsets</string>
+</resources>

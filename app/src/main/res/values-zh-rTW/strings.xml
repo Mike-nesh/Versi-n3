@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">顯示在其他應用程式上層</string>
+    <string name="permission_overlay_description">僅用於懸浮監控疊加層。未經您操作絕不會啟用。</string>
+    <string name="permission_usage_access_title">使用情況存取</string>
+    <string name="permission_usage_access_description">僅用於偵測目前處於前景的遊戲。</string>
+    <string name="permission_dnd_title">勿擾存取權限</string>
+    <string name="permission_dnd_description">僅當您選擇在工作階段期間啟用勿擾模式時才需要。</string>
+    <string name="overlay_notification_title">懸浮監視器運作中</string>
+    <string name="overlay_notification_text">工作階段監視器運作中。指標取決於可用的權限與來源。</string>
+    <string name="overlay_notification_stop">停止</string>
+    <string name="overlay_notification_channel_name">懸浮監視器</string>
+    <string name="overlay_notification_channel_description">持續顯示的效能監視器通知。</string>
+    <string name="controls_activate">啟用</string>
+    <string name="controls_failed">失敗</string>
+    <string name="controls_requirement">必要條件</string>
+    <string name="controls_working">處理中…</string>
+    <string name="controls_unlock_vip_ad">觀看廣告解鎖 VIP</string>
+    <string name="screen_watch_ad_hour">觀看廣告（+ VIP 時長）</string>
+    <string name="permission_battery_opt_title">無限制電池 / 背景保活</string>
+    <string name="permission_battery_opt_description">防止 MIUI/HyperOS、OneUI、ColorOS 或 EMUI 在遊戲期間關閉本機 VPN 防火牆或無線 ADB 工作階段。</string>
+    <string name="diag_oem_keepalive_hint">嚴格的背景管理機制（MIUI/HyperOS、OneUI、ColorOS、EMUI）可能會在對戰途中中止本機 VPN 防火牆或 ADB 工作階段。請將 Game Booster 從電池最佳化中排除。</string>
+    <string name="diag_battery_opt_action">允許無限制電池</string>
+    <string name="diag_battery_opt_exempt">無限制</string>
+</resources>

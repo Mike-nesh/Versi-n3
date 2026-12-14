@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Política de Privacidade e Termos</string>
+    <string name="legal_version_badge">Versão %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% no dispositivo · Zero coleta de dados pessoais</string>
+    <string name="legal_update_notice">Aplicativo atualizado para %1$s (%2$d). Confirme a Política de Privacidade e os Termos atualizados para esta versão.</string>
+    <string name="legal_tab_privacy">Política de Privacidade</string>
+    <string name="legal_tab_terms">Termos de Serviço</string>
+
+    <string name="legal_privacy_section_1_title">1. Garantia de zero coleta de dados</string>
+    <string name="legal_privacy_section_1_body">O GameBooster não coleta, envia, armazena em servidores remotos, vende ou compartilha suas informações pessoais, contatos, mensagens, localização, histórico de uso ou conteúdo de pacotes de rede. Tudo funciona exclusivamente no seu dispositivo.</string>
+    <string name="legal_privacy_section_2_title">2. Processamento 100% local de Rede, ADB, Root e Daemon</string>
+    <string name="legal_privacy_section_2_body">O firewall VPN e as regras de DNS filtram o tráfego apenas pela interface TUN local do Android no seu dispositivo. O ADB sem fio/clássico, os controles Root e o IPC do daemon mestre (gb_masterd) permanecem estritamente em soquetes locais iniciados apenas por suas ações explícitas.</string>
+    <string name="legal_privacy_section_3_title">3. Permissões do dispositivo e transparência</string>
+    <string name="legal_privacy_section_3_body">Permissões opcionais do sistema (Sobreposição, Acesso ao uso, Não perturbe, Acessibilidade para detectar abertura de jogos sem ler texto na tela ou digitação, Notificações e Rede local do Android 17 para descoberta ADB local) são usadas estritamente no dispositivo para os controles que você ativar.</string>
+    <string name="legal_privacy_section_4_title">4. Sincronização de versão e preferências locais</string>
+    <string name="legal_privacy_section_4_body">Esta política sincroniza automaticamente com a versão instalada %1$s (%2$d). Apenas suas preferências locais, perfis, regras e o registro de aceitação desta versão ficam salvos de forma privada no dispositivo.</string>
+
+    <string name="legal_terms_section_1_title">1. Escopo do utilitário local</string>
+    <string name="legal_terms_section_1_body">O GameBooster fornece estado local do sistema, ajustes de sessão de jogo, filtragem de rede, ponte ADB Shell, controles Root e estado do daemon nativo para uso autorizado no seu próprio dispositivo Android.</string>
+    <string name="legal_terms_section_2_title">2. Liberdade e responsabilidade do usuário</string>
+    <string name="legal_terms_section_2_body">No firewall VPN, aplicativos e serviços do sistema são liberados para que você decida livremente quais permitir, limitar ou bloquear. Bloquear serviços essenciais do Android ou Google Play pode pausar a conectividade temporariamente até você alterar a regra. Operações Root e ADB são aplicadas apenas sob seu comando explícito.</string>
+    <string name="legal_terms_section_3_title">3. Reversibilidade e atualizações</string>
+    <string name="legal_terms_section_3_body">As otimizações de sessão incluem recuperação local por instantâneo quando compatível. Cada atualização do aplicativo sincroniza automaticamente a versão ativa %1$s (%2$d) e registra sua confirmação para essa versão.</string>
+
+    <string name="legal_accept_checkbox">Confirmo que li e aceito a Política de Privacidade e os Termos de Serviço da versão %1$s (%2$d), e reconheço que o GameBooster opera localmente sem coletar meus dados pessoais.</string>
+    <string name="legal_accept_continue">Aceitar e continuar</string>
+    <string name="legal_decline_exit">Recusar e sair</string>
+    <string name="legal_open_privacy_terms">Política de Privacidade e Termos</string>
+    <string name="legal_status_accepted_for">Aceito para a versão %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">Confirmação necessária para a versão %1$s (%2$d)</string>
+</resources>

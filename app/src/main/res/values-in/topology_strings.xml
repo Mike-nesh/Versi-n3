@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">Topologi CPU dan GPU</string>
+    <string name="topology_unknown">Belum terverifikasi atau tidak terbaca</string>
+    <string name="topology_present">Hadir</string>
+    <string name="topology_absent">Tidak ada</string>
+    <string name="topology_gpu_driver">Driver GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">CPU hadir: %1$s. CPU aktif: %2$s</string>
+    <string name="topology_policy_note">Grup CPUFreq berbagi kontrol frekuensi. Pembacaan menjelaskan UID aplikasi dan tidak membuktikan akses tulis.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">kHz CPU — minimum %1$s, maksimum %2$s, saat ini %3$s</string>
+    <string name="topology_gpu_frequencies">Hz GPU — minimum %1$s, maksimum %2$s, saat ini %3$s</string>
+    <string name="topology_available_khz">kHz tersedia: %1$s</string>
+    <string name="topology_available_hz">Hz tersedia: %1$s</string>
+    <string name="topology_governors">Governor: %1$s. Governor tersedia: %2$s</string>
+    <string name="topology_gpu_unverified">Node frekuensi GPU belum terverifikasi atau tidak dapat dibaca.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

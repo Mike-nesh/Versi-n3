@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">Ajuste retirado; solo se permite recuperar el snapshot anterior</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">Clave histórica permitida solo para recuperación</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">Diario corrupto; no se escribirán ajustes: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">Restaura primero el ajuste anterior.</string>
+    <string name="transaction_message_could_not_read_1_s_4">No se pudo leer: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">Estado previo no recuperable: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">El ajuste ya coincide; no se modificó.</string>
+    <string name="transaction_message_external_change_1_s_7">Cambio externo: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">Escritura no confirmada: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">Lectura posterior distinta: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">Configuración leída y verificada. No acredita mejora de FPS.</string>
+    <string name="transaction_message_recovery_pending_1_s_11">Recuperación pendiente: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">Aplicación incompleta: %1$s. %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">Estado no confirmado; rollback pendiente</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">Registro de recuperación corrupto; se conserva para diagnóstico: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">Registro ilegible; se conserva: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">Registro corrupto; recuperación pendiente: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">Registro ANGLE incompleto; requiere recuperación manual.</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">Cambio externo o lectura fallida en ANGLE.</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">Escritura ANGLE fallida.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE pendiente: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">Arranque desconocido: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">Sin lectura: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: se conserva el cambio externo.</string>
+    <string name="transaction_message_recovery_pending_1_s_24">Recuperación pendiente: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">Ajuste de otro arranque; se conserva el arranque actual.</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: pendiente (%2$s).</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">Restauración verificada.</string>
+</resources>

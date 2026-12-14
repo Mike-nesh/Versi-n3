@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">المراقبة والتفضيلات</string>
+    <string name="workspace_monitoring">المراقبة</string>
+    <string name="workspace_monitoring_hint">القياسات والتراكبات وحالة النظام لجلستك الحالية.</string>
+    <string name="workspace_restore_scope">يُنهي هذا الجلسة ويستعيد جميع الإعدادات المسجّلة. الاستعادة الفردية غير متاحة بعد. تبقى التغييرات غير القابلة للاستعادة معلّقة.</string>
+    <string name="workspace_run">تشغيل</string>
+    <string name="vpn_eyebrow">التحكم في الشبكة</string>
+    <string name="vpn_title">جدار حماية الإنترنت للتطبيقات</string>
+    <string name="vpn_subtitle">استخدم جدار حماية VPN المحلي في Android لتطبيق قواعد على التطبيقات التي تختارها. لا يتصل بخادم VPN بعيد ولا يغيّر عنوان IP العام. يمكن تشغيل VPN واحد فقط في كل مرة.</string>
+    <string name="vpn_local_disclosure_title">ماذا يفعل إذن VPN المحلي</string>
+    <string name="vpn_local_disclosure_body">يستخدم Gamebooster إذن VPN في Android لفحص حزم التطبيقات المشمولة بقواعدك محلياً وتطبيق سياسات الحظر أو حركة البيانات. لا تتصل هذه الميزة بخادم VPN بعيد ولا تغيّر عنوان IP العام. تبقى قواعد VPN وقواعد حظر DNS التي تدخلها والعدّادات على هذا الجهاز؛ لا يرسل Gamebooster سجل التصفح أو محتوى الحزم إلى خوادمه. تُطلب الإعلانات الاختيارية داخل التطبيق؛ ولا يدرج جدار الحماية هذا إعلانات ولا يعيد توجيه حركة بيانات التطبيقات الأخرى. يمكنك الإلغاء هنا أو إيقاف جدار الحماية لاحقاً من التطبيق أو إشعار Android.</string>
+    <string name="vpn_local_disclosure_continue">المتابعة إلى إذن Android</string>
+    <string name="vpn_active_badge">جدار الحماية نشط</string>
+    <string name="vpn_inactive_badge">جدار الحماية غير نشط</string>
+    <string name="vpn_notification_body">التطبيقات المحظورة: %1$d</string>
+    <string name="vpn_turn_off">إيقاف VPN</string>
+    <string name="vpn_search_apps">البحث عن التطبيقات</string>
+    <string name="vpn_user_apps_tab">تطبيقات المستخدم (%1$d)</string>
+    <string name="vpn_system_apps_tab">تطبيقات النظام (%1$d)</string>
+    <string name="vpn_block_all_visible">حظر التطبيقات الظاهرة</string>
+    <string name="vpn_allow_all_visible">السماح للتطبيقات الظاهرة</string>
+    <string name="vpn_select_apps_first">اختر تطبيقاً واحداً على الأقل لحظرِه قبل تفعيل VPN.</string>
+    <string name="switch_state_on">تشغيل</string>
+    <string name="switch_state_off">إيقاف</string>
+</resources>

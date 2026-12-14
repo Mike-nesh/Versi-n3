@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">Соревновательный фокус</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">Скрывает всплывающие уведомления, пропуская приоритетные контакты и будильники.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Только будильники</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">Отключает звонки и чаты, оставляя системные будильники.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">Режим стримера</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">Отключает уведомления, чтобы личные баннеры не попадали в трансляцию.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">Предоставьте доступ к режиму «Не беспокоить» на экране Разрешения.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">Защита от прерываний активна (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">Уведомления сейчас разрешены (%1$s).</string>
+    <string name="models_message_unavailable_53" formatted="false">Недоступно</string>
+    <string name="models_message_unspecified_61" formatted="false">Не указано</string>
+    <string name="models_message_private_dns_off_62" formatted="false">Частный DNS отключён.</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">Оппортунистический частный DNS (автоматический DoT).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">Частный DNS активен с именем хоста %1$s.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">Режим частного DNS неизвестен (нечитаем).</string>
+    <string name="models_message_no_throttling_66" formatted="false">Без троттлинга</string>
+    <string name="models_message_light_67" formatted="false">Лёгкий</string>
+    <string name="models_message_moderate_68" formatted="false">Умеренный</string>
+    <string name="models_message_severe_69" formatted="false">Сильный</string>
+    <string name="models_message_critical_70" formatted="false">Критический</string>
+    <string name="models_message_emergency_71" formatted="false">Экстренный</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">Скорое выключение</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Датчик завис или передаёт невозможные значения. Тепловые показания ненадёжны.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">Система сообщает о тепловом статусе %1$s. Троттлинг активен.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Тепловой запас (%1$s) близок к порогу сильного троттлинга (1.00).</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">Система сообщает о лёгком троттлинге.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Тепловой запас %1$s: устройство тёплое, троттлинг не зафиксирован.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">Достаточный тепловой запас, троттлинг не зафиксирован.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">Тепловой запас и тепловой статус недоступны через публичный API на этом устройстве.</string>
+</resources>

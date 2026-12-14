@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Activadas</string>
+    <string name="phase3_restore_all_button">Restaurar todo</string>
+    <string name="phase3_n2_title">Ocultar notificaciones de otras apps</string>
+    <string name="phase3_n5_title">Brillo limitado en partida</string>
+    <string name="phase3_n6_title">Mantener GameBooster activo</string>
+    <string name="phase3_n7_title">Sin háptica ni sonidos táctiles</string>
+    <string name="phase3_reason_notification_listener">Requiere autorizar Acceso a notificaciones para filtrar otras apps.</string>
+    <string name="phase3_notification_irreversible_warning">Con tu permiso de acceso a notificaciones, GameBooster puede descartar notificaciones nuevas de otras aplicaciones mientras haya una sesión de juego activa. Las notificaciones descartadas no se pueden restaurar. Desactivar la función solo detiene futuros descartes. ¿Continuar?</string>
+    <string name="phase3_reason_write_settings">Requiere autorizar Modificar ajustes del sistema.</string>
+    <string name="phase3_reason_battery_opt">Requiere exención de optimización de batería.</string>
+</resources>

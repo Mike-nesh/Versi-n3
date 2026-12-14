@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Исполняемый файл su не найден в системном PATH.</string>
+    <string name="root_probe_1">Файл su существует, но доступ запрещён или время ожидания истекло.</string>
+    <string name="root_probe_2">Root доступен (UID 0).</string>
+    <string name="root_probe_3">Команда вернула эффективный UID %1$d.</string>
+    <string name="root_probe_4">Root Shell подтвердил UID 0, но типизированный RootService Binder не подтвердил UID 0.</string>
+    <string name="root_engine_not_requested">Root не запрашивался.</string>
+    <string name="root_engine_verifying">Проверка авторизации Root и UID 0.</string>
+    <string name="root_engine_released">Сессия Root освобождена.</string>
+    <string name="root_engine_release_cancelled">Освобождение сессии Root отменено до подтверждения.</string>
+    <string name="root_engine_release_failed">Не удалось подтвердить освобождение сессии Root.</string>
+    <string name="root_engine_verification_cancelled">Проверка Root отменена.</string>
+    <string name="root_engine_verification_failed">Сбой проверки Root.</string>
+    <string name="root_engine_invalid_timeout">Тайм-аут команды Root вне допустимого диапазона.</string>
+    <string name="root_engine_operation_not_allowed">Операция отсутствует в типизированном каталоге Root.</string>
+    <string name="integrity_0">Пустая команда.</string>
+    <string name="integrity_1">Команда затрагивает файлы игры в %1$s.</string>
+    <string name="integrity_2">Команда содержит запрещённую операцию %1$s.</string>
+    <string name="integrity_3">Команда не затрагивает файлы игры и механизмы внедрения.</string>
+    <string name="integrity_4">Пустой целевой пакет.</string>
+    <string name="integrity_5">GameBooster не может применять разрушительные операции к самому себе.</string>
+    <string name="integrity_6">Допустимый целевой пакет.</string>
+    <string name="command_result_0">Тайм-аут после %1$s мс</string>
+    <string name="command_result_1">Код возврата %1$s: %2$s</string>
+    <string name="command_result_2">ОК</string>
+</resources>

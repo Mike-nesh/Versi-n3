@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">立即拒绝的连接</string>
+    <string name="neo_vpn_stat_apps">已拦截应用</string>
+    <string name="neo_vpn_stat_monitored">已监控应用</string>
+    <string name="neo_vpn_stat_dropped">已丢弃数据包</string>
+    <string name="neo_vpn_stat_mode">显示模式</string>
+    <string name="neo_vpn_tier_lite">轻量</string>
+    <string name="neo_vpn_tier_balanced">均衡</string>
+    <string name="neo_vpn_tier_ultra">极致</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB 内存 · %5$d 核心</string>
+    <string name="neo_vpn_oem_title">%1$s 可能会在后台关闭 VPN</string>
+    <string name="neo_vpn_oem_body">请为本应用允许自启动和无限制电池使用，以便息屏后防火墙仍可持续运行。</string>
+    <string name="neo_vpn_oem_action">打开后台设置</string>
+    <string name="neo_vpn_inspected_bytes">已检查流量：%1$s</string>
+    <string name="neo_vpn_inspected_packets">已检查数据包 · IPv4：%1$s · IPv6：%2$s</string>
+</resources>

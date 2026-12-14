@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">已激活</string>
+    <string name="phase3_restore_all_button">全部恢复</string>
+    <string name="phase3_n2_title">隐藏其他应用的通知</string>
+    <string name="phase3_n5_title">游戏时限制屏幕亮度</string>
+    <string name="phase3_n6_title">保持 GameBooster 运行</string>
+    <string name="phase3_n7_title">关闭触觉反馈与触摸音效</string>
+    <string name="phase3_reason_notification_listener">需要“通知使用权”来过滤其他应用。</string>
+    <string name="phase3_notification_irreversible_warning">获得您的通知访问权限后，GameBooster 可能会在游戏会话期间清除来自其他应用的新通知。已清除的通知无法恢复。关闭此选项仅停止清除后续通知。是否继续？</string>
+    <string name="phase3_reason_write_settings">需要“修改系统设置”权限。</string>
+    <string name="phase3_reason_battery_opt">需要“忽略电池优化”白名单权限。</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">Solo se expone una frecuencia a %1$s; no hay evidencia de frecuencia variable.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"Hay modos desde %1$s Hz hasta %2$s Hz a %3$s. Es compatible con "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO, pero la API pública de Android no permite confirmarlo.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">Hay varias frecuencias fijas (%1$s) a %2$s. Esto no implica un panel LTPO.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() requiere Android 11 (API 30) o superior.</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager no está disponible.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">El sistema rechazó la lectura de margen térmico.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">El dispositivo no expone margen térmico (el sistema devolvió un valor no válido).</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"Se detectó una grabación activa (%1$s canal/es). "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">Se protegerán los procesos de captura para evitar cortes.</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">No se detectó captura de micrófono/audio interna activa.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">No se encontró certificado de firma válido en el APK.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">Identidad del paquete alterada (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">Se detectaron múltiples firmantes no autorizados en el APK.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">No se configuró una huella SHA-256 oficial válida para esta versión. Verificación no disponible.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">La firma SHA-256 del APK no coincide con la firma oficial configurada.</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">Certificado SHA-256 e identidad del APK verificados (%1$s…).</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">Error al verificar la firma del APK: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Instalado desde Google Play (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Instalado desde Amazon Appstore (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"Instalación manual / sideload detectada (%1$s). "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">Se permite el uso siempre que la firma original del APK sea válida.</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">La conexión no está validada. Revisa Wi-Fi, datos móviles o el portal de acceso.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"No se pudo cargar publicidad; puede deberse a falta de anuncios, red, VPN o filtrado. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">Esto no demuestra que tengas un bloqueador. El modo gratuito y tu VIP confirmado siguen disponibles.</string>
+</resources>

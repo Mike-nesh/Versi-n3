@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Không có nút: %1$s</string>
+    <string name="ipc_diagnostic_1">Đường dẫn nút bị từ chối</string>
+    <string name="ipc_diagnostic_2">Không thể đọc nút</string>
+    <string name="ipc_diagnostic_3">Không thể ghi nút</string>
+    <string name="ipc_diagnostic_4">Thiếu thư mục</string>
+    <string name="ipc_diagnostic_5">Đường dẫn thư mục bị từ chối</string>
+    <string name="ipc_diagnostic_6">Danh sách thư mục vượt quá giới hạn</string>
+    <string name="ipc_diagnostic_7">Giá trị không được trình điều khiển công bố</string>
+    <string name="ipc_diagnostic_8">Tần số yêu cầu vượt quá giới hạn đã cấu hình</string>
+    <string name="ipc_diagnostic_9">Không thể đọc tùy chọn trình điều khiển</string>
+    <string name="ipc_diagnostic_10">Đầu ra tiến trình vượt quá giới hạn.</string>
+    <string name="ipc_unauthorized">Bên gọi IPC chưa được ủy quyền</string>
+    <string name="ipc_root_required">Yêu cầu Root</string>
+    <string name="ipc_timeout">Hết thời gian thực thi</string>
+    <string name="ipc_failed">IPC thất bại</string>
+    <string name="ipc_null_binding">Liên kết dịch vụ rỗng</string>
+    <string name="ipc_service_died">Dịch vụ đã dừng</string>
+</resources>

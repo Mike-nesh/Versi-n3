@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">No se encontró una aplicación instalada que pueda abrirse con ese paquete.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">Juego / App \'%1$s\' añadido manualmente a tu cabina.</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">App \'%1$s\' retirada de la lista manual.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">Concede Acceso de uso en Permisos para iniciar una sesión recuperable.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">El juego ya no está instalado o no se puede abrir.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">Juego abierto. Revisa los ajustes confirmados en Inicio.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">No se pudo abrir el juego; se intentó restaurar la sesión.</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">Sesión finalizada. Revisa la recuperación en Inicio si quedan ajustes pendientes.</string>
+    <string name="library_message_scanning_game_library_8">Escaneando biblioteca de juegos…</string>
+    <string name="library_message_categorized_as_game_9">JUEGO OFICIAL</string>
+    <string name="library_message_added_manually_10">AÑADIDO MANUAL</string>
+    <string name="library_message_hidden_app_11">APP OCULTA</string>
+    <string name="library_message_hidden_package_12">PAQUETE OCULTO</string>
+    <plurals name="library_games_ready">
+        <item quantity="one">%1$d juego listo en la biblioteca.</item>
+        <item quantity="many">%1$d juegos listos en la biblioteca.</item>
+        <item quantity="other">%1$d juegos listos en la biblioteca.</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">Perfiles restablecidos. Copia de recuperación conservada: %1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">No se pudo recuperar el archivo.</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">Preferencias competitivas guardadas; los ajustes del sistema se aplicarán al iniciar %1$s.</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">Preferencias de ahorro guardadas; los ajustes del sistema se aplicarán al iniciar %1$s.</string>
+    <string name="library_message_profile_1_s_selected_22">Perfil \'%1$s\' seleccionado.</string>
+    <string name="library_message_profile_reset_to_default_values_23">Perfil restablecido a los valores predeterminados.</string>
+</resources>

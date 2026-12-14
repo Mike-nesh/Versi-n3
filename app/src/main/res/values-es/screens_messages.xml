@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">Opciones de privacidad revisadas. Para volver a solicitar anuncios tras desactivarlos, usa Activar anuncios voluntarios.</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">No se pudieron guardar las preferencias: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">Anuncios voluntarios habilitados. Completa el formulario de privacidad al solicitar el próximo anuncio.</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">No se pudo habilitar la publicidad: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">Anuncios desactivados; preferencia guardada.</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">Anuncios desactivados en esta sesión. No se pudo guardar la preferencia: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Consultando recompensas y solicitando anuncio…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS privado activo</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">No se pudo completar la solicitud. Pulsa Actualizar para comprobar si hay una recompensa pendiente.</string>
+</resources>

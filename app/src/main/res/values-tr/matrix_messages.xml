@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">Diğer uygulamaların üzerinde gösterme izni verildi.</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">İzinler bölümünden Diğer uygulamaların üzerinde gösterme izni verin.</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">Ön plandaki oyunu algılamak için Kullanım Erişimi izni verildi.</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">İzinler bölümünden Kullanım Erişimi izni verin.</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">Rahatsız Etmeyin ilkesi erişimi verildi.</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">İzinler bölümünden Rahatsız Etmeyin erişimi verin.</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">Geçerli çözünürlük: %1$s @ %2$s Hz (en yüksek %3$s Hz).</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager hiçbir ekran modu döndürmedi.</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">/sys/block/zram0 yolunu kontrol et</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">/sys/block/zram0 içindeki ZRAM disksize/comp_algorithm ayarlarını değiştirmek için doğrudan Root gerekir.</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">/sys/devices/system/cpu/cpu0/cpufreq yolunu kontrol et</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">CPU yöneticisini değiştirmek için Root erişimi gerekir.</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">/sys/block altındaki düğümleri kontrol et</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">/sys/block/*/queue/scheduler yoluna yazmak için Root erişimi gerekir.</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU ince ayarı için Root ile devfreq ve kullanılabilir yöneticilerin kontrolü gerekir. ADB Shell tek başına yazma erişimini kanıtlamaz.</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">Her ayar, uyumlu bir işlemin ardından geri okuma doğrulaması gerektirir.</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">Bu eski işlemde kurtarma için kalıcı bir işlem kaydı yok.</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">Etkin katalogdan hariç tutuldu. Durum sorguları kullanılabilir kalır.</string>
+</resources>

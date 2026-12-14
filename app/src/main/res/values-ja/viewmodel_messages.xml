@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">要求したモードを認可してから再度選択してください。</string>
+    <string name="message_selected_mode_1_s_2">選択中のモード: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: セッションジャーナルとスナップショット</string>
+    <string name="message_select_an_installed_game_4">インストール済みのゲームを選択してください。</string>
+    <string name="message_surfaceflinger_metrics_5">SurfaceFlinger 指標</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">先に「ゲーム」タブでインストール済みのゲームを選択してください。</string>
+    <string name="message_could_not_complete_the_operation_14">操作を完了できませんでした。</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">テレメトリを更新できませんでした。再試行します: %1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">ゲーム終了を検知して設定を復元するため、権限画面で使用状況へのアクセスを許可してください。</string>
+    <string name="message_choose_between_1_and_240_minutes_21">1〜240 分の間で選択してください。</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">復元を確認できませんでした。記録は破棄されていません。</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">リマインダー設定を完了できませんでした。変更されたと見なす前に状態を確認してください。</string>
+    <string name="message_could_not_save_the_monitor_position_29">モニターの位置を保存できませんでした。</string>
+    <string name="message_unknown_action_35">不明な操作</string>
+    <string name="message_catalog_36">カタログ</string>
+    <string name="message_not_executed_37">未実行です。</string>
+    <string name="message_select_a_valid_value_for_this_function_38">この機能の有効な値を選択してください。</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">先に手動設定の警告を確認してください。</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">Root を明示的に選択してください。チャネルは自動的には切り替わりません。</string>
+    <string name="message_select_shell_or_root_explicitly_41">検証済み ADB シェルまたは明示的に認可した Root を選択してください。</string>
+</resources>

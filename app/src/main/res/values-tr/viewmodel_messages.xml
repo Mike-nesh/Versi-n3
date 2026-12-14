@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">İstenen modu yetkilendirin ve tekrar seçin.</string>
+    <string name="message_selected_mode_1_s_2">Seçili mod: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: oturum günlükleri ve anlık görüntüler</string>
+    <string name="message_select_an_installed_game_4">Yüklü bir oyun seçin.</string>
+    <string name="message_surfaceflinger_metrics_5">SurfaceFlinger metrikleri</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Önce Oyunlar sekmesinden yüklü bir oyun seçin.</string>
+    <string name="message_could_not_complete_the_operation_14">İşlem tamamlanamadı.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">Telemetri güncellenemedi; tekrar denenecek: %1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">Oyunun ne zaman bittiğini algılamak ve ayarları geri yüklemek için İzinler bölümünden Kullanım Erişimi verin.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">1 ile 240 dakika arasında seçim yapın.</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">Kurtarma kontrol edilemedi. Hiçbir kayıt atılmadı.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Hatırlatıcı yapılandırması tamamlanamadı. Değiştiğini varsaymadan önce durumunu kontrol edin.</string>
+    <string name="message_could_not_save_the_monitor_position_29">İzleyici konumu kaydedilemedi.</string>
+    <string name="message_unknown_action_35">Bilinmeyen eylem</string>
+    <string name="message_catalog_36">Katalog</string>
+    <string name="message_not_executed_37">Çalıştırılmadı.</string>
+    <string name="message_select_a_valid_value_for_this_function_38">Bu işlev için geçerli bir değer seçin.</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">Önce elle ayar uyarısını onaylayın.</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">Root seçeneğini açıkça belirleyin; kanal otomatik olarak değişmeyecektir.</string>
+    <string name="message_select_shell_or_root_explicitly_41">Doğrulanmış ADB Shell veya açıkça yetkilendirilmiş Root seçin.</string>
+</resources>

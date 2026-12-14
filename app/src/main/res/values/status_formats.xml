@@ -1,0 +1,7 @@
+<resources>
+    <string name="preset_unknown">Unknown preset</string>
+    <string name="outcome_not_executed">Not executed</string>
+    <string name="outcome_applied">Applied</string>
+    <string name="outcome_partial">Partially applied</string>
+    <string name="outcome_failed">Failed</string>
+</resources>

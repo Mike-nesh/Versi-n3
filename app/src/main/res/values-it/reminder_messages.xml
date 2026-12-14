@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Gioco</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Nessun promemoria richiesto</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Scegli da 1 a 240 minuti oppure 0 per disattivare i promemoria.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Impossibile salvare le impostazioni.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Promemoria disattivati e timer annullato.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Intervallo salvato. Consenti le notifiche e controlla le impostazioni del canale per ricevere i promemoria.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Il timer viene eseguito ogni %1$d minuto durante una sessione attiva. La consegna delle notifiche non è verificata.</item>
+        <item quantity="many">Il timer viene eseguito ogni %1$d minuti durante una sessione attiva. La consegna delle notifiche non è verificata.</item>
+        <item quantity="other">Il timer viene eseguito ogni %1$d minuti durante una sessione attiva. La consegna delle notifiche non è verificata.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Intervallo salvato per la prossima sessione monitorata. Nessun timer di sessione attivo al momento.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Promemoria pausa</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Promemoria facoltativi durante una sessione di gioco</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Ora di fare una pausa</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Hai giocato un altro intervallo su %1$s. Valuta di fare una pausa.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Notifica richiesta. La visibilità dipende dalle impostazioni notifiche di Android e da Non disturbare.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Impossibile richiedere il promemoria: %1$s</string>
+</resources>

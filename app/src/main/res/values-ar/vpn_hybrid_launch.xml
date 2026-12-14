@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">شبكة VPN الهجينة TCP/UDP</string>
+    <string name="vpn_hybrid_launch_ready">اجتاز النقل الهجين المحلي بوابات التحقق المهيأة. شغّله فقط بعد موافقة VPN في Android؛ يتطلب تبديل الأوضاع إيقاف النفق السابق.</string>
+    <string name="vpn_hybrid_launch_local_scope">على الجهاز محلياً فقط: تُعالج حركة التطبيق المحدد هنا وتستخدم الحركة المسموح بها شبكتك الحالية. لا يوجد خادم VPN بعيد ولا نفق مشفّر بعيد ولا تغيير لعنوان IP العام. هذه ميزة جدار حماية/تحكم في الحركة وليست VPN لإخفاء الهوية.</string>
+    <string name="vpn_hybrid_launch_action">بدء الوضع الهجين المحلي المتحقق منه</string>
+    <string name="vpn_hybrid_stop_action">إيقاف VPN الهجين</string>
+    <string name="vpn_hybrid_active_badge">VPN الهجين نشط</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">مراقَب: %1$d · محظور: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">اضبط قاعدة تطبيق واحدة على الأقل (ALLOW أو THROTTLE أو BLOCK) قبل بدء VPN الهجين.</string>
+    <string name="vpn_hybrid_prereq_stop_other">أوقف نفق VPN النشط أو أنهِ جلسة اللعب قبل التبديل إلى الوضع الهجين.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">الاتصالات الحية: %1$d TCP · %2$d UDP · %3$d معرفات UID مقيدة</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d إصابة ذاكرة مؤقتة · %2$d نطاقات محظورة</string>
+    <string name="vpn_hybrid_stats_shaping">حركة المقابس المحددة بالحصة: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">VPN الهجين نشط: أوقف الجلسة الهجينة لتعديل قواعد التطبيقات.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">في Android 7–9 تقيد بعض الرومات قراءة /proc/net لكل UID عند خلط قواعد السماح والحظر.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d محظور · %2$d مقيد · %3$d مسموح</string>
+    <string name="vpn_hybrid_certified_badge">معتمد</string>
+    <string name="vpn_hybrid_not_certified_notice">لم ينجح التحقق أثناء التشغيل على هذه الشبكة. تتراجع قواعد التقييد بأمان إلى الحظر أو السماح.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_message_gaming_session_0" formatted="false">جلسة اللعب</string>
+    <string name="service_message_preparing_session_1" formatted="false">جارٍ تجهيز الجلسة</string>
+    <string name="service_message_active_session_3" formatted="false">جلسة نشطة</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">ظهور اللعبة غير مؤكد</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">تعذر تأكيد أن اللعبة ظاهرة</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · جلسة نشطة</string>
+    <string name="service_message_end_and_restore_7" formatted="false">إنهاء واستعادة</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">لم يسمح Android بتشغيل خدمة المراقبة.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">لم يسمح Android بتشغيل المراقب العائم.</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">تعذر تغيير إعدادات المراقب.</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">تعذر طلب إيقاف المراقب.</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">امنح إذن عرض المراقب فوق التطبيقات الأخرى.</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">خدمة نوافذ Android غير متاحة.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">لم يسمح Android بظهور المراقب العائم.</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">تعذر تحديث موضع المراقب.</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">تم سحب إذن المراقب العائم.</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">تعذر تحديث المراقب. أعد تفعيله مجدداً. %1$s</string>
+</resources>

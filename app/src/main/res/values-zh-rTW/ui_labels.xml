@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">搜尋工具</string>
+    <string name="ui_take_break">休息一下</string>
+    <string name="ui_break_minutes">間隔（分鐘）</string>
+    <string name="ui_break_range">介於 1 至 240 之間。輕觸「儲存」以啟用提醒。</string>
+    <string name="ui_break_policy">提醒會在工作階段期間運作，並遵守勿擾模式與 Android 偏好設定。</string>
+    <string name="ui_search_game">搜尋遊戲</string>
+    <string name="ui_refresh_library">重新整理媒體庫</string>
+    <string name="ui_remove_from_collection">從我的收藏移除</string>
+    <string name="ui_add_game">新增遊戲</string>
+    <string name="ui_choose_installed_app">選擇已安裝的應用程式。</string>
+    <string name="ui_search_app">搜尋應用程式</string>
+    <string name="ui_package_name">套件名稱</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">新增至我的收藏</string>
+    <string name="ui_permissions_revocable">您可以在 Android 設定中檢視或撤銷每項權限。</string>
+    <string name="ui_recover_profiles">復原設定檔</string>
+    <string name="ui_recover_profiles_explanation">系統將保留損毀檔案的複本，並建立空白的設定檔清單。系統設定不會變更。</string>
+    <string name="ui_backup_and_reset">儲存複本並重設</string>
+    <string name="ui_profile_autosave">以下選項在變更時會自動儲存。儲存並不會立即套用系統設定。</string>
+    <string name="ui_competitive_profile_request" formatted="false">請求 120 Hz、85% 縮放、Cloudflare DNS 與勿擾模式。支援狀況視螢幕與遊戲而定。</string>
+    <string name="ui_low_load_profile_request">請求 60 Hz 與較低解析度以降低圖形與發熱負載。</string>
+    <string name="ui_frames_resolution">影格時序與解析度</string>
+    <string name="ui_requested_game_mode">請求的遊戲模式</string>
+    <string name="ui_preferred_refresh_hz">偏好更新率 (Hz)</string>
+    <string name="ui_unchanged">不變更</string>
+    <string name="ui_requested_fps_limit">請求的 FPS 上限</string>
+    <string name="ui_no_extra_limit">無額外限制</string>
+    <string name="ui_game_resolution">遊戲解析度</string>
+    <string name="ui_resolution_tradeoff">較低的解析度會改變銳利度與繪圖負載。請透過測量檢視效果；遊戲可能會忽略此偏好設定。</string>
+    <string name="ui_network_focus">網路與專注</string>
+    <string name="ui_profile_private_dns">設定檔私人 DNS</string>
+    <string name="ui_dnd_session">工作階段期間開啟勿擾</string>
+    <string name="ui_dnd_permission_explanation">需要勿擾存取權限。會遵守 Android 允許的優先打擾項目。</string>
+    <string name="ui_overlay_position">監視器位置</string>
+    <string name="ui_consent_form_explanation">適用時，同意選項會透過 Google 的表單進行管理。</string>
+    <string name="ui_available_time">您的可用時間</string>
+    <string name="ui_reward_history_explanation">包含已確認的獎勵與等待驗證的嘗試。</string>
+    <string name="ui_more_game_options">您的遊戲之更多選項</string>
+    <string name="ui_device_options_explanation">當裝置支援時，提供螢幕設定、圖形偏好與 CPU/GPU 控制項。</string>
+    <string name="ui_vip_not_permission">通行證不會授予 Root 權限，也不會啟用無線偵錯。請另外授權。</string>
+    <string name="ui_reward_confirmation">獎勵發放方式</string>
+    <string name="ui_reward_pending_explanation">若確認有所延遲，請在觀看另一則廣告前先重新整理您的餘額。</string>
+    <string name="ui_ads_privacy">廣告隱私權</string>
+    <string name="ui_reward_ads_opt_in">獎勵廣告僅在您主動要求時才會顯示。</string>
+    <string name="ui_consent_not_automatic">啟用此項目不會代表您授予同意。SDK 將重新檢查您的選擇。</string>
+    <string name="ui_app_package_example">應用程式套件，例如 com.example.app</string>
+</resources>

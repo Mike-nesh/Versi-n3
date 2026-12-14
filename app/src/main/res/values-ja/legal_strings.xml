@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">プライバシーポリシーと利用規約</string>
+    <string name="legal_version_badge">バージョン %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% 端末内処理 · 個人データ収集なし</string>
+    <string name="legal_update_notice">アプリが %1$s (%2$d) に更新されました。このバージョンのプライバシーポリシーと利用規約をご確認ください。</string>
+    <string name="legal_tab_privacy">プライバシーポリシー</string>
+    <string name="legal_tab_terms">利用規約</string>
+
+    <string name="legal_privacy_section_1_title">1. データ収集ゼロの保証</string>
+    <string name="legal_privacy_section_1_body">GameBooster は個人情報、連絡先、メッセージ、位置情報、使用履歴、通信パケット内容を収集、アップロード、外部サーバーへの保存、販売、共有しません。すべて端末内のみで動作します。</string>
+    <string name="legal_privacy_section_2_title">2. ネットワーク・ADB・Root・Daemon の 100% ローカル処理</string>
+    <string name="legal_privacy_section_2_body">VPNファイアウォールとDNSルールは端末上のAndroidローカルTUNインターフェースのみを通じてトラフィックをフィルタリングします。ワイヤレス/クラシックADB、Root制御、マスターデーモン (gb_masterd) IPCは、ユーザーの明示的な操作でのみ開始されるローカルソケット内で完結します。</string>
+    <string name="legal_privacy_section_3_title">3. 端末の権限と透明性</string>
+    <string name="legal_privacy_section_3_body">任意のシステム権限（オーバーレイ、使用状況へのアクセス、サイレントモード、画面テキストやキー入力を読み取らないゲーム起動検出用のユーザー補助、通知、ローカルADB検出用のAndroid 17ローカルネットワーク）は、有効化した機能を提供するために端末内でのみ使用されます。</string>
+    <string name="legal_privacy_section_4_title">4. バージョン同期とローカル設定</string>
+    <string name="legal_privacy_section_4_body">本ポリシーはインストール済みバージョン %1$s (%2$d) と自動同期します。ローカル設定、プロファイル、ルール、およびこのバージョンの同意記録のみが端末内に保存されます。</string>
+
+    <string name="legal_terms_section_1_title">1. ローカルユーティリティの範囲</string>
+    <string name="legal_terms_section_1_body">GameBooster は、ご自身のAndroid端末での正当な利用のために、ローカルシステム状態、ゲームセッション調整、ネットワークフィルタリング、ADB Shellブリッジ、Root制御、およびネイティブデーモン状態を提供します。</string>
+    <string name="legal_terms_section_2_title">2. ユーザーの自由と責任</string>
+    <string name="legal_terms_section_2_body">VPNファイアウォールではシステムアプリやサービスも選択可能になっており、許可・帯域制限・ブロックを自由に決定できます。重要なAndroidシステムやGoogle Playサービスをブロックすると、ルールを変更するまで通信が一時停止する場合があります。RootおよびADB操作はユーザーの明示的な指示でのみ適用されます。</string>
+    <string name="legal_terms_section_3_title">3. 可逆性とアップデート</string>
+    <string name="legal_terms_section_3_body">セッション最適化には対応箇所のローカルスナップショット復元が含まれます。各アップデートで有効なバージョン番号 %1$s (%2$d) が自動同期され、そのバージョンの同意が記録されます。</string>
+
+    <string name="legal_accept_checkbox">バージョン %1$s (%2$d) のプライバシーポリシーと利用規約を読み同意すること、および GameBooster が個人データを収集せず端末内で動作することを確認します。</string>
+    <string name="legal_accept_continue">同意して続行</string>
+    <string name="legal_decline_exit">拒否して終了</string>
+    <string name="legal_open_privacy_terms">プライバシーと利用規約</string>
+    <string name="legal_status_accepted_for">バージョン %1$s (%2$d) で同意済み</string>
+    <string name="legal_status_pending_for">バージョン %1$s (%2$d) の確認が必要です</string>
+</resources>

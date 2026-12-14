@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager is unavailable.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">The previous Do Not Disturb state is unknown. Restoration cannot be guaranteed.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager is unavailable.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">The previous state is unknown. No change was applied.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Could not change the interruption filter.</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">All notifications allowed</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Priority only</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">Alarms only</string>
+    <string name="legacy_message_total_silence_24" formatted="false">Total silence</string>
+    <string name="legacy_message_unknown_25" formatted="false">Unknown</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">Host is empty.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">Could not resolve host %1$s.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP unavailable. TCP port %1$s also did not respond.</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">TCP connection to %1$s:%2$s failed.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Normal #20] Single-game mode (assisted screen pinning)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState and distraction blocking</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Game preference saved. This action did not pin the screen.</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[Normal #21] Check battery level</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Invalid battery level supplied.</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">Battery level unavailable. This reading cannot confirm or authorize a boost.</string>
+    <string name="legacy_message_current_battery_1_s_67">Current battery: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Critical battery (%1$s%%). This check alone does not block intensive operations.</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Battery: %1$s%%. This reading cannot confirm protection or authorize a boost.</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[Normal #22] Check charging and thermal status</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">Charging=%1$s, thermal status=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[Normal #26] Configure break reminder (%1$s min)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Persistent setting and timer tied to the session service</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">Previous setting not included in this report</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">นโยบายรายแอป</string>
+    <string name="vpn_hybrid_policy_explanation">ขณะนี้ BLOCK เป็นเอนจิน VPN เดียวที่ทำงานอยู่ BYPASS และ ALLOW ใช้เครือข่ายปกติของคุณ ส่วน THROTTLE จะบันทึกขีดจำกัดที่ต้องการไว้จนกว่าการตรวจสอบพร็อกซีทั้งหมดจะเสร็จสิ้น</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK, ALLOW, THROTTLE และ BYPASS พร้อมใช้งานแล้ว เริ่ม VPN ไฮบริดเพื่อส่งต่อ ALLOW, จำกัดความเร็ว THROTTLE และบล็อก BLOCK ส่วน BYPASS จะอยู่นอกอุโมงค์</string>
+    <string name="vpn_hybrid_hybrid_active">อุโมงค์ไฮบริดที่ยืนยันแล้วกำลังทำงาน: BLOCK บล็อก, ALLOW ส่งต่อ, THROTTLE บังคับจำกัดราย UID และ BYPASS ใช้เครือข่ายโดยตรง</string>
+    <string name="vpn_hybrid_hybrid_allow">ทราฟฟิกถูกส่งต่อผ่านอุโมงค์ไฮบริดที่ยืนยันแล้ว</string>
+    <string name="vpn_hybrid_hybrid_throttle">การจำกัดแบนด์วิดท์ราย UID ทำงานอยู่ในอุโมงค์ไฮบริดที่ยืนยันแล้ว</string>
+    <string name="vpn_hybrid_dns_active">ตัวกรองโดเมน DNS ในเครื่องทำงานอยู่ในอุโมงค์ไฮบริด คำขอ DoT/DoH ที่เข้ารหัสจะไม่ถูกดักจับ</string>
+    <string name="vpn_hybrid_mode_bypass">ข้าม</string>
+    <string name="vpn_hybrid_mode_allow">อนุญาต</string>
+    <string name="vpn_hybrid_mode_throttle">จำกัด</string>
+    <string name="vpn_hybrid_mode_block">บล็อก</string>
+    <string name="vpn_hybrid_mode_bypass_detail">เชื่อมต่อโดยตรง; ยกเว้นจาก VPN ภายในเครื่อง</string>
+    <string name="vpn_hybrid_mode_allow_detail">เชื่อมต่อโดยตรงในตอนนี้ พร็อกซี ALLOW รอการยืนยัน</string>
+    <string name="vpn_hybrid_mode_allow_certified">ส่งเส้นทางผ่านอุโมงค์ไฮบริดที่ยืนยันแล้วเมื่อ VPN ไฮบริดทำงาน</string>
+    <string name="vpn_hybrid_mode_throttle_detail">บันทึกอัตราความเร็วแล้ว ตัวจำกัดแบนด์วิดท์ยังไม่ทำงาน</string>
+    <string name="vpn_hybrid_mode_throttle_certified">บันทึกขีดจำกัดแบนด์วิดท์แล้ว จะบังคับใช้ราย UID ขณะ VPN ไฮบริดทำงาน</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">กฎ THROTTLE จะมีผลเมื่อคุณเริ่ม VPN ไฮบริด</string>
+    <string name="vpn_hybrid_mode_block_detail">ไฟร์วอลล์ภายในเครื่อง: แอปที่เลือกไม่สามารถเข้าถึงอินเทอร์เน็ต</string>
+    <string name="vpn_hybrid_rate_label">ขีดจำกัดแบนด์วิดท์ที่ร้องขอ</string>
+    <string name="vpn_hybrid_custom_rate">ไบต์ต่อวินาที (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">บันทึกอัตรา</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">กำหนดเอง</string>
+    <string name="vpn_hybrid_dns_header">DNS ภายในเครื่องและความเป็นส่วนตัว</string>
+    <string name="vpn_hybrid_dns_explanation_certified">บันทึกโดเมนเพื่อบล็อกภายในเครื่องสำหรับแอปใน VPN ไฮบริด ไม่เปลี่ยน DNS ส่วนตัวของ Android หรือดักจับ DoH/DoT ที่เข้ารหัส</string>
+    <string name="vpn_hybrid_dns_toggle">เปิดใช้การบล็อกโดเมน</string>
+    <string name="vpn_hybrid_dns_domains">โดเมน บรรทัดละ 1 ชื่อ (เช่น tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">โดเมนที่บันทึกไว้: %1$d ตัวกรอง DNS ภายในเครื่องจะมีผลเมื่อ VPN ไฮบริดเริ่มทำงาน</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">โดเมนที่บันทึกไว้: %1$d การกรอง DNS ภายในเครื่องทำงานเฉพาะแอปที่ถูกจับในอุโมงค์ VPN เท่านั้น</string>
+    <string name="vpn_hybrid_dns_save">บันทึกการตั้งค่า DNS</string>
+    <string name="vpn_hybrid_saving">กำลังบันทึก…</string>
+    <string name="vpn_hybrid_block_switch">บล็อก</string>
+</resources>

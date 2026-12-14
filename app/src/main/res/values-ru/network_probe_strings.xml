@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Обнаружение сетевого бэкенда</string>
+    <string name="probe_none">Не настроено</string>
+    <string name="probe_observed">Обнаружено</string>
+    <string name="probe_authorization">UID ADB Shell: %1$s. Root проверен: %2$s. UID Root: %3$s. Путь su: %4$s</string>
+    <string name="probe_network_scope">Наблюдения только для чтения для текущего пользователя и выбранного канала. Справка команд и версии бинарных файлов не подтверждают прав записи в брандмауэр. Android может скрывать VPN других пользователей.</string>
+    <string name="probe_vpn">Видимый VPN: %1$s. UID владельца: %2$s</string>
+    <string name="probe_lockdown">Постоянный VPN: %1$s. Блокировка без VPN: %2$s</string>
+    <string name="probe_dns">Активный частный DNS: %1$s. Имя хоста: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Мобильные данные: %2$s</string>
+    <string name="probe_packages">Список пакетов: %1$s. Всего: %2$s. Системные пакеты: %3$s</string>
+</resources>

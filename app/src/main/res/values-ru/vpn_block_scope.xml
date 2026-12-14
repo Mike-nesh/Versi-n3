@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">BLOCK недоступен для системных приложений, общих UID и непроверенных приложений. Остальные режимы работают только как настройки.</string>
+    <string name="vpn_clear_all_blocks">Удалить все сохранённые правила BLOCK (включая скрытые приложения)</string>
+    <string name="vpn_clear_all_confirm_title">Удалить все правила BLOCK?</string>
+    <string name="vpn_clear_all_confirm_body">Все сохранённые правила BLOCK будут удалены, включая приложения, которых Android больше не показывает. Активный VPN BLOCK будет остановлен. Другие политики сохранятся.</string>
+    <string name="vpn_clear_all_confirm_action">Удалить блокировки</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">Общий UID (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Общий UID для %1$d пакетов; Android маршрутизирует процессы с одинаковым UID вместе.</string>
+</resources>

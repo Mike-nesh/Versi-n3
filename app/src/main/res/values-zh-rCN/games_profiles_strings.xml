@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">永不优化</string>
+    <string name="games_never_optimize_hint">按原样直接启动此游戏，不更改任何系统设置。</string>
+    <string name="games_profile">游戏配置</string>
+    <string name="games_launched_plain">因开启了“永不优化”，游戏已在不进行优化的情况下启动。</string>
+    <string name="games_never_optimize_failed">无法保存“永不优化”设置。</string>
+    <string name="games_open_game">打开游戏</string>
+    <string name="games_open_failed">无法打开 %1$s。它可能已被卸载或没有启动入口。</string>
+    <string name="games_in_foreground">前台运行中</string>
+    <string name="games_delete_profile">删除配置</string>
+    <string name="games_delete_profile_title">删除此配置？</string>
+    <string name="games_delete_profile_message">%1$s 已保存的设置将被删除，游戏会恢复为默认值。下次打开游戏时会重新创建配置。“永不优化”设置不会改变。</string>
+    <string name="games_delete_profile_confirm">删除</string>
+    <string name="games_delete_profile_busy">%1$s 有正在进行或正在结束的会话。请先结束会话，再删除其配置。</string>
+    <string name="games_profile_deleted">已删除 %1$s 的配置。</string>
+    <string name="games_delete_profile_failed">无法删除 %1$s 的配置。</string>
+    <string name="home_optimize_never">此游戏已设为“永不优化”。如需优化，请在“游戏”标签页中将其关闭。</string>
+    <string name="profiles_default_title">默认配置</string>
+    <string name="profiles_default_notice">未选择游戏。这些数值将作为新游戏的默认模板。</string>
+    <string name="profiles_change_game">选择其他游戏</string>
+    <string name="profiles_enable_shell">连接 ADB 以启用此选项。</string>
+    <string name="profiles_enable_root">此选项需要当前手机上的 Root 权限。</string>
+    <string name="profiles_enable_unverified">无法在此手机上验证此选项。</string>
+    <string name="profiles_enable_none">此选项在此手机上不可用。</string>
+    <string name="profiles_network_title">网络与防火墙</string>
+    <string name="profiles_network_hint">按游戏屏蔽网络访问在“防火墙 / VPN”界面中管理，不属于游戏配置的一部分。</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">隱私權政策與條款</string>
+    <string name="legal_version_badge">版本 %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% 本機處理 · 零個人資料收集</string>
+    <string name="legal_update_notice">應用程式已更新至 %1$s (%2$d)。請確認此版本的最新隱私權政策與條款。</string>
+    <string name="legal_tab_privacy">隱私權政策</string>
+    <string name="legal_tab_terms">服務條款</string>
+
+    <string name="legal_privacy_section_1_title">1. 零資料收集保證</string>
+    <string name="legal_privacy_section_1_body">GameBooster 不會收集、上傳、儲存於遠端伺服器、販售或分享您的個人資訊、聯絡人、訊息、位置、使用紀錄或網路封包內容。所有處理皆僅於您的裝置上執行。</string>
+    <string name="legal_privacy_section_2_title">2. 100% 本機網路、ADB、Root 與守護程序處理</string>
+    <string name="legal_privacy_section_2_body">VPN 防火牆與 DNS 規則僅透過裝置上的 Android 本機 TUN 介面過濾流量。無線/傳統 ADB、Root 控制與主守護程序 (gb_masterd) IPC 皆嚴格限制於僅由您明確操作啟動的本機 Socket 內。</string>
+    <string name="legal_privacy_section_3_title">3. 裝置權限與透明度</string>
+    <string name="legal_privacy_section_3_body">選用系統權限（懸浮視窗、使用情況存取、零打擾、僅用於偵測遊戲啟動且不讀取螢幕文字或按鍵輸入的無障礙功能、通知，以及用於本機 ADB 探索的 Android 17 本機網路）僅於裝置本機用於您啟用的控制項。</string>
+    <string name="legal_privacy_section_4_title">4. 版本同步與本機偏好設定</string>
+    <string name="legal_privacy_section_4_body">本政策會自動與已安裝的應用程式版本 %1$s (%2$d) 同步。僅您的本機偏好設定、設定檔、規則與此版本的同意紀錄會私密儲存在您的裝置上。</string>
+
+    <string name="legal_terms_section_1_title">1. 本機公用程式範圍</string>
+    <string name="legal_terms_section_1_body">GameBooster 提供本機系統狀態、遊戲工作階段最佳化、網路過濾、ADB Shell 橋接、Root 控制與原生守護程序狀態，供您於自身 Android 裝置上授權使用。</string>
+    <string name="legal_terms_section_2_title">2. 使用者自由與責任</string>
+    <string name="legal_terms_section_2_body">在 VPN 防火牆中，系統應用程式與服務已解鎖，讓您自由決定要允許、限速或封鎖哪些項目。封鎖核心 Android 系統或 Google Play 服務可能會暫停連線，直到您修改規則為止。Root 與 ADB 操作僅在您的明確指示下套用。</string>
+    <string name="legal_terms_section_3_title">3. 可還原性與更新</string>
+    <string name="legal_terms_section_3_body">在支援的情況下，工作階段最佳化包含本機快照還原。每次應用程式更新都會自動同步啟用中的版本號 %1$s (%2$d)，並記錄您對該版本的確認狀態。</string>
+
+    <string name="legal_accept_checkbox">我確認已閱讀並接受版本 %1$s (%2$d) 的隱私權政策與服務條款，並瞭解 GameBooster 僅於本機運作且不會收集我的個人資料。</string>
+    <string name="legal_accept_continue">接受並繼續</string>
+    <string name="legal_decline_exit">拒絕並結束</string>
+    <string name="legal_open_privacy_terms">隱私權政策與條款</string>
+    <string name="legal_status_accepted_for">已針對版本 %1$s (%2$d) 接受</string>
+    <string name="legal_status_pending_for">需要確認版本 %1$s (%2$d)</string>
+</resources>

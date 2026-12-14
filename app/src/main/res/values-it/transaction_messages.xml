@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">Impostazione ritirata; è consentito solo il ripristino dello snapshot precedente</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">Chiave storica consentita solo per il ripristino</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">Registro danneggiato; le impostazioni non verranno scritte: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">Ripristina prima l\'impostazione precedente.</string>
+    <string name="transaction_message_could_not_read_1_s_4">Impossibile leggere: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">Impossibile ripristinare lo stato precedente: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">L\'impostazione corrisponde già; nessuna modifica apportata.</string>
+    <string name="transaction_message_external_change_1_s_7">Modifica esterna: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">Scrittura non confermata: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">La rilettura differisce: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">Configurazione letta e verificata. Ciò non dimostra un aumento degli FPS.</string>
+    <string name="transaction_message_recovery_pending_1_s_11">Ripristino in sospeso: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">Applicazione incompleta: %1$s. %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">Stato non confermato; annullamento in sospeso</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">Registro di ripristino danneggiato; conservato per diagnostica: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">Registro illeggibile; conservato: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">Registro danneggiato; ripristino in sospeso: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">Registro ANGLE incompleto; necessario ripristino manuale.</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">Modifica esterna o lettura non riuscita in ANGLE.</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">Scrittura ANGLE non riuscita.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE in sospeso: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">Avvio sconosciuto: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">Nessuna lettura: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: la modifica esterna viene conservata.</string>
+    <string name="transaction_message_recovery_pending_1_s_24">Ripristino in sospeso: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">Impostazione da un altro avvio; l\'avvio attuale viene conservato.</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: in sospeso (%2$s).</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">Ripristino verificato.</string>
+</resources>

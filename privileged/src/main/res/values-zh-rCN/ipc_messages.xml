@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">节点不存在：%1$s</string>
+    <string name="ipc_diagnostic_1">节点路径被拒绝</string>
+    <string name="ipc_diagnostic_2">节点不可读</string>
+    <string name="ipc_diagnostic_3">节点不可写</string>
+    <string name="ipc_diagnostic_4">目录缺失</string>
+    <string name="ipc_diagnostic_5">目录路径被拒绝</string>
+    <string name="ipc_diagnostic_6">目录列表超出限制</string>
+    <string name="ipc_diagnostic_7">驱动程序未公布该值</string>
+    <string name="ipc_diagnostic_8">请求的频率超出配置的限制</string>
+    <string name="ipc_diagnostic_9">驱动程序选项不可读</string>
+    <string name="ipc_diagnostic_10">进程输出超出限制。</string>
+    <string name="ipc_unauthorized">未经授权的 IPC 调用方</string>
+    <string name="ipc_root_required">需要 Root</string>
+    <string name="ipc_timeout">执行超时</string>
+    <string name="ipc_failed">IPC 失败</string>
+    <string name="ipc_null_binding">空服务绑定</string>
+    <string name="ipc_service_died">服务已终止</string>
+</resources>

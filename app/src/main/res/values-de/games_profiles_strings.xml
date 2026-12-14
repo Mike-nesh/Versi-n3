@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Nie optimieren</string>
+    <string name="games_never_optimize_hint">Startet dieses Spiel unverändert, ohne Systemeinstellungen anzupassen.</string>
+    <string name="games_profile">Spielprofil</string>
+    <string name="games_launched_plain">Spiel ohne Optimierung geöffnet, da „Nie optimieren“ aktiv ist.</string>
+    <string name="games_never_optimize_failed">Die Auswahl „Nie optimieren“ konnte nicht gespeichert werden.</string>
+    <string name="games_open_game">Spiel öffnen</string>
+    <string name="games_open_failed">%1$s konnte nicht geöffnet werden. Die App wurde möglicherweise deinstalliert oder hat keinen Starter.</string>
+    <string name="games_in_foreground">Im Vordergrund</string>
+    <string name="games_delete_profile">Profil löschen</string>
+    <string name="games_delete_profile_title">Dieses Profil löschen?</string>
+    <string name="games_delete_profile_message">Die gespeicherten Einstellungen von %1$s werden gelöscht und das Spiel kehrt zu den Standardwerten zurück. Das Profil wird beim nächsten Öffnen des Spiels neu angelegt. Die Auswahl „Nie optimieren“ bleibt unverändert.</string>
+    <string name="games_delete_profile_confirm">Löschen</string>
+    <string name="games_delete_profile_busy">Für %1$s läuft eine aktive oder endende Sitzung. Beende die Sitzung, bevor du das Profil löschst.</string>
+    <string name="games_profile_deleted">Profil von %1$s gelöscht.</string>
+    <string name="games_delete_profile_failed">Das Profil von %1$s konnte nicht gelöscht werden.</string>
+    <string name="home_optimize_never">Für dieses Spiel ist „Nie optimieren“ aktiviert. Schalte die Option unter Spiele aus, um es zu optimieren.</string>
+    <string name="profiles_default_title">Standardprofil</string>
+    <string name="profiles_default_notice">Kein Spiel ausgewählt. Diese Werte dienen als Vorlage für neue Spiele.</string>
+    <string name="profiles_change_game">Anderes Spiel wählen</string>
+    <string name="profiles_enable_shell">Verbinde ADB, um diese Option zu aktivieren.</string>
+    <string name="profiles_enable_root">Diese Option erfordert auf diesem Smartphone Root-Zugriff.</string>
+    <string name="profiles_enable_unverified">Diese Option konnte auf diesem Smartphone nicht verifiziert werden.</string>
+    <string name="profiles_enable_none">Diese Option ist auf diesem Smartphone nicht verfügbar.</string>
+    <string name="profiles_network_title">Netzwerk und Firewall</string>
+    <string name="profiles_network_hint">Die Netzwerksperre pro Spiel wird unter Firewall / VPN verwaltet und ist nicht Teil des Spielprofils.</string>
+</resources>

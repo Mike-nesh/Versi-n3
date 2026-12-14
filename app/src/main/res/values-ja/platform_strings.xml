@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">次のサーマルヘッドルームサンプリング間隔を待っています。</string>
+    <string name="platform_adpf_title">このアプリの ADPF</string>
+    <string name="platform_freezer_title">Freezer 検出</string>
+    <string name="platform_oem_title">OEM 充電・バイパス検出</string>
+    <string name="platform_scope">チャネル %1$s で観測されたプラットフォーム機能</string>
+    <string name="platform_game">GameBooster のゲームモード: %1$s。他パッケージの対応にはゲームごとの確認が必要です。</string>
+    <string name="platform_adpf">ADPF 推奨ヒントレート (ns): %1$s。この API は呼び出し元アプリを対象とします。</string>
+    <string name="platform_thermal">サーマルヘッドルーム: %1$s。サーマル状態: %2$s</string>
+    <string name="platform_dns_freezer">プライベート DNS 設定: %1$s。キャッシュアプリ Freezer 設定: %2$s</string>
+    <string name="platform_candidates">カーネルおよび OEM 候補。読み取り・書き込み可能なノードであっても、充電バイパスや変更権限を検証・認可するものではありません。</string>
+    <string name="platform_node">%1$s — %2$s。読み取り値: %3$s。報告された書き込みアクセス: %4$s</string>
+    <string name="platform_root">Root 実装: %1$s。バージョン証跡: %2$s</string>
+    <string name="compat_gate_title">互換性チェック</string>
+    <string name="compat_gate_unknown">操作または端末機能を検証できませんでした。</string>
+    <string name="compat_gate_channel">選択したチャネルが利用できないか、UID が変更されました。再度認可してください。</string>
+    <string name="compat_gate_permission">適用する前に、この機能に必要な権限を付与してください。</string>
+    <string name="compat_gate_selection">要求された値はこの端末で公開されていません。</string>
+</resources>

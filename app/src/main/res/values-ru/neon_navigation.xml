@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Главная</string>
+    <string name="neon_nav_games">Игры</string>
+    <string name="neon_nav_tools">Инструменты</string>
+    <string name="neon_nav_rewards">Награды</string>
+    <string name="shell_title_settings">Настройки</string>
+    <string name="shell_title_adb">Беспроводной ADB</string>
+    <string name="shell_title_monitoring">Мониторинг</string>
+    <string name="shell_title_catalog">Расширенный каталог</string>
+    <string name="shell_title_permissions">Разрешения</string>
+    <string name="shell_title_diagnostics">Состояние системы</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Активный режим: %1$s</string>
+    <string name="shell_tools_subtitle">Все инструменты в одном месте. Режимы Root, ADB, VPN и VIP включаются только при наличии поддержки устройства и разрешений.</string>
+    <string name="shell_tools_select">Выберите инструмент</string>
+    <string name="shell_tools_select_hint">Выберите пункт из списка, чтобы открыть его здесь.</string>
+    <string name="shell_tool_adb_desc">Выполните сопряжение по Wi-Fi и проверьте туннель.</string>
+    <string name="shell_tool_monitoring_desc">Температура, ОЗУ, ЦП и состояние сессии в реальном времени.</string>
+    <string name="shell_tool_catalog_desc">Все проверенные операции с их требованиями.</string>
+    <string name="shell_tool_permissions_desc">Проверьте и выдайте необходимые приложению права.</string>
+    <string name="shell_tool_diagnostics_desc">Отчёт о совместимости и замеры устройства.</string>
+    <string name="neon_nav_network">Сеть</string>
+    <string name="tool_status_adb_ready">ADB активен</string>
+    <string name="tool_status_adb_idle">Ожидание</string>
+    <string name="tool_status_overlay_on">Оверлей активен</string>
+    <string name="tool_status_overlay_off">Оверлей выкл.</string>
+    <string name="tool_status_catalog_count">%1$d действий</string>
+    <string name="tool_status_system_ready">Отчёт готов</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d выдано</string>
+</resources>

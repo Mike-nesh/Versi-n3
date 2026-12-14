@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">ไม่พบการล็อกอัตรารีเฟรช</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">โหมดประหยัดแบตเตอรี่เปิดอยู่ หน้าจอกำลังทำงานที่ %1$s Hz และรองรับสูงสุด %2$s Hz</string>
+    <string name="display_lock_battery_active">โหมดประหยัดแบตเตอรี่เปิดอยู่ ผู้ผลิตบางรายอาจจำกัดอัตรารีเฟรชในโหมดนี้</string>
+    <string name="display_lock_thermal">สถานะความร้อนของระบบคือ %1$s (ปานกลางขึ้นไป) Android หรือผู้ผลิตอาจลดอัตรารีเฟรชเพื่อระบายความร้อน</string>
+    <string name="display_lock_peak">Settings.System.%1$s คือ %2$s Hz ซึ่งต่ำกว่าค่าสูงสุดของหน้าจอ (%3$s Hz)</string>
+    <string name="display_lock_minimum">Settings.System.%1$s คือ %2$s Hz ซึ่งสูงกว่าอัตรารีเฟรชต่ำสุดที่รองรับ (%3$s Hz)</string>
+    <string name="display_lock_oem">พบการตั้งค่า %1$s %2$s = %3$s ความหมายขึ้นอยู่กับผู้ผลิต อัตราปัจจุบันคือ %4$s Hz และสูงสุดคือ %5$s Hz</string>
+    <string name="display_lock_variable">หน้าจออาจรองรับอัตรารีเฟรชแบบแปรผัน อาการนี้จึงอาจเป็นเรื่องปกติ</string>
+    <string name="display_lock_adaptive">อาการนี้อาจเป็นปกติเมื่อเนื้อหาไม่ต้องการอัตราเฟรมที่สูงกว่านี้</string>
+    <string name="display_lock_below">อัตราปัจจุบัน (%1$s Hz) ต่ำกว่าค่าสูงสุดที่รองรับ (%2$s Hz) %3$s</string>
+</resources>

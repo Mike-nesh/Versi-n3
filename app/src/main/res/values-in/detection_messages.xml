@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">Pilih akses Root langsung untuk menerapkan pengaturan ini.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">Perintah ini di luar katalog yang diizinkan.</string>
+    <string name="detection_message_current_profile_14" formatted="false">Profil saat ini</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">Hanya profil saat ini yang dapat diakses. Profil kerja, Aplikasi Ganda, ruang privat, dan pengguna lain memerlukan izin sistem atau manajemen perusahaan.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager tidak tersedia.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">Tidak dapat membaca aktivitas.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">Sistem tidak mengembalikan peristiwa penggunaan.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Tidak dapat mengonfirmasi aplikasi latar depan. Peristiwa tidak ada, atau beberapa aktivitas atau instans tidak dapat dibedakan.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager tidak tersedia.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">Tidak ada jaringan aktif atau ada konflik VPN.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">Tidak dapat membaca NetworkCapabilities.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">Tidak ada VPN terdeteksi pada jaringan default.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"VPN sedang aktif pada jaringan default. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"VPN pihak ketiga dapat memengaruhi DNS pribadi, ping, dan latensi. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">Anda yang memutuskan apakah akan mengubah jaringan.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">Permukaan game tidak ditemukan.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Tidak ada stempel waktu</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Buffer tidak lengkap</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">Terowongan ADB uid=2000 tidak terhubung. Pasangkan ADB dan tunggu status Siap.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">Terowongan ADB tidak menyediakan eksekusi bertipe. Sambungkan ulang.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">Terowongan ADB tidak merespons dalam waktu yang ditentukan.</string>
+    <string name="detection_adb_tunnel_unavailable">Terowongan ADB tidak tersedia: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">tanpa detail</string>
+    <string name="detection_auth_root_verified" formatted="false">Root baru saja diverifikasi dengan UID 0. Izin divalidasi ulang per operasi.</string>
+    <string name="detection_auth_shell_legacy_ready">ADB RSA klasik dan terowongan bertipe aktif; UID shell 2000 di port %1$d. Aktivasi TCP/IP eksternal.</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS dan terowongan bertipe aktif dengan UID shell 2000 di port %1$d. Divalidasi ulang saat eksekusi.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root tidak diizinkan atau tidak tersedia. Mode Normal aman.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS atau terowongan bertipenya tidak aktif. Mode Normal aman.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">ADB klasik atau terowongan bertipenya tidak aktif. Mode Normal aman.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">Tidak ada saluran khusus terverifikasi. Mode Normal, tanpa izin khusus.</string>
+    <string name="detection_auth_normal_selected" formatted="false">Mode Normal dipilih.</string>
+    <string name="detection_auth_unverified" formatted="false">Tidak ada saluran khusus terverifikasi.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">Saluran yang dipilih tidak tersedia. Verifikasi ADB Shell atau pilih Root.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS tidak terhubung.</string>
+</resources>

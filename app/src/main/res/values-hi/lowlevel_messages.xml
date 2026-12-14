@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">अमान्य टाइमआउट</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">%1$s ms के बाद प्रक्रिया का समय समाप्त हो गया</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">आउटपुट अधूरा है या सीमा से अधिक है और इसका उपयोग नहीं किया जा सकता।</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">स्थानीय रीड बाधित हुआ</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">स्थानीय प्रक्रिया आउटपुट पढ़ा नहीं जा सका</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">कोई NTP सर्वर निर्दिष्ट नहीं किया गया है।</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">%1$s के लिए NTP क्वेरी विफल रही।</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">अप्रत्याशित NTP स्रोत</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">खाली NTP टाइमस्टैम्प</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">अधूरा NTP उत्तर</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">अमान्य NTP विलंबता</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">NTP सर्वर सिंक्रनाइज़ नहीं है</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">अमान्य NTP मोड या संस्करण</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">अमान्य NTP स्ट्रेटम</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">NTP उत्तर किसी अन्य अनुरोध का है</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">असंगत NTP टाइमस्टैम्प</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">अत्यधिक NTP ऑफ़सेट। डिवाइस घड़ी की जांच करें।</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">लंबित टाइमर को बदला नहीं जा सकता</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">खाली टिकट</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">टिकट पहले से मौजूद है</string>
+</resources>

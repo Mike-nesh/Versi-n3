@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">การเชื่อมต่อถูกปฏิเสธทันที</string>
+    <string name="neo_vpn_stat_apps">แอปที่ถูกบล็อก</string>
+    <string name="neo_vpn_stat_monitored">แอปที่ตรวจสอบอยู่</string>
+    <string name="neo_vpn_stat_dropped">แพ็กเก็ตที่ถูกทิ้ง</string>
+    <string name="neo_vpn_stat_mode">โหมดการแสดงผล</string>
+    <string name="neo_vpn_tier_lite">เบา</string>
+    <string name="neo_vpn_tier_balanced">สมดุล</string>
+    <string name="neo_vpn_tier_ultra">สูงสุด</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d คอร์</string>
+    <string name="neo_vpn_oem_title">%1$s อาจปิดการทำงานของ VPN ในพื้นหลัง</string>
+    <string name="neo_vpn_oem_body">อนุญาตการเริ่มทำงานอัตโนมัติและการใช้แบตเตอรี่แบบไม่จำกัดสำหรับแอปนี้ เพื่อให้ไฟร์วอลล์ทำงานต่อได้เมื่อปิดหน้าจอ</string>
+    <string name="neo_vpn_oem_action">เปิดการตั้งค่าการทำงานพื้นหลัง</string>
+    <string name="neo_vpn_inspected_bytes">ทราฟฟิกที่ตรวจสอบ: %1$s</string>
+    <string name="neo_vpn_inspected_packets">แพ็กเก็ตที่ตรวจสอบ · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

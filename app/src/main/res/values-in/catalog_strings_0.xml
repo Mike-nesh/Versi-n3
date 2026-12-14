@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_focus_0" formatted="false">Fokus</string>
+    <string name="catalog_profiles_1" formatted="false">Profil</string>
+    <string name="catalog_resolution_2" formatted="false">Resolusi</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS dan kelancaran</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">Laju penyegaran layar</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">Grafis GPU</string>
+    <string name="catalog_cpu_6" formatted="false">CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">Memori dan aplikasi</string>
+    <string name="catalog_network_and_latency_8" formatted="false">Jaringan dan latensi</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">Baterai dan termal</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">Kontrol dan pengalaman</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">Penyimpanan dan I/O</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">Pabrikan OEM</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">Keamanan dan pemulihan</string>
+    <string name="catalog_diagnostics_14" formatted="false">Status sistem</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">Jangan Ganggu saat bermain</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">AutomaticZenRule sesi dengan penyaringan prioritas atau alarm serta pemulihan saat selesai.</string>
+    <string name="catalog_priority_notifications_17" formatted="false">Notifikasi prioritas</string>
+    <string name="catalog_alarms_only_18" formatted="false">Hanya alarm</string>
+    <string name="catalog_silence_selected_apps_19" formatted="false">Bisukan aplikasi terpilih</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">NotificationListenerService dengan pemilihan paket eksplisit.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">Pendengar notifikasi dengan penyaringan per paket belum diimplementasikan.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">Blokir notifikasi dari aplikasi non-game</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">NotificationListenerService dengan daftar game yang dikecualikan.</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">Pendengar dengan filter ini belum diimplementasikan; Jangan Ganggu bukan penyaringan per aplikasi.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">Sembunyikan spanduk dan notifikasi mengambang</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">Settings.Global heads_up_notifications_enabled dengan snapshot dan pembacaan ulang.</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">Pengingat istirahat sehat</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">Preferensi persisten dan timer layanan sesi; 45 menit.</string>
+    <string name="catalog_pause_account_synchronization_29" formatted="false">Jeda sinkronisasi akun</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">ContentResolver master sync per pengguna dengan snapshot dan pemulihan.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">Adaptor berizin khusus dengan pembacaan ulang dan pembatalan per pengguna tidak tersedia.</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">Nonaktifkan Bluetooth saat bermain</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable membaca status ON/OFF aktual, menunggu transisi, dan memulihkan status sebelumnya.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">Perubahan sistem global. Dapat memengaruhi konsumsi daya, latensi, atau stabilitas. Status sebelumnya disimpan dan dipulihkan saat selesai. Dikecualikan dari profil otomatis.</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">Nonaktifkan NFC saat bermain</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">cmd nfc status/disable-nfc/enable-nfc bila ROM menyediakan perintah ini, dengan snapshot dan pembacaan ulang.</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">Profil otomatis per game</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">Profil persisten per paket yang diterapkan oleh SessionCoordinator saat sesi dimulai.</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">Konfigurasikan profil game</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">Menyimpan prasetel kompetitif, seimbang, hemat baterai, atau berbasis suhu yang dapat diedit; pengaturan berizin khusus tidak diterapkan sebelum sesi dimulai.</string>
+    <string name="catalog_competitive_41" formatted="false">Kompetitif</string>
+    <string name="catalog_balanced_42" formatted="false">Seimbang</string>
+    <string name="catalog_battery_saving_43" formatted="false">Hemat baterai</string>
+    <string name="catalog_temperature_44" formatted="false">Suhu</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">Konfigurasikan profil menurut genre game</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">Menyimpan nilai FPS, resolusi, dan Jangan Ganggu eksplisit per genre; tidak menjanjikan peningkatan dan dapat diedit nanti.</string>
+    <string name="catalog_shooter_47" formatted="false">SHOOTER</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">BATTLE ROYALE</string>
+    <string name="catalog_racing_50" formatted="false">BALAP</string>
+    <string name="catalog_game_mode_51" formatted="false">Mode Game</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes dan cmd game mode; mode performa atau baterai bergantung dukungan game.</string>
+    <string name="catalog_performance_53" formatted="false">Performa</string>
+    <string name="catalog_battery_54" formatted="false">Baterai</string>
+    <string name="catalog_game_state_55" formatted="false">Status Game</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState memerlukan integrasi di dalam game itu sendiri.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">Booster tidak dapat secara akurat mendeklarasikan status memuat, menu, gameplay, atau hasil untuk game lain.</string>
+    <string name="catalog_game_resolution_58" formatted="false">Resolusi game</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; 100%, 85%, atau 75%; memerlukan mulai ulang game.</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">Intervensi Game Profil</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">Menggabungkan downscaling dan FPS dari profil tersimpan dalam satu transaksi; menjaga mode lain tetap utuh.</string>
+    <string name="catalog_target_fps_65" formatted="false">Target FPS</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">Intervensi Mode Game fps: 30, 45, 60, 90, atau 120 FPS; batas yang diminta, bukan jaminan.</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">Pembatas FPS adaptif</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">Menurunkan batas memakai sampel SurfaceFlinger terbaru, tiga keputusan serupa, dan jeda 30 detik antar perubahan; tidak pernah menaikkan target.</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">Batas awal: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">Batas awal: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">Batas awal: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">Batas awal: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">Batas awal: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">Kontrol stabilitas frame</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">Menurunkan target saat interval terukur menunjukkan jeda melebihi tiga kali rata-rata; tidak menjanjikan hilangnya patah-patah.</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">Metrik SurfaceFlinger</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">Menangkap stempel waktu permukaan game sebenarnya lalu menghitung waktu frame, FPS, P95, dan P99.</string>
+    <string name="catalog_refresh_rate_83" formatted="false">Laju penyegaran</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate dan min_refresh_rate; hanya nilai yang didukung layar.</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">Governor performa GPU</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">devfreq governor=performance hanya pada node GPU dengan identitas dan dukungan governor terverifikasi.</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: algoritme GPU sederhana</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">Node khusus driver KGSL dengan pembacaan awal.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">Tidak ada adaptor driver terverifikasi untuk pengaturan ini.</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: jaga rel daya aktif</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">KGSL force_rail_on=1 hanya setelah memverifikasi identitas GPU; tidak mengubah batas termal.</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: kebijakan tidur GPU</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 mencegah mode tidur; tidak menonaktifkan throttling termal atau menjamin peningkatan.</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: pemisahan bus</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">KGSL bus_split=1 dengan snapshot dan pembacaan ulang node driver.</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: kebijakan DVFS</string>
+</resources>

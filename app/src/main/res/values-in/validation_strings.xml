@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">Skala resolusi (%1$d%%) harus antara %2$d%% dan %3$d%%.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">Kepadatan (%1$d DPI) harus antara %2$d dan %3$d DPI.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">Target FPS (%1$d) harus antara %2$d dan %3$d.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">Ukuran ZRAM (%1$d MB) harus antara %2$d dan %3$d MB.</string>
+    <string name="validation_profile_backup_missing">Tidak dapat menemukan berkas profil yang rusak.</string>
+</resources>

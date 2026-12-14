@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">네트워크 백엔드 감지</string>
+    <string name="probe_none">구성되지 않음</string>
+    <string name="probe_observed">관찰됨</string>
+    <string name="probe_authorization">ADB 셸 UID: %1$s. Root 확인됨: %2$s. Root UID: %3$s. su 경로: %4$s</string>
+    <string name="probe_network_scope">현재 사용자와 선택한 채널에 대한 읽기 전용 관찰입니다. 명령 도움말과 바이너리 버전은 방화벽 쓰기 권한을 입증하지 않습니다. Android는 다른 사용자의 VPN을 숨길 수 있습니다.</string>
+    <string name="probe_vpn">표시되는 VPN: %1$s. 소유자 UID: %2$s</string>
+    <string name="probe_lockdown">항상 켜진 VPN: %1$s. 잠금: %2$s</string>
+    <string name="probe_dns">활성 개인 DNS: %1$s. 호스트 이름: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. 모바일 데이터: %2$s</string>
+    <string name="probe_packages">패키지 열거: %1$s. 전체: %2$s. 시스템 패키지: %3$s</string>
+</resources>

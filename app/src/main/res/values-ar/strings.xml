@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">العرض فوق التطبيقات الأخرى</string>
+    <string name="permission_overlay_description">مطلوب فقط لتراكب المراقبة العائم. لا يُفعّل مطلقاً بدون إجراء منك.</string>
+    <string name="permission_usage_access_title">الوصول إلى بيانات الاستخدام</string>
+    <string name="permission_usage_access_description">مطلوب فقط لاكتشاف اللعبة النشطة في المقدمة.</string>
+    <string name="permission_dnd_title">الوصول إلى عدم الإزعاج</string>
+    <string name="permission_dnd_description">مطلوب فقط إذا اخترت تفعيل عدم الإزعاج أثناء الجلسة.</string>
+    <string name="overlay_notification_title">المراقب العائم نشط</string>
+    <string name="overlay_notification_text">مراقب الجلسة نشط. تعتمد المقاييس على الأذونات والمصادر المتاحة.</string>
+    <string name="overlay_notification_stop">إيقاف</string>
+    <string name="overlay_notification_channel_name">المراقب العائم</string>
+    <string name="overlay_notification_channel_description">إشعار دائم لمراقب الأداء.</string>
+    <string name="controls_activate">تفعيل</string>
+    <string name="controls_failed">فشل</string>
+    <string name="controls_requirement">المتطلب</string>
+    <string name="controls_working">جارٍ العمل…</string>
+    <string name="controls_unlock_vip_ad">افتح VIP بمشاهدة إعلان</string>
+    <string name="screen_watch_ad_hour">شاهد إعلاناً (+ وقت VIP)</string>
+    <string name="permission_battery_opt_title">بطارية غير مقيدة / إبقاء نشط</string>
+    <string name="permission_battery_opt_description">يمنع أنظمة MIUI/HyperOS وOneUI وColorOS وEMUI من إغلاق جدار الحماية VPN المحلي أو جلسة ADB اللاسلكية أثناء اللعب.</string>
+    <string name="diag_oem_keepalive_hint">قد توقف أنظمة إدارة البطارية الصارمة (MIUI/HyperOS وOneUI وColorOS وEMUI) جدار الحماية VPN المحلي أو جلسة ADB أثناء اللعب. استثنِ Game Booster من تحسين البطارية.</string>
+    <string name="diag_battery_opt_action">السماح ببطارية غير مقيدة</string>
+    <string name="diag_battery_opt_exempt">غير مقيد</string>
+</resources>

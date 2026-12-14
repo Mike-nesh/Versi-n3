@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager недоступен.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">Предыдущее состояние «Не беспокоить» неизвестно. Восстановление не гарантируется.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager недоступен.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">Предыдущее состояние неизвестно. Изменения не применялись.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Не удалось изменить фильтр прерываний.</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">Все уведомления разрешены</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Только приоритетные</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">Только будильники</string>
+    <string name="legacy_message_total_silence_24" formatted="false">Полная тишина</string>
+    <string name="legacy_message_unknown_25" formatted="false">Неизвестно</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">Имя хоста не задано.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">Не удалось разрешить хост %1$s.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP недоступен. Порт TCP %1$s также не ответил.</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">TCP-подключение к %1$s:%2$s не удалось.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Обычный #20] Режим одной игры (помощь в закреплении экрана)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState и блокировка отвлекающих факторов</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Предпочтение для игры сохранено. Это действие не закрепляло экран.</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[Обычный #21] Проверка уровня заряда батареи</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Передан недопустимый уровень заряда.</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">Уровень заряда недоступен. Это показание не может подтвердить или разрешить оптимизацию.</string>
+    <string name="legacy_message_current_battery_1_s_67">Текущий заряд: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Критический заряд (%1$s%%). Сама по себе эта проверка не блокирует ресурсоёмкие операции.</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Батарея: %1$s%%. Это показание не подтверждает защиту и не разрешает оптимизацию.</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[Обычный #22] Проверка зарядки и теплового статуса</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">Зарядка=%1$s, тепловой статус=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[Обычный #26] Настройка напоминания о перерыве (%1$s мин)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Постоянный параметр и таймер, привязанные к службе сессии</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">Предыдущий параметр не включён в этот отчёт</string>
+</resources>

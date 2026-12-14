@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">この設定を適用するには直接 Root アクセスを選択してください。</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">このコマンドは許可されたカタログ外です。</string>
+    <string name="detection_message_current_profile_14" formatted="false">現在のプロファイル</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">現在のプロファイルのみアクセス可能です。仕事用プロファイル、デュアルアプリ、プライベートスペース、および他ユーザーにはシステムまたは企業管理権限が必要です。</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager は利用できません。</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">アクティビティを読み取れませんでした。</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">システムから使用状況イベントが返されませんでした。</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">フォアグラウンドアプリを確認できませんでした。イベントが不足しているか、複数のアクティビティやインスタンスを区別できません。</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager は利用できません。</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">有効なネットワークがないか、VPN が競合しています。</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">NetworkCapabilities を読み取れませんでした。</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">デフォルトネットワークで VPN は検出されませんでした。</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"デフォルトネットワークで VPN が有効です。"</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"サードパーティ製 VPN はプライベート DNS、Ping、レイテンシに影響する場合があります。"</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">ネットワークを変更するかどうかはご自身で判断してください。</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">ゲームのサーフェスが見つかりませんでした。</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">タイムスタンプがありません</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">不完全なバッファ</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ADB uid=2000 トンネルが未接続です。ADB をペアリングし「準備完了」をお待ちください。</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ADB トンネルが型付き実行を公開していません。再接続してください。</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ADB トンネルが規定時間内に応答しませんでした。</string>
+    <string name="detection_adb_tunnel_unavailable">ADB トンネルを利用できません: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">詳細なし</string>
+    <string name="detection_auth_root_verified" formatted="false">UID 0 で Root が最近検証されました。権限は操作ごとに再検証されます。</string>
+    <string name="detection_auth_shell_legacy_ready">クラシック RSA ADB と型付きトンネルが稼働中 (ポート %1$d、shell UID 2000)。外部 TCP/IP 有効。</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS と型付きトンネルが稼働中 (ポート %1$d、shell UID 2000)。実行時に再検証されます。</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root が未承認または利用不可。安全な通常モード。</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS または型付きトンネルが稼働していません。安全な通常モード。</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">クラシック ADB または型付きトンネルが稼働していません。安全な通常モード。</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">検証済みの特権チャネルがありません。通常モード（特別な権限なし）。</string>
+    <string name="detection_auth_normal_selected" formatted="false">通常モードが選択されました。</string>
+    <string name="detection_auth_unverified" formatted="false">検証済みの特権チャネルがありません。</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">選択したチャネルは利用できません。ADB Shell を確認するか Root を選択してください。</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS が接続されていません。</string>
+</resources>

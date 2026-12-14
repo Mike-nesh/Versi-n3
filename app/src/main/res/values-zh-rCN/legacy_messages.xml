@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager 不可用。</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">先前的勿扰状态未知，无法保证恢复。</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager 不可用。</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">先前状态未知，未应用任何更改。</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">无法更改勿扰拦截过滤模式。</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">允许所有通知</string>
+    <string name="legacy_message_priority_only_22" formatted="false">仅限优先</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">仅限闹钟</string>
+    <string name="legacy_message_total_silence_24" formatted="false">完全静音</string>
+    <string name="legacy_message_unknown_25" formatted="false">未知</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">主机地址为空。</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">无法解析主机 %1$s。</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP 不可用。TCP 端口 %1$s 也无响应。</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">连接到 %1$s:%2$s 的 TCP 连接失败。</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[普通 #20] 单游戏模式（辅助屏幕固定）</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState 与干扰拦截</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">游戏偏好已保存。此操作未固定屏幕。</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[普通 #21] 检查电池电量</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">提供的电池电量无效。</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">无法获取电池电量。此读数不能确认保护或授权加速。</string>
+    <string name="legacy_message_current_battery_1_s_67">当前电量：%1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">电量过低 (%1$s%%)。仅凭此检查不会阻止高负载操作。</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">电量：%1$s%%。此读数无法确认保护状态或授权加速。</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[普通 #22] 检查充电与温控状态</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">充电=%1$s，温控状态=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[普通 #26] 设置休息提醒 (%1$s 分钟)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">与会话服务绑定的持久设置和计时器</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">先前的设置未包含在此报告中</string>
+</resources>

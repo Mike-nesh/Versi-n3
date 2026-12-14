@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">Koneksi ditolak seketika</string>
+    <string name="neo_vpn_stat_apps">Aplikasi diblokir</string>
+    <string name="neo_vpn_stat_monitored">Aplikasi dipantau</string>
+    <string name="neo_vpn_stat_dropped">Paket dibuang</string>
+    <string name="neo_vpn_stat_mode">Mode visual</string>
+    <string name="neo_vpn_tier_lite">Ringan</string>
+    <string name="neo_vpn_tier_balanced">Seimbang</string>
+    <string name="neo_vpn_tier_ultra">Ultra</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d core</string>
+    <string name="neo_vpn_oem_title">%1$s dapat menutup VPN di latar belakang</string>
+    <string name="neo_vpn_oem_body">Izinkan mulai otomatis dan penggunaan baterai tanpa batas untuk aplikasi ini agar firewall tetap berjalan saat layar mati.</string>
+    <string name="neo_vpn_oem_action">Buka pengaturan latar belakang</string>
+    <string name="neo_vpn_inspected_bytes">Lalu lintas diperiksa: %1$s</string>
+    <string name="neo_vpn_inspected_packets">Paket diperiksa · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

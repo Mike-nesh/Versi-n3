@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Deteksi backend jaringan</string>
+    <string name="probe_none">Tidak ada yang dikonfigurasi</string>
+    <string name="probe_observed">Diamati</string>
+    <string name="probe_authorization">UID ADB Shell: %1$s. Root diperiksa: %2$s. UID Root: %3$s. Jalur su: %4$s</string>
+    <string name="probe_network_scope">Pengamatan hanya-baca untuk pengguna saat ini dan saluran terpilih. Bantuan perintah dan versi biner tidak membuktikan akses tulis firewall. Android dapat menyembunyikan VPN pengguna lain.</string>
+    <string name="probe_vpn">VPN terlihat: %1$s. UID pemilik: %2$s</string>
+    <string name="probe_lockdown">VPN selalu aktif: %1$s. Lockdown: %2$s</string>
+    <string name="probe_dns">DNS pribadi aktif: %1$s. Nama host: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Data seluler: %2$s</string>
+    <string name="probe_packages">Enumerasi paket: %1$s. Total: %2$s. Paket sistem: %3$s</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">CPU・GPU トポロジー</string>
+    <string name="topology_unknown">未検証または読み取り不可</string>
+    <string name="topology_present">存在</string>
+    <string name="topology_absent">なし</string>
+    <string name="topology_gpu_driver">GPU ドライバー (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">実装 CPU: %1$s。オンライン CPU: %2$s</string>
+    <string name="topology_policy_note">CPUFreq グループは周波数制御を共有します。読み取り値はアプリ UID に関するものであり、書き込み権限を証明するものではありません。</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — 最小 %1$s、最大 %2$s、現在 %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — 最小 %1$s、最大 %2$s、現在 %3$s</string>
+    <string name="topology_available_khz">利用可能 kHz: %1$s</string>
+    <string name="topology_available_hz">利用可能 Hz: %1$s</string>
+    <string name="topology_governors">ガバナー: %1$s。利用可能なガバナー: %2$s</string>
+    <string name="topology_gpu_unverified">GPU 周波数ノードは未検証または読み取り不可です。</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

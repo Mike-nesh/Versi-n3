@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">Google Pixel detectado (%1$s).</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">El soporte de Thermal Headroom, ADPF y Game Mode debe comprobarse en este firmware.</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">Dispositivo POCO detectado (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">Si POCO rechaza un ajuste de ADB Shell, revisa Depuración USB (Ajustes de seguridad) en Opciones de desarrollador si tu ROM lo ofrece.</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">Game Turbo nativo de POCO puede sobreescribir la tasa de refresco si tiene un perfil propio activo.</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI &amp; HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">"Dispositivo Xiaomi/Redmi detectado (%1$s). "</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">Si HyperOS o MIUI rechaza un ajuste de ADB Shell, revisa Depuración USB (Ajustes de seguridad) si está disponible.</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">Las protecciones térmicas del sistema pueden limitar la tasa de refresco durante la partida.</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">Samsung One UI Adapter</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">Dispositivo Samsung detectado (%1$s).</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">Las políticas de juegos y pantalla de One UI pueden afectar la tasa de refresco activa.</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">La disponibilidad de Game Mode y ADPF depende del dispositivo y del juego.</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">Dispositivo Motorola detectado (%1$s).</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">El acceso con ADB Shell depende de la operación y del firmware instalado.</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">Si Moto Gametime ya muestra un monitor, puedes elegir qué superposición mostrar.</string>
+</resources>

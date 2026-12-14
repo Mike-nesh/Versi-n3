@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">홈</string>
+    <string name="neon_nav_games">게임</string>
+    <string name="neon_nav_tools">도구</string>
+    <string name="neon_nav_rewards">보상</string>
+    <string name="shell_title_settings">설정</string>
+    <string name="shell_title_adb">무선 ADB</string>
+    <string name="shell_title_monitoring">모니터링</string>
+    <string name="shell_title_catalog">고급 카탈로그</string>
+    <string name="shell_title_permissions">권한</string>
+    <string name="shell_title_diagnostics">시스템 상태</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">활성 모드: %1$s</string>
+    <string name="shell_tools_subtitle">모든 도구를 한곳에서 확인하세요. Root, ADB, VPN, VIP 모드는 기기와 권한이 허용할 때만 켜집니다.</string>
+    <string name="shell_tools_select">도구 선택</string>
+    <string name="shell_tools_select_hint">목록에서 하나를 선택해 여기에서 여세요.</string>
+    <string name="shell_tool_adb_desc">Wi-Fi로 페어링하고 터널을 확인합니다.</string>
+    <string name="shell_tool_monitoring_desc">실시간 온도, RAM, CPU 및 세션 상태.</string>
+    <string name="shell_tool_catalog_desc">요구 사항이 포함된 검증된 모든 작업.</string>
+    <string name="shell_tool_permissions_desc">앱에 필요한 권한을 확인하고 허용합니다.</string>
+    <string name="shell_tool_diagnostics_desc">호환성 보고서 및 하드웨어 측정값.</string>
+    <string name="neon_nav_network">네트워크</string>
+    <string name="tool_status_adb_ready">ADB 활성</string>
+    <string name="tool_status_adb_idle">대기 중</string>
+    <string name="tool_status_overlay_on">오버레이 켜짐</string>
+    <string name="tool_status_overlay_off">오버레이 꺼짐</string>
+    <string name="tool_status_catalog_count">%1$d개 작업</string>
+    <string name="tool_status_system_ready">보고서 준비됨</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d 허용됨</string>
+</resources>

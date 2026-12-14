@@ -1,0 +1,12 @@
+<resources>
+    <string name="probe_title">Network backend detection</string>
+    <string name="probe_none">None configured</string>
+    <string name="probe_observed">Observed</string>
+    <string name="probe_authorization">ADB Shell UID: %1$s. Root checked: %2$s. Root UID: %3$s. su path: %4$s</string>
+    <string name="probe_network_scope">Read-only observations for the current user and selected channel. Command help and binary versions do not establish firewall write access. Android may hide other users’ VPNs.</string>
+    <string name="probe_vpn">Visible VPN: %1$s. Owner UID: %2$s</string>
+    <string name="probe_lockdown">Always-on VPN: %1$s. Lockdown: %2$s</string>
+    <string name="probe_dns">Active private DNS: %1$s. Hostname: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Mobile data: %2$s</string>
+    <string name="probe_packages">Package enumeration: %1$s. Total: %2$s. System packages: %3$s</string>
+</resources>

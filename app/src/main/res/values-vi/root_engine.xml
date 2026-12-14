@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root Engine</string>
+    <string name="root_engine_description">Truy cập Root chung qua Root và các thao tác RootService định kiểu. Quyền Root chỉ được yêu cầu khi bạn chọn xác minh.</string>
+    <string name="root_engine_disconnected">ROOT ĐÃ NGẮT KẾT NỐI</string>
+    <string name="root_engine_connecting">ĐANG KẾT NỐI ROOT</string>
+    <string name="root_engine_verified">ĐÃ XÁC MINH ROOT · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT KHÔNG KHẢ DỤNG</string>
+    <string name="root_engine_authorization_required">CẦN ỦY QUYỀN ROOT</string>
+    <string name="root_engine_wrong_uid">TỪ CHỐI ROOT · CHƯA XÁC NHẬN UID 0</string>
+    <string name="root_engine_service_unavailable">DỊCH VỤ ROOT KHÔNG KHẢ DỤNG</string>
+    <string name="root_engine_error">LỖI ROOT</string>
+    <string name="root_engine_request">YÊU CẦU ỦY QUYỀN ROOT</string>
+    <string name="root_engine_verify">XÁC MINH ROOT</string>
+    <string name="root_engine_release">GIẢI PHÓNG PHIÊN ROOT</string>
+    <string name="root_engine_uid">UID hiệu lực</string>
+    <string name="root_engine_provider">Nhà cung cấp</string>
+    <string name="root_engine_provider_unknown">Nhà cung cấp su đã ủy quyền (không xác định danh tính)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">Khả năng đã xác minh</string>
+    <string name="root_engine_capability_uid">Đã xác minh UID 0</string>
+    <string name="root_engine_capability_shell">Chẩn đoán Root Shell</string>
+    <string name="root_engine_capability_service">RootService Binder định kiểu</string>
+    <string name="root_engine_capability_selinux">Có thể đọc trạng thái SELinux</string>
+</resources>

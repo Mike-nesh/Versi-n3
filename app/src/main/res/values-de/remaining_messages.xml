@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">Optimierer im Leerlauf. Keine aktive Sitzung.</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">Spielsitzung gestartet.</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">Spielsitzung beendet.</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [kritische Hitze]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [kritischer Speicher]"</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">Zu wenige Proben (%1$s), um eingefrorene Sensoren zu prüfen. Mindestens %2$s erforderlich.</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">Akkutemperatur (%1$s °C) liegt außerhalb des physikalisch plausiblen Bereichs.</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">Thermische Reserve (%1$s) liegt außerhalb des plausiblen Bereichs.</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"Sensor %1$s blieb %2$s s lang konstant, während %3$s sich änderte. "</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">Möglicherweise eingefrorener Sensor oder blockierter Messwert.</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"Sensor %1$s blieb %2$s s lang konstant, "</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">aber andere Quellen stimmen überein. Der Wert dürfte stabil sein.</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"Thermische Reserve (%1$s) liegt nahe am Limit, doch der offizielle Thermostatus "</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">ist %1$s (keine oder leichte). Das System meldet eventuell nicht jede Drosselung.</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s. Schreibzugriff der App-UID: CPU=%2$s, ZRAM=%3$s. "</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">Herstellerbeschränkungen und Root-Rechte werden je Vorgang geprüft.</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s. "</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">Privilegierte Schreibrechte sind ungeprüft. Die lokale Prüfung beschreibt nur die App-UID.</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">Nicht unterstützter oder eingestellter Befehl: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">Kein privilegierter Kanal ausgewählt oder registriert.</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">Der ursprüngliche Root-Kanal ist erforderlich.</string>
+    <string name="remaining_message_could_not_read_1_s_51">%1$s konnte nicht gelesen werden</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">Snapshot wurde nicht aufgezeichnet</string>
+    <string name="remaining_message_could_not_write_1_s_53">%1$s konnte nicht geschrieben werden</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">. Android hat die Berechtigung für den gewählten Kanal verweigert. Die App bleibt auf diesem Kanal.</string>
+    <string name="remaining_message_normal_operation_1_s_60">Normalbetrieb #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">Normalmodus</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">Kein Executor für diesen Vorgang verfügbar.</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">Spiel im Hintergrund</string>
+    <string name="remaining_message_session_ended_64" formatted="false">Sitzung beendet</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">Die Play-Integrity-Projektnummer fehlt.</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity hat nicht geantwortet.</string>
+    <string name="surface_monitor_root_denied" formatted="false">Root-Zugriff auf SurfaceFlinger verweigert.</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell nicht verbunden.</string>
+    <string name="surface_monitor_adb_denied">ADB-Zugriff auf SurfaceFlinger verweigert: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">Der gewählte Kanal kann SurfaceFlinger nicht messen.</string>
+</resources>

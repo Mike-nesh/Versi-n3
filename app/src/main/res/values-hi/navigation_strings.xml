@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">कोई गेम और पहुंच मोड चुनें।</string>
+    <string name="state_other">अन्य</string>
+    <string name="state_active_value">सक्रिय=%1$s</string>
+</resources>

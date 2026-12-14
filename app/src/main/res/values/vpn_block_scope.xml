@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">This package cannot be captured (self-package or unavailable).</string>
+    <string name="vpn_clear_all_blocks">Clear all saved BLOCK rules (including hidden apps)</string>
+    <string name="vpn_clear_all_confirm_title">Remove every BLOCK rule?</string>
+    <string name="vpn_clear_all_confirm_body">All saved BLOCK rules will be removed, including apps Android no longer lists. An active BLOCK VPN will stop. Other policies will remain saved.</string>
+    <string name="vpn_clear_all_confirm_action">Remove blocks</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Shares a UID across %1$d packages; Android routes processes with the same UID together.</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">Shared UID (%1$d)</string>
+</resources>

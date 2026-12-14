@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">詳細設定を表示</string>
+    <string name="gb2_hide_advanced">詳細設定を隠す</string>
+    <string name="gb2_mode_explanation">通常モードでは特権チャネルは不要です。ADB TLS と Root はそれぞれ個別に認可された場合のみ動作します。</string>
+    <string name="gb2_permissions">任意権限</string>
+    <string name="gb2_assist_title">ユーザー補助コントロール（任意）</string>
+    <string name="gb2_assist_description">操作補助用のフローティング「戻る」「ホーム」「通知」ボタンです。FPS 向上には寄与しません。</string>
+    <string name="gb2_access_enabled">ユーザー補助サービスが有効です</string>
+    <string name="gb2_access_disabled">ユーザー補助サービスが無効です</string>
+    <string name="gb2_access_limitations">これらのコントロールには許可が必要であり、いつでも非表示にできます。どのパフォーマンス機能もこのアクセス権を必要としません。</string>
+    <string name="gb2_access_review">権限と同意を確認</string>
+    <string name="gb2_access_open_settings">Android でユーザー補助を設定</string>
+    <string name="gb2_assist_show_controls">フローティングボタンを表示</string>
+    <string name="gb2_access_revoke_consent">同意を取り消してボタンを隠す</string>
+    <string name="gb2_access_disclosure_title">ユーザー補助に関する同意</string>
+    <string name="gb2_access_disclosure">GameBooster は補助用のフローティングボタン（戻る、ホーム、通知）を表示するためだけにユーザー補助を要求します。ボタンをタップするとその Android 操作が実行されます。ユーザー補助は機微な権限であり画面アクセスを可能にしますが、このサービスは他アプリの内容を読み取ったり、テキストやジェスチャーを記録したり、このサービスを通じてデータを共有したりしません。拒否して GameBooster の利用を続けることも可能です。いつでもここでボタンを非表示にし、Android 設定から権限を無効にできます。</string>
+    <string name="gb2_access_accept">同意して設定を開く</string>
+    <string name="gb2_access_service_description">任意のフローティング補助コントロール: 戻る、ホーム、通知。</string>
+    <string name="common_back">戻る</string>
+    <string name="gb2_assist_home">ホーム</string>
+    <string name="gb2_assist_notifications">通知</string>
+    <string name="vpn_error_permission_required">VPN 権限が必要です。設定から許可してください。</string>
+    <string name="vpn_error_other_vpn">別の VPN が有効です。Shield を使う前に無効にしてください。</string>
+    <string name="vpn_error_establish_failed">Android がファイアウォールトンネルの確立を拒否しました。</string>
+    <string name="vpn_error_generic">ファイアウォールを開始できませんでした。</string>
+</resources>

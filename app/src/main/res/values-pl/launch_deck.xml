@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">Lobby gier</string>
+    <string name="deck_pick">Wybierz grę ze swojej biblioteki, aby skonfigurować sesję.</string>
+    <string name="deck_ready">Dostosuj ustawienia sesji, a następnie uruchom grę.</string>
+</resources>

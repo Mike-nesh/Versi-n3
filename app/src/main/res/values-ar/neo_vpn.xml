@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">اتصالات مرفوضة فوراً</string>
+    <string name="neo_vpn_stat_apps">تطبيقات محظورة</string>
+    <string name="neo_vpn_stat_monitored">تطبيقات مراقَبة</string>
+    <string name="neo_vpn_stat_dropped">حزم مُسقطة</string>
+    <string name="neo_vpn_stat_mode">وضع العرض</string>
+    <string name="neo_vpn_tier_lite">خفيف</string>
+    <string name="neo_vpn_tier_balanced">متوازن</string>
+    <string name="neo_vpn_tier_ultra">فائق</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d أنوية</string>
+    <string name="neo_vpn_oem_title">قد يقوم نظام %1$s بإغلاق VPN في الخلفية</string>
+    <string name="neo_vpn_oem_body">اسمح بالتشغيل التلقائي واستخدام البطارية دون قيود لهذا التطبيق كي يواصل جدار الحماية العمل أثناء إطفاء الشاشة.</string>
+    <string name="neo_vpn_oem_action">فتح إعدادات الخلفية</string>
+    <string name="neo_vpn_inspected_bytes">حركة البيانات المفحوصة: %1$s</string>
+    <string name="neo_vpn_inspected_packets">الحزم المفحوصة · IPv4:‏ %1$s · IPv6:‏ %2$s</string>
+</resources>

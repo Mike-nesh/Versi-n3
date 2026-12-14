@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">إظهار الإعدادات المتقدمة</string>
+    <string name="gb2_hide_advanced">إخفاء الإعدادات المتقدمة</string>
+    <string name="gb2_mode_explanation">الوضع العادي لا يتطلب قناة بصلاحيات. يعمل ADB TLS وRoot فقط عند تفويضهما بشكل مستقل.</string>
+    <string name="gb2_permissions">أذونات اختيارية</string>
+    <string name="gb2_assist_title">عناصر تحكم تسهيل الاستخدام (اختياري)</string>
+    <string name="gb2_assist_description">أزرار عائمة للرجوع والشاشة الرئيسية والإشعارات للمساعدة الحركية. لا تحسّن معدل FPS.</string>
+    <string name="gb2_access_enabled">خدمة تسهيل الاستخدام مفعّلة</string>
+    <string name="gb2_access_disabled">خدمة تسهيل الاستخدام معطّلة</string>
+    <string name="gb2_access_limitations">تتطلب هذه الأزرار إذنك ويمكن إخفاؤها في أي وقت. لا تعتمد أي ميزة للأداء على هذا الإذن.</string>
+    <string name="gb2_access_review">مراجعة الإذن والموافقة</string>
+    <string name="gb2_access_open_settings">ضبط تسهيل الاستخدام في Android</string>
+    <string name="gb2_assist_show_controls">إظهار الأزرار العائمة</string>
+    <string name="gb2_access_revoke_consent">سحب الموافقة وإخفاء الأزرار</string>
+    <string name="gb2_access_disclosure_title">موافقة تسهيل الاستخدام</string>
+    <string name="gb2_access_disclosure">يطلب GameBooster إذن تسهيل الاستخدام فقط لعرض أزرار مساعدة عائمة: الرجوع والشاشة الرئيسية والإشعارات. يؤدي النقر على زر إلى تنفيذ ذلك الإجراء في Android. خدمة تسهيل الاستخدام حساسة ويمكنها قراءة الشاشة، لكن هذه الخدمة لا تقرأ محتوى التطبيقات الأخرى ولا تسجّل نصوصاً أو إيماءات ولا تشارك أي بيانات. يمكنك الرفض ومواصلة استخدام GameBooster. يمكنك إخفاء الأزرار هنا وتعطيل الإذن من إعدادات Android في أي وقت.</string>
+    <string name="gb2_access_accept">أوافق؛ افتح الإعدادات</string>
+    <string name="gb2_access_service_description">أزرار مساعدة عائمة اختيارية: الرجوع والشاشة الرئيسية والإشعارات.</string>
+    <string name="common_back">رجوع</string>
+    <string name="gb2_assist_home">الرئيسية</string>
+    <string name="gb2_assist_notifications">التنبيهات</string>
+    <string name="vpn_error_permission_required">يلزم إذن VPN. امنحه من الإعدادات.</string>
+    <string name="vpn_error_other_vpn">توجد خدمة VPN أخرى نشطة. أوقفها قبل استخدام الدرع.</string>
+    <string name="vpn_error_establish_failed">رفض نظام Android إنشاء نفق جدار الحماية.</string>
+    <string name="vpn_error_generic">تعذر بدء جدار الحماية.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">Hibrit TCP/UDP VPN</string>
+    <string name="vpn_hybrid_launch_ready">Yerel hibrit aktarım yapılandırılmış doğrulama kapılarından geçti. Yalnızca Android VPN onayından sonra başlatın; mod değiştirmek önceki tüneli durdurmayı gerektirir.</string>
+    <string name="vpn_hybrid_launch_local_scope">Yalnızca yerel cihazda: seçili uygulama trafiği burada işlenir ve izin verilen trafik geçerli ağınızı kullanır. Uzak VPN sunucusu, şifreli uzak tünel veya genel IP değişikliği yoktur. Bu bir anonimlik VPN hizmeti değil güvenlik duvarı/trafik kontrol özelliğidir.</string>
+    <string name="vpn_hybrid_launch_action">Doğrulanmış yerel hibrit modu başlat</string>
+    <string name="vpn_hybrid_stop_action">Hibrit VPN durdur</string>
+    <string name="vpn_hybrid_active_badge">Hibrit VPN etkin</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">İzlenen: %1$d · Engellenen: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Hibrit VPN başlatmadan önce en az bir uygulama kuralı (ALLOW, THROTTLE veya BLOCK) yapılandırın.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Hibrit moda geçmeden önce etkin VPN tünelini durdurun veya oyun oturumunu bitirin.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Canlı bağlantılar: %1$d TCP · %2$d UDP · %3$d sınırlı UID</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d önbellek isabeti · %2$d engelli alan adı</string>
+    <string name="vpn_hybrid_stats_shaping">Kotayla şekillendirilmiş soket trafiği: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">Hibrit VPN etkin: uygulama bazlı kuralları düzenlemek için hibrit oturumu durdurun.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">Android 7–9 sürümlerinde bazı ROM\'lar İzin Ver ve Engelle kurallarını karıştırırken UID başına /proc/net okumasını kısıtlar.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d engelli · %2$d sınırlı · %3$d izinli</string>
+    <string name="vpn_hybrid_certified_badge">Onaylı</string>
+    <string name="vpn_hybrid_not_certified_notice">Bu ağda çalışma zamanı doğrulaması başarısız oldu. Kısıtlama güvenli şekilde engelleme veya izne düşürülür.</string>
+</resources>

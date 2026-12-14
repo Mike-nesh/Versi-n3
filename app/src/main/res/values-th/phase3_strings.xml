@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">เปิดใช้งานแล้ว</string>
+    <string name="phase3_restore_all_button">กู้คืนทั้งหมด</string>
+    <string name="phase3_n2_title">ซ่อนการแจ้งเตือนจากแอปอื่น</string>
+    <string name="phase3_n5_title">จำกัดความสว่างขณะเล่นเกม</string>
+    <string name="phase3_n6_title">เปิดให้ GameBooster ทำงานอยู่เสมอ</string>
+    <string name="phase3_n7_title">ปิดการสั่นและเสียงสัมผัส</string>
+    <string name="phase3_reason_notification_listener">ต้องมีสิทธิ์เข้าถึงการแจ้งเตือนเพื่อกรองแอปอื่น</string>
+    <string name="phase3_notification_irreversible_warning">ด้วยสิทธิ์เข้าถึงการแจ้งเตือนของคุณ GameBooster อาจปิดการแจ้งเตือนใหม่จากแอปอื่นขณะเล่นเกม การแจ้งเตือนที่ถูกปิดไปแล้วจะไม่สามารถกู้คืนได้ การปิดตัวเลือกนี้จะหยุดเฉพาะการปิดการแจ้งเตือนในอนาคต ดำเนินการต่อหรือไม่?</string>
+    <string name="phase3_reason_write_settings">ต้องใช้สิทธิ์แก้ไขการตั้งค่าระบบ</string>
+    <string name="phase3_reason_battery_opt">ต้องได้รับการยกเว้นการปรับแบตเตอรี่</string>
+</resources>

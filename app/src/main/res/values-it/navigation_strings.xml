@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">Scegli un gioco e una modalità di accesso.</string>
+    <string name="state_other">Altro</string>
+    <string name="state_active_value">Attivo=%1$s</string>
+</resources>

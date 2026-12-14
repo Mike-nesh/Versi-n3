@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">Spiel-Lobby</string>
+    <string name="deck_pick">Wähle ein Spiel aus deiner Bibliothek, um deine Sitzung einzurichten.</string>
+    <string name="deck_ready">Passe deine Sitzungseinstellungen an und starte dann das Spiel.</string>
+</resources>

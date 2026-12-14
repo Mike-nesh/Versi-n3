@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Superposition aux autres applications</string>
+    <string name="permission_overlay_description">Requise uniquement pour le moniteur flottant. Jamais activée sans votre intervention.</string>
+    <string name="permission_usage_access_title">Accès aux données d\'utilisation</string>
+    <string name="permission_usage_access_description">Requis uniquement pour détecter quel jeu est au premier plan.</string>
+    <string name="permission_dnd_title">Accès Ne pas déranger</string>
+    <string name="permission_dnd_description">Requis uniquement si vous choisissez d\'activer Ne pas déranger pendant une session.</string>
+    <string name="overlay_notification_title">Moniteur flottant actif</string>
+    <string name="overlay_notification_text">Moniteur de session actif. Les mesures dépendent des autorisations et capteurs disponibles.</string>
+    <string name="overlay_notification_stop">Arrêter</string>
+    <string name="overlay_notification_channel_name">Moniteur flottant</string>
+    <string name="overlay_notification_channel_description">Notification permanente du moniteur de performances.</string>
+    <string name="controls_activate">Activer</string>
+    <string name="controls_failed">Échec</string>
+    <string name="controls_requirement">Prérequis</string>
+    <string name="controls_working">Traitement…</string>
+    <string name="controls_unlock_vip_ad">Débloquer le VIP en regardant une publicité</string>
+    <string name="screen_watch_ad_hour">Voir une pub (+ temps VIP)</string>
+    <string name="permission_battery_opt_title">Batterie sans restriction / maintien actif</string>
+    <string name="permission_battery_opt_description">Empêche MIUI/HyperOS, OneUI, ColorOS ou EMUI de fermer le pare-feu VPN local ou la session ADB sans fil pendant le jeu.</string>
+    <string name="diag_oem_keepalive_hint">Les gestionnaires agressifs (MIUI/HyperOS, OneUI, ColorOS, EMUI) peuvent arrêter le pare-feu VPN local ou la session ADB en partie. Excluez Game Booster de l\'optimisation de la batterie.</string>
+    <string name="diag_battery_opt_action">Autoriser sans restriction</string>
+    <string name="diag_battery_opt_exempt">Sans restriction</string>
+</resources>

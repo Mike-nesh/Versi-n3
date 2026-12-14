@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">محرك Root من GameBooster</string>
+    <string name="root_engine_description">وصول Root عام عبر Root وعمليات RootService نمطية. لا يُطلب Root إلا عند اختيارك التحقق منه.</string>
+    <string name="root_engine_disconnected">ROOT غير متصل</string>
+    <string name="root_engine_connecting">جارٍ اتصال ROOT</string>
+    <string name="root_engine_verified">تم التحقق من ROOT · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT غير متاح</string>
+    <string name="root_engine_authorization_required">مطلوب تفويض ROOT</string>
+    <string name="root_engine_wrong_uid">تم رفض ROOT · لم يُؤكد UID 0</string>
+    <string name="root_engine_service_unavailable">خدمة ROOT غير متاحة</string>
+    <string name="root_engine_error">خطأ ROOT</string>
+    <string name="root_engine_request">طلب تفويض ROOT</string>
+    <string name="root_engine_verify">التحقق من ROOT</string>
+    <string name="root_engine_release">تحرير جلسة ROOT</string>
+    <string name="root_engine_uid">UID الفعلي</string>
+    <string name="root_engine_provider">المزوّد</string>
+    <string name="root_engine_provider_unknown">مزوّد su مصرّح به (غير محدد)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">القدرات التي تم التحقق منها</string>
+    <string name="root_engine_capability_uid">تم التحقق من UID 0</string>
+    <string name="root_engine_capability_shell">تشخيصات طرفية Root</string>
+    <string name="root_engine_capability_service">RootService Binder نمطي</string>
+    <string name="root_engine_capability_selinux">حالة SELinux قابلة للقراءة</string>
+</resources>

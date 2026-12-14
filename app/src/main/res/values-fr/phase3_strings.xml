@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Activés</string>
+    <string name="phase3_restore_all_button">Tout restaurer</string>
+    <string name="phase3_n2_title">Masquer les notifications des autres apps</string>
+    <string name="phase3_n5_title">Luminosité limitée en jeu</string>
+    <string name="phase3_n6_title">Garder GameBooster actif</string>
+    <string name="phase3_n7_title">Sans vibrations ni sons de touche</string>
+    <string name="phase3_reason_notification_listener">Nécessite l\'accès aux notifications pour filtrer les autres applications.</string>
+    <string name="phase3_notification_irreversible_warning">Avec votre autorisation d\'accès aux notifications, GameBooster peut ignorer les nouvelles notifications des autres applications pendant une session de jeu active. Les notifications ignorées ne peuvent pas être restaurées. Désactiver cette option n\'arrête que les prochains filtrages. Continuer ?</string>
+    <string name="phase3_reason_write_settings">Nécessite l\'autorisation Modifier les paramètres système.</string>
+    <string name="phase3_reason_battery_opt">Nécessite l\'exemption d\'optimisation de la batterie.</string>
+</resources>

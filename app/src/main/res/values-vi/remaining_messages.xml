@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">Trình tăng tốc đang nghỉ. Không có phiên hoạt động.</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">Đã bắt đầu phiên trò chơi.</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">Đã kết thúc phiên trò chơi.</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [quá nhiệt nghiêm trọng]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [bộ nhớ cạn kiệt]"</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">Quá ít mẫu (%1$s) để đánh giá cảm biến bị treo. Cần ít nhất %2$s mẫu.</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">Nhiệt độ pin (%1$s °C) nằm ngoài phạm vi vật lý hợp lý.</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">Dự phòng nhiệt (%1$s) nằm ngoài phạm vi hợp lý.</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"Cảm biến %1$s không đổi trong %2$s giây trong khi %3$s đã thay đổi. "</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">Có thể cảm biến bị đóng băng hoặc bị chặn đọc.</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"Cảm biến %1$s không đổi trong %2$s giây, "</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">nhưng các nguồn khác khớp nhau. Số đọc có thể đang ổn định.</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"Dự phòng nhiệt (%1$s) sắp chạm giới hạn, nhưng trạng thái nhiệt chính thức "</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">là %1$s (không có hoặc nhẹ). Hệ thống có thể không báo cáo toàn bộ việc bóp hiệu năng.</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s. Quyền ghi UID ứng dụng: CPU=%2$s, ZRAM=%3$s. "</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">Hạn chế của OEM và quyền Root được kiểm tra theo từng thao tác.</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s. "</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">Quyền ghi đặc quyền chưa được xác minh. Đầu dò cục bộ chỉ mô tả UID ứng dụng.</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">Lệnh không được hỗ trợ hoặc đã ngừng dùng: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">Chưa có kênh đặc quyền nào được chọn hoặc đăng ký.</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">Cần có kênh Root ban đầu.</string>
+    <string name="remaining_message_could_not_read_1_s_51">Không thể đọc %1$s</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">Chưa ghi nhận bản chụp nhanh</string>
+    <string name="remaining_message_could_not_write_1_s_53">Không thể ghi %1$s</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">. Android đã từ chối quyền cho kênh đã chọn. Ứng dụng giữ nguyên trên kênh đó.</string>
+    <string name="remaining_message_normal_operation_1_s_60">Thao tác thường #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">Chế độ thường</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">Không có bộ thực thi khả dụng cho thao tác này.</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">Trò chơi ở chế độ nền</string>
+    <string name="remaining_message_session_ended_64" formatted="false">Phiên đã kết thúc</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">Thiếu mã số dự án Play Integrity.</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity không phản hồi.</string>
+    <string name="surface_monitor_root_denied" formatted="false">Truy cập đọc Root SurfaceFlinger bị từ chối.</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell chưa kết nối.</string>
+    <string name="surface_monitor_adb_denied">Đọc ADB SurfaceFlinger bị từ chối: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">Kênh đã chọn không thể đo SurfaceFlinger.</string>
+</resources>

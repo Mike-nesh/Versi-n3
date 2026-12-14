@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">Authorize the requested mode and select it again.</string>
+    <string name="message_selected_mode_1_s_2">Selected mode: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: session journals and snapshots</string>
+    <string name="message_select_an_installed_game_4">Select an installed game.</string>
+    <string name="message_surfaceflinger_metrics_5">SurfaceFlinger metrics</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Select an installed game in the Games tab first.</string>
+    <string name="message_could_not_complete_the_operation_14">Could not complete the operation.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">Could not update telemetry; will retry: %1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">Grant Usage Access in Permissions to detect when the game ends and restore settings.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Choose between 1 and 240 minutes.</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">Could not check recovery. No records are discarded.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Could not finish configuring the reminder. Check its state before assuming it changed.</string>
+    <string name="message_could_not_save_the_monitor_position_29">Could not save the monitor position.</string>
+    <string name="message_unknown_action_35">Unknown action</string>
+    <string name="message_catalog_36">Catalog</string>
+    <string name="message_not_executed_37">Not executed.</string>
+    <string name="message_select_a_valid_value_for_this_function_38">Select a valid value for this function.</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">Confirm the manual setting warning first.</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">Select Root explicitly; the channel will not change automatically.</string>
+    <string name="message_select_shell_or_root_explicitly_41">Select verified ADB Shell or explicitly authorized Root.</string>
+</resources>

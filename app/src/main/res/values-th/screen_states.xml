@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">คอลเลกชันของคุณเริ่มต้นที่นี่</string>
+    <string name="screen_no_matches">ไม่พบรายการที่ตรงกัน</string>
+    <string name="screen_collection_hint">เพิ่มเกมที่ติดตั้งไว้เพื่อค้นหาได้ในที่เดียว</string>
+    <string name="screen_search_hint">ลองใช้ชื่ออื่นหรือเพิ่มเกมด้วยตนเอง</string>
+    <string name="screen_added_manually">เพิ่มโดยคุณ</string>
+    <string name="screen_installed_game">เกมที่ติดตั้งแล้ว</string>
+    <string name="screen_battery_temp_short">อุณหภูมิแบต</string>
+    <string name="screen_free_ram">RAM ว่าง</string>
+    <string name="screen_no_reading">ไม่มีค่าที่อ่านได้</string>
+    <string name="screen_granted">อนุญาตแล้ว</string>
+    <string name="screen_not_granted">ยังไม่อนุญาต</string>
+    <string name="screen_attention_needed">ต้องการความสนใจจากคุณ</string>
+    <string name="screen_review_permission">ตรวจสอบสิทธิ์</string>
+    <string name="screen_open_settings">เปิดการตั้งค่า</string>
+    <string name="screen_requires_root">ต้องใช้ Root</string>
+    <string name="screen_requires_verified_shell_or_root">ต้องใช้ ADB Shell ที่ยืนยันแล้วหรือ Root</string>
+    <string name="screen_requires_game">ต้องเลือกเกมก่อน</string>
+    <string name="screen_top_left">ซ้ายบน</string>
+    <string name="screen_top_right">ขวาบน</string>
+    <string name="screen_bottom_left">ซ้ายล่าง</string>
+    <string name="screen_bottom_right">ขวาล่าง</string>
+    <string name="screen_vip_active">VIP ใช้งานอยู่</string>
+    <string name="screen_no_active_time">ไม่มีเวลาคงเหลือ</string>
+    <string name="screen_preparing_ad">กำลังเตรียมโฆษณา…</string>
+    <string name="screen_hide_options">ซ่อนตัวเลือก</string>
+    <string name="screen_manage_preferences">จัดการการตั้งค่า</string>
+    <string name="screen_no_changes">ไม่มีการเปลี่ยนแปลง</string>
+    <string name="screen_game_fps">FPS ของเกม</string>
+    <string name="screen_original_resolution">ความละเอียดเดิม</string>
+    <string name="screen_selected">เลือกแล้ว</string>
+    <string name="screen_use_profile">ใช้โปรไฟล์นี้</string>
+    <string name="screen_floating_monitor">ตัวตรวจสอบแบบลอย</string>
+    <string name="screen_readings_while_playing">ดูค่าต่างๆ ขณะเล่นเกม</string>
+    <string name="screen_permission_granted">ได้รับอนุญาตแล้ว</string>
+    <string name="screen_overlay_permission_needed">ต้องมีสิทธิ์แสดงทับแอปอื่น</string>
+    <string name="screen_requires_vip">ต้องมี VIP</string>
+</resources>

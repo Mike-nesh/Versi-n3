@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">No hay un emparejamiento ADB validado. Vincula el teléfono con un código primero.</string>
+    <string name="adb_blocker_enrollment_window_expired">La ventana de autorización TLS inicial caducó. Genera un nuevo código de vinculación, empareja de nuevo y conecta en los dos minutos siguientes.</string>
+    <string name="adb_pairing_requires_android_11">El emparejamiento ADB TLS requiere Android 11 o superior.</string>
+    <string name="adb_pairing_rejected">Android rechazó el emparejamiento ADB.</string>
+    <string name="adb_pairing_error_port_closed">Puerto de vinculación cerrado. Abre un código nuevo y verifica el puerto.</string>
+    <string name="adb_pairing_error_timeout">Android no respondió a tiempo. Mantén abierta la ventana del código.</string>
+    <string name="adb_pairing_error_tls_handshake">Falló la conexión TLS de ADB, no necesariamente el código. Genera un código nuevo.</string>
+    <string name="adb_pairing_error_eof">Android cerró la vinculación. Genera un nuevo código y puerto.</string>
+    <string name="adb_pairing_error_code_mismatch">No coincidió el código de vinculación o caducó.</string>
+    <string name="adb_pairing_error_exchange_failed">Falló el intercambio seguro ADB (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">Espera dos segundos antes de volver a emparejar.</string>
+    <string name="adb_pairing_error_identity_prep">No se pudo preparar la identidad TLS segura.</string>
+    <string name="adb_pairing_error_generic">No se completó la vinculación segura de ADB (%1$s).</string>
+    <string name="adb_connect_requires_android_11">ADB TLS requiere Android 11 o superior.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">El canal ADB respondió, pero no se confirmó el UID shell 2000.</string>
+    <string name="adb_connect_error_port_closed">El puerto de conexión está cerrado o cambió. Consulta «Dirección IP y puerto» en Depuración inalámbrica.</string>
+    <string name="adb_connect_error_timeout">El servidor ADB no respondió a tiempo. Comprueba la depuración inalámbrica.</string>
+    <string name="adb_connect_error_server_identity_changed">El certificado ADB del teléfono cambió. Por seguridad, vuelve a emparejar Gamebooster mediante un código nuevo en Depuración inalámbrica.</string>
+    <string name="adb_connect_error_tls_rejected">Android rechazó el enlace TLS. Comprueba que este dispositivo siga emparejado.</string>
+    <string name="adb_connect_error_security">El certificado del servidor ADB no está autorizado o ha cambiado. Vuelve a emparejar antes de confiar en él.</string>
+    <string name="adb_connect_error_generic">No se pudo conectar al ADB seguro. Confirma el puerto y el estado de la depuración inalámbrica.</string>
+    <string name="adb_legacy_only_android_7_10">ADB RSA clásico solo está disponible en Android 7–10.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">ADB clásico respondió, pero no se confirmó el UID shell 2000.</string>
+    <string name="adb_legacy_error_port_unavailable">El puerto TCP/IP 5555 no está disponible.</string>
+    <string name="adb_legacy_error_timeout">ADB clásico no respondió a tiempo.</string>
+    <string name="adb_legacy_error_rsa_denied">Android no autorizó la identidad RSA de Gamebooster.</string>
+    <string name="adb_legacy_error_generic">No se pudo validar la conexión ADB clásica: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">El servidor ADB dejó de confirmar UID shell 2000.</string>
+    <string name="adb_recheck_identity_changed">La identidad ADB cambió. Vuelve a emparejar.</string>
+    <string name="adb_recheck_channel_lost">Se perdió el canal ADB. Reintentando conexión verificada.</string>
+</resources>

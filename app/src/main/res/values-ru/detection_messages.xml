@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">Выберите прямой Root-доступ, чтобы применить этот параметр.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">Эта команда не входит в разрешённый каталог.</string>
+    <string name="detection_message_current_profile_14" formatted="false">Текущий профиль</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">Доступен только текущий профиль. Рабочие профили, клонированные приложения, личные пространства и другие пользователи требуют системных или корпоративных прав.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager недоступен.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">Не удалось прочитать активность.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">Система не вернула событий использования.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Не удалось подтвердить приложение на переднем плане. Отсутствуют события или несколько экземпляров неразличимы.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager недоступен.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">Нет активной сети или конфликт VPN.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">Не удалось прочитать NetworkCapabilities.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">VPN в сети по умолчанию не обнаружен.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"В сети по умолчанию активен VPN. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"Сторонний VPN может влиять на частный DNS, пинг и задержку. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">Вы сами решаете, менять ли настройки сети.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">Поверхность игры не найдена.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Нет временных меток</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Неполный буфер</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">Туннель ADB uid=2000 не подключён. Выполните сопряжение ADB и дождитесь статуса «Готово».</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">Туннель ADB не поддерживает типизированное выполнение. Переподключите его.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">Туннель ADB не ответил в ожидаемое время.</string>
+    <string name="detection_adb_tunnel_unavailable">Туннель ADB недоступен: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">нет подробностей</string>
+    <string name="detection_auth_root_verified" formatted="false">Root недавно подтверждён с UID 0. Права перепроверяются для каждой операции.</string>
+    <string name="detection_auth_shell_legacy_ready">Классический RSA ADB и типизированный туннель активны; shell UID 2000 на порту %1$d. Внешний TCP/IP активен.</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS и типизированный туннель активны с shell UID 2000 на порту %1$d. Перепроверяется при запуске.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root не авторизован или недоступен. Безопасный обычный режим.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS или его типизированный туннель не работают. Безопасный обычный режим.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">Классический ADB или его типизированный туннель не работают. Безопасный обычный режим.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">Нет подтверждённого привилегированного канала. Обычный режим, без особых прав.</string>
+    <string name="detection_auth_normal_selected" formatted="false">Выбран обычный режим.</string>
+    <string name="detection_auth_unverified" formatted="false">Нет подтверждённого привилегированного канала.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">Выбранный канал недоступен. Проверьте ADB Shell или выберите Root.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS не подключён.</string>
+</resources>

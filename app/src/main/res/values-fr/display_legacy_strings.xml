@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Aucun verrouillage du taux de rafraîchissement détecté.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">L\'économiseur de batterie est actif. L\'écran fonctionne à %1$s Hz et prend en charge jusqu\'à %2$s Hz.</string>
+    <string name="display_lock_battery_active">L\'économiseur de batterie est actif. Certains fabricants limitent le taux de rafraîchissement dans ce mode.</string>
+    <string name="display_lock_thermal">L\'état thermique du système est %1$s (modéré ou supérieur). Android ou le fabricant peut réduire le taux de rafraîchissement pour refroidir l\'appareil.</string>
+    <string name="display_lock_peak">Settings.System.%1$s vaut %2$s Hz, en dessous du maximum de l\'écran (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s vaut %2$s Hz, au-dessus du taux minimal pris en charge (%3$s Hz).</string>
+    <string name="display_lock_oem">Réglage %1$s détecté : %2$s = %3$s. Sa signification dépend du fabricant. Le taux actuel est de %4$s Hz et le maximum est de %5$s Hz.</string>
+    <string name="display_lock_variable">L\'écran peut prendre en charge un taux de rafraîchissement variable ; ce comportement peut être normal.</string>
+    <string name="display_lock_adaptive">Ce comportement peut être normal lorsque le contenu n\'exige pas une fréquence plus élevée.</string>
+    <string name="display_lock_below">Le taux actuel (%1$s Hz) est inférieur au maximum pris en charge (%2$s Hz). %3$s</string>
+</resources>

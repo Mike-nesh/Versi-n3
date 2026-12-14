@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s için yalnızca tek yenileme hızı mevcut. Değişken yenileme doğrulanmadı.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"%3$s çözünürlüğünde ekran modları %1$s Hz ile %2$s Hz arasındadır. Bu modlar "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO ile uyumludur ancak genel Android API panel türünü doğrulayamaz.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s için birkaç sabit hız (%1$s) kullanılabilir. Bu durum LTPO desteğini kanıtlamaz.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() için Android 11 (API 30) veya üzeri gerekir.</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager kullanılamıyor.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">Sistem termal boşluk okumasını reddetti.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">Cihaz geçersiz bir termal boşluk değeri döndürdü.</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"Etkin kayıt algılandı (kanallar: %1$s). "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">Kesintileri önlemek için yakalama işlemleri korunacaktır.</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">Etkin mikrofon veya dahili ses yakalama algılanmadı.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">Geçerli APK imzalama sertifikası bulunamadı.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">Paket kimliği uyuşmazlığı (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">Birden fazla yetkisiz APK imzalayıcı algılandı.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">Bu sürüm için yapılandırılmış geçerli bir resmi SHA-256 parmak izi yok. Doğrulama kullanılamıyor.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK SHA-256 imzası yapılandırılan resmi imzadan farklı.</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">APK kimliği ve SHA-256 sertifikası doğrulandı (%1$s…).</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK imza doğrulaması başarısız: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Google Play üzerinden yüklendi (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Amazon Appstore üzerinden yüklendi (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"Elle kurulum algılandı (%1$s). "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">Özgün APK imzası geçerli olduğunda erişime izin verilir.</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">Bağlantı doğrulanmamış. Wi-Fi, mobil veri veya oturum açma portalını kontrol edin.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"Reklamlar yüklenemedi. Olası nedenler arasında reklam bulunabilirliği, bağlantı, VPN veya filtreleme yer alır. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">Reklam engelleyici doğrulanmadı. Ücretsiz mod ve önceden onaylanmış VIP erişimi kullanılabilir kalır.</string>
+</resources>

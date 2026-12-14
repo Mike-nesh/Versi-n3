@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Gamebooster</string>
+
+    <string name="permission_overlay_title">Mostrar sobre otras aplicaciones</string>
+    <string name="permission_overlay_description">Necesario únicamente para el overlay flotante de monitorización. No se solicita ni se activa durante una partida sin tu acción.</string>
+    <string name="permission_usage_access_title">Acceso al uso de aplicaciones</string>
+    <string name="permission_usage_access_description">Necesario únicamente para detectar qué juego está en primer plano. Android concede este acceso desde sus propios ajustes.</string>
+    <string name="permission_dnd_title">Acceso a No molestar</string>
+    <string name="permission_dnd_description">Necesario únicamente si eliges activar No molestar durante una sesión. La app no modifica este ajuste automáticamente.</string>
+
+    <string name="overlay_notification_title">Monitor flotante activo</string>
+    <string name="overlay_notification_text">Monitor de sesión activo. Las métricas dependen de los permisos y las fuentes disponibles.</string>
+    <string name="overlay_notification_stop">Detener</string>
+    <string name="overlay_notification_channel_name">Monitor flotante</string>
+    <string name="overlay_notification_channel_description">Notificación persistente del monitor de rendimiento.</string>
+
+    <string name="controls_activate">Activar</string>
+    <string name="controls_failed">Error</string>
+    <string name="controls_requirement">Requisito pendiente</string>
+    <string name="controls_working">Procesando…</string>
+    <string name="controls_unlock_vip_ad">Desbloquear VIP viendo un anuncio</string>
+    <string name="screen_watch_ad_hour">Ver anuncio (+ tiempo VIP)</string>
+    <string name="permission_battery_opt_title">Batería sin restricciones / segundo plano</string>
+    <string name="permission_battery_opt_description">Evita que MIUI/HyperOS, OneUI, ColorOS o EMUI cierren el cortafuegos VPN local o la sesión ADB inalámbrica al jugar.</string>
+    <string name="diag_oem_keepalive_hint">Los gestores agresivos (MIUI/HyperOS, OneUI, ColorOS, EMUI) pueden detener el cortafuegos VPN o la sesión ADB durante la partida. Exime a Game Booster de la optimización de batería.</string>
+    <string name="diag_battery_opt_action">Permitir sin restricciones</string>
+    <string name="diag_battery_opt_exempt">Sin restricciones</string>
+</resources>

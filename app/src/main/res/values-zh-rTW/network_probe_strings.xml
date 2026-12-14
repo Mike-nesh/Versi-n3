@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">網路後端偵測</string>
+    <string name="probe_none">未設定</string>
+    <string name="probe_observed">已觀察到</string>
+    <string name="probe_authorization">ADB Shell UID：%1$s。已檢查 Root：%2$s。Root UID：%3$s。su 路徑：%4$s</string>
+    <string name="probe_network_scope">針對目前使用者與所選通道的唯讀觀察結果。指令說明與二進位版本無法證明防火牆具備寫入權限。Android 可能會隱藏其他使用者的 VPN。</string>
+    <string name="probe_vpn">可見 VPN：%1$s。擁有者 UID：%2$s</string>
+    <string name="probe_lockdown">永久開啟 VPN：%1$s。鎖定：%2$s</string>
+    <string name="probe_dns">使用中私人 DNS：%1$s。主機名稱：%2$s</string>
+    <string name="probe_transport">Wi-Fi：%1$s。行動數據：%2$s</string>
+    <string name="probe_packages">套件列舉：%1$s。總計：%2$s。系統套件：%3$s</string>
+</resources>

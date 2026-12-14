@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">โหมดห้ามรบกวนไม่พร้อมใช้งาน</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">อนุญาตสิทธิ์เข้าถึงโหมดห้ามรบกวนในหน้าสิทธิ์</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: โฟกัส (เสียงปลุกเท่านั้น)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: เซสชันการเล่นเกม</string>
+    <string name="access_message_gaming_session_16" formatted="false">เซสชันการเล่นเกม</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">เปิดใช้งานและยืนยันกฎห้ามรบกวนสำหรับเซสชันแล้ว ระบบจะกู้คืนเมื่อเซสชันสิ้นสุด</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">ไม่สามารถยืนยันกฎห้ามรบกวนได้ กำลังรอกู้คืน</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">ไม่มีกฎเซสชันที่รอกู้คืน</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager ไม่พร้อมใช้งาน</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">อนุญาตสิทธิ์ห้ามรบกวนเพื่อลบกฎที่ค้างอยู่</string>
+    <string name="access_message_session_ended_22" formatted="false">เซสชันสิ้นสุดแล้ว</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">ลบกฎของเซสชันแล้ว โดยยังคงกฎอื่นๆ ไว้ตามเดิม</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">กำลังรอกู้คืนโหมดห้ามรบกวน</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">ยังไม่ได้ติดตั้งเกมนี้หรือเปิดไม่ได้</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">กู้คืนการตั้งค่าที่ค้างอยู่ก่อนเปิดเซสชันใหม่</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android ไม่อนุญาตให้เริ่มบริการเซสชัน</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">กำลังรอกู้คืน: %1$s เก็บบันทึกไว้แล้ว</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">กำลังรอการดำเนินการและกู้คืนการตั้งค่า…</string>
+    <string name="access_message_recovery_pending_1_s_39">กำลังรอกู้คืน %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">กำลังรอหยุดการทำงาน หมดเวลาระหว่างรอหรือกู้คืน เก็บบันทึกไว้แล้ว โปรดลองอีกครั้ง</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">กำลังรอกู้คืน: %1$s เก็บบันทึกทั้งหมดไว้แล้ว</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">การกู้คืนโหมดห้ามรบกวนหรือ VPN ชั่วคราวยังคงรอดำเนินการ</string>
+</resources>

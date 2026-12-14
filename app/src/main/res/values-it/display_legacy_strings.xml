@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Nessun blocco della frequenza di aggiornamento rilevato.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Il risparmio energetico è attivo. Lo schermo funziona a %1$s Hz e supporta fino a %2$s Hz.</string>
+    <string name="display_lock_battery_active">Il risparmio energetico è attivo. Alcuni produttori limitano la frequenza di aggiornamento in questa modalità.</string>
+    <string name="display_lock_thermal">Lo stato termico del sistema è %1$s (moderato o superiore). Android o il produttore possono ridurre la frequenza di aggiornamento per raffreddare il dispositivo.</string>
+    <string name="display_lock_peak">Settings.System.%1$s è %2$s Hz, inferiore al massimo dello schermo (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s è %2$s Hz, superiore al minimo supportato (%3$s Hz).</string>
+    <string name="display_lock_oem">Rilevata impostazione %1$s: %2$s = %3$s. Il significato dipende dal produttore. Frequenza attuale %4$s Hz, massima %5$s Hz.</string>
+    <string name="display_lock_variable">Lo schermo potrebbe supportare frequenze variabili; questo comportamento può essere normale.</string>
+    <string name="display_lock_adaptive">Può essere normale quando il contenuto non richiede una frequenza superiore.</string>
+    <string name="display_lock_below">La frequenza attuale (%1$s Hz) è inferiore al massimo supportato (%2$s Hz). %3$s</string>
+</resources>

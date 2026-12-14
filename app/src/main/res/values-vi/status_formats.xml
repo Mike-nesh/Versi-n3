@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preset_unknown">Cấu hình mẫu không xác định</string>
+    <string name="outcome_not_executed">Chưa thực thi</string>
+    <string name="outcome_applied">Đã áp dụng</string>
+    <string name="outcome_partial">Áp dụng một phần</string>
+    <string name="outcome_failed">Thất bại</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_charging_38" formatted="false">In carica</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">In scarica</string>
+    <string name="diagnostics_message_full_40" formatted="false">Carica</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">Non in carica</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">Sconosciuto</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">Sconosciuto</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">Non disponibile</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager non ha segnalato alcuna modalità schermo.</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"Schermo: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(max. %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">Blocco della frequenza di aggiornamento rilevato: %1$s</string>
+</resources>

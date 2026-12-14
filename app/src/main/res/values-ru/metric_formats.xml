@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="metric_degrees">%1$.1f °C</string>
+    <string name="metric_mb">%1$s МБ</string>
+    <string name="metric_decimal">%1$.1f</string>
+    <string name="metric_missing">--</string>
+    <string name="metric_missing_degrees">-- °C</string>
+    <string name="metric_missing_mb">-- МБ</string>
+    <string name="overlay_fps">FPS %1$s</string>
+    <string name="overlay_battery">БАТ %1$s%%</string>
+    <string name="overlay_ram">ОЗУ %1$s%%</string>
+    <string name="overlay_temperature">Темп. батареи %1$s °C</string>
+    <string name="overlay_tcp">TCP 1.1.1.1:443 %1$s мс</string>
+    <string name="overlay_jitter">Джиттер TCP %1$s мс</string>
+    <string name="recovery_advanced_failed">Привилегированное восстановление сохранено: %1$s</string>
+    <string name="recovery_dnd_pending">«Не беспокоить» в ожидании: %1$s</string>
+</resources>

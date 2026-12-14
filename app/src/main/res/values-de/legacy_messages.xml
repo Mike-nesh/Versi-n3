@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager ist nicht verfügbar.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">Der vorherige Status von „Bitte nicht stören“ ist unbekannt. Eine Wiederherstellung kann nicht garantiert werden.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager ist nicht verfügbar.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">Der vorherige Status ist unbekannt. Es wurde keine Änderung angewendet.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Der Unterbrechungsfilter konnte nicht geändert werden.</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">Alle Benachrichtigungen erlaubt</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Nur Priorität</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">Nur Wecker</string>
+    <string name="legacy_message_total_silence_24" formatted="false">Vollständige Stille</string>
+    <string name="legacy_message_unknown_25" formatted="false">Unbekannt</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">Der Host ist leer.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">Host %1$s konnte nicht aufgelöst werden.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP nicht verfügbar. TCP-Port %1$s hat ebenfalls nicht geantwortet.</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">TCP-Verbindung zu %1$s:%2$s fehlgeschlagen.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Normal #20] Einzelspiel-Modus (unterstütztes Anheften)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState und Ablenkungssperre</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Spielpräferenz gespeichert. Diese Aktion hat den Bildschirm nicht angeheftet.</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[Normal #21] Akkustand prüfen</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Ungültiger Akkustand angegeben.</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">Akkustand nicht verfügbar. Dieser Messwert kann keine Optimierung bestätigen oder freigeben.</string>
+    <string name="legacy_message_current_battery_1_s_67">Aktueller Akkustand: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Kritischer Akkustand (%1$s%%). Diese Prüfung allein blockiert keine rechenintensiven Vorgänge.</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Akku: %1$s%%. Dieser Messwert bestätigt keinen Schutz und gibt keine Optimierung frei.</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[Normal #22] Lade- und Thermostatus prüfen</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">Lädt=%1$s, Thermostatus=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[Normal #26] Pausenerinnerung konfigurieren (%1$s Min.)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Dauerhafte Einstellung und Timer an den Sitzungsdienst gekoppelt</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">Vorherige Einstellung nicht in diesem Bericht enthalten</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Nigdy nie optymalizuj</string>
+    <string name="games_never_optimize_hint">Uruchamia tę grę bez zmian w ustawieniach systemowych.</string>
+    <string name="games_profile">Profil gry</string>
+    <string name="games_launched_plain">Gra otwarta bez optymalizacji, ponieważ włączona jest opcja Nigdy nie optymalizuj.</string>
+    <string name="games_never_optimize_failed">Nie udało się zapisać wyboru Nigdy nie optymalizuj.</string>
+    <string name="games_open_game">Otwórz grę</string>
+    <string name="games_open_failed">Nie udało się otworzyć aplikacji %1$s. Mogła zostać odinstalowana lub nie ma ekranu startowego.</string>
+    <string name="games_in_foreground">Na pierwszym planie</string>
+    <string name="games_delete_profile">Usuń profil</string>
+    <string name="games_delete_profile_title">Usunąć ten profil?</string>
+    <string name="games_delete_profile_message">Zapisane ustawienia gry %1$s zostaną usunięte, a gra wróci do wartości domyślnych. Profil zostanie utworzony ponownie przy następnym otwarciu gry. Wybór „Nigdy nie optymalizuj” się nie zmienia.</string>
+    <string name="games_delete_profile_confirm">Usuń</string>
+    <string name="games_delete_profile_busy">Sesja gry %1$s jest aktywna lub kończy się. Zakończ sesję przed usunięciem jej profilu.</string>
+    <string name="games_profile_deleted">Usunięto profil gry %1$s.</string>
+    <string name="games_delete_profile_failed">Nie udało się usunąć profilu gry %1$s.</string>
+    <string name="home_optimize_never">Ta gra ma ustawienie Nigdy nie optymalizuj. Wyłącz je w sekcji Gry, aby ją zoptymalizować.</string>
+    <string name="profiles_default_title">Profil domyślny</string>
+    <string name="profiles_default_notice">Nie wybrano gry. Te wartości są szablonem dla nowych gier.</string>
+    <string name="profiles_change_game">Wybierz inną grę</string>
+    <string name="profiles_enable_shell">Połącz ADB, aby włączyć tę opcję.</string>
+    <string name="profiles_enable_root">Ta opcja wymaga dostępu Root na tym telefonie.</string>
+    <string name="profiles_enable_unverified">Nie udało się zweryfikować tej opcji na tym telefonie.</string>
+    <string name="profiles_enable_none">Ta opcja nie jest dostępna na tym telefonie.</string>
+    <string name="profiles_network_title">Sieć i zapora</string>
+    <string name="profiles_network_hint">Blokowaniem dostępu do sieci dla poszczególnych gier zarządza się na ekranie Zapora / VPN. Nie jest to część profilu gry.</string>
+</resources>

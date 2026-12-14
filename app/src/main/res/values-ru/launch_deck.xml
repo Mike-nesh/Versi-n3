@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">Игровое лобби</string>
+    <string name="deck_pick">Выберите игру из библиотеки, чтобы подготовить сессию.</string>
+    <string name="deck_ready">Настройте параметры сессии и запустите игру.</string>
+</resources>

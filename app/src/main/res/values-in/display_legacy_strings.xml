@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Tidak ada kunci laju penyegaran yang terdeteksi.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Penghemat baterai aktif. Layar berjalan pada %1$s Hz dan mendukung hingga %2$s Hz.</string>
+    <string name="display_lock_battery_active">Penghemat baterai aktif. Beberapa pabrikan membatasi laju penyegaran dalam mode ini.</string>
+    <string name="display_lock_thermal">Status termal sistem adalah %1$s (sedang atau lebih tinggi). Android atau pabrikan dapat menurunkan laju penyegaran untuk mendinginkan perangkat.</string>
+    <string name="display_lock_peak">Settings.System.%1$s bernilai %2$s Hz, di bawah maksimum layar (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s bernilai %2$s Hz, di atas laju penyegaran terendah yang didukung (%3$s Hz).</string>
+    <string name="display_lock_oem">Ditemukan %1$s pengaturan %2$s = %3$s. Artinya bergantung pada pabrikan. Laju saat ini %4$s Hz dan maksimum %5$s Hz.</string>
+    <string name="display_lock_variable">Layar mungkin mendukung laju penyegaran variabel, sehingga hal ini bisa normal.</string>
+    <string name="display_lock_adaptive">Ini bisa normal ketika konten tidak memerlukan laju frame lebih tinggi.</string>
+    <string name="display_lock_below">Laju saat ini (%1$s Hz) berada di bawah maksimum yang didukung (%2$s Hz). %3$s</string>
+</resources>

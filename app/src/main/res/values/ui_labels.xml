@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">Search tools</string>
+    <string name="ui_take_break">Take a break</string>
+    <string name="ui_break_minutes">Interval in minutes</string>
+    <string name="ui_break_range">Between 1 and 240. Tap Save to enable the reminder.</string>
+    <string name="ui_break_policy">Reminders run during the session and respect Do Not Disturb and Android preferences.</string>
+    <string name="ui_search_game">Search games</string>
+    <string name="ui_refresh_library">Refresh library</string>
+    <string name="ui_remove_from_collection">Remove from my collection</string>
+    <string name="ui_add_game">Add game</string>
+    <string name="ui_choose_installed_app">Select an installed app.</string>
+    <string name="ui_search_app">Search apps</string>
+    <string name="ui_package_name">Package name</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Add to my collection</string>
+    <string name="ui_permissions_revocable">You can review or revoke each permission in Android settings.</string>
+    <string name="ui_recover_profiles">Recover profiles</string>
+    <string name="ui_recover_profiles_explanation">A copy of the damaged file will be retained and an empty profile list created. System settings will not change.</string>
+    <string name="ui_backup_and_reset">Save a copy and reset</string>
+    <string name="ui_profile_autosave">Options below are saved automatically when changed. Saving does not apply system settings yet.</string>
+    <string name="ui_competitive_profile_request" formatted="false">Requests 120 Hz, 85% scale, Cloudflare DNS and Do Not Disturb. Support depends on the panel and game.</string>
+    <string name="ui_low_load_profile_request">Requests 60 Hz and a lower resolution to reduce graphics and thermal load.</string>
+    <string name="ui_frames_resolution">Frame timing and resolution</string>
+    <string name="ui_requested_game_mode">Requested game mode</string>
+    <string name="ui_preferred_refresh_hz">Preferred refresh rate (Hz)</string>
+    <string name="ui_unchanged">Unchanged</string>
+    <string name="ui_requested_fps_limit">Requested FPS limit</string>
+    <string name="ui_no_extra_limit">No additional limit</string>
+    <string name="ui_game_resolution">Game resolution</string>
+    <string name="ui_resolution_tradeoff">A lower resolution changes sharpness and graphics load. Check its effect with a measurement; the game may ignore this preference.</string>
+    <string name="ui_network_focus">Network and focus</string>
+    <string name="ui_profile_private_dns">Profile private DNS</string>
+    <string name="ui_dnd_session">Do Not Disturb during the session</string>
+    <string name="ui_dnd_permission_explanation">Requires Do Not Disturb access. Respects priority interruptions allowed by Android.</string>
+    <string name="ui_overlay_position">Monitor position</string>
+    <string name="ui_consent_form_explanation">Consent options are managed through Google\'s form when applicable.</string>
+    <string name="ui_available_time">Your available time</string>
+    <string name="ui_reward_history_explanation">Includes confirmed rewards and attempts awaiting verification.</string>
+    <string name="ui_more_game_options">More options for your game</string>
+    <string name="ui_device_options_explanation">Display settings, graphics preferences and CPU/GPU controls when supported by your device.</string>
+    <string name="ui_vip_not_permission">The pass does not grant Root privileges or enable wireless debugging. Authorize them separately.</string>
+    <string name="ui_reward_confirmation">How rewards are credited</string>
+    <string name="ui_reward_pending_explanation">If confirmation is delayed, refresh your balance before watching another ad.</string>
+    <string name="ui_ads_privacy">Ad privacy</string>
+    <string name="ui_reward_ads_opt_in">Rewarded ads are shown when you request them.</string>
+    <string name="ui_consent_not_automatic">Enabling this does not give consent on your behalf. The SDK will check your choices again.</string>
+    <string name="ui_app_package_example">App package, for example com.example.app</string>
+</resources>

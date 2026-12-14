@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">No validated ADB pairing was found. Pair this device with a pairing code first.</string>
+    <string name="adb_blocker_enrollment_window_expired">The initial TLS authorization window expired. Generate a new pairing code, pair again, and connect within two minutes.</string>
+    <string name="adb_pairing_requires_android_11">ADB TLS pairing requires Android 11 or newer.</string>
+    <string name="adb_pairing_rejected">Android rejected the ADB pairing attempt.</string>
+    <string name="adb_pairing_error_port_closed">The pairing port is closed. Open a new pairing code and verify the port.</string>
+    <string name="adb_pairing_error_timeout">Android did not respond in time. Keep the pairing code dialog open.</string>
+    <string name="adb_pairing_error_tls_handshake">The ADB TLS handshake failed, not necessarily the code. Generate a new pairing code.</string>
+    <string name="adb_pairing_error_eof">Android closed the pairing session. Generate a new code and port.</string>
+    <string name="adb_pairing_error_code_mismatch">The pairing code did not match or has expired.</string>
+    <string name="adb_pairing_error_exchange_failed">The secure ADB key exchange failed (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">Wait two seconds before trying to pair again.</string>
+    <string name="adb_pairing_error_identity_prep">Could not prepare the secure TLS identity.</string>
+    <string name="adb_pairing_error_generic">Secure ADB pairing did not complete (%1$s).</string>
+    <string name="adb_connect_requires_android_11">ADB TLS requires Android 11 or newer.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">The ADB channel responded, but shell UID 2000 was not confirmed.</string>
+    <string name="adb_connect_error_port_closed">The connection port is closed or changed. Check IP address and port in Wireless debugging.</string>
+    <string name="adb_connect_error_timeout">The ADB server did not respond in time. Check Wireless debugging.</string>
+    <string name="adb_connect_error_server_identity_changed">The device ADB certificate changed. For security, pair Gamebooster again with a new code in Wireless debugging.</string>
+    <string name="adb_connect_error_tls_rejected">Android rejected the TLS link. Verify that this device is still paired.</string>
+    <string name="adb_connect_error_security">The ADB server certificate is unauthorized or has changed. Pair again before trusting it.</string>
+    <string name="adb_connect_error_generic">Could not connect to secure ADB. Confirm the port and Wireless debugging status.</string>
+    <string name="adb_legacy_only_android_7_10">Classic RSA ADB is only available on Android 7–10.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">Classic ADB responded, but shell UID 2000 was not confirmed.</string>
+    <string name="adb_legacy_error_port_unavailable">TCP/IP port 5555 is unavailable.</string>
+    <string name="adb_legacy_error_timeout">Classic ADB did not respond in time.</string>
+    <string name="adb_legacy_error_rsa_denied">Android did not authorize Gamebooster RSA identity.</string>
+    <string name="adb_legacy_error_generic">Could not validate classic ADB connection: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">The ADB server stopped confirming shell UID 2000.</string>
+    <string name="adb_recheck_identity_changed">The ADB server identity changed. Pair again.</string>
+    <string name="adb_recheck_channel_lost">The ADB channel was lost. Retrying verified connection.</string>
+</resources>

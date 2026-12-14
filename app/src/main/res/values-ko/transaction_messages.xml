@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">폐기된 설정입니다. 이전 스냅샷 복구만 허용됩니다</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">이전 키는 복구용으로만 허용됩니다</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">손상된 저널입니다. 설정이 기록되지 않습니다: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">먼저 이전 설정을 복원하세요.</string>
+    <string name="transaction_message_could_not_read_1_s_4">읽을 수 없음: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">이전 상태를 복구할 수 없음: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">설정이 이미 일치하므로 변경하지 않았습니다.</string>
+    <string name="transaction_message_external_change_1_s_7">외부 변경: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">쓰기 확인되지 않음: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">재읽기 불일치: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">구성을 읽고 검증했습니다. 이것이 FPS 향상을 입증하지는 않습니다.</string>
+    <string name="transaction_message_recovery_pending_1_s_11">복구 대기 중: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">적용 불완전: %1$s. %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">상태 미확인; 롤백 대기 중</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">손상된 복구 기록; 진단을 위해 유지됨: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">읽을 수 없는 기록; 유지됨: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">손상된 기록; 복구 대기 중: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">불완전한 ANGLE 기록; 수동 복구가 필요합니다.</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE에서 외부 변경 또는 읽기 실패.</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE 쓰기 실패.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE 대기 중: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">알 수 없는 부팅: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">측정값 없음: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: 외부 변경이 보존되었습니다.</string>
+    <string name="transaction_message_recovery_pending_1_s_24">복구 대기 중: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">다른 부팅 세션의 설정입니다. 현재 부팅 설정이 보존됩니다.</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: 대기 중 (%2$s).</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">복원이 검증되었습니다.</string>
+</resources>

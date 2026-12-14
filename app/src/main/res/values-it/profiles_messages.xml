@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">Profilo predefinito</string>
+    <string name="profiles_not_ready">I profili non sono ancora disponibili.</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">Impossibile leggere i profili. I dati originali sono stati conservati.</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">Impossibile salvare il profilo.</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">Il nome del pacchetto non è valido.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">Il nome visualizzato non può essere vuoto.</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">Scegli un target FPS tra 30 e 240 oppure lascia vuoto.</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">Frequenza di aggiornamento non valida.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">Impossibile salvare il profilo. La versione precedente è stata conservata.</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">L\'archivio profili non necessita di ripristino.</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">Ripristina impostazioni registrate</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">Snapshot parziale registrato</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">Nessuno snapshot</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">Ripristino incompleto. Alcune impostazioni sono ancora in sospeso.</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">Tutte le impostazioni registrate ripristinate</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Impossibile raccogliere la diagnostica del dispositivo.</string>
+</resources>

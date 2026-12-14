@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root 엔진</string>
+    <string name="root_engine_description">Root 및 타입이 지정된 RootService 작업을 통한 일반 Root 접근. Root는 사용자가 검증을 선택할 때만 요청됩니다.</string>
+    <string name="root_engine_disconnected">ROOT 연결 끊김</string>
+    <string name="root_engine_connecting">ROOT 연결 중</string>
+    <string name="root_engine_verified">ROOT 검증됨 · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT 사용 불가</string>
+    <string name="root_engine_authorization_required">ROOT 승인 필요</string>
+    <string name="root_engine_wrong_uid">ROOT 거부됨 · UID 0 미확인</string>
+    <string name="root_engine_service_unavailable">ROOT 서비스 사용 불가</string>
+    <string name="root_engine_error">ROOT 오류</string>
+    <string name="root_engine_request">ROOT 승인 요청</string>
+    <string name="root_engine_verify">ROOT 검증</string>
+    <string name="root_engine_release">ROOT 세션 해제</string>
+    <string name="root_engine_uid">유효 UID</string>
+    <string name="root_engine_provider">공급자</string>
+    <string name="root_engine_provider_unknown">승인된 su 공급자 (미확인)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">검증된 기능</string>
+    <string name="root_engine_capability_uid">UID 0 검증됨</string>
+    <string name="root_engine_capability_shell">Root 셸 진단</string>
+    <string name="root_engine_capability_service">타입 지정 RootService Binder</string>
+    <string name="root_engine_capability_selinux">SELinux 상태 읽기 가능</string>
+</resources>

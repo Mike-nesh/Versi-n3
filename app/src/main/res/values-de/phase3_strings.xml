@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Aktiviert</string>
+    <string name="phase3_restore_all_button">Alles wiederherstellen</string>
+    <string name="phase3_n2_title">Benachrichtigungen anderer Apps ausblenden</string>
+    <string name="phase3_n5_title">Begrenzte Helligkeit beim Spielen</string>
+    <string name="phase3_n6_title">GameBooster aktiv halten</string>
+    <string name="phase3_n7_title">Keine Vibration oder Tastentöne</string>
+    <string name="phase3_reason_notification_listener">Erfordert Benachrichtigungszugriff, um andere Apps zu filtern.</string>
+    <string name="phase3_notification_irreversible_warning">Mit deiner Berechtigung für den Benachrichtigungszugriff kann GameBooster neue Benachrichtigungen anderer Apps während einer aktiven Spielsitzung verwerfen. Bereits verworfene Benachrichtigungen lassen sich nicht wiederherstellen. Das Deaktivieren beendet nur künftige Filterungen. Fortfahren?</string>
+    <string name="phase3_reason_write_settings">Erfordert die Berechtigung „Systemeinstellungen ändern“.</string>
+    <string name="phase3_reason_battery_opt">Erfordert eine Ausnahme von der Akkuoptimierung.</string>
+</resources>

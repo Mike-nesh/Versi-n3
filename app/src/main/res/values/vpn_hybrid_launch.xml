@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">Hybrid TCP/UDP VPN</string>
+    <string name="vpn_hybrid_launch_ready">Local hybrid transport is active and ready for user and system apps on Android 7 through 17.</string>
+    <string name="vpn_hybrid_launch_local_scope">Local device only: selected app traffic is processed here and allowed traffic uses your current network. There is no remote VPN server, encrypted remote tunnel or public IP change. This is a firewall/traffic-control feature, not an anonymity VPN.</string>
+    <string name="vpn_hybrid_launch_action">Start local Hybrid VPN</string>
+    <string name="vpn_hybrid_stop_action">Stop hybrid VPN</string>
+    <string name="vpn_hybrid_active_badge">Hybrid VPN active</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Monitored: %1$d · Blocked: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Set at least one app to Allow, Limit, or Block before starting Hybrid VPN.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Stop the active VPN tunnel or finish the game session before switching to Hybrid mode.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Live connections: %1$d TCP · %2$d UDP · %3$d limited UIDs</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d cache hits · %2$d blocked domains</string>
+    <string name="vpn_hybrid_stats_shaping">Quota-shaped socket traffic: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">Hybrid VPN active: stop the hybrid session to edit per-app rules.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">On Android 7–9 some ROMs restrict per-UID /proc/net reads when mixing Allow and Block rules.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d blocked · %2$d limited · %3$d allowed</string>
+    <string name="vpn_hybrid_certified_badge">Certified</string>
+    <string name="vpn_hybrid_not_certified_notice">Runtime verification did not pass on this network. Throttle rules safely fall back to block or allow.</string>
+</resources>

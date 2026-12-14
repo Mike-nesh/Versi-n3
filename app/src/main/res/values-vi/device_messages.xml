@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">Chỉ có một tần số quét ở mức %1$s. Chưa xác nhận tần số quét biến thiên.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"Các chế độ màn hình dao động từ %1$s Hz đến %2$s Hz ở %3$s. Các chế độ này phù hợp với "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO, nhưng API công khai của Android không thể xác nhận loại tấm nền.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">Có nhiều mức tần số cố định (%1$s) ở %2$s. Điều này không chứng minh hỗ trợ LTPO.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() yêu cầu Android 11 (API 30) trở lên.</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager không khả dụng.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">Hệ thống đã từ chối giá trị đọc dự phòng nhiệt.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">Thiết bị trả về giá trị dự phòng nhiệt không hợp lệ.</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"Phát hiện đang ghi âm (kênh: %1$s). "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">Các tiến trình thu âm sẽ được bảo vệ để tránh gián đoạn.</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">Không phát hiện micro hoặc ghi âm thanh nội bộ đang hoạt động.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">Không tìm thấy chứng chỉ ký APK hợp lệ.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">Danh tính gói không khớp (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">Phát hiện nhiều chữ ký APK trái phép.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">Phiên bản này chưa cấu hình dấu vân tay SHA-256 chính thức hợp lệ. Không thể xác minh.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">Chữ ký SHA-256 của APK khác với chữ ký chính thức đã cấu hình.</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">Đã xác minh danh tính APK và chứng chỉ SHA-256 (%1$s…).</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">Xác minh chữ ký APK thất bại: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Được cài đặt từ Google Play (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Được cài đặt từ Amazon Appstore (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"Phát hiện cài đặt thủ công (%1$s). "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">Quyền truy cập được cho phép khi chữ ký APK gốc hợp lệ.</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">Kết nối chưa được xác thực. Hãy kiểm tra Wi-Fi, dữ liệu di động hoặc cổng đăng nhập.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"Không thể tải quảng cáo. Nguyên nhân có thể do nguồn quảng cáo, kết nối mạng, VPN hoặc bộ lọc. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">Chưa xác nhận trình chặn quảng cáo. Chế độ miễn phí và quyền VIP đã xác nhận trước đó vẫn khả dụng.</string>
+</resources>

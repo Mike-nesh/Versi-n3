@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_charging_38" formatted="false">Charging</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">Discharging</string>
+    <string name="diagnostics_message_full_40" formatted="false">Full</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">Not charging</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">Unknown</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">Unknown</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">Unavailable</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager did not report any display modes.</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"Display: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(max. %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">Refresh rate lock detected: %1$s</string>
+</resources>

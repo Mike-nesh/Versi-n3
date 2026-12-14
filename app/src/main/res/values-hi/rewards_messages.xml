@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">एक विज्ञापन अनुरोध पहले से प्रगति पर है।</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">गेम के दौरान विज्ञापन अक्षम रहते हैं।</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">अपने फ़ोन की सेटिंग्स में DNS या अवरोधक सॉफ़्टवेयर जांचें और पुनः प्रयास करें। विज्ञापनों के लिए GameBooster आपकी कनेक्शन सेटिंग्स को अपरिवर्तित छोड़ता है।</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">विज्ञापन लोड हो रहा है…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">पुष्टि लंबित है। बाद में रीफ़्रेश पर टैप करें। आपको विज्ञापन दोबारा देखने की आवश्यकता नहीं है।</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">विज्ञापन संसाधित नहीं हो सका। VIP से पुनः प्रयास करें।</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">एक विज्ञापन पहले से प्रगति पर है।</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">पिछला विज्ञापन अभी भी दिखाई दे रहा है।</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">गेम के दौरान विज्ञापन अक्षम रहते हैं।</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">विज्ञापन दिखाने के लिए कोई सक्रिय विंडो उपलब्ध नहीं है।</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">गोपनीयता SDK अभी विज्ञापन अनुरोधों की अनुमति नहीं देता है।</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">इस संस्करण के लिए कोई मान्य AdMob यूनिट कॉन्फ़िगर नहीं की गई थी।</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">विज्ञापन लोड का समय समाप्त हो गया।</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">लोड करते समय विंडो, सत्र या गोपनीयता सेटिंग्स बदल गईं।</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">इनाम अधिकृत नहीं था।</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">विज्ञापन दिखाई देने से पहले ही विंडो या गेम सत्र बदल गया।</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">विज्ञापन दिखाई देने से पहले ही विंडो बदल गई।</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob प्रारंभ नहीं हो सका या सहमति बदल गई।</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (कोड %2$s)</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">AdMob विज्ञापन लोड नहीं हो सका।</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">विज्ञापन दिखाया नहीं जा सका।</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">VIP कैश सत्यापित नहीं हो सका। नेटवर्क से कनेक्ट करें।</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare और Play Integrity के लिए कॉन्फ़िगरेशन आवश्यक है। लाइव विज्ञापन अक्षम हैं।</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">सेवा ने मान्य प्राधिकरण वापस नहीं किया।</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">हस्ताक्षरित रसीद अनुपस्थित है।</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">अमान्य प्राधिकरण उत्तर।</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">पहले पुरस्कार सेवा कॉन्फ़िगर करें।</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">पुरस्कार सेवा ने एक अमान्य उत्तर दिया।</string>
+    <string name="rewards_message_vip_confirmed_in_memory_the_cache_could_not_be_saved_32" formatted="false">मेमोरी में VIP की पुष्टि हुई। कैश सहेजा नहीं जा सका।</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">सेवा ने अधूरी या विकृत रसीद दी। VIP क्रेडिट नहीं किया गया।</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">रसीद में अमान्य एन्कोडिंग है। VIP क्रेडिट नहीं किया गया।</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">अमान्य इनाम हस्ताक्षर।</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">इनाम का उत्तर इस अनुरोध से मेल नहीं खाता।</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">इनाम के उत्तर का समय समाप्त हो गया।</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">एक इनाम लंबित है। इसकी स्थिति जांचने के लिए रीफ़्रेश पर टैप करें। आपको विज्ञापन दोहराने की आवश्यकता नहीं है।</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">आप UTC में मापे गए 24 इनामों या लंबित प्रयासों के दैनिक कोटे तक पहुंच गए हैं।</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">पुनः प्रयास करने से पहले एक मिनट प्रतीक्षा करें।</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">इनाम मांगने के लिए Google Play से आधिकारिक संस्करण इंस्टॉल या अपडेट करें।</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">यह डिवाइस कॉन्फ़िगर की गई इनाम अखंडता नीति को पूरा नहीं करता।</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">इस संस्करण में पुरस्कार सेवा उपलब्ध नहीं है।</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">अभी तक इनाम की पुष्टि नहीं हो सकी। अपना कनेक्शन जांचें और रीफ़्रेश पर टैप करें।</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">अपना VIP बैलेंस जांचने के लिए इंटरनेट से कनेक्ट करें।</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">इनाम पुष्टि की प्रतीक्षा में है। रीफ़्रेश पर टैप करें। आपको विज्ञापन दोबारा देखने की आवश्यकता नहीं है।</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">VIP बैलेंस की जांच नहीं हो सकी।</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">गेम के दौरान विज्ञापन अक्षम रहते हैं।</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">पुरस्कार सेवा तक पहुंचा नहीं जा सका।</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">एक इनाम लंबित है। इसे प्राप्त करने के लिए रीफ़्रेश पर टैप करें।</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">पुष्टि लंबित है। VIP फिर से खोलें और रीफ़्रेश पर टैप करें। आपका विज्ञापन दोहराया नहीं जाएगा।</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58">रीस्टार्ट के बाद VIP की पुष्टि नहीं हो सकी। अपना बैलेंस सत्यापित करने के लिए इंटरनेट से कनेक्ट करें।</string>
+</resources>

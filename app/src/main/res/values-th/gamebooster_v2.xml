@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">แสดงการตั้งค่าขั้นสูง</string>
+    <string name="gb2_hide_advanced">ซ่อนการตั้งค่าขั้นสูง</string>
+    <string name="gb2_mode_explanation">โหมดปกติไม่ต้องใช้ช่องทางสิทธิ์พิเศษ ADB TLS และ Root จะทำงานเมื่อได้รับอนุญาตแยกต่างหากเท่านั้น</string>
+    <string name="gb2_permissions">สิทธิ์เสริม</string>
+    <string name="gb2_assist_title">ตัวควบคุมการช่วยการเข้าถึง (ไม่บังคับ)</string>
+    <string name="gb2_assist_description">ปุ่มลอย ย้อนกลับ หน้าหลัก และการแจ้งเตือนเพื่อช่วยในการควบคุม ไม่ได้ช่วยเพิ่ม FPS</string>
+    <string name="gb2_access_enabled">เปิดใช้งานบริการการช่วยการเข้าถึงแล้ว</string>
+    <string name="gb2_access_disabled">ปิดบริการการช่วยการเข้าถึงอยู่</string>
+    <string name="gb2_access_limitations">ตัวควบคุมนี้ต้องได้รับอนุญาตจากคุณและซ่อนได้ทุกเมื่อ ไม่มีฟีเจอร์ด้านประสิทธิภาพใดที่บังคับใช้สิทธิ์นี้</string>
+    <string name="gb2_access_review">ตรวจสอบสิทธิ์และความยินยอม</string>
+    <string name="gb2_access_open_settings">กำหนดค่าการช่วยการเข้าถึงใน Android</string>
+    <string name="gb2_assist_show_controls">แสดงปุ่มลอย</string>
+    <string name="gb2_access_revoke_consent">ถอนความยินยอมและซ่อนปุ่ม</string>
+    <string name="gb2_access_disclosure_title">ความยินยอมด้านการช่วยการเข้าถึง</string>
+    <string name="gb2_access_disclosure">GameBooster ขอสิทธิ์การช่วยการเข้าถึงเพื่อแสดงปุ่มช่วยสั่งการแบบลอยเท่านั้น ได้แก่ ย้อนกลับ หน้าหลัก และการแจ้งเตือน การแตะปุ่มจะสั่งทำงานคำสั่ง Android นั้น การช่วยการเข้าถึงเป็นสิทธิ์ที่มีความละเอียดอ่อนและสามารถเข้าถึงหน้าจอได้ แต่บริการนี้จะไม่อ่านเนื้อหาของแอปอื่น ไม่บันทึกข้อความหรือท่าทาง และไม่แชร์ข้อมูลผ่านบริการนี้ คุณสามารถปฏิเสธและใช้งาน GameBooster ต่อไปได้ รวมถึงซ่อนปุ่มที่นี่หรือปิดสิทธิ์ในการตั้งค่า Android ได้ทุกเมื่อ</string>
+    <string name="gb2_access_accept">ตกลง เปิดการตั้งค่า</string>
+    <string name="gb2_access_service_description">ปุ่มช่วยสั่งการแบบลอยเสริม: ย้อนกลับ หน้าหลัก และการแจ้งเตือน</string>
+    <string name="common_back">ย้อนกลับ</string>
+    <string name="gb2_assist_home">หน้าหลัก</string>
+    <string name="gb2_assist_notifications">การแจ้งเตือน</string>
+    <string name="vpn_error_permission_required">ต้องมีสิทธิ์ VPN โปรดอนุญาตในการตั้งค่า</string>
+    <string name="vpn_error_other_vpn">มี VPN อื่นกำลังทำงานอยู่ ปิด VPN นั้นก่อนใช้ Shield</string>
+    <string name="vpn_error_establish_failed">Android ปฏิเสธการสร้างอุโมงค์ไฟร์วอลล์</string>
+    <string name="vpn_error_generic">ไม่สามารถเริ่มทำงานไฟร์วอลล์ได้</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">Uygulama başına ilke</string>
+    <string name="vpn_hybrid_policy_explanation">Şu anda etkin tek VPN motoru BLOCK modudur. BYPASS ve ALLOW normal ağınızı kullanır; tam vekil doğrulaması tamamlanana kadar THROTTLE tercih ettiğiniz sınırı saklar.</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK, ALLOW, THROTTLE ve BYPASS hazır. ALLOW iletmek, THROTTLE hız sınırı koymak ve BLOCK engellemek için Hibrit VPN başlatın; BYPASS tünelin dışında kalır.</string>
+    <string name="vpn_hybrid_hybrid_active">Doğrulanmış hibrit tünel etkin: BLOCK engeller, ALLOW iletir, THROTTLE UID başına sınır uygular ve BYPASS doğrudan ağı kullanır.</string>
+    <string name="vpn_hybrid_hybrid_allow">Trafik doğrulanmış hibrit tünel üzerinden iletildi.</string>
+    <string name="vpn_hybrid_hybrid_throttle">Doğrulanmış hibrit tünelde UID başına bant genişliği sınırı etkin.</string>
+    <string name="vpn_hybrid_dns_active">Hibrit tünel içinde yerel DNS alan adı filtresi etkin; şifreli DoT/DoH sorguları yakalanmaz.</string>
+    <string name="vpn_hybrid_mode_bypass">Hariç</string>
+    <string name="vpn_hybrid_mode_allow">İzin ver</string>
+    <string name="vpn_hybrid_mode_throttle">Sınırla</string>
+    <string name="vpn_hybrid_mode_block">Engelle</string>
+    <string name="vpn_hybrid_mode_bypass_detail">Doğrudan bağlantı; yerel VPN kapsamı dışında.</string>
+    <string name="vpn_hybrid_mode_allow_detail">Şimdilik doğrudan bağlantı. ALLOW vekili doğrulama bekliyor.</string>
+    <string name="vpn_hybrid_mode_allow_certified">Hibrit VPN etkinken doğrulanmış hibrit tünel üzerinden yönlendirilir.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">Hız kaydedildi. Bant genişliği sınırlayıcı henüz etkin değil.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">Bant genişliği sınırı kaydedildi; Hibrit VPN etkinken UID başına uygulanır.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">Hibrit VPN başlattığınızda THROTTLE kuralları uygulanacaktır.</string>
+    <string name="vpn_hybrid_mode_block_detail">Yerel güvenlik duvarı: seçili uygulamanın internet erişimi yoktur.</string>
+    <string name="vpn_hybrid_rate_label">İstenen bant genişliği sınırı</string>
+    <string name="vpn_hybrid_custom_rate">Saniyede bayt (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">Hızı kaydet</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">Özel</string>
+    <string name="vpn_hybrid_dns_header">Yerel DNS ve gizlilik</string>
+    <string name="vpn_hybrid_dns_explanation_certified">Hibrit VPN içindeki uygulamalar için yerel olarak engellenecek alan adlarını kaydedin. Android Özel DNS ayarını değiştirmez veya şifreli DoH/DoT trafiğini yakalamaz.</string>
+    <string name="vpn_hybrid_dns_toggle">Alan adı engellemeyi etkinleştir</string>
+    <string name="vpn_hybrid_dns_domains">Alan adları, her satıra bir tane (ör. tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">Kayıtlı alan adı: %1$d. Hibrit VPN başladığında yerel DNS filtresi uygulanır.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">Kayıtlı alan adı: %1$d. Yerel DNS filtrelemesi yalnızca VPN tüneline alınan uygulamalar için etkindir.</string>
+    <string name="vpn_hybrid_dns_save">DNS tercihlerini kaydet</string>
+    <string name="vpn_hybrid_saving">Kaydediliyor…</string>
+    <string name="vpn_hybrid_block_switch">Engelle</string>
+</resources>

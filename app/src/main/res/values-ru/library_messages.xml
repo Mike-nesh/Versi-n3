@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">Установленное запускаемое приложение для этого пакета не найдено.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">Игра / приложение «%1$s» вручную добавлено в вашу библиотеку.</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">Приложение «%1$s» удалено из ручного списка.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">Предоставьте доступ к статистике использования в Разрешениях для запуска восстанавливаемой сессии.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">Игра больше не установлена или не может быть открыта.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">Игра запущена. Проверьте подтверждённые настройки на главном экране.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">Не удалось открыть игру; выполнена попытка восстановления сессии.</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">Сессия завершена. Проверьте восстановление на главном экране, если остались невосстановленные параметры.</string>
+    <string name="library_message_scanning_game_library_8">Сканирование библиотеки игр…</string>
+    <string name="library_message_categorized_as_game_9">ОТНЕСЕНО К ИГРАМ</string>
+    <string name="library_message_added_manually_10">ДОБАВЛЕНО ВРУЧНУЮ</string>
+    <string name="library_message_hidden_app_11">СКРЫТОЕ ПРИЛОЖЕНИЕ</string>
+    <string name="library_message_hidden_package_12">СКРЫТЫЙ ПАКЕТ</string>
+    <plurals name="library_games_ready">
+        <item quantity="one">%1$d игра готова в библиотеке.</item>
+        <item quantity="few">%1$d игры готовы в библиотеке.</item>
+        <item quantity="many">%1$d игр готовы в библиотеке.</item>
+        <item quantity="other">%1$d игр готовы в библиотеке.</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">Профили сброшены. Резервная копия сохранена: %1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">Не удалось восстановить файл.</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">Соревновательные параметры сохранены; системные настройки применятся при запуске %1$s.</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">Параметры энергосбережения сохранены; системные настройки применятся при запуске %1$s.</string>
+    <string name="library_message_profile_1_s_selected_22">Выбран профиль «%1$s».</string>
+    <string name="library_message_profile_reset_to_default_values_23">Профиль сброшен к значениям по умолчанию.</string>
+</resources>

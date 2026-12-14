@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Geri çekme kaydedilemedi.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Tercih kaydedilemedi.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Yerel geri çekme kaydedilemedi.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Yerel tercih kaydedilemedi.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Ödül kimliği kaydedilemedi.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Bekleyen durum kaydedilemedi.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: yerel okuma ve yazma. Bildirilen etki doğrulanmadı.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Önceki etkin durum bu işlem tarafından kontrol edilmedi</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Tercih yerel olarak kaydedildi. Bildirilen işlev ve oyun içi iyileştirme doğrulanmadı.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Yerel tercih doğrulanamadı. Etkin değişiklik onaylanmadı.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Yerel tercih yazımı onaylanamadı.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">Kaydedilen tercih istenen değerle eşleşiyor</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Geri okuma uyuşmazlığı</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">İzinler ekranından Rahatsız Etmeyin erişimi verin.</string>
+</resources>

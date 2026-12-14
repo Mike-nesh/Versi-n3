@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">Thời gian chờ không hợp lệ</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">Tiến trình đã hết thời gian sau %1$s ms</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">Dữ liệu xuất ra không đầy đủ hoặc vượt quá giới hạn và không thể sử dụng.</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">Quá trình đọc cục bộ bị gián đoạn</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">Không thể đọc kết quả tiến trình cục bộ</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">Chưa chỉ định máy chủ NTP nào.</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">Truy vấn NTP thất bại cho %1$s.</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">Nguồn NTP không mong muốn</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">Dấu thời gian NTP trống</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">Phản hồi NTP bị cắt ngắn</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">Độ trễ NTP không hợp lệ</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">Máy chủ NTP chưa được đồng bộ</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">Chế độ hoặc phiên bản NTP không hợp lệ</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">Tầng NTP không hợp lệ</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">Phản hồi NTP thuộc về một yêu cầu khác</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">Dấu thời gian NTP không nhất quán</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">Độ lệch NTP quá lớn. Hãy kiểm tra đồng hồ thiết bị.</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">Không thể thay thế bộ hẹn giờ đang chờ xử lý</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">Vé trống</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">Vé đã tồn tại</string>
+</resources>

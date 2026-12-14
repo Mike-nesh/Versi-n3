@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">모니터링 및 환경설정</string>
+    <string name="workspace_monitoring">모니터링</string>
+    <string name="workspace_monitoring_hint">현재 세션의 측정값, 오버레이 및 시스템 상태.</string>
+    <string name="workspace_restore_scope">세션을 종료하고 기록된 모든 설정을 복원합니다. 개별 복원은 아직 지원되지 않습니다. 복원할 수 없는 변경 사항은 대기 상태로 남습니다.</string>
+    <string name="workspace_run">실행</string>
+    <string name="vpn_eyebrow">네트워크 제어</string>
+    <string name="vpn_title">앱 인터넷 방화벽</string>
+    <string name="vpn_subtitle">Android의 로컬 VPN 방화벽을 사용해 선택한 앱에 규칙을 적용합니다. 원격 VPN 서버에 연결하거나 공인 IP를 변경하지 않습니다. 한 번에 하나의 VPN만 활성화할 수 있습니다.</string>
+    <string name="vpn_local_disclosure_title">로컬 VPN 권한의 역할</string>
+    <string name="vpn_local_disclosure_body">Gamebooster는 Android의 VPN 권한을 사용하여 규칙 대상 앱의 패킷을 검사하고 로컬 차단 또는 트래픽 정책을 적용합니다. 이 기능은 원격 VPN 서버에 연결하거나 공인 IP를 변경하지 않습니다. VPN 규칙, 사용자가 입력한 DNS 차단 규칙 및 카운터는 이 기기에만 저장되며, Gamebooster는 검색 기록이나 패킷 내용을 서버로 전송하지 않습니다. 선택형 광고는 앱 내부에서 Gamebooster가 요청하며, 이 방화벽이 다른 앱의 트래픽에 광고를 삽입하거나 리디렉션하지 않습니다. 여기서 취소하거나 나중에 앱 또는 Android 알림에서 방화벽을 중지할 수 있습니다.</string>
+    <string name="vpn_local_disclosure_continue">Android 권한으로 계속</string>
+    <string name="vpn_active_badge">방화벽 활성</string>
+    <string name="vpn_inactive_badge">방화벽 비활성</string>
+    <string name="vpn_notification_body">차단된 앱: %1$d</string>
+    <string name="vpn_turn_off">VPN 끄기</string>
+    <string name="vpn_search_apps">앱 검색</string>
+    <string name="vpn_user_apps_tab">사용자 앱 (%1$d)</string>
+    <string name="vpn_system_apps_tab">시스템 앱 (%1$d)</string>
+    <string name="vpn_block_all_visible">표시된 앱 차단</string>
+    <string name="vpn_allow_all_visible">표시된 앱 허용</string>
+    <string name="vpn_select_apps_first">VPN을 켜기 전에 차단할 앱을 하나 이상 선택하세요.</string>
+    <string name="switch_state_on">켜짐</string>
+    <string name="switch_state_off">꺼짐</string>
+</resources>

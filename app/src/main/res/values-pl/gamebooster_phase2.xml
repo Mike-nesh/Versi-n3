@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Maksymalny skumulowany czas VIP: 24 godziny.</string>
+    <string name="gb3_vip_watch_2h">Obejrzyj reklamę i odblokuj 2 godz. VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Jedna potwierdzona reklama z nagrodą dodaje 2 godz. VIP. Limit: %1$d reklam dziennie i 24 godz. skumulowanego czasu. Serwer musi potwierdzić nagrodę.</string>
+    <string name="gb3_vip_active_message">VIP aktywny. Każda potwierdzona reklama dodaje 2 godziny, do maksymalnego salda 24 godzin.</string>
+    <string name="gb3_vip_inactive_message">Obejrzyj dobrowolną reklamę, aby odblokować 2 godz. VIP po potwierdzeniu przez serwer.</string>
+    <string name="gb3_vip_expired_label">VIP wygasł</string>
+    <string name="gb3_vip_expired_message">Czas VIP wygasł. Brak aktywnego salda.</string>
+    <string name="gb3_vip_cap_reached">Za mało miejsca na pełną 2-godzinną nagrodę. Limit salda: 24 godziny.</string>
+    <string name="gb3_vip_reward_confirmed">Potwierdzono nagrodę: dodano 2 godz. VIP.</string>
+    <string name="gb3_vip_ad_closed_without_reward">Reklama została zamknięta przed przyznaniem nagrody. Nie dodano czasu VIP.</string>
+    <string name="gb3_focus_title">Bez zakłóceń</string>
+    <string name="gb3_focus_subtitle">Włącz tryb Nie przeszkadzać podczas gry; wymaga uprawnienia Androida.</string>
+    <string name="gb3_shield_title">Automatyczny Game Shield (VIP)</string>
+    <string name="gb3_shield_subtitle">Po uruchomieniu gry blokuj dostęp do sieci aplikacjom wybranym w Shield. Najpierw autoryzuj VPN.</string>
+    <string name="gb3_focus_not_allowed">Bez zakłóceń: przyznaj dostęp do trybu Nie przeszkadzać w Uprawnieniach.</string>
+    <string name="gb3_shield_unavailable">Game Shield: otwórz Shield, wybierz aplikacje i najpierw autoryzuj VPN.</string>
+    <string name="gb3_shield_requested">Game Shield: zażądano automatycznego blokowania wybranych aplikacji.</string>
+    <string name="gb3_focus_applied">Bez zakłóceń: tryb Nie przeszkadzać włączony i zweryfikowany.</string>
+    <string name="gb3_session_auto_note">Tymczasowe zmiany sesji są przywracane po wykryciu zakończenia sesji gry. W razie potrzeby użyj Przywróć wszystko.</string>
+</resources>

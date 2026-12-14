@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Accueil</string>
+    <string name="neon_nav_games">Jeux</string>
+    <string name="neon_nav_tools">Outils</string>
+    <string name="neon_nav_rewards">Récompenses</string>
+    <string name="shell_title_settings">Paramètres</string>
+    <string name="shell_title_adb">ADB sans fil</string>
+    <string name="shell_title_monitoring">Surveillance</string>
+    <string name="shell_title_catalog">Catalogue avancé</string>
+    <string name="shell_title_permissions">Autorisations</string>
+    <string name="shell_title_diagnostics">État du système</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Mode actif : %1$s</string>
+    <string name="shell_tools_subtitle">Tous les outils au même endroit. Les modes Root, ADB, VPN et VIP ne s\'activent que si l\'appareil et ses autorisations le permettent.</string>
+    <string name="shell_tools_select">Sélectionnez un outil</string>
+    <string name="shell_tools_select_hint">Choisissez-en un dans la liste pour l\'ouvrir ici.</string>
+    <string name="shell_tool_adb_desc">Associez en Wi-Fi et vérifiez le tunnel.</string>
+    <string name="shell_tool_monitoring_desc">Température, RAM, CPU et état de session en direct.</string>
+    <string name="shell_tool_catalog_desc">Chaque opération vérifiée avec ses prérequis.</string>
+    <string name="shell_tool_permissions_desc">Vérifiez et accordez les accès nécessaires.</string>
+    <string name="shell_tool_diagnostics_desc">Rapport de compatibilité et mesures matérielles.</string>
+    <string name="neon_nav_network">Réseau</string>
+    <string name="tool_status_adb_ready">ADB actif</string>
+    <string name="tool_status_adb_idle">En attente</string>
+    <string name="tool_status_overlay_on">Overlay actif</string>
+    <string name="tool_status_overlay_off">Overlay désactivé</string>
+    <string name="tool_status_catalog_count">%1$d actions</string>
+    <string name="tool_status_system_ready">Rapport prêt</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d accordées</string>
+</resources>

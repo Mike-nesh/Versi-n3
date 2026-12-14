@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_message_generic_android_0" formatted="false">汎用 Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">特権チャネルを検出しました (%1$s)。各設定では互換性と結果の確認が必要です。</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">通常モードが有効です。システム制御を使うには検証済み ADB シェルを設定・接続するか、Root を明示的に認可してください。</string>
+    <string name="generic_message_enabled_through_1_s_3">%1$s 経由で有効化されました。</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">パブリック API または診断機能が利用可能です。</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">ADB シェルを接続・検証するか、Root を明示的に認可してください。</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">この機能には検証済みの Root アクセスが必要です。</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">権限画面で特別な権限を付与してください。</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android はこの機能に対する安全な方式を公開していません。</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">検証済みの ADB シェル接続が利用できません。</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">この端末では Root を利用できません。</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">現在のモードで利用可能な検証済み方式はありません。</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">システム API または有効な特権チャネル。</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ADB 接続、認可、および検証済みシェル UID を確認してください。</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Root アクセスを検証してください。</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">特別な権限を確認してください。</string>
+    <string name="generic_message_not_applicable_17" formatted="false">該当なし。</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB ペアリング、TLS ID、およびシェル UID 検証を確認してください。</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">su バイナリと uid=0 を確認してください。</string>
+    <string name="generic_message_verification_pending_20" formatted="false">検証待ちです。</string>
+</resources>

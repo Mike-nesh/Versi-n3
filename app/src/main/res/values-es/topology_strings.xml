@@ -1,0 +1,17 @@
+<resources>
+    <string name="topology_title">Topología de CPU y GPU</string>
+    <string name="topology_unknown">Sin verificar o sin acceso de lectura</string>
+    <string name="topology_present">Presente</string>
+    <string name="topology_absent">Ausente</string>
+    <string name="topology_gpu_driver">Controlador GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">CPU presentes: %1$s. CPU en línea: %2$s</string>
+    <string name="topology_policy_note">Los grupos CPUFreq comparten el control de frecuencia. Las lecturas corresponden al UID de la app y no acreditan permiso de escritura.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — mínima %1$s, máxima %2$s, actual %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — mínima %1$s, máxima %2$s, actual %3$s</string>
+    <string name="topology_available_khz">kHz disponibles: %1$s</string>
+    <string name="topology_available_hz">Hz disponibles: %1$s</string>
+    <string name="topology_governors">Governor: %1$s. Governors disponibles: %2$s</string>
+    <string name="topology_gpu_unverified">Nodos de frecuencia GPU sin verificar o sin acceso de lectura.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

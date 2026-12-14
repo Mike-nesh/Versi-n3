@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">جلسة اللعب نشطة. تبقى الإعلانات متوقفة مؤقتاً أثناء اللعب.</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">تعذر التحقق من وقت خدمة المكافآت. اتصل بالإنترنت وأعد المحاولة.</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">انتظر %1$s ث قبل طلب إعلان بمكافأة آخر (30 ث على الأقل بين الإعلانات).</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">تم الوصول إلى الحد اليومي (%1$s مكافآت أو محاولات معلّقة).</string>
+    <string name="policy_message_unknown_recovery_version_8" formatted="false">إصدار استعادة غير معروف</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">مفاتيح مكررة</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">حالة استعادة غير صالحة</string>
+    <string name="policy_message_unexpected_journal_data_11" formatted="false">بيانات سجل غير متوقعة</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">لا يمكن الكتابة فوق سجل تالف</string>
+    <string name="policy_message_recovery_journal_write_could_not_be_verified_16" formatted="false">تعذر التحقق من كتابة سجل الاستعادة</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">اكتمل استدعاء الاستعادة. تحقق من الإعداد: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">فشل استدعاء الاستعادة: %1$s. يلزم فحص يدوي.</string>
+</resources>

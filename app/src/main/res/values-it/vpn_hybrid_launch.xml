@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">VPN ibrida TCP/UDP</string>
+    <string name="vpn_hybrid_launch_ready">Il trasporto ibrido locale ha superato i controlli di convalida configurati. Avvialo solo dopo il consenso VPN di Android; cambiare modalità richiede di fermare il tunnel precedente.</string>
+    <string name="vpn_hybrid_launch_local_scope">Solo dispositivo locale: il traffico delle app scelte è elaborato qui e quello consentito usa la rete attuale. Nessun server VPN remoto, nessun tunnel remoto cifrato e nessun cambio di IP pubblico. È un firewall e controllo traffico, non una VPN di anonimato.</string>
+    <string name="vpn_hybrid_launch_action">Avvia modalità ibrida locale verificata</string>
+    <string name="vpn_hybrid_stop_action">Ferma VPN ibrida</string>
+    <string name="vpn_hybrid_active_badge">VPN ibrida attiva</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Monitorate: %1$d · Bloccate: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Configura almeno una regola app (ALLOW, THROTTLE o BLOCK) prima di avviare la VPN ibrida.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Ferma il tunnel VPN attivo o termina la sessione di gioco prima di passare alla modalità ibrida.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Connessioni attive: %1$d TCP · %2$d UDP · %3$d UID limitati</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d hit in cache · %2$d domini bloccati</string>
+    <string name="vpn_hybrid_stats_shaping">Traffico socket limitato per quota: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">VPN ibrida attiva: interrompi la sessione ibrida per modificare le regole per app.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">Su Android 7–9 alcune ROM limitano la lettura di /proc/net per UID quando si combinano regole Consenti e Blocca.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d bloccate · %2$d limitate · %3$d consentite</string>
+    <string name="vpn_hybrid_certified_badge">Certificata</string>
+    <string name="vpn_hybrid_not_certified_notice">Verifica runtime non riuscita su questa rete. I limiti passano in modo sicuro a blocco o consenti.</string>
+</resources>

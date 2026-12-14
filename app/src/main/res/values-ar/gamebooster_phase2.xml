@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">الحد الأقصى لتراكم VIP: 24 ساعة.</string>
+    <string name="gb3_vip_watch_2h">شاهد إعلاناً واحصل على ساعتين VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">كل إعلان بمكافأة مؤكد يضيف ساعتين VIP. الحد: %1$d إعلاناً يومياً و24 ساعة متراكمة. يجب أن يؤكد الخادم المكافأة.</string>
+    <string name="gb3_vip_active_message">VIP نشط. كل إعلان مؤكد يضيف ساعتين بحد أقصى رصيد 24 ساعة.</string>
+    <string name="gb3_vip_inactive_message">شاهد إعلاناً طوعياً لفتح ساعتين VIP بعد تأكيد الخادم.</string>
+    <string name="gb3_vip_expired_label">انتهى VIP</string>
+    <string name="gb3_vip_expired_message">انتهت مدة VIP. لا يوجد رصيد نشط متبقٍ.</string>
+    <string name="gb3_vip_cap_reached">لا توجد مساحة كافية لمكافأة كاملة مدتها ساعتان. حد الرصيد: 24 ساعة.</string>
+    <string name="gb3_vip_reward_confirmed">تم تأكيد المكافأة: أضيفت ساعتان VIP.</string>
+    <string name="gb3_vip_ad_closed_without_reward">تم إغلاق الإعلان قبل استحقاق المكافأة. لم يُضف أي وقت VIP.</string>
+    <string name="gb3_focus_title">بلا مقاطعات</string>
+    <string name="gb3_focus_subtitle">تفعيل عدم الإزعاج أثناء اللعب؛ يتطلب إذن Android.</string>
+    <string name="gb3_shield_title">درع الألعاب التلقائي (VIP)</string>
+    <string name="gb3_shield_subtitle">عند بدء لعبة، يمنع وصول الشبكة للتطبيقات المحددة في الدرع. امنح إذن VPN أولاً.</string>
+    <string name="gb3_focus_not_allowed">بلا مقاطعات: امنح إذن عدم الإزعاج من شاشة الأذونات.</string>
+    <string name="gb3_shield_unavailable">درع الألعاب: افتح الدرع واختر التطبيقات وامنح إذن VPN أولاً.</string>
+    <string name="gb3_shield_requested">درع الألعاب: تم طلب الحظر التلقائي للتطبيقات المحددة.</string>
+    <string name="gb3_focus_applied">بلا مقاطعات: تم تفعيل وضع عدم الإزعاج والتحقق منه.</string>
+    <string name="gb3_session_auto_note">تُستعاد تغييرات الجلسة المؤقتة عند اكتشاف انتهاء اللعب. عند الحاجة استخدم استعادة الكل.</string>
+</resources>

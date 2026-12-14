@@ -1,0 +1,19 @@
+<resources>
+    <string name="platform_thermal_wait">Esperando el siguiente intervalo de lectura del margen térmico.</string>
+    <string name="platform_adpf_title">ADPF para esta app</string>
+    <string name="platform_freezer_title">Detección de freezer</string>
+    <string name="platform_oem_title">Detección de carga OEM y bypass</string>
+    <string name="platform_scope">Capacidades de plataforma observadas con el canal %1$s</string>
+    <string name="platform_game">Game Mode para GameBooster: %1$s. El soporte de otros paquetes requiere consultar cada juego.</string>
+    <string name="platform_adpf">Intervalo ADPF preferido (ns): %1$s. Esta API actúa sobre la app que la invoca.</string>
+    <string name="platform_thermal">Margen térmico: %1$s. Estado térmico: %2$s</string>
+    <string name="platform_dns_freezer">Configuración DNS privado: %1$s. Configuración del freezer de apps en caché: %2$s</string>
+    <string name="platform_candidates">Candidatos de kernel y OEM. Un nodo legible o escribible no verifica bypass de carga ni autoriza un cambio.</string>
+    <string name="platform_node">%1$s — %2$s. Valor leído: %3$s. Permiso de escritura informado: %4$s</string>
+    <string name="platform_root">Implementación de Root: %1$s. Evidencia de versión: %2$s</string>
+    <string name="compat_gate_title">Comprobación de compatibilidad</string>
+    <string name="compat_gate_unknown">No se pudo verificar la operación o la capacidad del dispositivo.</string>
+    <string name="compat_gate_channel">El canal seleccionado no está disponible o cambió su UID. Autorízalo de nuevo.</string>
+    <string name="compat_gate_permission">Concede el permiso requerido por esta función antes de aplicarla.</string>
+    <string name="compat_gate_selection">El dispositivo no anuncia el valor solicitado.</string>
+</resources>

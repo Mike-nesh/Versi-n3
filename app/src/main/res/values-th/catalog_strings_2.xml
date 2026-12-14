@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">ปกป้องการบันทึกและสตรีมมิง</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">เพิ่มแอปบันทึกที่รู้จักลงในรายการยกเว้น แก้ไขได้จากรายการแอปที่อนุญาต</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">ปิดการสั่นตอบสนอง</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; ไม่ได้ควบคุมการสั่นภายในตัวเกม</string>
+    <string name="catalog_touch_boost_204" formatted="false">Touch boost</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">การควบคุมการตอบสนองการสัมผัสเฉพาะของ OEM</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">ไม่มีอะแดปเตอร์ OEM ที่ยืนยันแล้ว multi_press_timeout ไม่ใช่ touch boost</string>
+    <string name="catalog_touch_sampling_207" formatted="false">อัตราสุ่มการสัมผัส</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">ความถี่การสุ่มของตัวควบคุมการสัมผัส OEM</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">ไม่มีอะแดปเตอร์ OEM ที่ยืนยันแล้ว long_press_timeout ไม่ได้เปลี่ยนความถี่สุ่มการสัมผัส</string>
+    <string name="catalog_edge_gestures_210" formatted="false">ท่าทางขอบหน้าจอ</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">การตั้งค่าพื้นที่ท่าทางสัมผัสของ OEM</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">ไม่มีการตั้งค่าส่วนกลางที่ใช้ได้ทั่วไปซึ่งผ่านการตรวจสอบแล้ว</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">จับภาพหน้าจอสามนิ้ว</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">การตั้งค่าบริการท่าทางสัมผัสของ OEM</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">ยังขาดอะแดปเตอร์เฉพาะรุ่นและเวอร์ชัน</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">ปิดเสียงสัมผัส</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Settings.System sound_effects_enabled=0 พร้อมสแนปช็อตและการอ่านตรวจสอบซ้ำ</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM ปลดปล่อยบล็อกพื้นที่จัดเก็บที่ว่างอยู่</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">ไม่สามารถย้อนกลับผ่านสแนปช็อตการตั้งค่า ไม่พร้อมใช้งานระหว่างเซสชัน</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">ล้างแคชเชเดอร์</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">ลบไฟล์แคชของไดรเวอร์และเกม</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">จะไม่ลบข้อมูลหากไม่มีสำเนาที่กู้คืนได้และไฟล์ที่ระบุชัดเจน ถูกปิดใช้งานอยู่</string>
+    <string name="catalog_aot_compilation_224" formatted="false">การคอมไพล์แบบ AOT</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">cmd package compile โดยใช้ฟิลเตอร์ speed หรือ speed-profile</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">ไม่สามารถย้อนกลับไฟล์ที่คอมไพล์แล้วได้อย่างสมบูรณ์ จึงแยกออกจากเซสชันที่ย้อนกลับได้</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: การสัมผัส Game Turbo</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">การตั้งค่าการสัมผัสของบริการ Game Turbo</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">ยังขาดอะแดปเตอร์ที่ผ่านการตรวจสอบ ไม่แทนที่ด้วยการตั้งค่าเวลาการกด</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: อัตรารีเฟรชสูง</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">นโยบายอัตรารีเฟรชเฉพาะของ One UI</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">ยังขาดอะแดปเตอร์เฉพาะเวอร์ชัน อัตรามาตรฐานอยู่ในหมวด อัตรารีเฟรชหน้าจอ</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: ประสิทธิภาพ</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">โปรไฟล์ประสิทธิภาพบริการของ OEM</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">ยังขาดอะแดปเตอร์ที่ยืนยันสำหรับรุ่นและเฟิร์มแวร์นี้</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">โปรไฟล์บริการ Game Time</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">สถานะการกู้คืนเซสชันและเมื่อเปิดเครื่อง</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">อ่านบันทึกที่ค้างอยู่ กู้คืนอัตโนมัติเมื่อเซสชันสิ้นสุด และลองใหม่เมื่อเปิดเครื่อง</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">ตรวจสอบโหมดปลอดภัยที่ย้อนกลับได้</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">อ่านนโยบายบังคับเกี่ยวกับสแนปช็อต การยืนยัน และการย้อนกลับ ไม่สามารถปิดใช้งานได้</string>
+    <string name="catalog_global_restoration_242" formatted="false">การกู้คืนทั้งหมด</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator จบเซสชันและกู้คืนบันทึกที่ค้างอยู่ ใช้งานได้โดยไม่ต้องมี VIP</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">การตรวจสอบการเชื่อมต่อ</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: การส่งผ่านที่ใช้งาน ความสามารถอินเทอร์เน็ต และการยืนยันของระบบ</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">การตรวจสอบสิทธิ์</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">การเข้าถึงการใช้งาน นโยบายการแจ้งเตือน และโอเวอร์เลย์ อ่านค่าโดยไม่ขอสิทธิ์พิเศษ</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">การตรวจสอบความเข้ากันได้ของเกม</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager ตรวจสอบการติดตั้ง ความพร้อมในการเปิดใช้ และหมวดหมู่เกม</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">การตรวจสอบความร้อน</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus ไม่คาดเดาอุณหภูมิ CPU จากแบตเตอรี่</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">ลำดับความสำคัญ nice และ oom_score_adj</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">อ่านโปรเซสเกมใน /proc ตรวจสอบ starttime ก่อนและหลังเพื่อตรวจจับการใช้ PID ซ้ำ</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">อยู่นอกแค็ตตาล็อก</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">ตัวระบุแบบเก่าที่ไม่มีการทำงานโดยตรง</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">เลือกฟังก์ชันที่รวมไว้ซึ่งตรงกันในแค็ตตาล็อก</string>
+</resources>

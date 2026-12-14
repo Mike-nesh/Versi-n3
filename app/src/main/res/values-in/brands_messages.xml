@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">Google Pixel terdeteksi (%1$s).</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">Dukungan Thermal Headroom, ADPF, dan Mode Game harus diperiksa pada firmware ini.</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">Perangkat POCO terdeteksi (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">Jika operasi ADB Shell ditolak di POCO, periksa Debugging USB (Pengaturan keamanan) di Opsi Pengembang jika ROM menyediakannya.</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">Profil POCO Game Turbo yang aktif dapat menimpa laju penyegaran yang diminta.</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI &amp; HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">Perangkat Xiaomi/Redmi terdeteksi (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">Jika operasi ADB Shell ditolak di HyperOS atau MIUI, periksa Debugging USB (Pengaturan keamanan) jika tersedia.</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">Perlindungan termal sistem dapat membatasi laju penyegaran selama bermain game.</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">Adaptor Samsung One UI</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">Perangkat Samsung terdeteksi (%1$s).</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">Kebijakan game dan tampilan One UI dapat memengaruhi laju penyegaran yang aktif.</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">Ketersediaan Mode Game dan ADPF bergantung pada perangkat dan game.</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">Perangkat Motorola terdeteksi (%1$s).</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">Akses ADB Shell bergantung pada operasi dan firmware yang terpasang.</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">Jika Moto Gametime sudah menampilkan monitor, Anda dapat memilih overlay mana yang akan ditampilkan.</string>
+</resources>

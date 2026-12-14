@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">Anında reddedilen bağlantılar</string>
+    <string name="neo_vpn_stat_apps">Engellenen uygulamalar</string>
+    <string name="neo_vpn_stat_monitored">İzlenen uygulamalar</string>
+    <string name="neo_vpn_stat_dropped">Atılan paketler</string>
+    <string name="neo_vpn_stat_mode">Görsel mod</string>
+    <string name="neo_vpn_tier_lite">Hafif</string>
+    <string name="neo_vpn_tier_balanced">Dengeli</string>
+    <string name="neo_vpn_tier_ultra">Ultra</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d çekirdek</string>
+    <string name="neo_vpn_oem_title">%1$s arka planda VPN bağlantısını kapatabilir</string>
+    <string name="neo_vpn_oem_body">Ekran kapalıyken güvenlik duvarının çalışmaya devam etmesi için bu uygulamaya otomatik başlatma ve kısıtlamasız pil kullanımı izni verin.</string>
+    <string name="neo_vpn_oem_action">Arka plan ayarlarını aç</string>
+    <string name="neo_vpn_inspected_bytes">İncelenen trafik: %1$s</string>
+    <string name="neo_vpn_inspected_packets">İncelenen paketler · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

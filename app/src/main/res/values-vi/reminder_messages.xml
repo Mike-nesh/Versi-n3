@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Trò chơi</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Không có yêu cầu nhắc nhở</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Chọn từ 1 đến 240 phút, hoặc 0 để tắt lời nhắc.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Không thể lưu cài đặt.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Đã tắt lời nhắc và hủy bộ hẹn giờ.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Đã lưu chu kỳ. Hãy cho phép thông báo và kiểm tra cài đặt kênh để nhận lời nhắc.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">Bộ hẹn giờ chạy mỗi %1$d phút trong phiên đang hoạt động. Việc gửi thông báo chưa được xác minh.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Đã lưu chu kỳ cho phiên giám sát tiếp theo. Hiện không có bộ hẹn giờ phiên nào đang chạy.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Nhắc nhở nghỉ ngơi</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Lời nhắc tùy chọn trong phiên chơi game</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Đã đến lúc nghỉ ngơi</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Bạn đã chơi thêm một khoảng thời gian trong %1$s. Hãy cân nhắc nghỉ ngơi.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Đã yêu cầu thông báo. Khả năng hiển thị phụ thuộc vào cài đặt thông báo Android và chế độ Không làm phiền.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Không thể yêu cầu lời nhắc: %1$s</string>
+</resources>

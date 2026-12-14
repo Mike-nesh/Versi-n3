@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Activated</string>
+    <string name="phase3_restore_all_button">Restore all</string>
+    <string name="phase3_n2_title">Hide notifications from other apps</string>
+    <string name="phase3_n5_title">Limited brightness while gaming</string>
+    <string name="phase3_n6_title">Keep GameBooster active</string>
+    <string name="phase3_n7_title">No haptics or touch sounds</string>
+    <string name="phase3_reason_notification_listener">Requires Notification Listener access to filter other apps.</string>
+    <string name="phase3_notification_irreversible_warning">With your notification access permission, GameBooster may dismiss new notifications from other apps while a game session is active. Previously dismissed notifications cannot be restored. Turning this option off only stops future dismissals. Proceed?</string>
+    <string name="phase3_reason_write_settings">Requires Modify system settings permission.</string>
+    <string name="phase3_reason_battery_opt">Requires battery optimization exemption.</string>
+</resources>

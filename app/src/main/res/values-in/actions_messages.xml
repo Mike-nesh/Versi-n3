@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">Daftar pengecualian aplikasi</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit diikuti verifikasi pembacaan ulang</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">Pilih dan simpan profil game terlebih dahulu.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">Konfigurasi profil</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">Prasetel disimpan. Pengaturan berlaku saat sesi dimulai dengan mode yang dipilih.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nKonfigurasi disimpan. Pengaturan berizin khusus belum diterapkan. Prasetel suhu menggunakan pembacaan saat ini.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">Lindungi aplikasi perekaman yang dikenal</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">Daftar pengecualian permanen. Perekaman tetap berlanjut.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">Jurnal pemulihan tertunda: %1$s. Layanan memulihkan pengaturan saat sesi berakhir dan mencoba lagi saat startup. Paksa berhenti dapat menunda pemulihan.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">Pengamanan wajib aktif. Penulisan yang diaktifkan memakai snapshot, pembacaan ulang, dan pemulihan. Perlindungan ini berlaku di setiap mode.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">Pengaturan dibuka. Anda dapat mengubah mode pesawat secara manual. GameBooster tidak mengubahnya dan tidak akan memulihkannya secara otomatis.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Status termal Android: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">Perlindungan sesi telah dievaluasi. Periksa laporan pemulihan.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">Pembacaan tunggal. Ini tidak mengukur suhu CPU atau membuktikan peningkatan.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">Tidak dapat membaca jaringan aktif.</string>
+    <string name="actions_message_mobile_15" formatted="false">Seluler</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"Transpor=%1$s; Internet=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">tervalidasi=%1$s. Ini tidak mengukur ping.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">Akses Penggunaan=%1$s; Jangan Ganggu=%2$s; overlay=%3$s. Tidak ada izin atau akses Root yang diminta.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"Terpasang=true; dapat dibuka=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">kategori game=%1$s. Kategori ini tidak menjamin dukungan Mode Game.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">Diagnostik tidak dikenal.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">Kueri katalog</string>
+    <string name="actions_message_public_android_api_23" formatted="false">API publik Android</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">Perubahan konfigurasi tidak dapat dikonfirmasi.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">Hentikan overlay</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop dan konfirmasi layanan</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">Izin overlay</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">Berikan izin lalu coba terapkan lagi.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">Tidak dapat menyimpan konfigurasi overlay.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">Konfigurasi overlay</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">Preferensi dan konfirmasi OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS hanya ditampilkan saat data terukur tersedia. Pembacaan jaringan mengukur koneksi TCP ke 1.1.1.1:443, bukan ke server game.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">Tidak dapat membaca status lengkap DNS pribadi. Pengaturan dibiarkan tidak berubah.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Tidak dapat membaca Settings.Global.%1$s.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Baca dari Settings.Global.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">Mode \'unknown\' bukan target yang valid.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">Masukkan nama domain lengkap (FQDN) untuk DNS pribadi, misalnya dns.example.com.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">Nama host sebelumnya tidak dapat dipulihkan dengan aman.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Akses Root terverifikasi diperlukan untuk mengubah Settings.Global.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Akses Root terverifikasi diperlukan untuk memulihkan Settings.Global.</string>
+</resources>

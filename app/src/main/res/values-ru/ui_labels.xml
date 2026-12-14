@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">Поиск инструментов</string>
+    <string name="ui_take_break">Сделайте перерыв</string>
+    <string name="ui_break_minutes">Интервал в минутах</string>
+    <string name="ui_break_range">От 1 до 240. Нажмите Сохранить, чтобы включить напоминание.</string>
+    <string name="ui_break_policy">Напоминания срабатывают во время сессии и учитывают режим «Не беспокоить» и настройки Android.</string>
+    <string name="ui_search_game">Поиск игр</string>
+    <string name="ui_refresh_library">Обновить библиотеку</string>
+    <string name="ui_remove_from_collection">Удалить из коллекции</string>
+    <string name="ui_add_game">Добавить игру</string>
+    <string name="ui_choose_installed_app">Выберите установленное приложение.</string>
+    <string name="ui_search_app">Поиск приложений</string>
+    <string name="ui_package_name">Имя пакета</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Добавить в коллекцию</string>
+    <string name="ui_permissions_revocable">Вы можете проверить или отозвать любое разрешение в настройках Android.</string>
+    <string name="ui_recover_profiles">Восстановить профили</string>
+    <string name="ui_recover_profiles_explanation">Копия повреждённого файла будет сохранена, а список профилей создан заново пустым. Системные настройки не изменятся.</string>
+    <string name="ui_backup_and_reset">Сохранить копию и сбросить</string>
+    <string name="ui_profile_autosave">Параметры ниже сохраняются автоматически при изменении. Сохранение пока не применяет системных настроек.</string>
+    <string name="ui_competitive_profile_request" formatted="false">Запрашивает 120 Гц, масштаб 85%, DNS Cloudflare и «Не беспокоить». Поддержка зависит от экрана и игры.</string>
+    <string name="ui_low_load_profile_request">Запрашивает 60 Гц и пониженное разрешение для снижения графической и тепловой нагрузки.</string>
+    <string name="ui_frames_resolution">Кадры и разрешение</string>
+    <string name="ui_requested_game_mode">Запрошенный игровой режим</string>
+    <string name="ui_preferred_refresh_hz">Предпочтительная частота обновления (Гц)</string>
+    <string name="ui_unchanged">Без изменений</string>
+    <string name="ui_requested_fps_limit">Запрошенный лимит FPS</string>
+    <string name="ui_no_extra_limit">Без доп. ограничения</string>
+    <string name="ui_game_resolution">Разрешение игры</string>
+    <string name="ui_resolution_tradeoff">Более низкое разрешение меняет чёткость и нагрузку на графику. Проверьте эффект замером; игра может игнорировать этот параметр.</string>
+    <string name="ui_network_focus">Сеть и концентрация</string>
+    <string name="ui_profile_private_dns">Частный DNS профиля</string>
+    <string name="ui_dnd_session">Не беспокоить во время сессии</string>
+    <string name="ui_dnd_permission_explanation">Требуется доступ к режиму «Не беспокоить». Учитывает приоритетные прерывания, разрешённые в Android.</string>
+    <string name="ui_overlay_position">Положение монитора</string>
+    <string name="ui_consent_form_explanation">Параметры согласия при необходимости управляются через форму Google.</string>
+    <string name="ui_available_time">Доступное время</string>
+    <string name="ui_reward_history_explanation">Включает подтверждённые награды и попытки, ожидающие проверки.</string>
+    <string name="ui_more_game_options">Больше опций для вашей игры</string>
+    <string name="ui_device_options_explanation">Параметры экрана, графики и управление ЦП/ГП при наличии поддержки устройством.</string>
+    <string name="ui_vip_not_permission">Пропуск не даёт Root-прав и не включает беспроводную отладку. Авторизуйте их отдельно.</string>
+    <string name="ui_reward_confirmation">Как начисляются награды</string>
+    <string name="ui_reward_pending_explanation">Если подтверждение задерживается, обновите баланс перед просмотром следующей рекламы.</string>
+    <string name="ui_ads_privacy">Конфиденциальность рекламы</string>
+    <string name="ui_reward_ads_opt_in">Реклама с наградой показывается только по вашему запросу.</string>
+    <string name="ui_consent_not_automatic">Включение этого параметра не даёт согласия за вас. SDK повторно проверит ваш выбор.</string>
+    <string name="ui_app_package_example">Пакет приложения, например com.example.app</string>
+</resources>

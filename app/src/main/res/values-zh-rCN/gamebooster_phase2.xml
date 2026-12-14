@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP 累计时长上限：24 小时。</string>
+    <string name="gb3_vip_watch_2h">观看广告解锁 2 小时 VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">每次经确认的激励广告可增加 2 小时 VIP。每日上限：%1$d 次广告，最多累计 24 小时。奖励需经服务器验证。</string>
+    <string name="gb3_vip_active_message">VIP 已生效。每次确认广告可增加 2 小时，最高累计 24 小时。</string>
+    <string name="gb3_vip_inactive_message">自愿观看一次广告并在服务器确认后，即可解锁 2 小时 VIP。</string>
+    <string name="gb3_vip_expired_label">VIP 已过期</string>
+    <string name="gb3_vip_expired_message">VIP 时长已过期。当前无剩余可用时间。</string>
+    <string name="gb3_vip_cap_reached">剩余空间不足以容纳完整的 2 小时奖励。累计上限为 24 小时。</string>
+    <string name="gb3_vip_reward_confirmed">奖励已确认：已增加 2 小时 VIP。</string>
+    <string name="gb3_vip_ad_closed_without_reward">您在获得奖励前关闭了广告，未能增加 VIP 时长。</string>
+    <string name="gb3_focus_title">免打扰</string>
+    <string name="gb3_focus_subtitle">游戏期间启用勿扰模式；需要授予 Android 权限。</string>
+    <string name="gb3_shield_title">自动游戏护盾 (VIP)</string>
+    <string name="gb3_shield_subtitle">启动游戏时屏蔽在护盾中选定应用的网络访问。请先授予 VPN 权限。</string>
+    <string name="gb3_focus_not_allowed">免打扰：请在“权限”中授予勿扰访问权限。</string>
+    <string name="gb3_shield_unavailable">游戏护盾：请先打开护盾选择应用并授予 VPN 权限。</string>
+    <string name="gb3_shield_requested">游戏护盾：已为所选应用请求自动网络屏蔽。</string>
+    <string name="gb3_focus_applied">免打扰：已启用并验证勿扰模式。</string>
+    <string name="gb3_session_auto_note">检测到游戏会话结束时，临时会话更改会自动恢复。如有需要，请点击“全部恢复”。</string>
+</resources>

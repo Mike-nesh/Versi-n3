@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preset_unknown">إعداد مسبق غير معروف</string>
+    <string name="outcome_not_executed">لم يُنفّذ</string>
+    <string name="outcome_applied">تم التطبيق</string>
+    <string name="outcome_partial">طُبّق جزئياً</string>
+    <string name="outcome_failed">فشل</string>
+</resources>

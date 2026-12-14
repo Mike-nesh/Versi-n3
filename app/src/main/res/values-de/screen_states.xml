@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">Deine Sammlung beginnt hier</string>
+    <string name="screen_no_matches">Keine Treffer</string>
+    <string name="screen_collection_hint">Füge deine installierten Spiele hinzu, um sie an einem Ort zu finden.</string>
+    <string name="screen_search_hint">Versuche einen anderen Namen oder füge das Spiel manuell hinzu.</string>
+    <string name="screen_added_manually">Von dir hinzugefügt</string>
+    <string name="screen_installed_game">Installiertes Spiel</string>
+    <string name="screen_battery_temp_short">Akkutemp.</string>
+    <string name="screen_free_ram">Freier RAM</string>
+    <string name="screen_no_reading">Kein Messwert</string>
+    <string name="screen_granted">Erteilt</string>
+    <string name="screen_not_granted">Nicht erteilt</string>
+    <string name="screen_attention_needed">Erfordert Aufmerksamkeit</string>
+    <string name="screen_review_permission">Berechtigung prüfen</string>
+    <string name="screen_open_settings">Einstellungen öffnen</string>
+    <string name="screen_requires_root">Erfordert Root</string>
+    <string name="screen_requires_verified_shell_or_root">Erfordert geprüfte ADB-Shell oder Root</string>
+    <string name="screen_requires_game">Erfordert ein ausgewähltes Spiel</string>
+    <string name="screen_top_left">Oben links</string>
+    <string name="screen_top_right">Oben rechts</string>
+    <string name="screen_bottom_left">Unten links</string>
+    <string name="screen_bottom_right">Unten rechts</string>
+    <string name="screen_vip_active">VIP aktiv</string>
+    <string name="screen_no_active_time">Keine aktive Zeit</string>
+    <string name="screen_preparing_ad">Werbung wird vorbereitet…</string>
+    <string name="screen_hide_options">Optionen ausblenden</string>
+    <string name="screen_manage_preferences">Präferenzen verwalten</string>
+    <string name="screen_no_changes">Keine Änderungen</string>
+    <string name="screen_game_fps">Spiel-FPS</string>
+    <string name="screen_original_resolution">Originalauflösung</string>
+    <string name="screen_selected">Ausgewählt</string>
+    <string name="screen_use_profile">Dieses Profil nutzen</string>
+    <string name="screen_floating_monitor">Schwebender Monitor</string>
+    <string name="screen_readings_while_playing">Messwerte während des Spielens ansehen.</string>
+    <string name="screen_permission_granted">Berechtigung erteilt</string>
+    <string name="screen_overlay_permission_needed">Überlagerungsberechtigung erforderlich</string>
+    <string name="screen_requires_vip">Erfordert VIP</string>
+</resources>

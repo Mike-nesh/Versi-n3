@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Game</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">No reminder requested</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Choose 1 to 240 minutes, or 0 to turn reminders off.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Could not save the settings.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Reminders disabled and timer canceled.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Interval saved. Allow notifications and check the channel settings to receive reminders.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">The timer runs every %1$d minute during an active session. Notification delivery is unverified.</item>
+        <item quantity="other">The timer runs every %1$d minutes during an active session. Notification delivery is unverified.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Interval saved for the next monitored session. No session timer is currently active.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Break reminders</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Optional reminders during a gaming session</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Time for a break</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">You have played another interval in %1$s. Consider taking a break.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Notification requested. Visibility depends on Android notification settings and Do Not Disturb.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Could not request the reminder: %1$s</string>
+</resources>

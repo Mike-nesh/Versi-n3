@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">노드 없음: %1$s</string>
+    <string name="ipc_diagnostic_1">노드 경로가 거부됨</string>
+    <string name="ipc_diagnostic_2">노드를 읽을 수 없음</string>
+    <string name="ipc_diagnostic_3">노드에 쓸 수 없음</string>
+    <string name="ipc_diagnostic_4">디렉터리 누락</string>
+    <string name="ipc_diagnostic_5">디렉터리 경로가 거부됨</string>
+    <string name="ipc_diagnostic_6">디렉터리 목록이 제한을 초과함</string>
+    <string name="ipc_diagnostic_7">드라이버가 값을 제공하지 않음</string>
+    <string name="ipc_diagnostic_8">요청한 주파수가 설정된 제한을 초과함</string>
+    <string name="ipc_diagnostic_9">드라이버 옵션을 읽을 수 없음</string>
+    <string name="ipc_diagnostic_10">프로세스 출력이 제한을 초과했습니다.</string>
+    <string name="ipc_unauthorized">승인되지 않은 IPC 호출자</string>
+    <string name="ipc_root_required">Root 필요</string>
+    <string name="ipc_timeout">실행 시간 초과</string>
+    <string name="ipc_failed">IPC 실패</string>
+    <string name="ipc_null_binding">널 서비스 바인딩</string>
+    <string name="ipc_service_died">서비스가 종료됨</string>
+</resources>

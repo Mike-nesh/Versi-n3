@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Juego</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Sin solicitud de recordatorio</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Intervalo no valido: usa 0 para desactivar o de 1 a 240 minutos.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">No se pudo guardar la configuracion.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Recordatorios desactivados; temporizador cancelado.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Intervalo guardado. Falta permiso de notificaciones o el canal esta bloqueado; no se confirma un aviso visible.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">El temporizador se activa cada %1$d minuto durante la sesión. La entrega de la notificación está sin verificar.</item>
+        <item quantity="many">El temporizador se activa cada %1$d minutos durante la sesión. La entrega de la notificación está sin verificar.</item>
+        <item quantity="other">El temporizador se activa cada %1$d minutos durante la sesión. La entrega de la notificación está sin verificar.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Intervalo guardado para la siguiente sesion monitorizada. No hay temporizador de sesion activo ahora.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Recordatorios de descanso</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Avisos opcionales durante una sesion de juego</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Momento de una pausa</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Llevas otra etapa de juego en %1$s. Considera descansar.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Solicitud de notificacion enviada a Android; visibilidad no comprobada y sujeta a No molestar.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">No se pudo solicitar el aviso: %1$s</string>
+</resources>

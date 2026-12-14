@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">OUTILS DU DAEMON</string>
+    <string name="daemon_tools_title">Commandes avec données</string>
+    <string name="daemon_tools_subtitle">Envoyez des commandes avec données au daemon natif et lisez sa réponse : manette, toucher virtuel, audio, réseau, fréquence d’images et plus. Les commandes de contrôle exigent le daemon Root.</string>
+    <string name="daemon_tools_send">ENVOYER</string>
+    <string name="daemon_tools_sending">ENVOI…</string>
+    <string name="daemon_tools_invalid">Vérifiez les champs : sans ; ni = et la commande entière tient dans 256 octets.</string>
+    <string name="daemon_tools_rejected">Le daemon a refusé la commande : %1$s</string>
+    <string name="daemon_tools_error">Impossible de joindre le daemon (%1$s)</string>
+</resources>

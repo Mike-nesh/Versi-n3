@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">VPN TCP/UDP lai</string>
+    <string name="vpn_hybrid_launch_ready">Truyền tải lai cục bộ đã vượt qua các cổng kiểm chứng cấu hình. Chỉ khởi động sau khi cấp quyền VPN Android; chuyển chế độ yêu cầu dừng đường hầm trước đó.</string>
+    <string name="vpn_hybrid_launch_local_scope">Chỉ xử lý cục bộ trên thiết bị: lưu lượng của ứng dụng được chọn được xử lý tại đây và lưu lượng được phép dùng mạng hiện tại của bạn. Không có máy chủ VPN từ xa, đường hầm mã hóa từ xa hay thay đổi IP công khai. Đây là tính năng tường lửa/kiểm soát lưu lượng, không phải VPN ẩn danh.</string>
+    <string name="vpn_hybrid_launch_action">Khởi động chế độ lai cục bộ đã xác minh</string>
+    <string name="vpn_hybrid_stop_action">Dừng VPN lai</string>
+    <string name="vpn_hybrid_active_badge">VPN lai đang hoạt động</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Đang giám sát: %1$d · Đã chặn: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Cấu hình ít nhất một quy tắc ứng dụng (ALLOW, THROTTLE hoặc BLOCK) trước khi khởi động VPN lai.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Dừng đường hầm VPN đang chạy hoặc kết thúc phiên trò chơi trước khi chuyển sang chế độ lai.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Kết nối trực tiếp: %1$d TCP · %2$d UDP · %3$d UID bị giới hạn</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d lần trúng bộ nhớ đệm · %2$d tên miền bị chặn</string>
+    <string name="vpn_hybrid_stats_shaping">Lưu lượng socket theo hạn mức: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">VPN kết hợp đang bật: hãy dừng phiên kết hợp để chỉnh sửa quy tắc từng ứng dụng.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">Trên Android 7–9 một số ROM hạn chế đọc /proc/net theo UID khi trộn quy tắc Cho phép và Chặn.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d bị chặn · %2$d bị giới hạn · %3$d được phép</string>
+    <string name="vpn_hybrid_certified_badge">Đã chứng nhận</string>
+    <string name="vpn_hybrid_not_certified_notice">Xác minh thực thi thất bại trên mạng này. Quy tắc giới hạn chuyển an toàn sang chặn hoặc cho phép.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">لم يتم رصد أي قفل لمعدل التحديث.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">توفير البطارية مفعّل. تعمل الشاشة على %1$s Hz وتدعم حتى %2$s Hz.</string>
+    <string name="display_lock_battery_active">توفير البطارية مفعّل. يقيّد بعض المصنّعين معدل التحديث في هذا الوضع.</string>
+    <string name="display_lock_thermal">الحالة الحرارية للنظام هي %1$s (متوسطة أو أعلى). قد يخفض Android أو المصنّع معدل التحديث لتبريد الجهاز.</string>
+    <string name="display_lock_peak">الإعداد Settings.System.%1$s يساوي %2$s Hz، أقل من الحد الأقصى للشاشة (%3$s Hz).</string>
+    <string name="display_lock_minimum">الإعداد Settings.System.%1$s يساوي %2$s Hz، أعلى من أدنى معدل مدعوم (%3$s Hz).</string>
+    <string name="display_lock_oem">تم العثور على إعداد %1$s: %2$s = %3$s. يعتمد معناه على الشركة المصنّعة. المعدل الحالي %4$s Hz والأقصى %5$s Hz.</string>
+    <string name="display_lock_variable">قد تدعم الشاشة معدل تحديث متغيراً، لذا قد يكون هذا السلوك طبيعياً.</string>
+    <string name="display_lock_adaptive">قد يكون هذا طبيعياً عندما لا يتطلب المحتوى معدل إطارات أعلى.</string>
+    <string name="display_lock_below">المعدل الحالي (%1$s Hz) أقل من الحد الأقصى المدعوم (%2$s Hz). %3$s</string>
+</resources>

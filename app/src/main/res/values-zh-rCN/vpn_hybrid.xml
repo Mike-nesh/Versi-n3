@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">单应用策略</string>
+    <string name="vpn_hybrid_policy_explanation">目前只有 BLOCK 为已激活的 VPN 引擎。BYPASS 和 ALLOW 直接使用正常网络；在完整代理验证通过前，THROTTLE 仅保存您的偏好限速。</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK、ALLOW、THROTTLE 与 BYPASS 均已就绪。启动混合 VPN 可转发 ALLOW、对 THROTTLE 限速并阻断 BLOCK；BYPASS 则保持在隧道之外。</string>
+    <string name="vpn_hybrid_hybrid_active">已验证的混合隧道运行中：BLOCK 阻断、ALLOW 转发、THROTTLE 按 UID 限速，BYPASS 直连网络。</string>
+    <string name="vpn_hybrid_hybrid_allow">流量正通过已验证的混合隧道转发。</string>
+    <string name="vpn_hybrid_hybrid_throttle">已在已验证的混合隧道中启用按 UID 带宽限制。</string>
+    <string name="vpn_hybrid_dns_active">混合隧道内部已激活本地 DNS 域名过滤；不会拦截加密的 DoT/DoH 查询。</string>
+    <string name="vpn_hybrid_mode_bypass">直连</string>
+    <string name="vpn_hybrid_mode_allow">允许</string>
+    <string name="vpn_hybrid_mode_throttle">限速</string>
+    <string name="vpn_hybrid_mode_block">拦截</string>
+    <string name="vpn_hybrid_mode_bypass_detail">直接连接；不经过本地 VPN。</string>
+    <string name="vpn_hybrid_mode_allow_detail">当前直连网络。ALLOW 代理正等待验证。</string>
+    <string name="vpn_hybrid_mode_allow_certified">当混合 VPN 运行时通过已验证的混合隧道路由。</string>
+    <string name="vpn_hybrid_mode_throttle_detail">速率已保存。带宽限制器尚未启用。</string>
+    <string name="vpn_hybrid_mode_throttle_certified">带宽限额已保存；当混合 VPN 运行时按 UID 强制执行。</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">启动混合 VPN 后将开始执行 THROTTLE 规则。</string>
+    <string name="vpn_hybrid_mode_block_detail">本地防火墙：所选应用将无法访问互联网。</string>
+    <string name="vpn_hybrid_rate_label">请求的带宽限制</string>
+    <string name="vpn_hybrid_custom_rate">每秒字节数 (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">保存速率</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">自定义</string>
+    <string name="vpn_hybrid_dns_header">本地 DNS 与隐私</string>
+    <string name="vpn_hybrid_dns_explanation_certified">保存用于对混合 VPN 内应用进行本地拦截的域名。不会更改 Android 私人 DNS，也不会拦截加密的 DoH/DoT 流量。</string>
+    <string name="vpn_hybrid_dns_toggle">启用域名拦截</string>
+    <string name="vpn_hybrid_dns_domains">域名，每行一个（例如 tracker.example.com）</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">已保存域名：%1$d 个。启动混合 VPN 时将生效本地 DNS 过滤器。</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">已保存域名：%1$d 个。本地 DNS 过滤仅对纳入 VPN 隧道的应用生效。</string>
+    <string name="vpn_hybrid_dns_save">保存 DNS 偏好设置</string>
+    <string name="vpn_hybrid_saving">正在保存…</string>
+    <string name="vpn_hybrid_block_switch">拦截</string>
+</resources>

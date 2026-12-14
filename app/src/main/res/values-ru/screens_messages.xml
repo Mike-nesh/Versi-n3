@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">Настройки конфиденциальности просмотрены. Чтобы снова запрашивать рекламу, выберите «Включить добровольную рекламу».</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">Не удалось сохранить настройки: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">Добровольная реклама включена. Заполните форму конфиденциальности при следующем запросе рекламы.</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">Не удалось включить рекламу: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">Реклама отключена, параметр сохранён.</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">Реклама отключена для этой сессии. Не удалось сохранить параметр: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Проверка наград и запрос рекламы…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">Частный DNS активен</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Не удалось завершить запрос. Нажмите «Обновить», чтобы проверить ожидающую награду.</string>
+</resources>

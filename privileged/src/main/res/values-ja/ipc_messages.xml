@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">ノードが存在しません: %1$s</string>
+    <string name="ipc_diagnostic_1">ノードパスが拒否されました</string>
+    <string name="ipc_diagnostic_2">ノードを読み取れません</string>
+    <string name="ipc_diagnostic_3">ノードに書き込めません</string>
+    <string name="ipc_diagnostic_4">ディレクトリが見つかりません</string>
+    <string name="ipc_diagnostic_5">ディレクトリパスが拒否されました</string>
+    <string name="ipc_diagnostic_6">ディレクトリ一覧が上限を超えています</string>
+    <string name="ipc_diagnostic_7">ドライバーが値を公開していません</string>
+    <string name="ipc_diagnostic_8">要求された周波数が設定上限を超えています</string>
+    <string name="ipc_diagnostic_9">ドライバーオプションを読み取れません</string>
+    <string name="ipc_diagnostic_10">プロセス出力が上限を超えました。</string>
+    <string name="ipc_unauthorized">未承認のIPC呼び出し元</string>
+    <string name="ipc_root_required">Rootが必要</string>
+    <string name="ipc_timeout">実行タイムアウト</string>
+    <string name="ipc_failed">IPC失敗</string>
+    <string name="ipc_null_binding">空のサービスバインディング</string>
+    <string name="ipc_service_died">サービスが終了しました</string>
+</resources>

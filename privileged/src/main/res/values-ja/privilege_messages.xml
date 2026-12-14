@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">システムの PATH に su バイナリが見つかりませんでした。</string>
+    <string name="root_probe_1">su バイナリは存在しますが、アクセスが拒否されたかタイムアウトしました。</string>
+    <string name="root_probe_2">Root が利用可能です (UID 0)。</string>
+    <string name="root_probe_3">コマンドは実効 UID %1$d を返しました。</string>
+    <string name="root_probe_4">Root Shell は UID 0 を確認しましたが、型付き RootService Binder は UID 0 を確認できませんでした。</string>
+    <string name="root_engine_not_requested">Root は要求されていません。</string>
+    <string name="root_engine_verifying">Root 権限と UID 0 を検証しています。</string>
+    <string name="root_engine_released">Root セッションを解放しました。</string>
+    <string name="root_engine_release_cancelled">確認前に Root セッションの解放がキャンセルされました。</string>
+    <string name="root_engine_release_failed">Root セッションの解放を確認できませんでした。</string>
+    <string name="root_engine_verification_cancelled">Root 検証がキャンセルされました。</string>
+    <string name="root_engine_verification_failed">Root 検証に失敗しました。</string>
+    <string name="root_engine_invalid_timeout">Root コマンドのタイムアウトが許可範囲外です。</string>
+    <string name="root_engine_operation_not_allowed">操作は型付き Root カタログに含まれていません。</string>
+    <string name="integrity_0">空のコマンドです。</string>
+    <string name="integrity_1">コマンドが %1$s 配下のゲームファイルを対象としています。</string>
+    <string name="integrity_2">コマンドに禁止された操作 %1$s が含まれています。</string>
+    <string name="integrity_3">コマンドはゲームファイルや注入機構を変更しません。</string>
+    <string name="integrity_4">対象パッケージが空です。</string>
+    <string name="integrity_5">GameBooster は破壊的操作で自身を対象にできません。</string>
+    <string name="integrity_6">有効な対象パッケージです。</string>
+    <string name="command_result_0">%1$s ms 後にタイムアウト</string>
+    <string name="command_result_1">終了コード %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

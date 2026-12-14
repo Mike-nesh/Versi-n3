@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Ağ arka ucu algılama</string>
+    <string name="probe_none">Yapılandırılan yok</string>
+    <string name="probe_observed">Gözlemlendi</string>
+    <string name="probe_authorization">ADB Shell UID: %1$s. Root kontrol edildi: %2$s. Root UID: %3$s. su yolu: %4$s</string>
+    <string name="probe_network_scope">Geçerli kullanıcı ve seçili kanal için salt okunur gözlemler. Komut yardımı ve ikili dosya sürümleri güvenlik duvarı yazma erişimini kanıtlamaz. Android diğer kullanıcıların VPN bağlantılarını gizleyebilir.</string>
+    <string name="probe_vpn">Görünür VPN: %1$s. Sahip UID: %2$s</string>
+    <string name="probe_lockdown">Her zaman açık VPN: %1$s. Kilitleme: %2$s</string>
+    <string name="probe_dns">Etkin özel DNS: %1$s. Ana bilgisayar adı: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Mobil veri: %2$s</string>
+    <string name="probe_packages">Paket listeleme: %1$s. Toplam: %2$s. Sistem paketleri: %3$s</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Asla optimize etme</string>
+    <string name="games_never_optimize_hint">Sistem ayarlarını değiştirmeden bu oyunu olduğu gibi açar.</string>
+    <string name="games_profile">Oyun profili</string>
+    <string name="games_launched_plain">«Asla optimize etme» açık olduğu için oyun optimizasyon olmadan açıldı.</string>
+    <string name="games_never_optimize_failed">«Asla optimize etme» seçimi kaydedilemedi.</string>
+    <string name="games_open_game">Oyunu aç</string>
+    <string name="games_open_failed">%1$s açılamadı. Kaldırılmış olabilir veya başlatıcısı yok.</string>
+    <string name="games_in_foreground">Ön planda</string>
+    <string name="games_delete_profile">Profili sil</string>
+    <string name="games_delete_profile_title">Bu profil silinsin mi?</string>
+    <string name="games_delete_profile_message">%1$s için kayıtlı ayarlar silinecek ve oyun varsayılan değerlere dönecek. Profil, oyunu bir sonraki açışınızda yeniden oluşturulur. «Asla optimize etme» seçimi değişmez.</string>
+    <string name="games_delete_profile_confirm">Sil</string>
+    <string name="games_delete_profile_busy">%1$s için etkin veya sona eren bir oturum var. Profilini silmeden önce oturumu bitirin.</string>
+    <string name="games_profile_deleted">%1$s profili silindi.</string>
+    <string name="games_delete_profile_failed">%1$s profili silinemedi.</string>
+    <string name="home_optimize_never">Bu oyun «Asla optimize etme» olarak ayarlı. Optimize etmek için Oyunlar sekmesinden kapatın.</string>
+    <string name="profiles_default_title">Varsayılan profil</string>
+    <string name="profiles_default_notice">Seçili oyun yok. Bu değerler yeni oyunlar için şablondur.</string>
+    <string name="profiles_change_game">Başka oyun seç</string>
+    <string name="profiles_enable_shell">Bu seçeneği açmak için ADB bağlantısı kurun.</string>
+    <string name="profiles_enable_root">Bu seçenek bu telefonda Root erişimi gerektirir.</string>
+    <string name="profiles_enable_unverified">Bu seçenek bu telefonda doğrulanamadı.</string>
+    <string name="profiles_enable_none">Bu seçenek bu telefonda kullanılamıyor.</string>
+    <string name="profiles_network_title">Ağ ve güvenlik duvarı</string>
+    <string name="profiles_network_hint">Oyun başına ağ erişimini engelleme Güvenlik Duvarı / VPN ekranında yönetilir. Oyun profilinin bir parçası değildir.</string>
+</resources>

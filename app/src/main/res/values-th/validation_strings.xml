@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">สเกลความละเอียด (%1$d%%) ต้องอยู่ระหว่าง %2$d%% ถึง %3$d%%</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">ความหนาแน่น (%1$d DPI) ต้องอยู่ระหว่าง %2$d ถึง %3$d DPI</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">FPS เป้าหมาย (%1$d) ต้องอยู่ระหว่าง %2$d ถึง %3$d</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ขนาด ZRAM (%1$d MB) ต้องอยู่ระหว่าง %2$d ถึง %3$d MB</string>
+    <string name="validation_profile_backup_missing">ไม่พบไฟล์โปรไฟล์ที่เสียหาย</string>
+</resources>

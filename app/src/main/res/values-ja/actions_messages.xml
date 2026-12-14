@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">許可アプリ一覧</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit と読み戻し検証</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">先にゲームプロファイルを選択して保存してください。</string>
+    <string name="actions_message_configure_profile_3" formatted="false">プロファイルを設定</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">プリセットを保存しました。選択したモードでセッションを開始すると有効になります。</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\n設定を保存しました。特権設定はまだ適用されていません。温度プリセットは現在の読み取り値を使用します。</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">既知の録画アプリを保護</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">永続的な除外リスト。録画は中断されません。</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">保留中の復元ジャーナル: %1$s。サービスはセッション終了時に設定を復元し、起動時に再試行します。強制停止すると復元が遅れる場合があります。</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">必須の保護機能が有効です。有効化された書き込みではスナップショット・読み戻し・復元を使用します。これらの保護はすべてのモードで適用されます。</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">設定を開きました。機内モードは手動で変更できます。GameBooster は変更しておらず、自動復元も行いません。</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Android のサーマル状態: %1$s。"</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">セッション保護を評価しました。復元レポートを確認してください。</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">単発の読み取り値です。CPU 温度の計測や性能向上の証明にはなりません。</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">有効なネットワークを読み取れませんでした。</string>
+    <string name="actions_message_mobile_15" formatted="false">モバイル</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"トランスポート=%1$s; インターネット=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">検証済み=%1$s。これは Ping を計測するものではありません。</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">使用状況へのアクセス=%1$s; サイレントモード=%2$s; オーバーレイ=%3$s。権限や Root アクセスは要求されていません。</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"インストール済み=true; 起動可能=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">ゲームカテゴリ=%1$s。このカテゴリはゲームモード対応を保証するものではありません。</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">不明な診断項目です。</string>
+    <string name="actions_message_catalog_query_22" formatted="false">カタログ照会</string>
+    <string name="actions_message_public_android_api_23" formatted="false">パブリック Android API</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">設定変更を確認できませんでした。</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">オーバーレイを停止</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop とサービス確認</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">オーバーレイ権限</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">権限を付与してから、もう一度適用してください。</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">オーバーレイ設定を保存できませんでした。</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">オーバーレイを設定</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">設定と OverlayService 確認</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS は実測データがある場合のみ表示されます。ネットワーク計測はゲームサーバーではなく 1.1.1.1:443 への TCP 接続を計測します。</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">プライベート DNS の完全な状態を読み取れませんでした。設定は変更されていません。</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Settings.Global.%1$s を読み取れませんでした。</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Settings.Global から読み取ります。</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">\'unknown\' モードは有効な対象ではありません。</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">プライベート DNS 用の完全修飾ドメイン名（例: dns.example.com）を入力してください。</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">以前のホスト名を安全に復元できません。</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Settings.Global を変更するには検証済みの Root アクセスが必要です。</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Settings.Global を復元するには検証済みの Root アクセスが必要です。</string>
+</resources>

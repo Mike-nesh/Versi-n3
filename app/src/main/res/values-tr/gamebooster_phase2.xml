@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">En fazla biriktirilebilir VIP: 24 saat.</string>
+    <string name="gb3_vip_watch_2h">Reklam izle ve 2 saat VIP aç</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Onaylanan her ödüllü reklam 2 saat VIP ekler. Sınır: günde %1$d reklam ve en fazla 24 birikmiş saat. Ödülün sunucu tarafından onaylanması gerekir.</string>
+    <string name="gb3_vip_active_message">VIP etkin. Onaylanan her reklam, 24 saat bakiyeye kadar 2 saat ekler.</string>
+    <string name="gb3_vip_inactive_message">Sunucu onayladığında 2 saat VIP kilidini açmak için gönüllü bir reklam izleyin.</string>
+    <string name="gb3_vip_expired_label">VIP süresi doldu</string>
+    <string name="gb3_vip_expired_message">VIP süresi sona erdi. Etkin bakiye kalmadı.</string>
+    <string name="gb3_vip_cap_reached">Tam 2 saatlik ödül için yeterli yer yok. Bakiye sınırı: 24 saat.</string>
+    <string name="gb3_vip_reward_confirmed">Ödül onaylandı: 2 saat VIP eklendi.</string>
+    <string name="gb3_vip_ad_closed_without_reward">Reklam ödül kazanılmadan kapatıldı. VIP süresi eklenmedi.</string>
+    <string name="gb3_focus_title">Kesintisiz odak</string>
+    <string name="gb3_focus_subtitle">Oyun sırasında Rahatsız Etmeyin modunu açar; Android izni gerektirir.</string>
+    <string name="gb3_shield_title">Otomatik Oyun Kalkanı (VIP)</string>
+    <string name="gb3_shield_subtitle">Oyun başlatılırken Kalkan içinde seçilen uygulamaların ağ erişimini engeller. Önce VPN izni verin.</string>
+    <string name="gb3_focus_not_allowed">Kesintisiz odak: İzinler bölümünden Rahatsız Etmeyin erişimi verin.</string>
+    <string name="gb3_shield_unavailable">Oyun Kalkanı: Önce Kalkan bölümünü açın, uygulamaları seçin ve VPN izni verin.</string>
+    <string name="gb3_shield_requested">Oyun Kalkanı: seçili uygulamalar için otomatik engelleme istendi.</string>
+    <string name="gb3_focus_applied">Kesintisiz odak: Rahatsız Etmeyin etkinleştirildi ve doğrulandı.</string>
+    <string name="gb3_session_auto_note">Oyun oturumunun bittiği algılandığında geçici oturum değişiklikleri geri yüklenir. Gerekirse Tümünü geri yükle seçeneğini kullanın.</string>
+</resources>

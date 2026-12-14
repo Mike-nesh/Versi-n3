@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">Polityka dla aplikacji</string>
+    <string name="vpn_hybrid_policy_explanation">Obecnie BLOCK jest jedynym aktywnym silnikiem VPN. BYPASS i ALLOW korzystają ze zwykłej sieci; THROTTLE zapisuje preferowany limit do czasu pełnej weryfikacji proxy.</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK, ALLOW, THROTTLE i BYPASS są gotowe. Uruchom Hybrydowy VPN, aby przekazywać ALLOW, ograniczać szybkość THROTTLE i blokować BLOCK; BYPASS pozostaje poza tunelem.</string>
+    <string name="vpn_hybrid_hybrid_active">Zweryfikowany tunel hybrydowy aktywny: BLOCK blokuje, ALLOW przekazuje, THROTTLE egzekwuje limity dla UID, a BYPASS używa bezpośredniej sieci.</string>
+    <string name="vpn_hybrid_hybrid_allow">Ruch przekazywany przez zweryfikowany tunel hybrydowy.</string>
+    <string name="vpn_hybrid_hybrid_throttle">Limit przepustowości dla UID aktywny w zweryfikowanym tunelu hybrydowym.</string>
+    <string name="vpn_hybrid_dns_active">Lokalny filtr domen DNS aktywny w tunelu hybrydowym; szyfrowane zapytania DoT/DoH nie są przechwytywane.</string>
+    <string name="vpn_hybrid_mode_bypass">Omiń</string>
+    <string name="vpn_hybrid_mode_allow">Zezwól</string>
+    <string name="vpn_hybrid_mode_throttle">Limituj</string>
+    <string name="vpn_hybrid_mode_block">Blokuj</string>
+    <string name="vpn_hybrid_mode_bypass_detail">Połączenie bezpośrednie; wykluczone z lokalnego VPN.</string>
+    <string name="vpn_hybrid_mode_allow_detail">Na razie połączenie bezpośrednie. Proxy ALLOW oczekuje na weryfikację.</string>
+    <string name="vpn_hybrid_mode_allow_certified">Kierowane przez zweryfikowany tunel hybrydowy, gdy aktywny jest Hybrydowy VPN.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">Prędkość zapisana. Ogranicznik przepustowości nie jest jeszcze aktywny.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">Zapisano limit przepustowości; egzekwowany dla UID, gdy aktywny jest Hybrydowy VPN.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">Reguły THROTTLE zaczną działać po uruchomieniu Hybrydowego VPN.</string>
+    <string name="vpn_hybrid_mode_block_detail">Lokalna zapora: wybrana aplikacja nie ma dostępu do Internetu.</string>
+    <string name="vpn_hybrid_rate_label">Żądany limit przepustowości</string>
+    <string name="vpn_hybrid_custom_rate">Bajty na sekundę (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">Zapisz prędkość</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">Własny</string>
+    <string name="vpn_hybrid_dns_header">Lokalny DNS i prywatność</string>
+    <string name="vpn_hybrid_dns_explanation_certified">Zapisz domeny do lokalnego blokowania dla aplikacji w Hybrydowym VPN. Nie zmienia prywatnego DNS Androida ani nie przechwytuje szyfrowanego DoH/DoT.</string>
+    <string name="vpn_hybrid_dns_toggle">Włącz blokowanie domen</string>
+    <string name="vpn_hybrid_dns_domains">Domeny, po jednej w wierszu (np. tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">Zapisane domeny: %1$d. Lokalny filtr DNS działa po uruchomieniu Hybrydowego VPN.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">Zapisane domeny: %1$d. Lokalne filtrowanie DNS działa tylko dla aplikacji przechwyconych w tunelu VPN.</string>
+    <string name="vpn_hybrid_dns_save">Zapisz preferencje DNS</string>
+    <string name="vpn_hybrid_saving">Zapisywanie…</string>
+    <string name="vpn_hybrid_block_switch">Blokuj</string>
+</resources>

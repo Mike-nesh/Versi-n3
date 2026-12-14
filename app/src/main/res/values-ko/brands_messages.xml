@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">Google Pixel 감지됨 (%1$s).</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">이 펌웨어에서는 Thermal Headroom, ADPF 및 게임 모드 지원 여부를 확인해야 합니다.</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">POCO 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">POCO에서 ADB 셸 작업이 거부되면 ROM에서 제공하는 경우 개발자 옵션의 ‘USB 디버깅(보안 설정)’을 확인하세요.</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">활성화된 POCO Game Turbo 프로필이 요청한 화면 재생률을 덮어쓸 수 있습니다.</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI &amp; HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">Xiaomi/Redmi 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">HyperOS 또는 MIUI에서 ADB 셸 작업이 거부되면 사용 가능한 경우 ‘USB 디버깅(보안 설정)’을 확인하세요.</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">시스템 발열 보호 기능이 게임 중 화면 재생률을 제한할 수 있습니다.</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">Samsung One UI 어댑터</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">Samsung 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">One UI 게임 및 디스플레이 정책이 활성 화면 재생률에 영향을 줄 수 있습니다.</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">게임 모드와 ADPF 지원 여부는 기기 및 게임에 따라 다릅니다.</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">Motorola 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">ADB 셸 접근 권한은 작업 내용과 설치된 펌웨어에 따라 다릅니다.</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">Moto Gametime이 이미 모니터를 표시 중이라면 표시할 오버레이를 선택할 수 있습니다.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">कनेक्शन तुरंत अस्वीकार किए गए</string>
+    <string name="neo_vpn_stat_apps">अवरुद्ध ऐप्स</string>
+    <string name="neo_vpn_stat_monitored">निगरानी वाले ऐप्स</string>
+    <string name="neo_vpn_stat_dropped">ड्रॉप किए गए पैकेट</string>
+    <string name="neo_vpn_stat_mode">विज़ुअल मोड</string>
+    <string name="neo_vpn_tier_lite">हल्का</string>
+    <string name="neo_vpn_tier_balanced">संतुलित</string>
+    <string name="neo_vpn_tier_ultra">अल्ट्रा</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d कोर</string>
+    <string name="neo_vpn_oem_title">%1$s बैकग्राउंड में VPN बंद कर सकता है</string>
+    <string name="neo_vpn_oem_body">इस ऐप के लिए ऑटो-स्टार्ट और असीमित बैटरी उपयोग की अनुमति दें ताकि स्क्रीन बंद होने पर भी फ़ायरवॉल काम करता रहे।</string>
+    <string name="neo_vpn_oem_action">बैकग्राउंड सेटिंग्स खोलें</string>
+    <string name="neo_vpn_inspected_bytes">जाँचा गया ट्रैफ़िक: %1$s</string>
+    <string name="neo_vpn_inspected_packets">जाँचे गए पैकेट · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

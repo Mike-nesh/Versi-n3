@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">Tập trung thi đấu</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">Tắt tiếng thông báo nổi nhưng vẫn cho phép liên hệ ưu tiên và báo thức.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Chỉ báo thức</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">Tắt tiếng cuộc gọi và tin nhắn nhưng vẫn cho phép báo thức hệ thống.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">Chế độ Streamer</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">Tắt tiếng thông báo để tránh biểu ngữ riêng tư xuất hiện trên luồng phát.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">Cấp quyền Không làm phiền trên màn hình Quyền.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">Bảo vệ chống gián đoạn đang bật (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">Thông báo hiện được cho phép (%1$s).</string>
+    <string name="models_message_unavailable_53" formatted="false">Không khả dụng</string>
+    <string name="models_message_unspecified_61" formatted="false">Chưa chỉ định</string>
+    <string name="models_message_private_dns_off_62" formatted="false">DNS riêng tư đang tắt.</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">DNS riêng tư cơ hội (DoT tự động).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">DNS riêng tư đang bật với tên máy chủ %1$s.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">Chế độ DNS riêng tư không xác định (không đọc được).</string>
+    <string name="models_message_no_throttling_66" formatted="false">Không bóp hiệu năng</string>
+    <string name="models_message_light_67" formatted="false">Nhẹ</string>
+    <string name="models_message_moderate_68" formatted="false">Trung bình</string>
+    <string name="models_message_severe_69" formatted="false">Nghiêm trọng</string>
+    <string name="models_message_critical_70" formatted="false">Nguy cấp</string>
+    <string name="models_message_emergency_71" formatted="false">Khẩn cấp</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">Sắp tắt máy</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Một cảm biến bị đóng băng hoặc báo giá trị bất khả thi. Dữ liệu nhiệt không đáng tin cậy.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">Hệ thống báo trạng thái nhiệt %1$s. Đang có bóp hiệu năng do nhiệt.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Dự phòng nhiệt (%1$s) gần chạm ngưỡng bóp hiệu năng nghiêm trọng (1.00).</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">Hệ thống báo đang bóp hiệu năng nhẹ.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Dự phòng nhiệt %1$s: thiết bị đang ấm nhưng chưa báo cáo bóp hiệu năng.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">Dự phòng nhiệt dồi dào và không có báo cáo bóp hiệu năng.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">Dự phòng nhiệt và trạng thái nhiệt không khả dụng qua API công khai trên thiết bị này.</string>
+</resources>

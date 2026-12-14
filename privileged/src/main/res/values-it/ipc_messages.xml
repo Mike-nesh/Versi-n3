@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Nodo assente: %1$s</string>
+    <string name="ipc_diagnostic_1">Percorso del nodo rifiutato</string>
+    <string name="ipc_diagnostic_2">Nodo illeggibile</string>
+    <string name="ipc_diagnostic_3">Nodo non scrivibile</string>
+    <string name="ipc_diagnostic_4">Directory mancante</string>
+    <string name="ipc_diagnostic_5">Percorso della directory rifiutato</string>
+    <string name="ipc_diagnostic_6">L\'elenco della directory supera il limite</string>
+    <string name="ipc_diagnostic_7">Valore non supportato dal driver</string>
+    <string name="ipc_diagnostic_8">La frequenza richiesta supera il limite configurato</string>
+    <string name="ipc_diagnostic_9">Opzioni del driver illeggibili</string>
+    <string name="ipc_diagnostic_10">L\'output del processo ha superato il limite.</string>
+    <string name="ipc_unauthorized">Chiamante IPC non autorizzato</string>
+    <string name="ipc_root_required">Richiede Root</string>
+    <string name="ipc_timeout">Timeout di esecuzione</string>
+    <string name="ipc_failed">IPC non riuscito</string>
+    <string name="ipc_null_binding">Binding del servizio nullo</string>
+    <string name="ipc_service_died">Servizio terminato</string>
+</resources>

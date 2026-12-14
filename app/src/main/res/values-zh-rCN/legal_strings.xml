@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">隐私政策与条款</string>
+    <string name="legal_version_badge">版本 %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% 本地运行 · 零个人数据收集</string>
+    <string name="legal_update_notice">应用已更新至 %1$s (%2$d)。请确认此版本的隐私政策和条款。</string>
+    <string name="legal_tab_privacy">隐私政策</string>
+    <string name="legal_tab_terms">服务条款</string>
+
+    <string name="legal_privacy_section_1_title">1. 零数据收集承诺</string>
+    <string name="legal_privacy_section_1_body">GameBooster 不会收集、上传、在远程服务器上存储、出售或分享您的个人信息、联系人、消息、位置、使用记录或网络数据包内容。一切均仅在您的设备上运行。</string>
+    <string name="legal_privacy_section_2_title">2. 100% 本地网络、ADB、Root 与守护进程处理</string>
+    <string name="legal_privacy_section_2_body">VPN 防火墙和 DNS 规则仅通过设备上的 Android 本地 TUN 接口过滤流量。无线/经典 ADB、Root 控制及主守护进程 (gb_masterd) IPC 严格保留在仅由您的明确操作启动的本地套接字中。</string>
+    <string name="legal_privacy_section_3_title">3. 设备权限与透明度</string>
+    <string name="legal_privacy_section_3_body">可选系统权限（悬浮窗、使用情况访问、勿扰模式、仅用于检测游戏启动且不读取屏幕文字或按键的无障碍服务、通知以及用于本地 ADB 发现的 Android 17 本地网络）仅在本地用于您启用的功能。</string>
+    <string name="legal_privacy_section_4_title">4. 版本同步与本地偏好</string>
+    <string name="legal_privacy_section_4_body">本政策自动与已安装的应用版本 %1$s (%2$d) 同步。仅您的本地偏好设置、配置文件、规则及该版本的确认记录会私密存储在您的设备上。</string>
+
+    <string name="legal_terms_section_1_title">1. 本地工具范围</string>
+    <string name="legal_terms_section_1_body">GameBooster 为您自己的 Android 设备提供授权使用的本地系统状态、游戏会话优化、网络过滤、ADB Shell 桥接、Root 控制和原生守护进程状态。</string>
+    <string name="legal_terms_section_2_title">2. 用户自由与责任</string>
+    <string name="legal_terms_section_2_body">在 VPN 防火墙中，系统应用与服务已开放供您自由决定允许、限速或拦截。拦截关键 Android 系统或 Google Play 服务可能会在您修改规则前暂停网络连接。Root 和 ADB 操作仅在您的明确指令下执行。</string>
+    <string name="legal_terms_section_3_title">3. 可逆性与更新</string>
+    <string name="legal_terms_section_3_body">在支持的情况下，会话优化包含本地快照恢复。每次应用更新都会自动同步当前版本号 %1$s (%2$d) 并记录您对该版本的确认。</string>
+
+    <string name="legal_accept_checkbox">我确认已阅读并同意版本 %1$s (%2$d) 的隐私政策和服务条款，并知晓 GameBooster 在本地运行且不收集我的个人数据。</string>
+    <string name="legal_accept_continue">同意并继续</string>
+    <string name="legal_decline_exit">拒绝并退出</string>
+    <string name="legal_open_privacy_terms">隐私政策与条款</string>
+    <string name="legal_status_accepted_for">已确认版本 %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">需要确认版本 %1$s (%2$d)</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">Monitorowanie i preferencje</string>
+    <string name="workspace_monitoring">Monitorowanie</string>
+    <string name="workspace_monitoring_hint">Pomiary, nakładki i stan systemu dla bieżącej sesji.</string>
+    <string name="workspace_restore_scope">Kończy to sesję i przywraca wszystkie zapisane ustawienia. Pojedyncze przywracanie nie jest jeszcze dostępne. Zmiany, których nie można przywrócić, pozostają oczekujące.</string>
+    <string name="workspace_run">Uruchom</string>
+    <string name="vpn_eyebrow">Kontrola sieci</string>
+    <string name="vpn_title">Zapora sieciowa aplikacji</string>
+    <string name="vpn_subtitle">Użyj lokalnej zapory VPN Androida, aby stosować reguły dla wybranych aplikacji. Nie łączy się ona ze zdalnym serwerem VPN ani nie zmienia publicznego IP. Jednocześnie może działać tylko jeden VPN.</string>
+    <string name="vpn_local_disclosure_title">Do czego służy lokalne uprawnienie VPN</string>
+    <string name="vpn_local_disclosure_body">Gamebooster korzysta z uprawnienia VPN Androida do inspekcji pakietów z aplikacji objętych regułami oraz stosowania lokalnego blokowania lub zasad ruchu. Funkcja ta nie łączy się ze zdalnym serwerem VPN ani nie zmienia publicznego adresu IP. Reguły VPN, wpisane przez użytkownika filtry DNS i liczniki pozostają na tym urządzeniu; Gamebooster nie wysyła historii przeglądania ani zawartości pakietów na serwery. Dobrowolne reklamy są żądane wewnątrz aplikacji Gamebooster; ta zapora nie wstrzykuje reklam ani nie przekierowuje ruchu innych aplikacji. Możesz anulować tutaj lub zatrzymać zaporę później w aplikacji albo z poziomu powiadomienia Androida.</string>
+    <string name="vpn_local_disclosure_continue">Przejdź do uprawnienia Androida</string>
+    <string name="vpn_active_badge">Zapora aktywna</string>
+    <string name="vpn_inactive_badge">Zapora nieaktywna</string>
+    <string name="vpn_notification_body">Zablokowane aplikacje: %1$d</string>
+    <string name="vpn_turn_off">Wyłącz VPN</string>
+    <string name="vpn_search_apps">Szukaj aplikacji</string>
+    <string name="vpn_user_apps_tab">Aplikacje użytkownika (%1$d)</string>
+    <string name="vpn_system_apps_tab">Aplikacje systemowe (%1$d)</string>
+    <string name="vpn_block_all_visible">Blokuj widoczne aplikacje</string>
+    <string name="vpn_allow_all_visible">Zezwól widocznym aplikacjom</string>
+    <string name="vpn_select_apps_first">Wybierz co najmniej jedną aplikację do zablokowania przed włączeniem VPN.</string>
+    <string name="switch_state_on">WŁ.</string>
+    <string name="switch_state_off">WYŁ.</string>
+</resources>

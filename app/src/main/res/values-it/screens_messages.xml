@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">Opzioni sulla privacy verificate. Per richiedere di nuovo annunci, scegli Attiva annunci facoltativi.</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">Impossibile salvare le preferenze: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">Annunci facoltativi attivati. Compila il modulo sulla privacy quando richiedi il prossimo annuncio.</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">Impossibile attivare gli annunci: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">Annunci disattivati e preferenza salvata.</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">Annunci disattivati per questa sessione. Impossibile salvare la preferenza: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Verifica premi e richiesta di un annuncio…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS privato attivo</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Impossibile completare la richiesta. Tocca Aggiorna per verificare un premio in sospeso.</string>
+</resources>

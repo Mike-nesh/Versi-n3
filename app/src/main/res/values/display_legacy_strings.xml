@@ -1,0 +1,13 @@
+<resources>
+    <string name="display_lock_none">No refresh rate lock detected.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Battery saver is active. The display is running at %1$s Hz and supports up to %2$s Hz.</string>
+    <string name="display_lock_battery_active">Battery saver is active. Some manufacturers limit the refresh rate in this mode.</string>
+    <string name="display_lock_thermal">System thermal status is %1$s (moderate or higher). Android or the manufacturer may reduce the refresh rate to cool the device.</string>
+    <string name="display_lock_peak">Settings.System.%1$s is %2$s Hz, below the display maximum (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s is %2$s Hz, above the lowest supported refresh rate (%3$s Hz).</string>
+    <string name="display_lock_oem">Found %1$s setting %2$s = %3$s. Its meaning depends on the manufacturer. The current rate is %4$s Hz and the maximum is %5$s Hz.</string>
+    <string name="display_lock_variable">The display may support variable refresh rates, so this can be normal.</string>
+    <string name="display_lock_adaptive">This can be normal when the content does not require a higher frame rate.</string>
+    <string name="display_lock_below">The current rate (%1$s Hz) is below the supported maximum (%2$s Hz). %3$s</string>
+</resources>

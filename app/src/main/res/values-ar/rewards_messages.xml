@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">يوجد طلب إعلان قيد التقدم بالفعل.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">يتم تعطيل الإعلانات أثناء اللعب.</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">تحقق من DNS أو برامج الحجب في إعدادات الهاتف وأعد المحاولة. يترك GameBooster إعدادات اتصالك دون تغيير للإعلانات.</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">جارٍ تحميل الإعلان…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">التأكيد معلّق. اضغط على تحديث لاحقاً. لا داعي لإعادة مشاهدة الإعلان.</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">تعذرت معالجة الإعلان. أعد المحاولة من شاشة VIP.</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">يوجد إعلان قيد التشغيل بالفعل.</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">ما زال الإعلان السابق ظاهراً.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">يتم تعطيل الإعلانات أثناء اللعب.</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">لا تتوفر نافذة نشطة لعرض الإعلان.</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">لا يسمح SDK الخصوصية بعد بطلبات الإعلانات.</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">لم يتم إعداد وحدة AdMob صالحة لهذا الإصدار.</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">انتهت مهلة تحميل الإعلان.</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">تغيرت النافذة أو الجلسة أو إعدادات الخصوصية أثناء التحميل.</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">لم تتم الموافقة على المكافأة.</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">تغيرت النافذة أو جلسة اللعب قبل ظهور الإعلان.</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">تغيرت النافذة قبل ظهور الإعلان.</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">تعذر تهيئة AdMob أو تغيرت الموافقة.</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (الرمز %2$s)</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">تعذر تحميل إعلان AdMob.</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">تعذر عرض الإعلان.</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">تعذر التحقق من ذاكرة التخزين المؤقت لـ VIP. اتصل بالشبكة.</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">يتطلب Cloudflare وPlay Integrity التهيئة. الإعلانات الحية معطّلة.</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">لم تُرجع الخدمة تفويضاً صالحاً.</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">الإيصال الموقّع مفقود.</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">استجابة تفويض غير صالحة.</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">قم بتهيئة خدمة المكافآت أولاً.</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">أرجعت خدمة المكافآت استجابة غير صالحة.</string>
+    <string name="rewards_message_vip_confirmed_in_memory_the_cache_could_not_be_saved_32" formatted="false">تم تأكيد VIP في الذاكرة. تعذر حفظ ذاكرة التخزين المؤقت.</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">أرجعت الخدمة إيصالاً غير مكتمل أو تالفاً. لم يُضف وقت VIP.</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">ترميز الإيصال غير صالح. لم يُضف وقت VIP.</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">توقيع المكافأة غير صالح.</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">لا تتطابق استجابة المكافأة مع هذا الطلب.</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">انتهت مهلة استجابة المكافأة.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">توجد مكافأة معلّقة. اضغط على تحديث للتحقق من حالتها. لا حاجة لتكرار الإعلان.</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">بلغت الحصة اليومية البالغة 24 مكافأة أو محاولة معلّقة بتوقيت UTC.</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">انتظر دقيقة واحدة قبل إعادة المحاولة.</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">ثبّت الإصدار الرسمي أو حدّثه من Google Play لطلب المكافآت.</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">لا يستوفي هذا الجهاز سياسة سلامة المكافآت المحددة.</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">خدمة المكافآت غير متاحة في هذا الإصدار.</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">تعذر تأكيد المكافأة بعد. تحقق من اتصالك واضغط على تحديث.</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">اتصل بالإنترنت للتحقق من رصيد VIP.</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">المكافأة بانتظار التأكيد. اضغط على تحديث. لا حاجة لمشاهدة الإعلان مجدداً.</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">تعذر التحقق من رصيد VIP.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">يتم تعطيل الإعلانات أثناء اللعب.</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">تعذر الوصول إلى خدمة المكافآت.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">توجد مكافأة معلّقة. اضغط على تحديث لاستردادها.</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">التأكيد معلّق. افتح شاشة VIP مجدداً واضغط على تحديث. لن يتكرر الإعلان.</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58">تعذّر التحقق من VIP بعد إعادة التشغيل. اتصل بالإنترنت لتأكيد رصيدك.</string>
+</resources>

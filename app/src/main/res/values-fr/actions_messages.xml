@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">Liste d\'applications autorisées</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit suivi d\'une relecture de vérification</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">Sélectionnez et enregistrez d\'abord un profil de jeu.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">Configurer le profil</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">Préréglage enregistré. Il s\'applique au démarrage de la session avec le mode sélectionné.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nConfiguration enregistrée. Les réglages privilégiés n\'ont pas encore été appliqués. Le préréglage thermique utilise la mesure actuelle.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">Protéger les applications d\'enregistrement connues</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">Liste d\'exclusion persistante. L\'enregistrement continue.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">Journal de restauration en attente : %1$s. Le service restaure les paramètres en fin de session et réessaie au démarrage. Un arrêt forcé peut retarder la restauration.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">Les protections obligatoires sont actives. Les écritures autorisées utilisent un instantané, une relecture et une restauration dans tous les modes.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">Paramètres ouverts. Vous pouvez modifier le mode Avion manuellement. GameBooster ne l\'a pas modifié et ne le restaurera pas automatiquement.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"État thermique Android : %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">La protection de session a été évaluée. Consultez les rapports de restauration.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">Lecture ponctuelle. Elle ne mesure pas la température du CPU et ne prouve aucune amélioration.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">Impossible de lire un réseau actif.</string>
+    <string name="actions_message_mobile_15" formatted="false">Mobile</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"Transport=%1$s ; Internet=%2$s ; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">validé=%1$s. Cela ne mesure pas le ping.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">Accès d\'utilisation=%1$s ; Ne pas déranger=%2$s ; superposition=%3$s. Aucune autorisation ni accès Root n\'a été demandé.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"Installé=true ; lançable=%1$s ; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">catégorie jeu=%1$s. Cette catégorie ne garantit pas la prise en charge du Mode jeu.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">Diagnostic inconnu.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">Consultation du catalogue</string>
+    <string name="actions_message_public_android_api_23" formatted="false">API publique Android</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">La modification de configuration n\'a pas pu être confirmée.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">Arrêter la superposition</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop et confirmation du service</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">Autorisation de superposition</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">Accordez l\'autorisation puis réessayez d\'appliquer.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">Impossible d\'enregistrer la configuration de superposition.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">Configurer la superposition</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">Préférences et confirmation d\'OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nLes FPS ne s\'affichent que si des mesures sont disponibles. La lecture réseau mesure une connexion TCP vers 1.1.1.1:443, pas le serveur du jeu.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">Impossible de lire l\'état complet du DNS privé. Les paramètres n\'ont pas été modifiés.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Impossible de lire Settings.Global.%1$s.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Lu depuis Settings.Global.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">Le mode « unknown » n\'est pas une cible valide.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">Saisissez un nom de domaine complet pour le DNS privé, par exemple dns.exemple.com.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">Le nom d\'hôte précédent ne peut pas être restauré de façon sûre.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Un accès Root vérifié est requis pour modifier Settings.Global.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Un accès Root vérifié est requis pour restaurer Settings.Global.</string>
+</resources>

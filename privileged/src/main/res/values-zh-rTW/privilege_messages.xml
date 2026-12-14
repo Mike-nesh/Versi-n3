@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">在系統 PATH 中找不到 su 二進位檔。</string>
+    <string name="root_probe_1">su 二進位檔存在，但存取遭拒或要求逾時。</string>
+    <string name="root_probe_2">Root 可用 (UID 0)。</string>
+    <string name="root_probe_3">命令傳回了有效 UID %1$d。</string>
+    <string name="root_probe_4">Root Shell 已驗證 UID 0，但強型別 RootService Binder 未驗證 UID 0。</string>
+    <string name="root_engine_not_requested">尚未要求 Root。</string>
+    <string name="root_engine_verifying">正在驗證 Root 授權與 UID 0。</string>
+    <string name="root_engine_released">已釋放 Root 工作階段。</string>
+    <string name="root_engine_release_cancelled">Root 工作階段釋放在確認前已取消。</string>
+    <string name="root_engine_release_failed">無法確認 Root 工作階段是否已釋放。</string>
+    <string name="root_engine_verification_cancelled">Root 驗證已取消。</string>
+    <string name="root_engine_verification_failed">Root 驗證失敗。</string>
+    <string name="root_engine_invalid_timeout">Root 命令逾時超出允許範圍。</string>
+    <string name="root_engine_operation_not_allowed">操作不在強型別 Root 目錄中。</string>
+    <string name="integrity_0">空白命令。</string>
+    <string name="integrity_1">命令以 %1$s 下的遊戲檔案為目標。</string>
+    <string name="integrity_2">命令包含禁止的操作 %1$s。</string>
+    <string name="integrity_3">命令不會更動遊戲檔案與注入機制。</string>
+    <string name="integrity_4">目標套件為空白。</string>
+    <string name="integrity_5">GameBooster 無法對自身執行破壞性操作。</string>
+    <string name="integrity_6">有效的目標套件。</string>
+    <string name="command_result_0">%1$s 毫秒後逾時</string>
+    <string name="command_result_1">結束代碼 %1$s：%2$s</string>
+    <string name="command_result_2">確定</string>
+</resources>

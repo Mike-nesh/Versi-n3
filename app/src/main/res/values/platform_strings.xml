@@ -1,0 +1,19 @@
+<resources>
+    <string name="platform_thermal_wait">Waiting for the next thermal headroom sampling interval.</string>
+    <string name="platform_adpf_title">ADPF for this app</string>
+    <string name="platform_freezer_title">Freezer detection</string>
+    <string name="platform_oem_title">OEM charging and bypass detection</string>
+    <string name="platform_scope">Platform capabilities observed on channel %1$s</string>
+    <string name="platform_game">Game Mode for GameBooster: %1$s. Support for other packages requires a per-game check.</string>
+    <string name="platform_adpf">ADPF preferred hint rate (ns): %1$s. This API targets the calling app.</string>
+    <string name="platform_thermal">Thermal headroom: %1$s. Thermal status: %2$s</string>
+    <string name="platform_dns_freezer">Private DNS setting: %1$s. Cached-app freezer setting: %2$s</string>
+    <string name="platform_candidates">Kernel and OEM candidates. Readable or writable nodes do not verify charging bypass or authorize a change.</string>
+    <string name="platform_node">%1$s — %2$s. Read value: %3$s. Write access reported: %4$s</string>
+    <string name="platform_root">Root implementation: %1$s. Version evidence: %2$s</string>
+    <string name="compat_gate_title">Compatibility check</string>
+    <string name="compat_gate_unknown">The operation or device capability could not be verified.</string>
+    <string name="compat_gate_channel">The selected channel is unavailable or its UID changed. Authorize it again.</string>
+    <string name="compat_gate_permission">Grant the permission required by this feature before applying it.</string>
+    <string name="compat_gate_selection">The requested value is not advertised by this device.</string>
+</resources>

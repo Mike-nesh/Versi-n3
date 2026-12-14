@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">고급 설정 보기</string>
+    <string name="gb2_hide_advanced">고급 설정 숨기기</string>
+    <string name="gb2_mode_explanation">일반 모드에는 권한 채널이 필요하지 않습니다. ADB TLS와 Root는 각각 별도로 승인된 경우에만 작동합니다.</string>
+    <string name="gb2_permissions">선택 권한</string>
+    <string name="gb2_assist_title">접근성 제어 (선택 사항)</string>
+    <string name="gb2_assist_description">운동 보조를 위한 플로팅 뒤로, 홈, 알림 버튼입니다. FPS는 향상되지 않습니다.</string>
+    <string name="gb2_access_enabled">접근성 서비스 활성화됨</string>
+    <string name="gb2_access_disabled">접근성 서비스 비활성화됨</string>
+    <string name="gb2_access_limitations">이 컨트롤은 사용자 허용이 필요하며 언제든지 숨길 수 있습니다. 어떤 성능 기능도 이 접근 권한을 요구하지 않습니다.</string>
+    <string name="gb2_access_review">권한 및 동의 검토</string>
+    <string name="gb2_access_open_settings">Android에서 접근성 설정</string>
+    <string name="gb2_assist_show_controls">플로팅 버튼 표시</string>
+    <string name="gb2_access_revoke_consent">동의 철회 및 버튼 숨기기</string>
+    <string name="gb2_access_disclosure_title">접근성 동의</string>
+    <string name="gb2_access_disclosure">GameBooster는 보조 플로팅 버튼(뒤로, 홈, 알림)을 표시하기 위해서만 접근성 권한을 요청합니다. 버튼을 누르면 해당 Android 동작이 실행됩니다. 접근성은 민감한 권한이며 화면 접근을 허용할 수 있지만, 이 서비스는 다른 앱의 콘텐츠를 읽거나 텍스트 및 제스처를 기록하거나 데이터를 공유하지 않습니다. 거부하고도 GameBooster를 계속 사용할 수 있으며, 언제든지 여기서 버튼을 숨기고 Android 설정에서 권한을 끌 수 있습니다.</string>
+    <string name="gb2_access_accept">동의하고 설정 열기</string>
+    <string name="gb2_access_service_description">선택 사항 플로팅 보조 컨트롤: 뒤로, 홈, 알림.</string>
+    <string name="common_back">뒤로</string>
+    <string name="gb2_assist_home">홈</string>
+    <string name="gb2_assist_notifications">알림</string>
+    <string name="vpn_error_permission_required">VPN 권한이 필요합니다. 설정에서 허용하세요.</string>
+    <string name="vpn_error_other_vpn">다른 VPN이 활성화되어 있습니다. Shield를 사용하기 전에 비활성화하세요.</string>
+    <string name="vpn_error_establish_failed">Android가 방화벽 터널 설정을 거부했습니다.</string>
+    <string name="vpn_error_generic">방화벽을 시작하지 못했습니다.</string>
+</resources>

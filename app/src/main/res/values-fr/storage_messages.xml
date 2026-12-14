@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Impossible d\'enregistrer la révocation.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Impossible d\'enregistrer la préférence.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Impossible d\'enregistrer la révocation locale.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Impossible d\'enregistrer la préférence locale.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Impossible d\'enregistrer l\'identité de récompense.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Impossible d\'enregistrer l\'état en attente.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences : lecture et écriture locales. L\'effet annoncé n\'est pas vérifié.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">L\'état effectif précédent n\'a pas été vérifié par cette opération</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Préférence enregistrée localement. La fonction annoncée et l\'amélioration en jeu ne sont pas confirmées.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Impossible de vérifier la préférence locale. Le changement effectif n\'est pas confirmé.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Impossible de confirmer l\'écriture de la préférence locale.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">La préférence enregistrée correspond à la valeur demandée</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Écart à la relecture de vérification</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Accordez l\'accès Ne pas déranger sur l\'écran Autorisations.</string>
+</resources>

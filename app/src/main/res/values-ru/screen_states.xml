@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">Ваша коллекция начинается здесь</string>
+    <string name="screen_no_matches">Нет совпадений</string>
+    <string name="screen_collection_hint">Добавьте установленные игры, чтобы собрать их в одном месте.</string>
+    <string name="screen_search_hint">Попробуйте другое название или добавьте игру вручную.</string>
+    <string name="screen_added_manually">Добавлено вами</string>
+    <string name="screen_installed_game">Установленная игра</string>
+    <string name="screen_battery_temp_short">Темп. батареи</string>
+    <string name="screen_free_ram">Свободно ОЗУ</string>
+    <string name="screen_no_reading">Нет данных</string>
+    <string name="screen_granted">Разрешено</string>
+    <string name="screen_not_granted">Не разрешено</string>
+    <string name="screen_attention_needed">Требуется внимание</string>
+    <string name="screen_review_permission">Проверить разрешение</string>
+    <string name="screen_open_settings">Открыть настройки</string>
+    <string name="screen_requires_root">Требуется Root</string>
+    <string name="screen_requires_verified_shell_or_root">Требуется проверенный ADB Shell или Root</string>
+    <string name="screen_requires_game">Требуется выбранная игра</string>
+    <string name="screen_top_left">Вверху слева</string>
+    <string name="screen_top_right">Вверху справа</string>
+    <string name="screen_bottom_left">Внизу слева</string>
+    <string name="screen_bottom_right">Внизу справа</string>
+    <string name="screen_vip_active">VIP активен</string>
+    <string name="screen_no_active_time">Нет активного времени</string>
+    <string name="screen_preparing_ad">Подготовка рекламы…</string>
+    <string name="screen_hide_options">Скрыть параметры</string>
+    <string name="screen_manage_preferences">Управление параметрами</string>
+    <string name="screen_no_changes">Без изменений</string>
+    <string name="screen_game_fps">FPS в игре</string>
+    <string name="screen_original_resolution">Исходное разрешение</string>
+    <string name="screen_selected">Выбрано</string>
+    <string name="screen_use_profile">Использовать этот профиль</string>
+    <string name="screen_floating_monitor">Плавающий монитор</string>
+    <string name="screen_readings_while_playing">Показатели поверх игры.</string>
+    <string name="screen_permission_granted">Разрешение выдано</string>
+    <string name="screen_overlay_permission_needed">Требуется разрешение поверх окон</string>
+    <string name="screen_requires_vip">Требуется VIP</string>
+</resources>

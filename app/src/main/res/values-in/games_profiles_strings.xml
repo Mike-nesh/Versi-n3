@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Jangan pernah optimalkan</string>
+    <string name="games_never_optimize_hint">Membuka game ini apa adanya, tanpa mengubah pengaturan sistem.</string>
+    <string name="games_profile">Profil game</string>
+    <string name="games_launched_plain">Game dibuka tanpa optimasi karena «Jangan pernah optimalkan» aktif.</string>
+    <string name="games_never_optimize_failed">Tidak dapat menyimpan pilihan «Jangan pernah optimalkan».</string>
+    <string name="games_open_game">Buka game</string>
+    <string name="games_open_failed">Tidak dapat membuka %1$s. Aplikasi mungkin sudah dihapus atau tidak memiliki peluncur.</string>
+    <string name="games_in_foreground">Di latar depan</string>
+    <string name="games_delete_profile">Hapus profil</string>
+    <string name="games_delete_profile_title">Hapus profil ini?</string>
+    <string name="games_delete_profile_message">Pengaturan tersimpan untuk %1$s akan dihapus dan game kembali ke nilai default. Profil dibuat ulang saat Anda membuka game berikutnya. Pilihan «Jangan pernah optimalkan» tidak berubah.</string>
+    <string name="games_delete_profile_confirm">Hapus</string>
+    <string name="games_delete_profile_busy">%1$s memiliki sesi yang aktif atau sedang berakhir. Akhiri sesi sebelum menghapus profilnya.</string>
+    <string name="games_profile_deleted">Profil %1$s dihapus.</string>
+    <string name="games_delete_profile_failed">Tidak dapat menghapus profil %1$s.</string>
+    <string name="home_optimize_never">Game ini diatur ke «Jangan pernah optimalkan». Matikan di tab Game untuk mengoptimalkannya.</string>
+    <string name="profiles_default_title">Profil default</string>
+    <string name="profiles_default_notice">Tidak ada game yang dipilih. Nilai ini adalah templat untuk game baru.</string>
+    <string name="profiles_change_game">Pilih game lain</string>
+    <string name="profiles_enable_shell">Hubungkan ADB untuk mengaktifkan opsi ini.</string>
+    <string name="profiles_enable_root">Opsi ini memerlukan akses Root di ponsel ini.</string>
+    <string name="profiles_enable_unverified">Opsi ini tidak dapat diverifikasi di ponsel ini.</string>
+    <string name="profiles_enable_none">Opsi ini tidak tersedia di ponsel ini.</string>
+    <string name="profiles_network_title">Jaringan dan firewall</string>
+    <string name="profiles_network_hint">Pemblokiran akses jaringan per game dikelola di layar Firewall / VPN, bukan bagian dari profil game.</string>
+</resources>

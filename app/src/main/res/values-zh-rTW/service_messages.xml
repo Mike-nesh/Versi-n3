@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_message_gaming_session_0" formatted="false">遊戲工作階段</string>
+    <string name="service_message_preparing_session_1" formatted="false">正在準備工作階段</string>
+    <string name="service_message_active_session_3" formatted="false">運作中工作階段</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">遊戲可見狀態不確定</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">無法確認遊戲是否處於可見狀態</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · 工作階段進行中</string>
+    <string name="service_message_end_and_restore_7" formatted="false">結束並還原</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android 未允許啟動監視服務。</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android 未允許啟動懸浮監視器。</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">無法變更監視器設定。</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">無法請求停止監視器。</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">請授予「顯示在其他應用程式上層」權限以顯示監視器。</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android 視窗服務無法使用。</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android 未允許顯示懸浮監視器。</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">無法更新監視器位置。</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">懸浮監視器權限已被撤銷。</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">無法更新監視器。請再次啟用。%1$s</string>
+</resources>

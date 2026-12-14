@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">Защита записи и стриминга</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">Добавляет известные приложения записи в список исключений; редактируется в белом списке.</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">Отключить тактильный отклик</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; не управляет вибрацией внутри игры.</string>
+    <string name="catalog_touch_boost_204" formatted="false">Ускорение сенсора</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">Фирменное управление откликом сенсорного экрана.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">Нет проверенного OEM-адаптера; multi_press_timeout не является ускорением сенсора.</string>
+    <string name="catalog_touch_sampling_207" formatted="false">Частота опроса сенсора</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">Частота опроса контроллера касаний производителя.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">Нет проверенного OEM-адаптера; long_press_timeout не меняет частоту опроса касаний.</string>
+    <string name="catalog_edge_gestures_210" formatted="false">Жесты по краям экрана</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">Фирменная настройка области жестов.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">Не существует проверенного переносимого глобального параметра.</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">Скриншот тремя пальцами</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">Настройка службы жестов производителя.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">Отсутствует адаптер под конкретную версию и модель.</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">Отключить звуки касаний</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Settings.System sound_effects_enabled=0 со снимком и контрольным чтением.</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM освобождает неиспользуемые блоки хранилища.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">Необратимо через снимок настроек; недоступно во время сессии.</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">Очистить кэш шейдеров</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">Удаляет файлы кэша драйвера и игры.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">Данные не удаляются без резервной копии и подтверждённых файлов; отключено.</string>
+    <string name="catalog_aot_compilation_224" formatted="false">Компиляция AOT</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">cmd package compile с фильтром speed или speed-profile.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">Точный откат скомпилированных артефактов невозможен; исключено из обратимых сессий.</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: сенсор Game Turbo</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Настройка касаний службы Game Turbo.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">Отсутствует проверенный адаптер; не подменяется параметрами времени нажатия.</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: высокая частота обновления</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">Специфическая политика частоты обновления One UI.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">Отсутствует адаптер под версию; стандартная частота настраивается в разделе «Частота обновления экрана».</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: производительность</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">Профиль производительности фирменной службы.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">Отсутствует адаптер, проверенный для данной модели и прошивки.</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Профиль службы Game Time.</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">Состояние восстановления сессии и загрузки</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">Читает ожидающий журнал; автоматический откат в конце сессии и повтор при запуске приложения/системы.</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">Проверить обратимый безопасный режим</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">Читает обязательную политику снимков, проверки и отката; не может быть отключено.</string>
+    <string name="catalog_global_restoration_242" formatted="false">Глобальное восстановление</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator завершает сессию и восстанавливает ожидающие журналы; доступно без VIP.</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">Проверки соединения</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: активный транспорт, доступ к Интернету и системная проверка.</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">Проверки разрешений</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">Доступ к статистике, политике уведомлений и оверлею; только чтение без запроса прав.</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">Проверки совместимости игр</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager проверяет установку, активность запуска и категорию игры.</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">Проверки температуры</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; не выводит температуру ЦП из датчика батареи.</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">Приоритеты nice и oom_score_adj</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">Читает процесс игры в /proc; сравнивает starttime до и после для защиты от переиспользования PID.</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">Вне каталога</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">Исторический идентификатор без прямого выполнения.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">Выберите соответствующую унифицированную функцию в каталоге.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root 引擎</string>
+    <string name="root_engine_description">透過 Root 與強型別 RootService 操作提供通用 Root 存取。僅在您選擇驗證時才會要求 Root 權限。</string>
+    <string name="root_engine_disconnected">ROOT 已中斷連線</string>
+    <string name="root_engine_connecting">正在連線 ROOT</string>
+    <string name="root_engine_verified">ROOT 已驗證 · UID 0</string>
+    <string name="root_engine_provider_missing">無法使用 ROOT</string>
+    <string name="root_engine_authorization_required">需要 ROOT 授權</string>
+    <string name="root_engine_wrong_uid">ROOT 遭拒 · 未確認 UID 0</string>
+    <string name="root_engine_service_unavailable">ROOT 服務無法使用</string>
+    <string name="root_engine_error">ROOT 錯誤</string>
+    <string name="root_engine_request">請求 ROOT 授權</string>
+    <string name="root_engine_verify">驗證 ROOT</string>
+    <string name="root_engine_release">釋放 ROOT 工作階段</string>
+    <string name="root_engine_uid">有效 UID</string>
+    <string name="root_engine_provider">提供者</string>
+    <string name="root_engine_provider_unknown">已授權的 su 提供者（未識別）</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">已驗證能力</string>
+    <string name="root_engine_capability_uid">UID 0 已驗證</string>
+    <string name="root_engine_capability_shell">Root Shell 診斷</string>
+    <string name="root_engine_capability_service">強型別 RootService Binder</string>
+    <string name="root_engine_capability_selinux">SELinux 狀態可讀</string>
+</resources>

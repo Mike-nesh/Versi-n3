@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP massimo accumulabile: 24 ore.</string>
+    <string name="gb3_vip_watch_2h">Guarda un annuncio e sblocca 2 ore VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Un annuncio con premio confermato aggiunge 2 ore VIP. Limite: %1$d annunci al giorno e 24 ore accumulate. Il server deve confermare il premio.</string>
+    <string name="gb3_vip_active_message">VIP attivo. Ogni annuncio confermato aggiunge 2 ore, fino a 24 ore di saldo.</string>
+    <string name="gb3_vip_inactive_message">Guarda un annuncio volontario per sbloccare 2 ore VIP dopo la conferma del server.</string>
+    <string name="gb3_vip_expired_label">VIP scaduto</string>
+    <string name="gb3_vip_expired_message">Il tempo VIP è scaduto. Non resta alcun saldo attivo.</string>
+    <string name="gb3_vip_cap_reached">Spazio insufficiente per un premio completo di 2 ore. Limite saldo: 24 ore.</string>
+    <string name="gb3_vip_reward_confirmed">Premio confermato: aggiunte 2 ore VIP.</string>
+    <string name="gb3_vip_ad_closed_without_reward">L\'annuncio è stato chiuso prima di ottenere il premio. Nessun tempo VIP aggiunto.</string>
+    <string name="gb3_focus_title">Nessuna interruzione</string>
+    <string name="gb3_focus_subtitle">Attiva Non disturbare durante il gioco; richiede il permesso Android.</string>
+    <string name="gb3_shield_title">Scudo automatico di gioco (VIP)</string>
+    <string name="gb3_shield_subtitle">All\'avvio di un gioco, blocca l\'accesso di rete alle app scelte nello Scudo. Autorizza prima la VPN.</string>
+    <string name="gb3_focus_not_allowed">Nessuna interruzione: concedi l\'accesso Non disturbare in Autorizzazioni.</string>
+    <string name="gb3_shield_unavailable">Scudo di gioco: apri prima lo Scudo, scegli le app e autorizza la VPN.</string>
+    <string name="gb3_shield_requested">Scudo di gioco: richiesto il blocco automatico per le app selezionate.</string>
+    <string name="gb3_focus_applied">Nessuna interruzione: Non disturbare attivato e verificato.</string>
+    <string name="gb3_session_auto_note">Le modifiche temporanee della sessione vengono ripristinate al termine rilevato della partita. Se necessario usa Ripristina tutto.</string>
+</resources>

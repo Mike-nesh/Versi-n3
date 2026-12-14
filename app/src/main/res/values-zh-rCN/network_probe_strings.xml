@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">网络后端检测</string>
+    <string name="probe_none">未配置</string>
+    <string name="probe_observed">已检测到</string>
+    <string name="probe_authorization">ADB Shell UID：%1$s。Root 已检查：%2$s。Root UID：%3$s。su 路径：%4$s</string>
+    <string name="probe_network_scope">针对当前用户与所选通道的只读观测结果。命令帮助和二进制版本不能证明防火墙具备写入权限。Android 可能会隐藏其他用户的 VPN。</string>
+    <string name="probe_vpn">可见 VPN：%1$s。所有者 UID：%2$s</string>
+    <string name="probe_lockdown">始终开启 VPN：%1$s。锁定：%2$s</string>
+    <string name="probe_dns">活动私人 DNS：%1$s。主机名：%2$s</string>
+    <string name="probe_transport">Wi-Fi：%1$s。移动数据：%2$s</string>
+    <string name="probe_packages">软件包枚举：%1$s。总计：%2$s。系统软件包：%3$s</string>
+</resources>

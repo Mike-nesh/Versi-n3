@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">Bir oyun ve erişim modu seçin.</string>
+    <string name="state_other">Diğer</string>
+    <string name="state_active_value">Etkin=%1$s</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">解析度縮放比例 (%1$d%%) 必須介於 %2$d%% 與 %3$d%% 之間。</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">密度 (%1$d DPI) 必須介於 %2$d 與 %3$d DPI 之間。</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">目標 FPS (%1$d) 必須介於 %2$d 與 %3$d 之間。</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ZRAM 大小 (%1$d MB) 必須介於 %2$d 與 %3$d MB 之間。</string>
+    <string name="validation_profile_backup_missing">找不到已損毀的設定檔檔案。</string>
+</resources>

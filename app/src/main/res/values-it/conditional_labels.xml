@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">Applica profilo e gioca</string>
+    <string name="ui_choose_game">Scegli un gioco</string>
+    <string name="ui_game_profile">Profilo di gioco</string>
+    <string name="ui_hide_manual_entry">Nascondi inserimento manuale</string>
+    <string name="ui_add_package">Aggiungi per nome pacchetto</string>
+    <string name="ui_battery_mode">Risparmio batteria</string>
+    <string name="ui_performance_mode">Prestazioni</string>
+    <string name="ui_original_scale">Originale</string>
+    <string name="ui_hide_result">Nascondi risultato</string>
+    <string name="ui_show_result">Mostra risultato</string>
+    <string name="ui_reminders_off">Promemoria disattivati</string>
+    <string name="ui_saving_reminder">Salvataggio…</string>
+    <string name="ui_save_reminder">Salva promemoria</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="one">Promemoria ogni %1$d minuto</item>
+        <item quantity="many">Promemoria ogni %1$d minuti</item>
+        <item quantity="other">Promemoria ogni %1$d minuti</item>
+    </plurals>
+</resources>

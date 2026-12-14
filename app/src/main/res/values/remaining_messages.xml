@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">Booster idle. No active session.</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">Game session started.</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">Game session ended.</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [critical heat]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [critical memory]"</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">Too few samples (%1$s) to evaluate frozen sensors. At least %2$s are needed.</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">Battery temperature (%1$s °C) is outside the plausible physical range.</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">Thermal headroom (%1$s) is outside the plausible range.</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"Sensor %1$s remained constant for %2$s s while %3$s changed. "</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">Possible frozen sensor or blocked reading.</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"Sensor %1$s remained constant for %2$s s, "</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">but other sources agree. The reading may be stable.</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"Thermal headroom (%1$s) is near the limit, but official thermal status "</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">is %1$s (none or light). The system may not report all throttling.</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s. App UID write access: CPU=%2$s, ZRAM=%3$s. "</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">OEM restrictions and Root permissions are checked per operation.</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s. "</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">Privileged write permissions are unverified. The local probe describes only the app UID.</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">Unsupported or retired command: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">No privileged channel is selected or registered.</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">The original Root channel is required.</string>
+    <string name="remaining_message_could_not_read_1_s_51">Could not read %1$s</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">Snapshot has not been recorded</string>
+    <string name="remaining_message_could_not_write_1_s_53">Could not write %1$s</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">. Android denied permission to the selected channel. The app stays on that channel.</string>
+    <string name="remaining_message_normal_operation_1_s_60">Normal operation #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">Normal mode</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">No executor available for this operation.</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">Game in background</string>
+    <string name="remaining_message_session_ended_64" formatted="false">Session ended</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">The Play Integrity project number is missing.</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity did not respond.</string>
+    <string name="surface_monitor_root_denied" formatted="false">Root read of SurfaceFlinger denied.</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell not connected.</string>
+    <string name="surface_monitor_adb_denied">ADB read of SurfaceFlinger denied: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">The selected channel cannot measure SurfaceFlinger.</string>
+</resources>

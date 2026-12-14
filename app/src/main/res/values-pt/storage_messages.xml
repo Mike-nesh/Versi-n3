@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Não foi possível salvar a revogação.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Não foi possível salvar a preferência.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Não foi possível salvar a revogação local.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Não foi possível salvar a preferência local.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Não foi possível salvar a identidade da recompensa.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Não foi possível salvar o estado pendente.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: leitura e gravação local. O efeito anunciado não foi verificado.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">O estado efetivo anterior não foi verificado por esta operação</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Preferência salva localmente. A função anunciada e a melhoria no jogo não foram confirmadas.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Não foi possível verificar a preferência local. A alteração efetiva não foi confirmada.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Não foi possível confirmar a gravação da preferência local.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">A preferência salva coincide com o valor solicitado</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Divergência na leitura de verificação</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Conceda acesso ao Não Perturbe na tela de Permissões.</string>
+</resources>

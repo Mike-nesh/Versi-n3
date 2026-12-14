@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">Wettkampffokus</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">Blendet Pop-up-Benachrichtigungen aus, lässt aber Prioritätskontakte und Wecker zu.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Nur Wecker</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">Schaltet Anrufe und Chats stumm und lässt Systemwecker zu.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">Streamer-Modus</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">Schaltet Benachrichtigungen stumm, um private Banner aus dem Stream fernzuhalten.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">Erteile auf dem Bildschirm „Berechtigungen“ Zugriff auf „Bitte nicht stören“.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">Unterbrechungsschutz aktiv (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">Benachrichtigungen sind derzeit erlaubt (%1$s).</string>
+    <string name="models_message_unavailable_53" formatted="false">Nicht verfügbar</string>
+    <string name="models_message_unspecified_61" formatted="false">Nicht festgelegt</string>
+    <string name="models_message_private_dns_off_62" formatted="false">Privates DNS aus.</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">Opportunistisches Privates DNS (automatisches DoT).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">Privates DNS aktiv mit Hostnamen %1$s.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">Privater DNS-Modus unbekannt (nicht lesbar).</string>
+    <string name="models_message_no_throttling_66" formatted="false">Keine Drosselung</string>
+    <string name="models_message_light_67" formatted="false">Leicht</string>
+    <string name="models_message_moderate_68" formatted="false">Mäßig</string>
+    <string name="models_message_severe_69" formatted="false">Stark</string>
+    <string name="models_message_critical_70" formatted="false">Kritisch</string>
+    <string name="models_message_emergency_71" formatted="false">Notfall</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">Abschaltung steht bevor</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Ein Sensor ist eingefroren oder meldet unmögliche Werte. Thermische Messwerte sind unzuverlässig.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">Das System meldet Thermostatus %1$s. Drosselung ist aktiv.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Die thermische Reserve (%1$s) liegt nahe an der Schwelle für starke Drosselung (1.00).</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">Das System meldet leichte thermische Drosselung.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Thermische Reserve %1$s: Das Gerät ist warm, ohne gemeldete Drosselung.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">Ausreichend thermische Reserve und keine gemeldete Drosselung.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">Thermische Reserve und Thermostatus sind auf diesem Gerät über die öffentliche API nicht verfügbar.</string>
+</resources>

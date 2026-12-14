@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">Datenschutzoptionen geprüft. Um wieder Werbung anzufordern, wähle „Freiwillige Werbung aktivieren“.</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">Einstellungen konnten nicht gespeichert werden: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">Freiwillige Werbung aktiviert. Fülle das Datenschutzformular aus, wenn du die nächste Werbung anforderst.</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">Werbung konnte nicht aktiviert werden: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">Werbung deaktiviert und Einstellung gespeichert.</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">Werbung für diese Sitzung deaktiviert. Die Einstellung konnte nicht gespeichert werden: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Belohnungen werden geprüft und Werbung angefordert…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">Privates DNS aktiv</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Anfrage konnte nicht abgeschlossen werden. Tippe auf Aktualisieren, um nach einer ausstehenden Belohnung zu suchen.</string>
+</resources>

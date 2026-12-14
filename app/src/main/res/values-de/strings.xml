@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Über anderen Apps einblenden</string>
+    <string name="permission_overlay_description">Nur für die schwebende Überwachungsanzeige erforderlich. Wird nie ohne deine Aktion aktiviert.</string>
+    <string name="permission_usage_access_title">Nutzungszugriff</string>
+    <string name="permission_usage_access_description">Nur erforderlich, um zu erkennen, welches Spiel im Vordergrund läuft.</string>
+    <string name="permission_dnd_title">Zugriff auf „Bitte nicht stören“</string>
+    <string name="permission_dnd_description">Nur erforderlich, wenn du „Bitte nicht stören“ während einer Sitzung aktivieren möchtest.</string>
+    <string name="overlay_notification_title">Schwebender Monitor aktiv</string>
+    <string name="overlay_notification_text">Sitzungsmonitor aktiv. Messwerte hängen von verfügbaren Berechtigungen und Sensoren ab.</string>
+    <string name="overlay_notification_stop">Stoppen</string>
+    <string name="overlay_notification_channel_name">Schwebender Monitor</string>
+    <string name="overlay_notification_channel_description">Dauerhafte Benachrichtigung des Leistungsmonitors.</string>
+    <string name="controls_activate">Aktivieren</string>
+    <string name="controls_failed">Fehlgeschlagen</string>
+    <string name="controls_requirement">Voraussetzung</string>
+    <string name="controls_working">Wird ausgeführt…</string>
+    <string name="controls_unlock_vip_ad">VIP durch Werbung freischalten</string>
+    <string name="screen_watch_ad_hour">Werbung ansehen (+ VIP-Zeit)</string>
+    <string name="permission_battery_opt_title">Uneingeschränkter Akku / Aktiv halten</string>
+    <string name="permission_battery_opt_description">Verhindert, dass MIUI/HyperOS, OneUI, ColorOS oder EMUI die lokale VPN-Firewall oder drahtlose ADB-Sitzung beim Spielen beenden.</string>
+    <string name="diag_oem_keepalive_hint">Strenge Akku-Sparer (MIUI/HyperOS, OneUI, ColorOS, EMUI) können die lokale VPN-Firewall oder ADB-Sitzung im Spiel beenden. Schließe Game Booster von der Akku-Optimierung aus.</string>
+    <string name="diag_battery_opt_action">Uneingeschränkten Akku erlauben</string>
+    <string name="diag_battery_opt_exempt">Uneingeschränkt</string>
+</resources>

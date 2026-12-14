@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">لعبة</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">لم يُطلب أي تذكير</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">اختر من 1 إلى 240 دقيقة أو 0 لإيقاف التذكيرات.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">تعذر حفظ الإعدادات.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">تم تعطيل التذكيرات وإلغاء المؤقت.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">تم حفظ الفاصل الزمني. اسمح بالإشعارات وتحقق من إعدادات القناة لتلقي التذكيرات.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="zero">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="one">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="two">يعمل المؤقت كل دقيقتين (%1$d) أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="few">يعمل المؤقت كل %1$d دقائق أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="many">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="other">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">تم حفظ الفاصل الزمني للجلسة المراقبة التالية. لا يوجد مؤقت جلسة نشط حالياً.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">تذكيرات الاستراحة</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">تذكيرات اختيارية أثناء جلسة اللعب</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">حان وقت الاستراحة</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">لقد لعبت فترة أخرى في %1$s. يُنصح بأخذ استراحة.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">تم طلب الإشعار. يعتمد ظهوره على إعدادات إشعارات Android ووضع عدم الإزعاج.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">تعذر طلب التذكير: %1$s</string>
+</resources>

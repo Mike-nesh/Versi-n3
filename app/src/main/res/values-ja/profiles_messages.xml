@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">デフォルトプロファイル</string>
+    <string name="profiles_not_ready">プロファイルはまだ利用できません。</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">プロファイルを読み取れませんでした。元のデータは保持されました。</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">プロファイルを保存できませんでした。</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">パッケージ名が無効です。</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">表示名は空にできません。</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">30〜240 の範囲で目標 FPS を選択するか、未設定のままにしてください。</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">無効なディスプレイリフレッシュレートです。</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">プロファイルを保存できませんでした。以前のバージョンは保持されました。</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">プロファイルストアに復元は不要です。</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">記録された設定を復元</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">部分的なスナップショットを記録</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">スナップショットなし</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">復元未完了。一部の設定がまだ保留中です。</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">記録されたすべての設定を復元しました</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">端末診断情報を収集できませんでした。</string>
+</resources>

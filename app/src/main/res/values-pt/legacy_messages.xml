@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">O NotificationManager está indisponível.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">O estado anterior do Não Perturbe é desconhecido. A restauração não pode ser garantida.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">O NotificationManager está indisponível.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">O estado anterior é desconhecido. Nenhuma alteração foi aplicada.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Não foi possível alterar o filtro de interrupções.</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">Todas as notificações permitidas</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Somente prioritárias</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">Somente alarmes</string>
+    <string name="legacy_message_total_silence_24" formatted="false">Silêncio total</string>
+    <string name="legacy_message_unknown_25" formatted="false">Desconhecido</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">O host está vazio.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">Não foi possível resolver o host %1$s.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP indisponível. A porta TCP %1$s também não respondeu.</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">Falha na conexão TCP com %1$s:%2$s.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Normal #20] Modo de jogo único (fixação assistida de tela)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState e bloqueio de distrações</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Preferência de jogo salva. Esta ação não fixou a tela.</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[Normal #21] Verificar nível da bateria</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Nível de bateria inválido informado.</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">Nível de bateria indisponível. Esta leitura não confirma nem autoriza uma otimização.</string>
+    <string name="legacy_message_current_battery_1_s_67">Bateria atual: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Bateria crítica (%1$s%%). Esta verificação isolada não bloqueia operações intensivas.</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Bateria: %1$s%%. Esta leitura não confirma proteção nem autoriza uma otimização.</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[Normal #22] Verificar carregamento e estado térmico</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">Carregando=%1$s, estado térmico=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[Normal #26] Configurar lembrete de pausa (%1$s min)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Configuração persistente e temporizador vinculados ao serviço de sessão</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">Configuração anterior não incluída neste relatório</string>
+</resources>

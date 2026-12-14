@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="workspace_preferences">Monitoreo y preferencias</string>
+  <string name="workspace_monitoring">Monitoreo</string>
+  <string name="workspace_monitoring_hint">Mediciones, overlays y estado del sistema de tu sesión actual.</string>
+  <string name="workspace_restore_scope">Se finalizará la sesión y se restaurarán todos los ajustes registrados. La restauración individual aún no está disponible. Los cambios que no puedan restaurarse quedarán pendientes.</string>
+  <string name="workspace_run">Ejecutar</string>
+  <string name="vpn_eyebrow">Control de red</string>
+  <string name="vpn_title">Cortafuegos de aplicaciones</string>
+  <string name="vpn_subtitle">Usa el cortafuegos VPN local de Android para aplicar reglas a las aplicaciones que elijas. No se conecta a un servidor VPN remoto ni cambia tu IP pública. Solo puede haber una VPN activa.</string>
+  <string name="vpn_local_disclosure_title">Qué hace el permiso VPN local</string>
+  <string name="vpn_local_disclosure_body">Gamebooster usa el permiso VPN de Android para inspeccionar los paquetes de las aplicaciones cubiertas por tus reglas y aplicar bloqueos o políticas locales. Esta función no se conecta a un servidor VPN remoto ni cambia tu IP pública. Las reglas VPN, los dominios DNS que escribas para bloquear y los contadores se quedan en este dispositivo; Gamebooster no envía tu historial de navegación ni el contenido de los paquetes a sus servidores. Los anuncios voluntarios los solicita Gamebooster dentro de la app; este cortafuegos no inserta anuncios ni desvía el tráfico de otras aplicaciones. Puedes cancelar ahora o detener el cortafuegos después desde la app o su notificación de Android.</string>
+  <string name="vpn_local_disclosure_continue">Continuar al permiso de Android</string>
+  <string name="vpn_active_badge">Cortafuegos activo</string>
+  <string name="vpn_inactive_badge">Cortafuegos inactivo</string>
+  <string name="vpn_notification_body">Aplicaciones bloqueadas: %1$d</string>
+  <string name="vpn_turn_off">Desactivar VPN</string>
+  <string name="vpn_search_apps">Buscar aplicaciones</string>
+  <string name="vpn_user_apps_tab">Aplicaciones de usuario (%1$d)</string>
+  <string name="vpn_system_apps_tab">Aplicaciones del sistema (%1$d)</string>
+  <string name="vpn_block_all_visible">Bloquear aplicaciones visibles</string>
+  <string name="vpn_allow_all_visible">Permitir aplicaciones visibles</string>
+  <string name="vpn_select_apps_first">Selecciona al menos una aplicación antes de activar la VPN.</string>
+  <string name="switch_state_on">ACTIVO</string>
+  <string name="switch_state_off">INACTIVO</string>
+</resources>

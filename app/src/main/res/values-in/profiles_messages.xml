@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">Profil default</string>
+    <string name="profiles_not_ready">Profil belum tersedia.</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">Tidak dapat membaca profil. Data asli dipertahankan.</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">Tidak dapat menyimpan profil.</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">Nama paket tidak valid.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">Nama tampilan tidak boleh kosong.</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">Pilih target FPS antara 30 dan 240, atau biarkan kosong.</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">Laju penyegaran layar tidak valid.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">Tidak dapat menyimpan profil. Versi sebelumnya dipertahankan.</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">Penyimpanan profil tidak memerlukan pemulihan.</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">Pulihkan pengaturan tercatat</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">Snapshot sebagian tercatat</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">Tidak ada snapshot</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">Pemulihan belum selesai. Beberapa pengaturan masih tertunda.</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">Semua pengaturan tercatat dipulihkan</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Tidak dapat mengumpulkan diagnostik perangkat.</string>
+</resources>

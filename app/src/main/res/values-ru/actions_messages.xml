@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">Список разрешённых приложений</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit с последующей контрольной проверкой</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">Сначала выберите и сохраните профиль игры.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">Настроить профиль</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">Пресет сохранён. Он вступит в силу при запуске сессии в выбранном режиме.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nКонфигурация сохранена. Привилегированные параметры ещё не применены. Температурный пресет использует текущее показание.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">Защищать известные приложения для записи</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">Постоянный список исключений. Запись экрана и звука продолжается.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">Журнал ожидающего восстановления: %1$s. Служба восстанавливает параметры после завершения сессии и повторяет попытку при запуске. Принудительная остановка может задержать восстановление.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">Обязательная защита активна. Разрешённая запись использует снимок состояния, контрольное чтение и откат в любом режиме.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">Настройки открыты. Вы можете изменить режим «В самолёте» вручную. GameBooster не менял его и не будет восстанавливать автоматически.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Тепловой статус Android: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">Защита сессии проверена. Ознакомьтесь с отчётами восстановления.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">Разовое измерение. Оно не показывает температуру ЦП и не доказывает прироста производительности.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">Не удалось прочитать активную сеть.</string>
+    <string name="actions_message_mobile_15" formatted="false">Мобильная сеть</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"Транспорт=%1$s; Интернет=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">проверено=%1$s. Это не измеряет пинг.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">Доступ к статистике=%1$s; Не беспокоить=%2$s; поверх окон=%3$s. Разрешения и Root-права не запрашивались.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"Установлено=true; запускаемое=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">категория игры=%1$s. Эта категория не гарантирует поддержку Игрового режима.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">Неизвестная диагностика.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">Запрос к каталогу</string>
+    <string name="actions_message_public_android_api_23" formatted="false">Публичный API Android</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">Не удалось подтвердить изменение конфигурации.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">Остановить оверлей</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop и подтверждение службы</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">Разрешение на отображение поверх окон</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">Предоставьте разрешение и повторите попытку.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">Не удалось сохранить конфигурацию оверлея.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">Настроить оверлей</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">Настройки и подтверждение OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS отображается только при наличии измеренных данных. Сетевой показатель измеряет TCP-соединение до 1.1.1.1:443, а не до игрового сервера.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">Не удалось полностью прочитать состояние частного DNS. Настройки оставлены без изменений.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Не удалось прочитать Settings.Global.%1$s.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Прочитано из Settings.Global.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">Режим «unknown» не является допустимым значением.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">Введите полное доменное имя для частного DNS, например dns.example.com.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">Предыдущее имя хоста не может быть безопасно восстановлено.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Для изменения Settings.Global требуется проверенный Root-доступ.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Для восстановления Settings.Global требуется проверенный Root-доступ.</string>
+</resources>

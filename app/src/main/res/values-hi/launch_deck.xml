@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">गेम लॉबी</string>
+    <string name="deck_pick">अपना सत्र सेटअप करने के लिए अपनी लाइब्रेरी से एक गेम चुनें।</string>
+    <string name="deck_ready">अपनी सत्र सेटिंग्स समायोजित करें, फिर अपना गेम लॉन्च करें।</string>
+</resources>

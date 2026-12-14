@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="verification_verified">已套用並驗證</string>
+    <string name="verification_unconfirmed">已套用但未確認</string>
+    <string name="verification_failed">驗證失敗</string>
+    <string name="verification_unsupported">此裝置不支援</string>
+    <string name="verification_vip">需要有效 VIP</string>
+    <string name="verification_shell">需要已驗證的 ADB Shell 通道</string>
+    <string name="verification_root">需要運作中的 Root</string>
+    <string name="verification_denied">授權遭拒</string>
+    <string name="verification_rollback_pending">等待確認或復原</string>
+    <string name="verification_rollback_failed">無法還原先前數值</string>
+    <string name="verification_unverified">未驗證</string>
+    <string name="verification_not_applicable">不適用</string>
+</resources>

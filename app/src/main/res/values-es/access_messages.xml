@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">No molestar no está disponible.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">Concede Acceso a No molestar en Permisos.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">Game Booster: concentración (solo alarmas)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">Game Booster: sesión</string>
+    <string name="access_message_gaming_session_16" formatted="false">Sesión de juego</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Regla de sesión No molestar activada y verificada. Se restaurará al finalizar la sesión.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">No se confirmó la regla de No molestar; la recuperación permanece pendiente.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Sin regla de sesión pendiente.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">Falta NotificationManager.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Concede Acceso a No molestar para retirar la regla pendiente.</string>
+    <string name="access_message_session_ended_22" formatted="false">Sesión terminada</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Regla de sesión retirada; las demás reglas se conservan.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">No molestar pendiente de recuperación.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">El juego no está instalado o no se puede abrir.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Restaura los ajustes pendientes antes de abrir otra sesión.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android no permitió iniciar el servicio de sesión.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Recuperación pendiente: %1$s. Se conserva el registro.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">Esperando operación y restaurando ajustes…</string>
+    <string name="access_message_recovery_pending_1_s_39">Recuperación pendiente. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Parada pendiente: se agotó el plazo incluyendo la espera. Se conservan los registros; vuelve a intentarlo.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Recuperación pendiente: %1$s. Se conservan los registros.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">La recuperación de No molestar o VPN temporal sigue pendiente.</string>
+</resources>

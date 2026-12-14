@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">偵測到 Google Pixel (%1$s)。</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">必須在此韌體上檢查溫控餘量、ADPF 與遊戲模式的支援情況。</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">偵測到 POCO 裝置 (%1$s)。</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">如果 POCO 上的 ADB Shell 操作遭拒，且 ROM 有提供該項目，請檢查開發人員選項中的「USB 偵錯（安全性設定）」。</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">啟用中的 POCO Game Turbo 設定檔可能會覆寫要求的螢幕更新率。</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI &amp; HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">偵測到 Xiaomi/Redmi 裝置 (%1$s)。</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">如果在 HyperOS 或 MIUI 上有 ADB Shell 操作遭拒，請在可用時檢查「USB 偵錯（安全性設定）」。</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">系統溫控保護可能會在遊戲期間限制螢幕更新率。</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">Samsung One UI 轉接器</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">偵測到 Samsung 裝置 (%1$s)。</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">One UI 的遊戲與顯示原則可能會影響目前的螢幕更新率。</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">遊戲模式與 ADPF 是否可用視裝置與遊戲而定。</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">偵測到 Motorola 裝置 (%1$s)。</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">ADB Shell 存取權限取決於具體操作與已安裝的韌體。</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">如果 Moto Gametime 已顯示監視器，您可以選擇要顯示哪個懸浮視窗。</string>
+</resources>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">Отключить уведомления приложений</string>
+    <string name="cat_title_pause_account_sync" formatted="false">Приостановить синхронизацию аккаунтов</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">Приоритет игрового трафика</string>
+    <string name="catalog_mute_5m_257" formatted="false">5 мин</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 мин</string>
+    <string name="catalog_mute_30m_259" formatted="false">30 мин</string>
+    <string name="catalog_mute_60m_260" formatted="false">60 мин</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">Макс. 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">Макс. 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">Уровень 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">Уровень 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">Уровень 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">Разовое действие: очищенный кэш или системное обслуживание не откатываются снимком.</string>
+    <string name="catalog_reset_269" formatted="false">Сбросить</string>
+    <string name="catalog_value_90_270" formatted="false">90 %</string>
+    <string name="catalog_angle_271" formatted="false">Драйвер ANGLE</string>
+    <string name="catalog_native_gl_272" formatted="false">Нативный GL-драйвер</string>
+    <string name="catalog_system_default_opt_273" formatted="false">По умолчанию</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">Приоритет ОЗУ (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">Баланс (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">Активный ZRAM (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">Не беспокоить по таймеру</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">Правило сеанса на 30, 60 или 120 мин с возвратом при выходе.</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">Продлить Не беспокоить на 5 мин</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">Сохраняет 5-минутную задержку перед отключением режима тишины.</string>
+    <string name="catalog_query_game_manager_292" formatted="false">Запрос GameManager (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">Читает текущий режим GameManager в Android 12+ без изменений.</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">Полноэкранный режим</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">Скрывает системные панели в Game Booster через WindowInsetsController.</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">Очистить фоновые процессы</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">Вызывает killBackgroundProcesses с сохранением списка исключений и игры.</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">Защита активного сеанса</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">Проверяет исключение экономии батареи для стабильной работы сеанса.</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">История сеансов и метрик</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">Показывает сохранённую историю оптимизаций и снимков.</string>
+    <string name="catalog_before_after_delta_302" formatted="false">Сравнение до и после</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">Сравнивает сохранённое исходное состояние с текущим.</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">Масштаб плотности DPI</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">Масштабирует wm density (90 % / 85 % / сброс) с возвратом.</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">Полноэкранный режим (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Использует policy_control на Android 7–10 (удалено в Android 11+).</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">Масштаб 75 % + 90 FPS</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">Применяет game_overlay масштаб 0,75 и лимит 90 FPS.</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">Драйвер ANGLE для игры</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">Настраивает angle_gl_driver_selection для выбранной игры.</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">Анимации системы 0,5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">Устанавливает масштабы системных анимаций 0,5x с откатом.</string>
+    <string name="catalog_global_animations_off_314" formatted="false">Отключить анимации (0,0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">Отключает все 3 системных масштаба анимации с возвратом.</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">Очистить кэш шейдеров игры</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">Удаляет временные файлы code_cache выбранной игры через ADB или Root.</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">Ручной лимит яркости</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">Отключает автояркость и ограничивает уровень с восстановлением.</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">Продлить тайм-аут экрана (10 мин)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">Устанавливает screen_off_timeout в 600 000 мс на время игры.</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">Исключить игру из Doze</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">Временно добавляет игру в список deviceidle и удаляет при откате.</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">Понизить фоновое приложение</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">Переводит выбранный фоновый пакет в категорию ожидания Rare (40).</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">Поднять мин. частоту ЦП до 60 %</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">Задаёт scaling_min_freq на уровне 60 % через демон или откат.</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">Минимум uclamp top-app (60 %)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">Устанавливает cpu.uclamp.min = 60.00 при поддержке uclamp.max.</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">Сжатие ZRAM LZ4</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">Проверяет comp_algorithm в zram0 и включает lz4 при поддержке.</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">Настроить vm.swappiness</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">Изменяет /proc/sys/vm/swappiness (20, 60 или 100) с откатом.</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">Задать vfs_cache_pressure = 50</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">Записывает 50 в vfs_cache_pressure для сохранения кэша ФС.</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">Настроить dirty_ratio VM (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">Задаёт dirty_ratio=15 и dirty_background_ratio=5 с откатом.</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">Очистить страничный кэш ядра</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">Записывает 1 в /proc/sys/vm/drop_caches через Root-демон.</string>
+    <string name="catalog_io_scheduler_340" formatted="false">Планировщик ввода/вывода</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">Применяет поддерживаемый планировщик очереди I/O с откатом.</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">Опережающее чтение (КБ)</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">Задаёт queue/read_ahead_kb = 256, 512 или 1024 КБ с откатом.</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">Глубина очереди I/O (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">Задаёт queue/nr_requests = 256 для физических накопителей.</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">Отключить iostats на блоках</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">Записывает 0 в queue/iostats с восстановлением по выходу.</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">Алгоритм перегрузки TCP</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">Применяет поддерживаемый алгоритм TCP (BBR или CUBIC).</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">Режим низкой задержки TCP</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">Записывает 1 в tcp_low_latency при наличии узла в ядре.</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">Включить TCP Fast Open (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">Включает tcp_fastopen = 3 для клиента и сервера с откатом.</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">Точные TCP timestamps</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">Записывает 1 в tcp_timestamps для точной оценки RTT.</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">Включить TCP SACK и DSACK</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">Задаёт tcp_sack=1 и tcp_dsack=1 с откатом.</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">Снизить bufferbloat TCP (16 КБ)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">Задаёт tcp_notsent_lowat = 16384 байт с возвратом.</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">Снизить логи printk ядра</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">Задаёт \'3 4 1 3\' для /proc/sys/kernel/printk с откатом.</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">Перезагрузка при panic (5 с)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">Задаёт /proc/sys/kernel/panic = 5 с откатом.</string>
+    <string name="catalog_airplane_settings_364" formatted="false">Настройки авиарежима</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">Открывает системный экран авиарежима Android.</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Масштаб рендера Root</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">Применяет обратимый масштаб рендера 100 %, 85 % или 75 %.</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">Ограничить тяжёлые фоновые приложения</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">Ограничивает или замораживает фоновые процессы через AppOps или демон.</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Сетевой профиль Root</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">Включает TCP Fast Open, низкий буфер и DSCP QoS для UID игры.</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">Недоступно: Android ограничивает или удалил этот системный API.</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">Заблокировано ради стабильности ядра и тепловой защиты.</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">Уже активно по умолчанию или объединено с действиями (#16, #76, #153).</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">Фильтр неприоритетных звонков</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">Скрытие всплывающих окон</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">Анимации приложения</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">Аппаратный рендеринг GPU</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">Лимит процессов (Обычный)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">Отчёт GameState (Android 13)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">Тёмная тема OLED</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">Компактный HUD-режим</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">Очистка кэша после ускорения</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">Отключить Network Scoring</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">Слой Vulkan для пакета</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">Принудительное 2D GPU</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">Отключить наложения HW</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">Адаптивная батарея игры</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">Аудиокодек BT с низкой задержкой</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">Тайминги SurfaceFlinger</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: снижение Joyose</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: профиль Powerkeeper</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: снижение GOS</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">Удерживать ядра big/prime</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">Экономия энергоэффективных ядер</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">Изменить размер ZRAM (4 ГБ)</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">Компактификация памяти ядра</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">Пороги LMK minfree ядра</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">Изменить тепловой порог</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">Backpressure SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">Latch unsignaled SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">Смещения фаз VSync SurfaceFlinger</string>
+</resources>

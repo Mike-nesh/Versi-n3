@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">철회를 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">환경설정을 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">로컬 철회를 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">로컬 환경설정을 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">보상 신원을 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">대기 상태를 저장하지 못했습니다.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: 로컬 읽기 및 쓰기. 홍보된 효과는 검증되지 않았습니다.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">이 작업에서는 이전 유효 상태를 확인하지 않았습니다</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">환경설정이 로컬에 저장되었습니다. 표시된 기능과 게임플레이 개선 효과는 확인되지 않았습니다.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">로컬 환경설정을 검증하지 못했습니다. 실제 변경 여부는 확인되지 않았습니다.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">로컬 환경설정 쓰기를 확인하지 못했습니다.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">저장된 환경설정이 요청된 값과 일치합니다</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">재읽기 불일치</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">권한 화면에서 방해 금지 접근 권한을 허용하세요.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Spiel</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Keine Erinnerung angefordert</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Wähle 1 bis 240 Minuten oder 0, um Erinnerungen auszuschalten.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Einstellungen konnten nicht gespeichert werden.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Erinnerungen deaktiviert und Timer gestoppt.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Intervall gespeichert. Erlaube Benachrichtigungen und prüfe die Kanaleinstellungen, um Erinnerungen zu erhalten.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Der Timer läuft während einer aktiven Sitzung jede %1$d Minute. Die Zustellung der Benachrichtigung ist nicht bestätigt.</item>
+        <item quantity="other">Der Timer läuft während einer aktiven Sitzung alle %1$d Minuten. Die Zustellung der Benachrichtigung ist nicht bestätigt.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Intervall für die nächste überwachte Sitzung gespeichert. Derzeit läuft kein Sitzungs-Timer.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Pausenerinnerungen</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Optionale Erinnerungen während einer Spielsitzung</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Zeit für eine Pause</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Du hast ein weiteres Intervall in %1$s gespielt. Gönn dir eine kurze Pause.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Benachrichtigung angefordert. Die Sichtbarkeit hängt von den Android-Benachrichtigungseinstellungen und „Bitte nicht stören“ ab.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Erinnerung konnte nicht angefordert werden: %1$s</string>
+</resources>

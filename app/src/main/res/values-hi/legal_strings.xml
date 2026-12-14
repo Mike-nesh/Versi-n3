@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">गोपनीयता नीति और शर्तें</string>
+    <string name="legal_version_badge">संस्करण %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% डिवाइस पर · कोई व्यक्तिगत डेटा एकत्र नहीं</string>
+    <string name="legal_update_notice">ऐप %1$s (%2$d) पर अपडेट हो गया है। कृपया इस संस्करण के लिए अद्यतन गोपनीयता नीति और शर्तों की पुष्टि करें।</string>
+    <string name="legal_tab_privacy">गोपनीयता नीति</string>
+    <string name="legal_tab_terms">सेवा की शर्तें</string>
+
+    <string name="legal_privacy_section_1_title">1. शून्य डेटा संग्रह गारंटी</string>
+    <string name="legal_privacy_section_1_body">GameBooster आपकी व्यक्तिगत जानकारी, संपर्क, संदेश, स्थान, उपयोग इतिहास या नेटवर्क पैकेट सामग्री को एकत्र, अपलोड, दूरस्थ सर्वर पर संग्रहीत, बिक्री या साझा नहीं करता है। सब कुछ विशेष रूप से आपके डिवाइस पर चलता है।</string>
+    <string name="legal_privacy_section_2_title">2. 100% स्थानीय नेटवर्क, ADB, Root और Daemon प्रसंस्करण</string>
+    <string name="legal_privacy_section_2_body">VPN फ़ायरवॉल और DNS नियम केवल आपके डिवाइस पर Android के स्थानीय TUN इंटरफ़ेस के माध्यम से ट्रैफ़िक फ़िल्टर करते हैं। वायरलेस/क्लासिक ADB, Root नियंत्रण और Master Daemon (gb_masterd) IPC पूरी तरह से स्थानीय डिवाइस सॉकेट के भीतर रहते हैं और केवल आपकी स्पष्ट कार्रवाई से शुरू होते हैं।</string>
+    <string name="legal_privacy_section_3_title">3. डिवाइस अनुमतियां और पारदर्शिता</string>
+    <string name="legal_privacy_section_3_body">वैकल्पिक सिस्टम अनुमतियां (ओवरले, उपयोग पहुंच, डू नॉट डिस्टर्ब, स्क्रीन टेक्स्ट या कीस्ट्रोक पढ़े बिना गेम लॉन्च पहचान के लिए एक्सेसिबिलिटी, सूचनाएं और स्थानीय ADB खोज के लिए Android 17 लोकल नेटवर्क) का उपयोग केवल आपके द्वारा सक्षम किए गए नियंत्रण प्रदान करने के लिए डिवाइस पर किया जाता है।</string>
+    <string name="legal_privacy_section_4_title">4. संस्करण सिंक और स्थानीय प्राथमिकताएं</string>
+    <string name="legal_privacy_section_4_body">यह नीति स्वचालित रूप से स्थापित ऐप संस्करण %1$s (%2$d) से सिंक होती है। केवल आपकी स्थानीय ऐप प्राथमिकताएं, प्रोफ़ाइल, नियम और इस संस्करण की स्वीकृति रिकॉर्ड आपके डिवाइस पर निजी रूप से सहेजे जाते हैं।</string>
+
+    <string name="legal_terms_section_1_title">1. स्थानीय उपयोगिता दायरा</string>
+    <string name="legal_terms_section_1_body">GameBooster आपके स्वयं के Android डिवाइस पर अधिकृत उपयोग के लिए स्थानीय सिस्टम स्थिति, गेम सत्र ट्यूनिंग, नेटवर्क फ़िल्टरिंग, ADB Shell ब्रिजिंग, Root नियंत्रण और नेटिव डेमन स्थिति प्रदान करता है।</string>
+    <string name="legal_terms_section_2_title">2. उपयोगकर्ता स्वतंत्रता और जिम्मेदारी</string>
+    <string name="legal_terms_section_2_body">VPN फ़ायरवॉल में, सिस्टम ऐप्स और सेवाएं अनलॉक रहती हैं ताकि आप स्वतंत्र रूप से तय करें कि किसे अनुमति देनी है, सीमित करना है या ब्लॉक करना है। आवश्यक Android OS या Google Play सेवाओं को ब्लॉक करने से नियम बदलने तक कनेक्टिविटी अस्थायी रूप से रुक सकती है। Root और ADB क्रियाएं केवल आपके स्पष्ट निर्देश पर लागू होती हैं।</string>
+    <string name="legal_terms_section_3_title">3. उत्क्रमणीयता और अपडेट</string>
+    <string name="legal_terms_section_3_body">सत्र अनुकूलन में समर्थित होने पर स्थानीय स्नैपशॉट पुनर्प्राप्ति शामिल होती है। प्रत्येक ऐप अपडेट स्वचालित रूप से सक्रिय संस्करण संख्या %1$s (%2$d) को सिंक करता है और उस संस्करण के लिए आपकी पुष्टि रिकॉर्ड करता है।</string>
+
+    <string name="legal_accept_checkbox">मैं पुष्टि करता/करती हूं कि मैंने संस्करण %1$s (%2$d) के लिए गोपनीयता नीति और सेवा की शर्तें पढ़ ली हैं और स्वीकार करता/करती हूं, और समझता/समझती हूं कि GameBooster मेरा व्यक्तिगत डेटा एकत्र किए बिना स्थानीय रूप से काम करता है।</string>
+    <string name="legal_accept_continue">स्वीकार करें और जारी रखें</string>
+    <string name="legal_decline_exit">अस्वीकार करें और बाहर निकलें</string>
+    <string name="legal_open_privacy_terms">गोपनीयता नीति और शर्तें</string>
+    <string name="legal_status_accepted_for">संस्करण %1$s (%2$d) के लिए स्वीकृत</string>
+    <string name="legal_status_pending_for">संस्करण %1$s (%2$d) के लिए पुष्टि आवश्यक</string>
+</resources>

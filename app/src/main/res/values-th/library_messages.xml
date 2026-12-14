@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">ไม่พบแอปที่ติดตั้งอยู่และเปิดใช้งานได้สำหรับแพ็กเกจนั้น</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">เพิ่มเกม / แอป \'%1$s\' ลงในคลังด้วยตนเองแล้ว</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">ลบแอป \'%1$s\' ออกจากรายการที่เพิ่มด้วยตนเองแล้ว</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">อนุญาตการเข้าถึงการใช้งานในหน้าสิทธิ์เพื่อเริ่มเซสชันที่กู้คืนได้</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">เกมไม่ได้ติดตั้งอยู่แล้วหรือไม่สามารถเปิดได้</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">เปิดเกมแล้ว ตรวจสอบการตั้งค่าที่ยืนยันได้ในหน้าหลัก</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">ไม่สามารถเปิดเกมได้ ระบบพยายามกู้คืนเซสชันแล้ว</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">เซสชันสิ้นสุดแล้ว ตรวจสอบการกู้คืนในหน้าหลักหากยังมีการตั้งค่าค้างอยู่</string>
+    <string name="library_message_scanning_game_library_8">กำลังสแกนคลังเกม…</string>
+    <string name="library_message_categorized_as_game_9">จัดหมวดหมู่เป็นเกม</string>
+    <string name="library_message_added_manually_10">เพิ่มด้วยตนเอง</string>
+    <string name="library_message_hidden_app_11">แอปที่ซ่อนไว้</string>
+    <string name="library_message_hidden_package_12">แพ็กเกจที่ซ่อนไว้</string>
+    <plurals name="library_games_ready">
+        <item quantity="other">พร้อมใช้งาน %1$d เกมในคลัง</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">รีเซ็ตโปรไฟล์แล้ว เก็บสำเนากู้คืนไว้ที่: %1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">ไม่สามารถกู้คืนไฟล์ได้</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">บันทึกการตั้งค่าสายแข่งขันแล้ว ระบบจะปรับใช้เมื่อเริ่ม %1$s</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">บันทึกการตั้งค่าประหยัดแบตเตอรี่แล้ว ระบบจะปรับใช้เมื่อเริ่ม %1$s</string>
+    <string name="library_message_profile_1_s_selected_22">เลือกโปรไฟล์ \'%1$s\' แล้ว</string>
+    <string name="library_message_profile_reset_to_default_values_23">รีเซ็ตโปรไฟล์เป็นค่าเริ่มต้นแล้ว</string>
+</resources>

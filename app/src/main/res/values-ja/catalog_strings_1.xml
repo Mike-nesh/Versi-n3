@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">公開済みモードに基づく Mali ドライバー周波数ポリシー。</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">検証済みの Mali ドライバーアダプターがありません。</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">最小 GPU 周波数</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">max_freq を超えない範囲で公開された中間ステップに設定する devfreq min_freq。ガバナーと温度保護を維持します。</string>
+    <string name="catalog_gpu_profile_104" formatted="false">GPU プロファイル</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">プリセットとドライバーステップに応じた msm-adreno-tz サーマルガバナーおよび低・中の最小周波数。</string>
+    <string name="catalog_cpu_governor_106" formatted="false">CPU ガバナー</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: カーネルが公開している場合のみ performance または schedutil。</string>
+    <string name="catalog_performance_108" formatted="false">Performance</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">最大 CPU 周波数を 85% に制限</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">85% 未満の利用可能ステップにおける cpufreq scaling_max_freq。最小周波数を尊重します。</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">ゲームの CPU と I/O 優先度</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">ID が検証されたプロセスに対する renice および ionice（中程度の優先度を含む）。</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">PID 再利用から保護されたスナップショットおよびロールバックがありません。PID 検出では優先度を変更しません。</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">Big/Prime CPU アフィニティ</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">検証済み SoC トポロジーに基づく taskset。</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">スレッド別アフィニティのスナップショット・復元およびプロセス ID 確認が未実装です。</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">トップアプリ uclamp ブースト</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">max が許容する場合、top-app cgroup 向けに cpu.uclamp.min=60%（スナップショットと復元付き）。フォアグラウンドグループに適用されます。</string>
+    <string name="catalog_cpu_profile_120" formatted="false">CPU プロファイル</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">実周波数ステップに基づく競技・バランス・省電力別の各クラスター向けガバナー、最小周波数、最大周波数のアトミックプラン。</string>
+    <string name="catalog_app_allowlist_122" formatted="false">アプリ許可リスト</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">永続除外リストからパッケージを追加または削除します。必須アプリは保護されます。</string>
+    <string name="catalog_add_124" formatted="false">追加</string>
+    <string name="catalog_remove_125" formatted="false">削除</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">選択したアプリを休止状態にする</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">必須アプリを除外しながら選択パッケージの状態を制御します。</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">強制停止は以前の実行状態を復元できないため、可逆休止状態としては使用しません。</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">キャッシュ済みプロセスをトリム</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory でプロセスにメモリ解放を要求します。</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">解放されたメモリはスナップショットから復元できません。</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">アプリスタンバイバケット</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">スナップショット付きで現在の Android ユーザー向けに am get/set-standby-bucket working_set を実行。</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">キャッシュ済みアプリ Freezer</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Android バージョンに応じたプロセス Freezer 設定。</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">対応状況と実際の有効化は未検証です。キーを作成しても対応は証明されません。</string>
+    <string name="catalog_background_process_limit_137" formatted="false">バックグラウンドプロセス上限</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">読み戻しと復元を伴う ActivityManager setProcessLimit。</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">ロールバック対応の ActivityManager アダプターは未実装です。</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">ゲーム OOM 保護</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">ID と以前値の確認を伴うプロセス別 oom_score_adj。</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">PID 再利用から保護されたロールバックがありません。自動で実行されることはありません。</string>
+    <string name="catalog_private_dns_143" formatted="false">プライベート DNS</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare、Google、Quad9、または日和見 DoT。</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">日和見 DoT</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">バックグラウンドのネットワークアクセスを制限</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">以前のポリシーのスナップショットを伴う UID 別 NetworkPolicy。</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">UID 別のトランザクション復元がありません。</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">Wi-Fi スキャン制限</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Android バージョンに応じた Wi-Fi スキャン頻度制御。</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">無効化しても Ping は低下しません。実際の対応状況は未検証です。</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">バックグラウンド BLE スキャン</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">システム全体の BLE スキャンポリシー。</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">サービス対応と実効ロールバックは未検証です。</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">Wi-Fi キュー</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">実ネットワークインターフェース向けのドライバーキューまたは qdisc 設定。</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">キュースナップショット対応のドライバーアダプターがありません。</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">Wi-Fi 省電力</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">nl80211 によるインターフェース省電力制御。</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">インターフェース検出、ドライバー対応、ロールバックがありません。Settings で擬似再現は行いません。</string>
+    <string name="catalog_prioritize_game_traffic_164" formatted="false">ゲームトラフィックを優先</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">ネットワークインターフェース上の UID 別トラフィックポリシー。</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">UID 別 QoS アダプターは未実装です。</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">自動更新を一時停止</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">該当ダウンロードマネージャーまたはアプリストアの設定。</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">サードパーティ製ストア向けの汎用的な可逆制御はありません。</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">ルートと DNS キャッシュを消去</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">カーネルとリゾルバーのキャッシュを無効化します。</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">以前の内容は復元できません。無効化されています。</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">危険バッテリー保護</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager とセッションガード: 15% 以下で特権設定をブロックし復元します。</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">充電と温度への適応</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging および PowerManager.currentThermalStatus。</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">既存の照会では充電プロファイルを適用しません。専用の適応処理がありません。</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">セッション温度保護</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager サーマル状態: 重度以上で設定を一時停止しロールバックを要求します。</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">アクセス可能な温度センサー</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">アクセス可能な最大 24 個の sysfs ゾーンから種別と温度を読み取ります。全 OEM センサーへのアクセスを前提としません。</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">予防的温度プロファイル</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">中程度の温度状態で FPS を下げ、重度状態で OEM 保護を変更せずすべてを復元します。</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">充電電流を制限</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" tools:ignore="Typos" formatted="false">POCO X6 23122PCD1G/garnet: マイクロアンペア単位の constant_charge_current。以前の値を増やさず最大 1.5 A に制限します。</string>
+    <string name="catalog_bypass_charging_186" formatted="false">バイパス充電</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">正確なモデル向けに検証されたダイレクトパワー OEM ノード。</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">検証済みモデルとノードの許可リストがありません。input_suspend はバイパス充電を証明しません。</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">プレイ中充電プロファイル</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">1.5 A 電流制限とバランス CPU プロファイルを組み合わせます。OEM 保護とセッション温度ガードを維持します。</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">指標オーバーレイ</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">設定可能なフローティングモニター: 利用可能な実測 FPS、バッテリー、RAM、バッテリー温度、1.1.1.1:443 への TCP レイテンシ・ジッター。</string>
+    <string name="catalog_fps_193" formatted="false">FPS</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/ジッター</string>
+    <string name="catalog_all_196" formatted="false">すべて</string>
+    <string name="catalog_turn_off_197" formatted="false">オフにする</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">オーバーレイ設定</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">四隅の位置・文字サイズ・色を設定し、設定を保存して有効時はサービスを確認します。</string>
+</resources>

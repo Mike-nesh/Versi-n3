@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">अन्य ऐप्स के ऊपर प्रदर्शित करने की अनुमति प्रदान की गई है।</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">अनुमतियाँ अनुभाग में जाकर अन्य ऐप्स के ऊपर प्रदर्शित करने की अनुमति दें।</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">अग्रभूमि गेम का पता लगाने के लिए उपयोग पहुंच प्रदान की गई है।</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">अनुमतियाँ अनुभाग में उपयोग पहुंच दें।</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">Do Not Disturb नीति पहुंच प्रदान की गई है।</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">अनुमतियाँ अनुभाग में Do Not Disturb पहुंच दें।</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">वर्तमान रिज़ॉल्यूशन: %1$s, %2$s Hz पर (अधिकतम %3$s Hz)।</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager ने कोई डिस्प्ले मोड वापस नहीं किया।</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">/sys/block/zram0 जांचें</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">/sys/block/zram0 में ZRAM disksize/comp_algorithm बदलने के लिए प्रत्यक्ष Root की आवश्यकता होती है।</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">/sys/devices/system/cpu/cpu0/cpufreq जांचें</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">CPU गवर्नर बदलने के लिए Root पहुंच आवश्यक है।</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">/sys/block के अंतर्गत नोड्स जांचें</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">/sys/block/*/queue/scheduler में लिखने के लिए Root पहुंच आवश्यक है।</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU ट्यूनिंग के लिए Root तथा devfreq और उपलब्ध गवर्नर की जांच आवश्यक है। अकेले ADB Shell लिखने की पहुंच सिद्ध नहीं करता।</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">संगत प्रक्रिया के बाद प्रत्येक सेटिंग के लिए रीडबैक आवश्यक है।</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">इस पुरानी प्रक्रिया में रिकवरी के लिए स्थायी ट्रांज़ैक्शन नहीं है।</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">सक्रिय कैटलॉग से बाहर रखा गया। स्थिति क्वेरी उपलब्ध रहती हैं।</string>
+</resources>

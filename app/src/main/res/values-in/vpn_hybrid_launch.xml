@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">VPN TCP/UDP Hibrida</string>
+    <string name="vpn_hybrid_launch_ready">Transpor hibrida lokal lolos gerbang validasi terkonfigurasi. Mulai hanya setelah persetujuan VPN Android; berpindah mode memerlukan penghentian terowongan sebelumnya.</string>
+    <string name="vpn_hybrid_launch_local_scope">Hanya di perangkat lokal: lalu lintas aplikasi terpilih diproses di sini dan lalu lintas yang diizinkan menggunakan jaringan Anda saat ini. Tidak ada server VPN jarak jauh, terowongan terenkripsi jarak jauh, atau perubahan IP publik. Ini adalah fitur firewall/kontrol lalu lintas, bukan VPN anonimitas.</string>
+    <string name="vpn_hybrid_launch_action">Mulai mode hibrida lokal terverifikasi</string>
+    <string name="vpn_hybrid_stop_action">Hentikan VPN hibrida</string>
+    <string name="vpn_hybrid_active_badge">VPN Hibrida aktif</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Dipantau: %1$d · Diblokir: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Konfigurasikan minimal satu aturan aplikasi (ALLOW, THROTTLE, atau BLOCK) sebelum memulai VPN Hibrida.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Hentikan terowongan VPN aktif atau selesaikan sesi game sebelum beralih ke mode Hibrida.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Koneksi aktif: %1$d TCP · %2$d UDP · %3$d UID terbatas</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d hit cache · %2$d domain diblokir</string>
+    <string name="vpn_hybrid_stats_shaping">Lalu lintas soket berkuota: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">VPN Hibrida aktif: hentikan sesi hibrida untuk mengedit aturan per aplikasi.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">Di Android 7–9 beberapa ROM membatasi pembacaan /proc/net per UID saat mencampur aturan Izinkan dan Blokir.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d diblokir · %2$d dibatasi · %3$d diizinkan</string>
+    <string name="vpn_hybrid_certified_badge">Tersertifikasi</string>
+    <string name="vpn_hybrid_not_certified_notice">Verifikasi runtime gagal di jaringan ini. Aturan pembatasan beralih dengan aman ke blokir atau izinkan.</string>
+</resources>

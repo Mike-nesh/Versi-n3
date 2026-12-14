@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">Your collection starts here</string>
+    <string name="screen_no_matches">No matches</string>
+    <string name="screen_collection_hint">Add your installed games to find them in one place.</string>
+    <string name="screen_search_hint">Try another name or add the game manually.</string>
+    <string name="screen_added_manually">Added by you</string>
+    <string name="screen_installed_game">Installed game</string>
+    <string name="screen_battery_temp_short">Battery temp.</string>
+    <string name="screen_free_ram">Free RAM</string>
+    <string name="screen_no_reading">No reading</string>
+    <string name="screen_granted">Granted</string>
+    <string name="screen_not_granted">Not granted</string>
+    <string name="screen_attention_needed">Needs your attention</string>
+    <string name="screen_review_permission">Review permission</string>
+    <string name="screen_open_settings">Open settings</string>
+    <string name="screen_requires_root">Requires Root</string>
+    <string name="screen_requires_verified_shell_or_root">Requires verified ADB Shell or Root</string>
+    <string name="screen_requires_game">Requires a selected game</string>
+    <string name="screen_top_left">Top left</string>
+    <string name="screen_top_right">Top right</string>
+    <string name="screen_bottom_left">Bottom left</string>
+    <string name="screen_bottom_right">Bottom right</string>
+    <string name="screen_vip_active">VIP active</string>
+    <string name="screen_no_active_time">No active time</string>
+    <string name="screen_preparing_ad">Preparing ad…</string>
+    <string name="screen_hide_options">Hide options</string>
+    <string name="screen_manage_preferences">Manage preferences</string>
+    <string name="screen_no_changes">No changes</string>
+    <string name="screen_game_fps">Game FPS</string>
+    <string name="screen_original_resolution">Original resolution</string>
+    <string name="screen_selected">Selected</string>
+    <string name="screen_use_profile">Use this profile</string>
+    <string name="screen_floating_monitor">Floating monitor</string>
+    <string name="screen_readings_while_playing">View readings while you play.</string>
+    <string name="screen_permission_granted">Permission granted</string>
+    <string name="screen_overlay_permission_needed">Requires overlay permission</string>
+    <string name="screen_requires_vip">Requires VIP</string>
+</resources>

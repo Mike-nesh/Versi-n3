@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">守護行程工具</string>
+    <string name="daemon_tools_title">含資料的指令</string>
+    <string name="daemon_tools_subtitle">向原生守護行程傳送含資料的指令並讀取回應：遊戲手把、虛擬觸控、音訊、網路、影格率等。控制指令需要 Root 守護行程。</string>
+    <string name="daemon_tools_send">傳送</string>
+    <string name="daemon_tools_sending">傳送中…</string>
+    <string name="daemon_tools_invalid">請檢查欄位：不可包含 ; 或 =，整條指令不得超過 256 位元組。</string>
+    <string name="daemon_tools_rejected">守護行程拒絕了指令：%1$s</string>
+    <string name="daemon_tools_error">無法連線至守護行程 (%1$s)</string>
+</resources>

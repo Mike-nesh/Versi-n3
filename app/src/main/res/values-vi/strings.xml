@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Hiển thị trên ứng dụng khác</string>
+    <string name="permission_overlay_description">Chỉ cần cho lớp phủ giám sát nổi. Không bao giờ bật nếu bạn không thao tác.</string>
+    <string name="permission_usage_access_title">Quyền truy cập sử dụng</string>
+    <string name="permission_usage_access_description">Chỉ cần để phát hiện trò chơi nào đang ở nền trước.</string>
+    <string name="permission_dnd_title">Quyền Không làm phiền</string>
+    <string name="permission_dnd_description">Chỉ cần nếu bạn chọn bật Không làm phiền trong phiên.</string>
+    <string name="overlay_notification_title">Trình giám sát nổi đang bật</string>
+    <string name="overlay_notification_text">Trình giám sát phiên đang bật. Chỉ số phụ thuộc vào quyền và nguồn dữ liệu khả dụng.</string>
+    <string name="overlay_notification_stop">Dừng</string>
+    <string name="overlay_notification_channel_name">Trình giám sát nổi</string>
+    <string name="overlay_notification_channel_description">Thông báo liên tục của trình giám sát hiệu năng.</string>
+    <string name="controls_activate">Kích hoạt</string>
+    <string name="controls_failed">Thất bại</string>
+    <string name="controls_requirement">Yêu cầu</string>
+    <string name="controls_working">Đang xử lý…</string>
+    <string name="controls_unlock_vip_ad">Mở khóa VIP bằng cách xem quảng cáo</string>
+    <string name="screen_watch_ad_hour">Xem quảng cáo (+ thời gian VIP)</string>
+    <string name="permission_battery_opt_title">Pin không hạn chế / giữ chạy nền</string>
+    <string name="permission_battery_opt_description">Ngăn MIUI/HyperOS, OneUI, ColorOS hoặc EMUI đóng tường lửa VPN cục bộ hoặc phiên ADB không dây khi đang chơi.</string>
+    <string name="diag_oem_keepalive_hint">Trình quản lý pin nghiêm ngặt (MIUI/HyperOS, OneUI, ColorOS, EMUI) có thể tắt tường lửa VPN hoặc phiên ADB giữa trận. Hãy loại trừ Game Booster khỏi tối ưu hóa pin.</string>
+    <string name="diag_battery_opt_action">Cho phép không hạn chế</string>
+    <string name="diag_battery_opt_exempt">Không hạn chế</string>
+</resources>

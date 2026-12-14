@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Chế độ Không làm phiền không khả dụng.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">Cấp quyền truy cập Không làm phiền trong mục Quyền.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: tập trung (chỉ báo thức)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: phiên chơi game</string>
+    <string name="access_message_gaming_session_16" formatted="false">Phiên chơi game</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Quy tắc Không làm phiền cho phiên đã được bật và xác minh. Quy tắc sẽ được khôi phục khi phiên kết thúc.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Không thể xác minh quy tắc Không làm phiền. Đang chờ khôi phục.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Không có quy tắc phiên nào đang chờ khôi phục.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager không khả dụng.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Cấp quyền Không làm phiền để xóa quy tắc đang chờ xử lý.</string>
+    <string name="access_message_session_ended_22" formatted="false">Phiên đã kết thúc</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Đã xóa quy tắc phiên. Các quy tắc khác được giữ nguyên.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Đang chờ khôi phục Không làm phiền.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Trò chơi chưa được cài đặt hoặc không thể mở.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Khôi phục các cài đặt đang chờ trước khi mở phiên khác.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android không cho phép khởi chạy dịch vụ phiên.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Đang chờ khôi phục: %1$s. Đã giữ lại bản ghi.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">Đang chờ thao tác và khôi phục cài đặt…</string>
+    <string name="access_message_recovery_pending_1_s_39">Đang chờ khôi phục. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Đang chờ dừng. Đã hết thời gian chờ hoặc khôi phục. Các bản ghi đã được giữ lại. Hãy thử lại.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Đang chờ khôi phục: %1$s. Các bản ghi đã được giữ lại.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">Quá trình khôi phục Không làm phiền hoặc VPN tạm thời vẫn đang chờ.</string>
+</resources>

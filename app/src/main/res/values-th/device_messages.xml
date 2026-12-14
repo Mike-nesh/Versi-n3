@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">มีเพียงอัตรารีเฟรชเดียวที่ความละเอียด %1$s ยังไม่ได้ยืนยันการปรับอัตรารีเฟรชแบบแปรผัน</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"โหมดหน้าจอมีช่วงตั้งแต่ %1$s Hz ถึง %2$s Hz ที่ %3$s โหมดเหล่านี้สอดคล้องกับ "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO แต่ API สาธารณะของ Android ไม่สามารถยืนยันชนิดพาเนลได้</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">มีอัตรารีเฟรชคงที่หลายระดับ (%1$s) ที่ %2$s ซึ่งไม่ได้ยืนยันการรองรับ LTPO</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() ต้องใช้ Android 11 (API 30) ขึ้นไป</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager ไม่พร้อมใช้งาน</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">ระบบปฏิเสธการอ่านค่าระยะขอบความร้อน</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">อุปกรณ์ส่งคืนค่าระยะขอบความร้อนที่ไม่ถูกต้อง</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"ตรวจพบการบันทึกเสียงที่กำลังทำงาน (ช่องทาง: %1$s) "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">โปรเซสบันทึกเสียงจะได้รับการปกป้องเพื่อหลีกเลี่ยงการขัดจังหวะ</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">ไม่พบการใช้งานไมโครโฟนหรือการจับเสียงภายในระบบ</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">ไม่พบใบรับรองการลงนาม APK ที่ถูกต้อง</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">ตัวตนแพ็กเกจไม่ตรงกัน (pkg=%1$s, versionCode=%2$s)</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">ตรวจพบผู้ลงนาม APK ที่ไม่ได้รับอนุญาตหลายราย</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">เวอร์ชันนี้ไม่มีลายนิ้วมือ SHA-256 ทางการที่ถูกต้องกำหนดไว้ จึงไม่สามารถตรวจสอบได้</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">ลายเซ็น SHA-256 ของ APK แตกต่างจากลายเซ็นทางการที่กำหนดไว้</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">ยืนยันตัวตน APK และใบรับรอง SHA-256 แล้ว (%1$s…)</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">การยืนยันลายเซ็น APK ล้มเหลว: %1$s</string>
+    <string name="device_message_installed_from_google_play_1_s_73">ติดตั้งจาก Google Play (%1$s)</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">ติดตั้งจาก Amazon Appstore (%1$s)</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"ตรวจพบการติดตั้งด้วยตนเอง (%1$s) "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">อนุญาตการเข้าถึงเมื่อลายเซ็น APK ต้นฉบับถูกต้อง</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">การเชื่อมต่อยังไม่ได้รับการตรวจสอบ โปรดตรวจสอบ Wi-Fi อินเทอร์เน็ตมือถือ หรือพอร์ทัลลงชื่อเข้าใช้</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"ไม่สามารถโหลดโฆษณาได้ สาเหตุที่เป็นไปได้รวมถึงความพร้อมของโฆษณา การเชื่อมต่อ VPN หรือตัวกรอง "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">ยังไม่ยืนยันว่ามีตัวบล็อกโฆษณา โหมดฟรีและสิทธิ์ VIP ที่ยืนยันไว้ก่อนหน้านี้ยังคงใช้งานได้</string>
+</resources>

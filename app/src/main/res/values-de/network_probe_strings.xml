@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Netzwerk-Backend-Erkennung</string>
+    <string name="probe_none">Nicht konfiguriert</string>
+    <string name="probe_observed">Erkannt</string>
+    <string name="probe_authorization">ADB-Shell-UID: %1$s. Root geprüft: %2$s. Root-UID: %3$s. su-Pfad: %4$s</string>
+    <string name="probe_network_scope">Schreibgeschützte Beobachtungen für den aktuellen Nutzer und gewählten Kanal. Befehlshilfen und Binärversionen belegen keinen Schreibzugriff auf die Firewall. Android kann VPNs anderer Nutzer ausblenden.</string>
+    <string name="probe_vpn">Sichtbares VPN: %1$s. Besitzer-UID: %2$s</string>
+    <string name="probe_lockdown">Dauerhaftes VPN: %1$s. Sperrmodus: %2$s</string>
+    <string name="probe_dns">Aktives Privates DNS: %1$s. Hostname: %2$s</string>
+    <string name="probe_transport">WLAN: %1$s. Mobile Daten: %2$s</string>
+    <string name="probe_packages">Paketauflistung: %1$s. Gesamt: %2$s. Systempakete: %3$s</string>
+</resources>

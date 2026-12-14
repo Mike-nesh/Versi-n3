@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">อนุญาตโหมดที่ร้องขอแล้วเลือกใหม่อีกครั้ง</string>
+    <string name="message_selected_mode_1_s_2">โหมดที่เลือก: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: บันทึกเซสชันและสแนปช็อต</string>
+    <string name="message_select_an_installed_game_4">เลือกเกมที่ติดตั้งอยู่</string>
+    <string name="message_surfaceflinger_metrics_5">ตัวชี้วัด SurfaceFlinger</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">เลือกเกมที่ติดตั้งอยู่ในแท็บเกมก่อน</string>
+    <string name="message_could_not_complete_the_operation_14">ไม่สามารถดำเนินการให้เสร็จสิ้นได้</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">ไม่สามารถอัปเดตข้อมูลเทเลเมทรี จะลองใหม่: %1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">อนุญาตการเข้าถึงการใช้งานในหน้าสิทธิ์เพื่อตรวจจับเมื่อเกมสิ้นสุดและกู้คืนการตั้งค่า</string>
+    <string name="message_choose_between_1_and_240_minutes_21">เลือกระหว่าง 1 ถึง 240 นาที</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">ไม่สามารถตรวจสอบการกู้คืนได้ ไม่มีการลบบันทึกใดๆ</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">ไม่สามารถตั้งค่าการเตือนให้เสร็จสิ้นได้ ตรวจสอบสถานะก่อนคิดว่าค่าเปลี่ยนแล้ว</string>
+    <string name="message_could_not_save_the_monitor_position_29">ไม่สามารถบันทึกตำแหน่งตัวตรวจสอบได้</string>
+    <string name="message_unknown_action_35">การดำเนินการที่ไม่รู้จัก</string>
+    <string name="message_catalog_36">แค็ตตาล็อก</string>
+    <string name="message_not_executed_37">ไม่ได้ดำเนินการ</string>
+    <string name="message_select_a_valid_value_for_this_function_38">เลือกค่าที่ถูกต้องสำหรับฟังก์ชันนี้</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">ยืนยันคำเตือนการตั้งค่าด้วยตนเองก่อน</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">เลือก Root โดยตรง ช่องทางจะไม่เปลี่ยนโดยอัตโนมัติ</string>
+    <string name="message_select_shell_or_root_explicitly_41">เลือก ADB Shell ที่ยืนยันแล้ว หรือ Root ที่อนุญาตโดยตรง</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">Tidak ditemukan pemasangan ADB yang tervalidasi. Pasangkan perangkat ini dengan kode terlebih dahulu.</string>
+    <string name="adb_blocker_enrollment_window_expired">Jendela otorisasi TLS awal telah kedaluwarsa. Buat kode pemasangan baru, pasangkan lagi, lalu sambungkan dalam dua menit.</string>
+    <string name="adb_pairing_requires_android_11">Pemasangan ADB TLS memerlukan Android 11 atau lebih baru.</string>
+    <string name="adb_pairing_rejected">Android menolak upaya pemasangan ADB.</string>
+    <string name="adb_pairing_error_port_closed">Port pemasangan tertutup. Buka kode pemasangan baru dan periksa port.</string>
+    <string name="adb_pairing_error_timeout">Android tidak merespons tepat waktu. Biarkan dialog kode pemasangan tetap terbuka.</string>
+    <string name="adb_pairing_error_tls_handshake">Jabat tangan TLS ADB gagal, belum tentu karena kodenya. Buat kode pemasangan baru.</string>
+    <string name="adb_pairing_error_eof">Android menutup sesi pemasangan. Buat kode dan port baru.</string>
+    <string name="adb_pairing_error_code_mismatch">Kode pemasangan tidak cocok atau telah kedaluwarsa.</string>
+    <string name="adb_pairing_error_exchange_failed">Pertukaran kunci ADB aman gagal (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">Tunggu dua detik sebelum mencoba memasangkan lagi.</string>
+    <string name="adb_pairing_error_identity_prep">Tidak dapat menyiapkan identitas TLS aman.</string>
+    <string name="adb_pairing_error_generic">Pemasangan ADB aman tidak selesai (%1$s).</string>
+    <string name="adb_connect_requires_android_11">ADB TLS memerlukan Android 11 atau lebih baru.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">Saluran ADB merespons, tetapi UID shell 2000 tidak terkonfirmasi.</string>
+    <string name="adb_connect_error_port_closed">Port koneksi tertutup atau berubah. Periksa alamat IP dan port pada ADB nirkabel.</string>
+    <string name="adb_connect_error_timeout">Server ADB tidak merespons tepat waktu. Periksa status ADB nirkabel.</string>
+    <string name="adb_connect_error_server_identity_changed">Sertifikat ADB perangkat berubah. Demi keamanan, pasangkan ulang Gamebooster dengan kode baru.</string>
+    <string name="adb_connect_error_tls_rejected">Android menolak tautan TLS. Pastikan perangkat ini masih terpasang.</string>
+    <string name="adb_connect_error_security">Sertifikat server ADB tidak diizinkan atau berubah. Pasangkan ulang sebelum mempercayainya.</string>
+    <string name="adb_connect_error_generic">Tidak dapat terhubung ke ADB aman. Konfirmasikan port dan status ADB nirkabel.</string>
+    <string name="adb_legacy_only_android_7_10">ADB RSA klasik hanya tersedia di Android 7–10.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">ADB klasik merespons, tetapi UID shell 2000 tidak terkonfirmasi.</string>
+    <string name="adb_legacy_error_port_unavailable">Port TCP/IP 5555 tidak tersedia.</string>
+    <string name="adb_legacy_error_timeout">ADB klasik tidak merespons tepat waktu.</string>
+    <string name="adb_legacy_error_rsa_denied">Android tidak mengotorisasi identitas RSA Gamebooster.</string>
+    <string name="adb_legacy_error_generic">Tidak dapat memvalidasi koneksi ADB klasik: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">Server ADB berhenti mengonfirmasi UID shell 2000.</string>
+    <string name="adb_recheck_identity_changed">Identitas server ADB berubah. Pasangkan ulang.</string>
+    <string name="adb_recheck_channel_lost">Saluran ADB terputus. Mencoba ulang koneksi terverifikasi.</string>
+</resources>

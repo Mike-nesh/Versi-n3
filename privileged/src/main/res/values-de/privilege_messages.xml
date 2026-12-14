@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Die Binärdatei su wurde im System-PATH nicht gefunden.</string>
+    <string name="root_probe_1">Die Binärdatei su existiert, aber der Zugriff wurde verweigert oder das Zeitlimit überschritten.</string>
+    <string name="root_probe_2">Root ist verfügbar (UID 0).</string>
+    <string name="root_probe_3">Der Befehl lieferte die effektive UID %1$d.</string>
+    <string name="root_probe_4">Root Shell hat UID 0 bestätigt, der typisierte RootService Binder jedoch nicht.</string>
+    <string name="root_engine_not_requested">Root wurde nicht angefordert.</string>
+    <string name="root_engine_verifying">Root-Autorisierung und UID 0 werden überprüft.</string>
+    <string name="root_engine_released">Root-Sitzung freigegeben.</string>
+    <string name="root_engine_release_cancelled">Freigabe der Root-Sitzung vor Bestätigung abgebrochen.</string>
+    <string name="root_engine_release_failed">Freigabe der Root-Sitzung konnte nicht bestätigt werden.</string>
+    <string name="root_engine_verification_cancelled">Root-Überprüfung abgebrochen.</string>
+    <string name="root_engine_verification_failed">Root-Überprüfung fehlgeschlagen.</string>
+    <string name="root_engine_invalid_timeout">Root-Befehlszeitlimit liegt außerhalb des zulässigen Bereichs.</string>
+    <string name="root_engine_operation_not_allowed">Vorgang ist nicht im typisierten Root-Katalog enthalten.</string>
+    <string name="integrity_0">Leerer Befehl.</string>
+    <string name="integrity_1">Der Befehl zielt auf Spieldateien unter %1$s ab.</string>
+    <string name="integrity_2">Der Befehl enthält den unzulässigen Vorgang %1$s.</string>
+    <string name="integrity_3">Der Befehl lässt Spieldateien und Injektionsmechanismen unberührt.</string>
+    <string name="integrity_4">Leeres Zielpaket.</string>
+    <string name="integrity_5">GameBooster kann sich nicht selbst mit destruktiven Vorgängen anvisieren.</string>
+    <string name="integrity_6">Gültiges Zielpaket.</string>
+    <string name="command_result_0">Zeitüberschreitung nach %1$s ms</string>
+    <string name="command_result_1">Exit-Code %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Đã kích hoạt</string>
+    <string name="phase3_restore_all_button">Khôi phục tất cả</string>
+    <string name="phase3_n2_title">Ẩn thông báo từ ứng dụng khác</string>
+    <string name="phase3_n5_title">Giới hạn độ sáng khi chơi game</string>
+    <string name="phase3_n6_title">Giữ GameBooster hoạt động</string>
+    <string name="phase3_n7_title">Tắt rung phản hồi và âm thanh chạm</string>
+    <string name="phase3_reason_notification_listener">Cần quyền Trình lắng nghe thông báo để lọc các ứng dụng khác.</string>
+    <string name="phase3_notification_irreversible_warning">Với quyền truy cập thông báo của bạn, GameBooster có thể đóng các thông báo mới từ ứng dụng khác trong khi phiên trò chơi đang chạy. Thông báo đã đóng trước đó không thể khôi phục. Tắt tùy chọn này chỉ dừng việc đóng thông báo trong tương lai. Tiếp tục?</string>
+    <string name="phase3_reason_write_settings">Cần quyền Sửa đổi cài đặt hệ thống.</string>
+    <string name="phase3_reason_battery_opt">Cần được miễn tối ưu hóa pin.</string>
+</resources>

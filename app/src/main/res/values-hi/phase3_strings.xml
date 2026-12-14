@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">सक्रिय</string>
+    <string name="phase3_restore_all_button">सभी बहाल करें</string>
+    <string name="phase3_n2_title">अन्य ऐप्स की सूचनाएँ छिपाएँ</string>
+    <string name="phase3_n5_title">गेमिंग के दौरान सीमित चमक</string>
+    <string name="phase3_n6_title">GameBooster को सक्रिय रखें</string>
+    <string name="phase3_n7_title">हैप्टिक्स या स्पर्श ध्वनि नहीं</string>
+    <string name="phase3_reason_notification_listener">अन्य ऐप्स को फ़िल्टर करने के लिए सूचना श्रोता (Notification Listener) अनुमति आवश्यक है।</string>
+    <string name="phase3_notification_irreversible_warning">आपकी सूचना पहुंच अनुमति के साथ, जब गेम सत्र सक्रिय हो तो GameBooster अन्य ऐप्स से आने वाली नई सूचनाओं को खारिज कर सकता है। पहले से खारिज की गई सूचनाओं को बहाल नहीं किया जा सकता। इस विकल्प को बंद करने से केवल भविष्य की खारिजी रुकती है। क्या आगे बढ़ें?</string>
+    <string name="phase3_reason_write_settings">सिस्टम सेटिंग्स संशोधित करने की अनुमति आवश्यक है।</string>
+    <string name="phase3_reason_battery_opt">बैटरी ऑप्टिमाइज़ेशन छूट आवश्यक है।</string>
+</resources>

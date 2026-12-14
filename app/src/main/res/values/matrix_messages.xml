@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">Permission to display over other apps is granted.</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">Grant Display over other apps in Permissions.</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">Usage Access is granted for detecting the foreground game.</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">Grant Usage Access in Permissions.</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">Do Not Disturb policy access is granted.</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">Grant Do Not Disturb access in Permissions.</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">Current resolution: %1$s at %2$s Hz (maximum %3$s Hz).</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager returned no display modes.</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">Check /sys/block/zram0</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">Changing ZRAM disksize/comp_algorithm in /sys/block/zram0 requires direct Root.</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">Check /sys/devices/system/cpu/cpu0/cpufreq</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">Changing the CPU governor requires Root access.</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">Check nodes under /sys/block</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">Writing to /sys/block/*/queue/scheduler requires Root access.</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU tuning requires Root and a check of devfreq and available governors. ADB Shell alone does not demonstrate write access.</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">Each setting requires readback after a compatible operation.</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">This legacy operation lacks a persistent transaction for recovery.</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">Excluded from the active catalog. Status queries remain available.</string>
+</resources>

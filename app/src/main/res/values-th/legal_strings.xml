@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">นโยบายความเป็นส่วนตัวและข้อกำหนด</string>
+    <string name="legal_version_badge">เวอร์ชัน %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">ประมวลผลบนอุปกรณ์ 100% · ไม่มีการเก็บข้อมูลส่วนบุคคล</string>
+    <string name="legal_update_notice">แอปได้รับการอัปเดตเป็น %1$s (%2$d) โปรดยืนยันนโยบายความเป็นส่วนตัวและข้อกำหนดที่อัปเดตสำหรับเวอร์ชันนี้</string>
+    <string name="legal_tab_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="legal_tab_terms">ข้อกำหนดการใช้งาน</string>
+
+    <string name="legal_privacy_section_1_title">1. การรับประกันไม่เก็บข้อมูล</string>
+    <string name="legal_privacy_section_1_body">GameBooster ไม่เก็บ อัปโหลด จัดเก็บบนเซิร์ฟเวอร์ระยะไกล ขาย หรือแชร์ข้อมูลส่วนบุคคล รายชื่อติดต่อ ข้อความ ตำแหน่ง ประวัติการใช้งาน หรือเนื้อหาแพ็กเก็ตเครือข่ายของคุณ ทุกอย่างทำงานบนอุปกรณ์ของคุณเท่านั้น</string>
+    <string name="legal_privacy_section_2_title">2. การประมวลผลเครือข่าย, ADB, Root และ Daemon บนเครื่อง 100%</string>
+    <string name="legal_privacy_section_2_body">ไฟร์วอลล์ VPN และกฎ DNS กรองทราฟฟิกผ่านอินเทอร์เฟซ TUN บนอุปกรณ์ของคุณเท่านั้น การเชื่อมต่อ ADB ไร้สาย/ดั้งเดิม การควบคุม Root และ Master Daemon (gb_masterd) ทำงานภายในซ็อกเก็ตบนเครื่องที่เริ่มจากคำสั่งของคุณโดยตรงเท่านั้น</string>
+    <string name="legal_privacy_section_3_title">3. สิทธิ์ของอุปกรณ์และความโปร่งใส</string>
+    <string name="legal_privacy_section_3_body">สิทธิ์ระบบเพิ่มเติม (แสดงทับแอปอื่น การเข้าถึงการใช้งาน ห้ามรบกวน การเข้าถึงเพื่อตรวจจับการเปิดเกมโดยไม่อ่านข้อความบนหน้าจอหรือการกดแป้นพิมพ์ การแจ้งเตือน และเครือข่ายท้องถิ่นของ Android 17 สำหรับค้นหา ADB) ถูกใช้บนอุปกรณ์เท่านั้นสำหรับฟีเจอร์ที่คุณเปิดใช้</string>
+    <string name="legal_privacy_section_4_title">4. การซิงค์เวอร์ชันและการตั้งค่าบนเครื่อง</string>
+    <string name="legal_privacy_section_4_body">นโยบายนี้ซิงค์กับเวอร์ชันแอปที่ติดตั้ง %1$s (%2$d) โดยอัตโนมัติ เฉพาะการตั้งค่าแอป โปรไฟล์ กฎ และบันทึกการยอมรับสำหรับเวอร์ชันนี้เท่านั้นที่จัดเก็บไว้เป็นส่วนตัวบนอุปกรณ์ของคุณ</string>
+
+    <string name="legal_terms_section_1_title">1. ขอบเขตเครื่องมือบนเครื่อง</string>
+    <string name="legal_terms_section_1_body">GameBooster ให้ข้อมูลสถานะระบบ การปรับจูนเซสชันเกม การกรองเครือข่าย สะพานเชื่อม ADB Shell การควบคุม Root และสถานะเดมอนสำหรับการใช้งานที่ได้รับอนุญาตบนอุปกรณ์ Android ของคุณเอง</string>
+    <string name="legal_terms_section_2_title">2. อิสระและความรับผิดชอบของผู้ใช้</string>
+    <string name="legal_terms_section_2_body">ในไฟร์วอลล์ VPN แอปและบริการระบบจะถูกปลดล็อกเพื่อให้คุณตัดสินใจได้อย่างอิสระว่าจะอนุญาต จำกัดความเร็ว หรือบล็อกแอปใด การบล็อกบริการสำคัญของ Android หรือ Google Play อาจทำให้การเชื่อมต่อหยุดชั่วคราวจนกว่าคุณจะแก้ไขกฎ คำสั่ง Root และ ADB จะทำงานตามคำสั่งที่ชัดเจนของคุณเท่านั้น</string>
+    <string name="legal_terms_section_3_title">3. การย้อนกลับและการอัปเดต</string>
+    <string name="legal_terms_section_3_body">การปรับแต่งเซสชันมีการกู้คืนสแนปช็อตบนเครื่องเมื่อรองรับ การอัปเดตแอปแต่ละครั้งจะซิงค์หมายเลขเวอร์ชันที่ใช้งาน %1$s (%2$d) และบันทึกการยืนยันของคุณสำหรับเวอร์ชันนั้นโดยอัตโนมัติ</string>
+
+    <string name="legal_accept_checkbox">ฉันยืนยันว่าได้อ่านและยอมรับนโยบายความเป็นส่วนตัวและข้อกำหนดการใช้งานสำหรับเวอร์ชัน %1$s (%2$d) และรับทราบว่า GameBooster ทำงานบนเครื่องโดยไม่เก็บข้อมูลส่วนบุคคลของฉัน</string>
+    <string name="legal_accept_continue">ยอมรับและดำเนินการต่อ</string>
+    <string name="legal_decline_exit">ปฏิเสธและออก</string>
+    <string name="legal_open_privacy_terms">ความเป็นส่วนตัวและข้อกำหนด</string>
+    <string name="legal_status_accepted_for">ยอมรับแล้วสำหรับเวอร์ชัน %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">ต้องยืนยันสำหรับเวอร์ชัน %1$s (%2$d)</string>
+</resources>

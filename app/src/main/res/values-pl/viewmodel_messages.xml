@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">Autoryzuj żądany tryb i wybierz go ponownie.</string>
+    <string name="message_selected_mode_1_s_2">Wybrany tryb: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: dzienniki sesji i migawki</string>
+    <string name="message_select_an_installed_game_4">Wybierz zainstalowaną grę.</string>
+    <string name="message_surfaceflinger_metrics_5">Metryki SurfaceFlinger</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Najpierw wybierz zainstalowaną grę na karcie Gry.</string>
+    <string name="message_could_not_complete_the_operation_14">Nie udało się ukończyć operacji.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">Nie udało się zaktualizować telemetrii; ponowna próba: %1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">Przyznaj Dostęp do użycia w Uprawnieniach, aby wykryć zakończenie gry i przywrócić ustawienia.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Wybierz od 1 do 240 minut.</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">Nie udało się sprawdzić przywracania. Żadne wpisy nie zostały odrzucone.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Nie udało się dokończyć konfiguracji przypomnienia. Sprawdź jego stan przed założeniem, że uległ zmianie.</string>
+    <string name="message_could_not_save_the_monitor_position_29">Nie udało się zapisać pozycji monitora.</string>
+    <string name="message_unknown_action_35">Nieznana akcja</string>
+    <string name="message_catalog_36">Katalog</string>
+    <string name="message_not_executed_37">Niewykonano.</string>
+    <string name="message_select_a_valid_value_for_this_function_38">Wybierz prawidłową wartość dla tej funkcji.</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">Najpierw potwierdź ostrzeżenie o ustawieniu ręcznym.</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">Wybierz Root wyraźnie; kanał nie zmieni się automatycznie.</string>
+    <string name="message_select_shell_or_root_explicitly_41">Wybierz zweryfikowany ADB Shell lub wyraźnie autoryzowany Root.</string>
+</resources>

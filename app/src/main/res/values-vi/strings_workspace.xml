@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">Giám sát và tùy chọn</string>
+    <string name="workspace_monitoring">Giám sát</string>
+    <string name="workspace_monitoring_hint">Chỉ số, lớp phủ và trạng thái hệ thống cho phiên hiện tại của bạn.</string>
+    <string name="workspace_restore_scope">Thao tác này sẽ kết thúc phiên và khôi phục tất cả cài đặt đã ghi nhận. Hiện chưa hỗ trợ khôi phục riêng lẻ từng mục. Các thay đổi chưa thể khôi phục sẽ ở trạng thái chờ.</string>
+    <string name="workspace_run">Chạy</string>
+    <string name="vpn_eyebrow">Kiểm soát mạng</string>
+    <string name="vpn_title">Tường lửa internet ứng dụng</string>
+    <string name="vpn_subtitle">Sử dụng tường lửa VPN cục bộ của Android để áp dụng quy tắc cho các ứng dụng bạn chọn. Tính năng không kết nối máy chủ VPN từ xa hay đổi IP công khai. Chỉ một VPN có thể hoạt động tại một thời điểm.</string>
+    <string name="vpn_local_disclosure_title">Chức năng của quyền VPN cục bộ</string>
+    <string name="vpn_local_disclosure_body">Gamebooster sử dụng quyền VPN của Android để kiểm tra gói tin từ các ứng dụng nằm trong quy tắc của bạn và áp dụng chặn cục bộ hoặc chính sách lưu lượng. Tính năng này không kết nối tới máy chủ VPN từ xa hay thay đổi IP công khai của bạn. Quy tắc VPN, quy tắc chặn DNS do người dùng nhập và bộ đếm đều nằm trên thiết bị này; Gamebooster không gửi lịch sử duyệt web hay nội dung gói tin về máy chủ. Quảng cáo tự nguyện do Gamebooster yêu cầu trong ứng dụng; tường lửa này không chèn quảng cáo hay chuyển hướng lưu lượng của ứng dụng khác. Bạn có thể hủy tại đây hoặc dừng tường lửa sau trong ứng dụng hoặc từ thông báo Android.</string>
+    <string name="vpn_local_disclosure_continue">Tiếp tục cấp quyền Android</string>
+    <string name="vpn_active_badge">Tường lửa đang bật</string>
+    <string name="vpn_inactive_badge">Tường lửa đang tắt</string>
+    <string name="vpn_notification_body">Ứng dụng bị chặn: %1$d</string>
+    <string name="vpn_turn_off">Tắt VPN</string>
+    <string name="vpn_search_apps">Tìm ứng dụng</string>
+    <string name="vpn_user_apps_tab">Ứng dụng người dùng (%1$d)</string>
+    <string name="vpn_system_apps_tab">Ứng dụng hệ thống (%1$d)</string>
+    <string name="vpn_block_all_visible">Chặn các ứng dụng đang hiển thị</string>
+    <string name="vpn_allow_all_visible">Cho phép các ứng dụng đang hiển thị</string>
+    <string name="vpn_select_apps_first">Chọn ít nhất một ứng dụng để chặn trước khi bật VPN.</string>
+    <string name="switch_state_on">BẬT</string>
+    <string name="switch_state_off">TẮT</string>
+</resources>

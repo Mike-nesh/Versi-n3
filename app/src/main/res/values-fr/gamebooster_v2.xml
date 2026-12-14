@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Afficher les réglages avancés</string>
+    <string name="gb2_hide_advanced">Masquer les réglages avancés</string>
+    <string name="gb2_mode_explanation">Le mode Normal ne nécessite aucun canal privilégié. ADB TLS et Root ne fonctionnent que s\'ils sont autorisés indépendamment.</string>
+    <string name="gb2_permissions">Autorisations facultatives</string>
+    <string name="gb2_assist_title">Commandes d\'accessibilité (facultatif)</string>
+    <string name="gb2_assist_description">Boutons flottants Retour, Accueil et Notifications pour l\'assistance motrice. Ils n\'améliorent pas les FPS.</string>
+    <string name="gb2_access_enabled">Service d\'accessibilité activé</string>
+    <string name="gb2_access_disabled">Service d\'accessibilité désactivé</string>
+    <string name="gb2_access_limitations">Ces commandes nécessitent votre autorisation et peuvent être masquées à tout moment. Aucune fonction de performance n\'exige cet accès.</string>
+    <string name="gb2_access_review">Vérifier l\'autorisation et le consentement</string>
+    <string name="gb2_access_open_settings">Configurer l\'accessibilité dans Android</string>
+    <string name="gb2_assist_show_controls">Afficher les boutons flottants</string>
+    <string name="gb2_access_revoke_consent">Retirer le consentement et masquer les boutons</string>
+    <string name="gb2_access_disclosure_title">Consentement d\'accessibilité</string>
+    <string name="gb2_access_disclosure">GameBooster demande l\'Accessibilité uniquement pour afficher des boutons d\'assistance flottants : Retour, Accueil et Notifications. Appuyer sur un bouton exécute cette action Android. L\'Accessibilité est sensible et peut donner accès à l\'écran, mais ce service ne lit pas le contenu des autres applications, n\'enregistre ni texte ni gestes et ne partage aucune donnée. Vous pouvez refuser et continuer à utiliser GameBooster. Vous pouvez masquer les boutons ici et désactiver l\'autorisation dans les Paramètres Android à tout moment.</string>
+    <string name="gb2_access_accept">J\'accepte ; ouvrir les paramètres</string>
+    <string name="gb2_access_service_description">Commandes flottantes d\'assistance facultatives : Retour, Accueil et notifications.</string>
+    <string name="common_back">Retour</string>
+    <string name="gb2_assist_home">Accueil</string>
+    <string name="gb2_assist_notifications">Alertes</string>
+    <string name="vpn_error_permission_required">L\'autorisation VPN est requise. Accordez-la depuis Paramètres.</string>
+    <string name="vpn_error_other_vpn">Un autre VPN est actif. Désactivez-le avant d\'utiliser le Bouclier.</string>
+    <string name="vpn_error_establish_failed">Android a refusé d\'établir le tunnel du pare-feu.</string>
+    <string name="vpn_error_generic">Le pare-feu n\'a pas pu démarrer.</string>
+</resources>

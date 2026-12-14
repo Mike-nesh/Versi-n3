@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">CPU ve GPU topolojisi</string>
+    <string name="topology_unknown">Doğrulanmamış veya okunamıyor</string>
+    <string name="topology_present">Mevcut</string>
+    <string name="topology_absent">Yok</string>
+    <string name="topology_gpu_driver">GPU sürücüsü (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">Mevcut CPU çekirdekleri: %1$s. Çevrimiçi CPU çekirdekleri: %2$s</string>
+    <string name="topology_policy_note">CPUFreq grupları frekans kontrolünü paylaşır. Okumalar uygulama UID değerini açıklar ve yazma erişimini kanıtlamaz.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — en düşük %1$s, en yüksek %2$s, geçerli %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — en düşük %1$s, en yüksek %2$s, geçerli %3$s</string>
+    <string name="topology_available_khz">Kullanılabilir kHz: %1$s</string>
+    <string name="topology_available_hz">Kullanılabilir Hz: %1$s</string>
+    <string name="topology_governors">Yönetici: %1$s. Kullanılabilir yöneticiler: %2$s</string>
+    <string name="topology_gpu_unverified">GPU frekans düğümleri doğrulanmamış veya okunamıyor.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

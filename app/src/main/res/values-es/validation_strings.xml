@@ -1,0 +1,7 @@
+<resources>
+    <string name="validation_resolution_scale">La escala de resolución (%1$d%%) debe estar entre %2$d%% y %3$d%%.</string>
+    <string name="validation_density_dpi">La densidad (%1$d DPI) debe estar entre %2$d y %3$d DPI.</string>
+    <string name="validation_target_fps">El FPS objetivo (%1$d) debe estar entre %2$d y %3$d.</string>
+    <string name="validation_zram_mb">El tamaño de ZRAM (%1$d MB) debe estar entre %2$d y %3$d MB.</string>
+    <string name="validation_profile_backup_missing">No se encontró el archivo de perfiles dañado.</string>
+</resources>

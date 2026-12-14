@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">請選擇直接 Root 存取以套用此設定。</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">此指令超出允許的目錄範圍。</string>
+    <string name="detection_message_current_profile_14" formatted="false">目前設定檔</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">僅可存取目前的使用者設定檔。工作設定檔、雙開應用、私密空間與其他使用者需要系統或企業管理權限。</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager 無法使用。</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">無法讀取活動記錄。</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">系統未傳回任何使用事件。</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">無法確認前景應用程式。事件遺失，或無法區分多個活動或執行個體。</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager 無法使用。</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">沒有連線中的網路或發生 VPN 衝突。</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">無法讀取 NetworkCapabilities。</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">在預設網路上未偵測到 VPN。</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"預設網路上已有 VPN 運作中。"</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"第三方 VPN 可能會影響私人 DNS、Ping 與延遲。"</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">由您自行決定是否變更網路。</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">找不到遊戲畫面層。</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">沒有時間戳記</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">緩衝區不完整</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ADB uid=2000 通道尚未連線。請配對 ADB 並等待「就緒」狀態。</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ADB 通道未提供強型別執行功能。請重新連線。</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ADB 通道未在預期時間內回應。</string>
+    <string name="detection_adb_tunnel_unavailable">ADB 通道無法使用：%1$s：%2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">無詳細資訊</string>
+    <string name="detection_auth_root_verified" formatted="false">近期已驗證 UID 0 Root。每次操作都會重新驗證權限。</string>
+    <string name="detection_auth_shell_legacy_ready">傳統 RSA ADB 與強型別通道運作中；連接埠 %1$d 上的 shell UID 2000。已透過外部啟用 TCP/IP。</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS 與強型別通道運作中，連接埠 %1$d 上的 shell UID 2000。執行時會重新驗證。</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root 未授權或無法使用。處於安全一般模式。</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS 或其強型別通道無法運作。處於安全一般模式。</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">傳統 ADB 或其強型別通道無法運作。處於安全一般模式。</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">無已驗證的特權通道。一般模式，無特殊權限。</string>
+    <string name="detection_auth_normal_selected" formatted="false">已選擇一般模式。</string>
+    <string name="detection_auth_unverified" formatted="false">無已驗證的特權通道。</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">所選通道無法使用。請驗證 ADB Shell 或選擇 Root。</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS 尚未連線。</string>
+</resources>

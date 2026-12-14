@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Inizio</string>
+    <string name="neon_nav_games">Giochi</string>
+    <string name="neon_nav_tools">Strumenti</string>
+    <string name="neon_nav_rewards">Premi</string>
+    <string name="shell_title_settings">Impostazioni</string>
+    <string name="shell_title_adb">ADB wireless</string>
+    <string name="shell_title_monitoring">Monitoraggio</string>
+    <string name="shell_title_catalog">Catalogo avanzato</string>
+    <string name="shell_title_permissions">Autorizzazioni</string>
+    <string name="shell_title_diagnostics">Stato del sistema</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Modalità attiva: %1$s</string>
+    <string name="shell_tools_subtitle">Tutti gli strumenti in un unico posto. Le modalità Root, ADB, VPN e VIP si attivano solo quando dispositivo e permessi lo consentono.</string>
+    <string name="shell_tools_select">Seleziona uno strumento</string>
+    <string name="shell_tools_select_hint">Scegline uno dall\'elenco per aprirlo qui.</string>
+    <string name="shell_tool_adb_desc">Abbina tramite Wi-Fi e verifica il tunnel.</string>
+    <string name="shell_tool_monitoring_desc">Temperatura, RAM, CPU e stato sessione in tempo reale.</string>
+    <string name="shell_tool_catalog_desc">Tutte le operazioni verificate con relativi requisiti.</string>
+    <string name="shell_tool_permissions_desc">Controlla e concedi ciò che serve all\'app.</string>
+    <string name="shell_tool_diagnostics_desc">Report di compatibilità e misurazioni hardware.</string>
+    <string name="neon_nav_network">Rete</string>
+    <string name="tool_status_adb_ready">ADB attivo</string>
+    <string name="tool_status_adb_idle">In attesa</string>
+    <string name="tool_status_overlay_on">Overlay attivo</string>
+    <string name="tool_status_overlay_off">Overlay disattivo</string>
+    <string name="tool_status_catalog_count">%1$d azioni</string>
+    <string name="tool_status_system_ready">Report pronto</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d concessi</string>
+</resources>

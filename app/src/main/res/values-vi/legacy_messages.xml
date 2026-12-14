@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager không khả dụng.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">Không rõ trạng thái Không làm phiền trước đó. Không thể đảm bảo khôi phục.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager không khả dụng.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">Không rõ trạng thái trước đó. Không có thay đổi nào được áp dụng.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Không thể thay đổi bộ lọc gián đoạn.</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">Cho phép tất cả thông báo</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Chỉ thông báo ưu tiên</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">Chỉ báo thức</string>
+    <string name="legacy_message_total_silence_24" formatted="false">Im lặng hoàn toàn</string>
+    <string name="legacy_message_unknown_25" formatted="false">Không xác định</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">Tên máy chủ trống.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">Không thể phân giải máy chủ %1$s.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP không khả dụng. Cổng TCP %1$s cũng không phản hồi.</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">Kết nối TCP tới %1$s:%2$s thất bại.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Thường #20] Chế độ một trò chơi (hỗ trợ ghim màn hình)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState và chặn gây xao nhãng</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Đã lưu tùy chọn trò chơi. Thao tác này không ghim màn hình.</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[Thường #21] Kiểm tra mức pin</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Mức pin được cung cấp không hợp lệ.</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">Không đọc được mức pin. Số đọc này không thể xác nhận hoặc cho phép tăng tốc.</string>
+    <string name="legacy_message_current_battery_1_s_67">Mức pin hiện tại: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Pin yếu nghiêm trọng (%1$s%%). Riêng kiểm tra này không chặn các thao tác nặng.</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Pin: %1$s%%. Số đọc này không thể xác nhận bảo vệ hoặc cho phép tăng tốc.</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[Thường #22] Kiểm tra trạng thái sạc và nhiệt</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">Đang sạc=%1$s, trạng thái nhiệt=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[Thường #26] Cấu hình nhắc nghỉ ngơi (%1$s phút)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Cài đặt liên tục và bộ hẹn giờ gắn với dịch vụ phiên</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">Cài đặt trước đó không có trong báo cáo này</string>
+</resources>

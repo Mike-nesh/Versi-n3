@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Non ottimizzare mai</string>
+    <string name="games_never_optimize_hint">Apre questo gioco così com\'è, senza modificare le impostazioni di sistema.</string>
+    <string name="games_profile">Profilo di gioco</string>
+    <string name="games_launched_plain">Gioco aperto senza ottimizzazione perché Non ottimizzare mai è attivo.</string>
+    <string name="games_never_optimize_failed">Impossibile salvare la scelta Non ottimizzare mai.</string>
+    <string name="games_open_game">Apri il gioco</string>
+    <string name="games_open_failed">Impossibile aprire %1$s. L\'app potrebbe essere stata disinstallata o non avere un\'icona di avvio.</string>
+    <string name="games_in_foreground">In primo piano</string>
+    <string name="games_delete_profile">Elimina profilo</string>
+    <string name="games_delete_profile_title">Eliminare questo profilo?</string>
+    <string name="games_delete_profile_message">Le impostazioni salvate di %1$s verranno eliminate e il gioco tornerà ai valori predefiniti. Il profilo viene creato di nuovo alla prossima apertura del gioco. La scelta «Non ottimizzare mai» non cambia.</string>
+    <string name="games_delete_profile_confirm">Elimina</string>
+    <string name="games_delete_profile_busy">%1$s ha una sessione attiva o in chiusura. Termina la sessione prima di eliminare il suo profilo.</string>
+    <string name="games_profile_deleted">Profilo di %1$s eliminato.</string>
+    <string name="games_delete_profile_failed">Impossibile eliminare il profilo di %1$s.</string>
+    <string name="home_optimize_never">Questo gioco è impostato su Non ottimizzare mai. Disattivalo in Giochi per ottimizzarlo.</string>
+    <string name="profiles_default_title">Profilo predefinito</string>
+    <string name="profiles_default_notice">Nessun gioco selezionato. Questi valori fungono da modello per i nuovi giochi.</string>
+    <string name="profiles_change_game">Scegli un altro gioco</string>
+    <string name="profiles_enable_shell">Connetti ADB per attivare questa opzione.</string>
+    <string name="profiles_enable_root">Questa opzione richiede l\'accesso Root su questo telefono.</string>
+    <string name="profiles_enable_unverified">Non è stato possibile verificare questa opzione su questo telefono.</string>
+    <string name="profiles_enable_none">Questa opzione non è disponibile su questo telefono.</string>
+    <string name="profiles_network_title">Rete e firewall</string>
+    <string name="profiles_network_hint">Il blocco di rete per singolo gioco si gestisce nella schermata Firewall / VPN e non fa parte del profilo di gioco.</string>
+</resources>

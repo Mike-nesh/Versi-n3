@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">競技集中</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">優先連絡先とアラームを許可しつつ、ポップアップ通知を消音します。</string>
+    <string name="models_message_alarms_only_31" formatted="false">アラームのみ</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">システムアラームを許可しつつ、通話とチャットを消音します。</string>
+    <string name="models_message_streamer_mode_33" formatted="false">配信者モード</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">配信画面にプライベートなバナーが映らないよう通知を消音します。</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">権限画面でサイレントモードへのアクセスを許可してください。</string>
+    <string name="models_message_interruption_protection_active_1_s_36">割り込み保護有効 (%1$s)。</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">現在、通知は許可されています (%1$s)。</string>
+    <string name="models_message_unavailable_53" formatted="false">利用不可</string>
+    <string name="models_message_unspecified_61" formatted="false">未指定</string>
+    <string name="models_message_private_dns_off_62" formatted="false">プライベート DNS はオフです。</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">オポチュニスティック プライベート DNS（自動 DoT）。</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">プライベート DNS 有効（ホスト名 %1$s）。</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">プライベート DNS モード不明（読み取り不可）。</string>
+    <string name="models_message_no_throttling_66" formatted="false">スロットリングなし</string>
+    <string name="models_message_light_67" formatted="false">軽度</string>
+    <string name="models_message_moderate_68" formatted="false">中程度</string>
+    <string name="models_message_severe_69" formatted="false">重度</string>
+    <string name="models_message_critical_70" formatted="false">危機的</string>
+    <string name="models_message_emergency_71" formatted="false">緊急</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">シャットダウン間近</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">センサーが停止しているか異常値を報告しています。温度読み取り値は信頼できません。</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">システムはサーマル状態 %1$s を報告しています。スロットリングが動作中です。</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">サーマルヘッドルーム (%1$s) が重度スロットリングしきい値 (1.00) に近づいています。</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">システムは軽度のスロットリングを報告しています。</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">サーマルヘッドルーム %1$s: スロットリングの報告はありませんが、端末が温かくなっています。</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">サーマルヘッドルームに十分な余裕があり、スロットリングは報告されていません。</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">この端末のパブリック API ではサーマルヘッドルームとサーマル状態を利用できません。</string>
+</resources>

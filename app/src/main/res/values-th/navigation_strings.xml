@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">เลือกเกมและโหมดการเข้าถึง</string>
+    <string name="state_other">อื่นๆ</string>
+    <string name="state_active_value">กำลังทำงาน=%1$s</string>
+</resources>

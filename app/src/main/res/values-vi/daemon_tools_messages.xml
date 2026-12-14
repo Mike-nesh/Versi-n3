@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">CÔNG CỤ DAEMON</string>
+    <string name="daemon_tools_title">Lệnh có dữ liệu</string>
+    <string name="daemon_tools_subtitle">Gửi lệnh có dữ liệu tới daemon gốc và đọc phản hồi: tay cầm, chạm ảo, âm thanh, mạng, tốc độ khung hình và hơn thế. Lệnh điều khiển cần daemon chạy Root.</string>
+    <string name="daemon_tools_send">GỬI</string>
+    <string name="daemon_tools_sending">ĐANG GỬI…</string>
+    <string name="daemon_tools_invalid">Kiểm tra các trường: không chứa ; hoặc = và toàn bộ lệnh phải vừa 256 byte.</string>
+    <string name="daemon_tools_rejected">Daemon đã từ chối lệnh: %1$s</string>
+    <string name="daemon_tools_error">Không kết nối được với daemon (%1$s)</string>
+</resources>

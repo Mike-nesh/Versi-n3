@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Kebijakan Privasi &amp; Ketentuan</string>
+    <string name="legal_version_badge">Versi %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% di Perangkat · Tanpa Pengumpulan Data Pribadi</string>
+    <string name="legal_update_notice">Aplikasi diperbarui ke %1$s (%2$d). Harap konfirmasi Kebijakan Privasi dan Ketentuan yang diperbarui untuk versi ini.</string>
+    <string name="legal_tab_privacy">Kebijakan Privasi</string>
+    <string name="legal_tab_terms">Ketentuan Layanan</string>
+
+    <string name="legal_privacy_section_1_title">1. Jaminan Nol Pengumpulan Data</string>
+    <string name="legal_privacy_section_1_body">GameBooster tidak mengumpulkan, mengunggah, menyimpan di server jarak jauh, menjual, atau membagikan informasi pribadi, kontak, pesan, lokasi, riwayat penggunaan, atau isi paket jaringan Anda. Semuanya berjalan eksklusif di perangkat Anda.</string>
+    <string name="legal_privacy_section_2_title">2. Pemrosesan Jaringan, ADB, Root &amp; Daemon 100% Lokal</string>
+    <string name="legal_privacy_section_2_body">Firewall VPN dan aturan domain DNS menyaring lalu lintas murni melalui antarmuka TUN lokal Android di perangkat Anda. ADB nirkabel/klasik, kontrol Root, dan IPC Master Daemon (gb_masterd) tetap berada di soket lokal yang hanya dimulai oleh tindakan eksplisit Anda.</string>
+    <string name="legal_privacy_section_3_title">3. Izin Perangkat &amp; Transparansi</string>
+    <string name="legal_privacy_section_3_body">Izin sistem opsional (Overlay, Akses Penggunaan, Jangan Ganggu, Aksesibilitas untuk deteksi peluncuran game tanpa membaca teks layar atau ketikan, Notifikasi, dan Jaringan Lokal Android 17 untuk penemuan ADB lokal) digunakan sepenuhnya di perangkat untuk fitur yang Anda aktifkan.</string>
+    <string name="legal_privacy_section_4_title">4. Sinkronisasi Versi &amp; Preferensi Lokal</string>
+    <string name="legal_privacy_section_4_body">Kebijakan ini otomatis tersinkronisasi dengan versi aplikasi terpasang %1$s (%2$d). Hanya preferensi lokal, profil, aturan, dan catatan persetujuan Anda untuk versi ini yang disimpan secara pribadi di perangkat Anda.</string>
+
+    <string name="legal_terms_section_1_title">1. Cakupan Utilitas Lokal</string>
+    <string name="legal_terms_section_1_body">GameBooster menyediakan status sistem lokal, penyetelan sesi game, penyaringan jaringan, jembatan ADB Shell, kontrol Root, dan status daemon asli untuk penggunaan resmi pada perangkat Android Anda sendiri.</string>
+    <string name="legal_terms_section_2_title">2. Kebebasan &amp; Tanggung Jawab Pengguna</string>
+    <string name="legal_terms_section_2_body">Di firewall VPN, aplikasi dan layanan sistem dibuka agar Anda bebas menentukan mana yang diizinkan, dibatasi, atau diblokir. Memblokir layanan Android atau Google Play inti dapat menjeda konektivitas sementara hingga Anda mengubah aturan. Operasi Root dan ADB hanya diterapkan atas arahan eksplisit Anda.</string>
+    <string name="legal_terms_section_3_title">3. Reversibilitas &amp; Pembaruan</string>
+    <string name="legal_terms_section_3_body">Optimasi sesi mencakup pemulihan snapshot lokal bila didukung. Setiap pembaruan aplikasi otomatis menyinkronkan nomor versi aktif %1$s (%2$d) dan mencatat konfirmasi Anda untuk versi tersebut.</string>
+
+    <string name="legal_accept_checkbox">Saya mengonfirmasi telah membaca dan menyetujui Kebijakan Privasi serta Ketentuan Layanan untuk versi %1$s (%2$d), dan memahami bahwa GameBooster beroperasi secara lokal tanpa mengumpulkan data pribadi saya.</string>
+    <string name="legal_accept_continue">Setujui &amp; Lanjutkan</string>
+    <string name="legal_decline_exit">Tolak &amp; Keluar</string>
+    <string name="legal_open_privacy_terms">Kebijakan Privasi &amp; Ketentuan</string>
+    <string name="legal_status_accepted_for">Disetujui untuk versi %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">Konfirmasi diperlukan untuk versi %1$s (%2$d)</string>
+</resources>

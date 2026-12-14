@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Impossibile salvare la revoca.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Impossibile salvare la preferenza.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Impossibile salvare la revoca locale.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Impossibile salvare la preferenza locale.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Impossibile salvare l\'identità del premio.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Impossibile salvare lo stato in sospeso.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: lettura e scrittura locale. L\'effetto dichiarato non è verificato.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Lo stato effettivo precedente non è stato controllato da questa operazione</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Preferenza salvata localmente. La funzione dichiarata e il miglioramento in gioco non sono confermati.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Impossibile verificare la preferenza locale. La modifica effettiva non è confermata.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Impossibile confermare la scrittura della preferenza locale.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">La preferenza salvata corrisponde al valore richiesto</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Mancata corrispondenza in rilettura</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Concedi l\'accesso a Non disturbare nella schermata Autorizzazioni.</string>
+</resources>

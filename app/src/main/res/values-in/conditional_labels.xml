@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">Terapkan profil dan mainkan</string>
+    <string name="ui_choose_game">Pilih game</string>
+    <string name="ui_game_profile">Profil game</string>
+    <string name="ui_hide_manual_entry">Sembunyikan input manual</string>
+    <string name="ui_add_package">Tambah lewat nama paket</string>
+    <string name="ui_battery_mode">Hemat baterai</string>
+    <string name="ui_performance_mode">Performa</string>
+    <string name="ui_original_scale">Asli</string>
+    <string name="ui_hide_result">Sembunyikan hasil</string>
+    <string name="ui_show_result">Tampilkan hasil</string>
+    <string name="ui_reminders_off">Pengingat nonaktif</string>
+    <string name="ui_saving_reminder">Menyimpan…</string>
+    <string name="ui_save_reminder">Simpan pengingat</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">Pengingat setiap %1$d menit</item>
+    </plurals>
+</resources>

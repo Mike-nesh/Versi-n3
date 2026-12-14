@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">Zaten devam eden bir reklam isteği var.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">Oyun sırasında reklamlar devre dışıdır.</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">Telefon ayarlarınızdaki DNS veya engelleme yazılımlarını kontrol edip tekrar deneyin. GameBooster reklamlar için bağlantı ayarlarınızı değiştirmez.</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">Reklam yükleniyor…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">Onay bekliyor. Daha sonra Yenile seçeneğine dokunun. Reklamı tekrar izlemeniz gerekmez.</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">Reklam işlenemedi. VIP bölümünden tekrar deneyin.</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">Bir reklam zaten gösteriliyor.</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">Önceki reklam hâlâ görünür durumda.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">Oyun sırasında reklamlar devre dışıdır.</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">Reklamı göstermek için kullanılabilir etkin pencere yok.</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">Gizlilik SDK henüz reklam isteklerine izin vermiyor.</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">Bu sürüm için geçerli bir AdMob birimi yapılandırılmadı.</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">Reklam yüklemesi zaman aşımına uğradı.</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">Yükleme sırasında pencere, oturum veya gizlilik ayarları değişti.</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">Ödüle yetki verilmedi.</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">Reklam gösterilemeden pencere veya oyun oturumu değişti.</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">Reklam görünmeden önce pencere değişti.</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob başlatılamadı veya onay durumu değişti.</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (kod %2$s)</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">AdMob reklamı yüklenemedi.</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">Reklam gösterilemedi.</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">VIP önbelleği doğrulanamadı. Ağa bağlanın.</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare ve Play Integrity yapılandırma gerektirir. Canlı reklamlar devre dışı.</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">Hizmet geçerli bir yetkilendirme döndürmedi.</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">İmzalı makbuz eksik.</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">Geçersiz yetkilendirme yanıtı.</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">Önce ödül hizmetini yapılandırın.</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">Ödül hizmeti geçersiz bir yanıt döndürdü.</string>
+    <string name="rewards_message_vip_confirmed_in_memory_the_cache_could_not_be_saved_32" formatted="false">VIP bellekte doğrulandı. Önbellek kaydedilemedi.</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">Hizmet eksik veya bozuk biçimli bir makbuz döndürdü. VIP tanımlanmadı.</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">Makbuz geçersiz kodlamaya sahip. VIP tanımlanmadı.</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">Geçersiz ödül imzası.</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">Ödül yanıtı bu istekle eşleşmiyor.</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">Ödül yanıtı zaman aşımına uğradı.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">Bekleyen bir ödül var. Durumunu kontrol etmek için Yenile seçeneğine dokunun. Reklamı tekrarlamanız gerekmez.</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">UTC saatine göre ölçülen günlük 24 ödül veya bekleyen deneme kotasına ulaştınız.</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">Tekrar denemeden önce bir dakika bekleyin.</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">Ödül istemek için Google Play üzerinden resmi sürümü yükleyin veya güncelleyin.</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">Bu cihaz yapılandırılan ödül bütünlük ilkesini karşılamıyor.</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">Ödül hizmeti bu sürümde kullanılamıyor.</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">Ödül henüz onaylanamadı. Bağlantınızı kontrol edip Yenile seçeneğine dokunun.</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">VIP bakiyenizi kontrol etmek için internete bağlanın.</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">Ödül onay bekliyor. Yenile seçeneğine dokunun. Reklamı tekrar izlemeniz gerekmez.</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">VIP bakiyesi kontrol edilemedi.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">Oyun sırasında reklamlar devre dışıdır.</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">Ödül hizmetine ulaşılamadı.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">Bekleyen bir ödül var. Almak için Yenile seçeneğine dokunun.</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">Onay bekliyor. VIP bölümünü tekrar açıp Yenile seçeneğine dokunun. Reklamınız tekrarlanmayacaktır.</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58">VIP, yeniden başlatmadan sonra doğrulanamadı. Bakiyenizi onaylamak için internete bağlanın.</string>
+</resources>

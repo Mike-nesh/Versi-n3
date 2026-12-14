@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Ana Sayfa</string>
+    <string name="neon_nav_games">Oyunlar</string>
+    <string name="neon_nav_tools">Araçlar</string>
+    <string name="neon_nav_rewards">Ödüller</string>
+    <string name="shell_title_settings">Ayarlar</string>
+    <string name="shell_title_adb">Kablosuz ADB</string>
+    <string name="shell_title_monitoring">İzleme</string>
+    <string name="shell_title_catalog">Gelişmiş katalog</string>
+    <string name="shell_title_permissions">İzinler</string>
+    <string name="shell_title_diagnostics">Sistem durumu</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Etkin mod: %1$s</string>
+    <string name="shell_tools_subtitle">Tüm araçlar tek yerde. Root, ADB, VPN ve VIP modları yalnızca cihaz ve izinleri olanak tanıdığında açılır.</string>
+    <string name="shell_tools_select">Bir araç seçin</string>
+    <string name="shell_tools_select_hint">Burada açmak için listeden birini seçin.</string>
+    <string name="shell_tool_adb_desc">Wi-Fi üzerinden eşleştirin ve tüneli kontrol edin.</string>
+    <string name="shell_tool_monitoring_desc">Canlı sıcaklık, RAM, CPU ve oturum durumu.</string>
+    <string name="shell_tool_catalog_desc">Gereksinimleriyle birlikte doğrulanmış her işlem.</string>
+    <string name="shell_tool_permissions_desc">Uygulamanın ihtiyaç duyduklarını kontrol edip izin verin.</string>
+    <string name="shell_tool_diagnostics_desc">Uyumluluk raporu ve donanım ölçümleri.</string>
+    <string name="neon_nav_network">Ağ</string>
+    <string name="tool_status_adb_ready">ADB etkin</string>
+    <string name="tool_status_adb_idle">Beklemede</string>
+    <string name="tool_status_overlay_on">Katman açık</string>
+    <string name="tool_status_overlay_off">Katman kapalı</string>
+    <string name="tool_status_catalog_count">%1$d işlem</string>
+    <string name="tool_status_system_ready">Rapor hazır</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d izinli</string>
+</resources>

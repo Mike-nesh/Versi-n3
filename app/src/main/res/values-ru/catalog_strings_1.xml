@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">Частотная политика драйвера Mali на основе заявленных режимов.</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">Отсутствует проверенный адаптер драйвера Mali.</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">Минимальная частота ГП</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">devfreq min_freq на среднем заявленном шаге без превышения max_freq; сохраняет регулятор и термозащиту.</string>
+    <string name="catalog_gpu_profile_104" formatted="false">Профиль ГП</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">Терморегулятор msm-adreno-tz и низкая либо средняя мин. частота по пресету и шагам драйвера.</string>
+    <string name="catalog_cpu_governor_106" formatted="false">Регулятор ЦП</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: performance или schedutil, только если заявлено ядром.</string>
+    <string name="catalog_performance_108" formatted="false">Производительность</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">Ограничить макс. частоту ЦП до 85%</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">cpufreq scaling_max_freq на доступном шаге ниже 85%; соблюдает минимальную границу.</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">Приоритет ЦП и В/В для игры</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">renice и ionice для процессов с подтверждённой идентификацией; включает умеренный приоритет.</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">Отсутствуют снимок и откат с защитой от переиспользования PID; обнаружение PID не меняет его приоритет.</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">Привязка к ядрам big/prime</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">taskset на основе проверенной топологии SoC.</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">Отсутствуют снимок/откат привязки по потокам и проверки подлинности процесса.</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">Ускорение uclamp для top-app</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">cpu.uclamp.min=60% для cgroup top-app, если max позволяет, со снимком и восстановлением. Влияет на активную группу.</string>
+    <string name="catalog_cpu_profile_120" formatted="false">Профиль ЦП</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">Атомарный план регулятора, минимальной и максимальной частоты на каждый кластер; соревновательный, сбалансированный или энергосбережение по реальным шагам частот.</string>
+    <string name="catalog_app_allowlist_122" formatted="false">Белый список приложений</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">Добавить или удалить пакет из постоянного списка исключений; системно важные приложения защищены.</string>
+    <string name="catalog_add_124" formatted="false">Добавить</string>
+    <string name="catalog_remove_125" formatted="false">Удалить</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">Перевести выбранные приложения в сон</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">Управление состоянием выбранных пакетов с исключением важных системных приложений.</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">Принудительная остановка не восстанавливает прежнее выполнение и не используется как обратимая гибернация.</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">Сжать кэшированные процессы</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory просит процесс освободить память.</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">Освобождённую память невозможно восстановить из снимка.</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">Группа ожидания (App Standby Bucket)</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">am get/set-standby-bucket working_set для текущего пользователя Android со снимком.</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">Заморозка кэшированных приложений</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Настройка заморозки процессов в зависимости от версии Android.</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">Поддержка и фактическая активация не подтверждены; создание ключа не доказывает поддержку.</string>
+    <string name="catalog_background_process_limit_137" formatted="false">Лимит фоновых процессов</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">ActivityManager setProcessLimit с контрольным чтением и восстановлением.</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">Адаптер ActivityManager с откатом не реализован.</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">Защита игры от OOM</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">oom_score_adj на процесс с проверкой подлинности и прежнего значения.</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">Отсутствует откат, защищённый от переиспользования PID; никогда не запускается автоматически.</string>
+    <string name="catalog_private_dns_143" formatted="false">Частный DNS</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare, Google, Quad9 или оппортунистический DoT.</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">Оппортунистический DoT</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">Ограничить фоновую сеть</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">NetworkPolicy по UID со снимком предыдущей политики.</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">Отсутствует транзакционное восстановление по UID.</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">Ограничение сканирования Wi-Fi</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Управление частотой сканирования Wi-Fi в зависимости от версии Android.</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">Отключение не снижает пинг; реальная поддержка не проверена.</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">Фоновое сканирование BLE</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">Глобальная системная политика сканирования BLE.</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">Поддержка службы и эффективный откат не проверены.</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">Очередь Wi-Fi</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">Настройка очереди драйвера или qdisc для реального сетевого интерфейса.</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">Отсутствует адаптер драйвера с поддержкой снимка очереди.</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">Энергосбережение Wi-Fi</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">Управление энергосбережением интерфейса через nl80211.</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">Отсутствуют определение интерфейса, поддержка драйвера и откат; не имитируется через Settings.</string>
+    <string name="catalog_prioritize_game_traffic_164" formatted="false">Приоритет игрового трафика</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">Политика трафика по UID на сетевом интерфейсе.</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">QoS-адаптер по UID не реализован.</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">Приостановить автообновления</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">Настройка соответствующего менеджера загрузок или магазина приложений.</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">Нет универсального обратимого управления для сторонних магазинов.</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">Очистить кэши маршрутов и DNS</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">Сбрасывает кэши ядра и резолвера.</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">Прежнее содержимое невозможно восстановить; отключено.</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">Защита при критическом заряде</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager и защита сессии: блокирует привилегированные настройки и восстанавливает при 15% и ниже.</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">Адаптация зарядки и нагрева</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging и PowerManager.currentThermalStatus.</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">Существующий запрос не применяет профиль зарядки; специализированная адаптация отсутствует.</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">Тепловая защита сессии</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">Тепловой статус PowerManager: приостанавливает параметры и запрашивает откат при статусе «сильный» и выше.</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">Доступные термодатчики</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">Считывает тип и температуру до 24 доступных зон sysfs; не предполагает доступа ко всем OEM-датчикам.</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">Превентивный тепловой профиль</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">Снижает FPS при умеренном нагреве; полностью откатывает всё при сильном без изменения защит производителя.</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">Ограничить ток зарядки</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" tools:ignore="Typos" formatted="false">POCO X6 23122PCD1G/garnet: constant_charge_current в мкА; ограничивает до 1,5 А, не превышая прежнего значения.</string>
+    <string name="catalog_bypass_charging_186" formatted="false">Обходная зарядка (байпас)</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">Прямой OEM-узел питания от сети, проверенный для конкретной модели.</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">Нет списка проверенных моделей и узлов; input_suspend не доказывает работу байпасной зарядки.</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">Профиль зарядки во время игры</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">Сочетает ограничение тока 1,5 А со сбалансированным профилем ЦП; сохраняет защиты производителя и термоконтроль сессии.</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">Оверлей метрик</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">Настраиваемый плавающий монитор: доступный измеренный FPS, батарея, ОЗУ, температура батареи и задержка/джиттер TCP до 1.1.1.1:443.</string>
+    <string name="catalog_fps_193" formatted="false">FPS</string>
+    <string name="catalog_ram_194" formatted="false">ОЗУ</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/джиттер</string>
+    <string name="catalog_all_196" formatted="false">Все</string>
+    <string name="catalog_turn_off_197" formatted="false">Отключить</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">Настройка оверлея</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">Настраивает угол, размер текста и цвет; сохраняет параметры и подтверждает службу, если она активна.</string>
+</resources>

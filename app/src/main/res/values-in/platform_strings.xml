@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">Menunggu interval pengambilan sampel thermal headroom berikutnya.</string>
+    <string name="platform_adpf_title">ADPF untuk aplikasi ini</string>
+    <string name="platform_freezer_title">Deteksi Freezer</string>
+    <string name="platform_oem_title">Deteksi pengisian daya OEM dan bypass</string>
+    <string name="platform_scope">Kemampuan platform yang diamati pada saluran %1$s</string>
+    <string name="platform_game">Mode Game untuk GameBooster: %1$s. Dukungan untuk paket lain memerlukan pemeriksaan per game.</string>
+    <string name="platform_adpf">Laju petunjuk pilihan ADPF (ns): %1$s. API ini menargetkan aplikasi pemanggil.</string>
+    <string name="platform_thermal">Thermal headroom: %1$s. Status termal: %2$s</string>
+    <string name="platform_dns_freezer">Pengaturan DNS pribadi: %1$s. Pengaturan pembeku aplikasi cache: %2$s</string>
+    <string name="platform_candidates">Kandidat kernel dan OEM. Node yang dapat dibaca atau ditulis tidak memverifikasi bypass charging atau mengotorisasi perubahan.</string>
+    <string name="platform_node">%1$s — %2$s. Nilai terbaca: %3$s. Akses tulis dilaporkan: %4$s</string>
+    <string name="platform_root">Implementasi Root: %1$s. Bukti versi: %2$s</string>
+    <string name="compat_gate_title">Pemeriksaan kompatibilitas</string>
+    <string name="compat_gate_unknown">Operasi atau kemampuan perangkat tidak dapat diverifikasi.</string>
+    <string name="compat_gate_channel">Saluran terpilih tidak tersedia atau UID-nya berubah. Otorisasi ulang.</string>
+    <string name="compat_gate_permission">Berikan izin yang diperlukan oleh fitur ini sebelum menerapkannya.</string>
+    <string name="compat_gate_selection">Nilai yang diminta tidak disediakan oleh perangkat ini.</string>
+</resources>

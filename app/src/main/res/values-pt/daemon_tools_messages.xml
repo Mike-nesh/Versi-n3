@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">FERRAMENTAS DO DAEMON</string>
+    <string name="daemon_tools_title">Comandos com dados</string>
+    <string name="daemon_tools_subtitle">Envie comandos com dados ao daemon nativo e leia a resposta: gamepad, toque virtual, áudio, rede, taxa de quadros e mais. Os comandos de controle exigem o daemon com Root.</string>
+    <string name="daemon_tools_send">ENVIAR</string>
+    <string name="daemon_tools_sending">ENVIANDO…</string>
+    <string name="daemon_tools_invalid">Revise os campos: sem ; nem = e o comando inteiro cabe em 256 bytes.</string>
+    <string name="daemon_tools_rejected">O daemon recusou o comando: %1$s</string>
+    <string name="daemon_tools_error">Não foi possível falar com o daemon (%1$s)</string>
+</resources>

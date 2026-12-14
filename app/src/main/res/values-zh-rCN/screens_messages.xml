@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">已审核隐私选项。若要再次请求广告，请选择“启用自愿广告”。</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">无法保存偏好设置：%1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">自愿广告已启用。请求下一个广告时请完成隐私表单。</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">无法启用广告：%1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">已禁用广告并保存偏好设置。</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">本会话已禁用广告。无法保存偏好设置：%1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">正在检查奖励并请求广告…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">私人 DNS 已启用</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">无法完成请求。请点击“刷新”检查是否有待处理的奖励。</string>
+</resources>

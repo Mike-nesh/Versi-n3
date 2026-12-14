@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">Cortafuegos híbrido local · TCP/UDP</string>
+    <string name="vpn_hybrid_launch_ready">Transporte local verificado y disponible para todas las apps elegibles en Android 7 a 17.</string>
+    <string name="vpn_hybrid_launch_local_scope">Solo funciona en este dispositivo: aquí se procesan los paquetes de las apps seleccionadas y el tráfico permitido usa tu red actual. No hay servidor VPN remoto, túnel cifrado remoto ni cambio de IP pública. Es una función de cortafuegos y control de tráfico, no una VPN de anonimato.</string>
+    <string name="vpn_hybrid_launch_action">Iniciar VPN híbrida local</string>
+    <string name="vpn_hybrid_stop_action">Detener VPN híbrida</string>
+    <string name="vpn_hybrid_active_badge">VPN híbrida activa</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Supervisadas: %1$d · Bloqueadas: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Configura al menos una app en Permitir, Limitar o Bloquear antes de iniciar la VPN híbrida.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Detén el túnel VPN activo o finaliza la partida antes de cambiar a modo híbrido.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Conexiones reales: %1$d TCP · %2$d UDP · %3$d UID limitados</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d aciertos de caché · %2$d dominios bloqueados</string>
+    <string name="vpn_hybrid_stats_shaping">Tráfico con cuota de velocidad: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">VPN híbrida activa: detén la sesión híbrida para editar las reglas por aplicación.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">En Android 7–9 algunas ROMs restringen /proc/net por UID; si combinas Permitir y Bloquear a la vez, verifica la conectividad o usa modo de bloqueo puro.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d bloqueadas · %2$d limitadas · %3$d permitidas</string>
+    <string name="vpn_hybrid_certified_badge">Certificada</string>
+    <string name="vpn_hybrid_not_certified_notice">La validación en ejecución falló en esta red. Los límites se degradan de forma segura a bloqueo o permiso.</string>
+</resources>

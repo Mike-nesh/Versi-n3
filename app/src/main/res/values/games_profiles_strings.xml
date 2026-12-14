@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Never optimize</string>
+    <string name="games_never_optimize_hint">Opens this game as it is, without changing system settings.</string>
+    <string name="games_profile">Game profile</string>
+    <string name="games_launched_plain">Game opened without optimization because Never optimize is on.</string>
+    <string name="games_never_optimize_failed">Could not save the Never optimize choice.</string>
+    <string name="games_open_game">Open game</string>
+    <string name="games_open_failed">Could not open %1$s. It may have been uninstalled or has no launcher.</string>
+    <string name="games_in_foreground">In the foreground</string>
+    <string name="games_delete_profile">Delete profile</string>
+    <string name="games_delete_profile_title">Delete this profile?</string>
+    <string name="games_delete_profile_message">The saved settings of %1$s will be deleted and the game goes back to default values. Its profile is created again the next time you open the game. The Never optimize choice is not changed.</string>
+    <string name="games_delete_profile_confirm">Delete</string>
+    <string name="games_delete_profile_busy">%1$s has an active or ending session. End the session before deleting its profile.</string>
+    <string name="games_profile_deleted">Profile of %1$s deleted.</string>
+    <string name="games_delete_profile_failed">Could not delete the profile of %1$s.</string>
+    <string name="home_optimize_never">This game is set to Never optimize. Turn it off in Games to optimize it.</string>
+    <string name="profiles_default_title">Default profile</string>
+    <string name="profiles_default_notice">No game is selected. These values are the template for new games.</string>
+    <string name="profiles_change_game">Choose another game</string>
+    <string name="profiles_enable_shell">Connect ADB to enable this option.</string>
+    <string name="profiles_enable_root">This option needs Root access on this phone.</string>
+    <string name="profiles_enable_unverified">This option could not be verified on this phone.</string>
+    <string name="profiles_enable_none">This option is not available on this phone.</string>
+    <string name="profiles_network_title">Network and firewall</string>
+    <string name="profiles_network_hint">Blocking network access per game is managed in the Firewall / VPN screen. It is not part of the game profile.</string>
+    <string name="profiles_dns_cloudflare" translatable="false">Cloudflare</string>
+    <string name="profiles_dns_google" translatable="false">Google</string>
+    <string name="profiles_dns_quad9" translatable="false">Quad9</string>
+</resources>

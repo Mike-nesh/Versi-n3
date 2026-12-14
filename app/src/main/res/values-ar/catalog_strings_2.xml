@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">حماية التسجيل والبث</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">يضيف المسجلات المعروفة إلى قائمة الاستثناء؛ قابلة للتعديل من قائمة التطبيقات المسموح بها.</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">تعطيل الارتداد اللمسي</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0؛ لا يتحكم بالاهتزاز داخل اللعبة.</string>
+    <string name="catalog_touch_boost_204" formatted="false">تعزيز اللمس</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">تحكم باستجابة اللمس خاص بالشركة المصنّعة.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">لا يوجد محوّل شركة مصنّعة متحقق منه؛ multi_press_timeout ليس تعزيز لمس.</string>
+    <string name="catalog_touch_sampling_207" formatted="false">معدل أخذ عينات اللمس</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">تردد أخذ عينات وحدة تحكم اللمس للشركة المصنّعة.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">لا يوجد محوّل شركة مصنّعة متحقق منه؛ long_press_timeout لا يغيّر تردد أخذ عينات اللمس.</string>
+    <string name="catalog_edge_gestures_210" formatted="false">إيماءات الحافة</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">إعداد منطقة إيماءات الشركة المصنّعة.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">لا يوجد إعداد عام محمول متحقق من صحته.</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">لقطة شاشة بثلاث أصابع</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">إعداد خدمة إيماءات الشركة المصنّعة.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">محوّل خاص بالإصدار والطراز مفقود.</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">تعطيل أصوات اللمس</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Settings.System sound_effects_enabled=0 مع لقطة حالة وقراءة تحقق.</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">يتخلص FITRIM من كتل التخزين الحرة.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">غير قابل للعكس عبر لقطة إعدادات؛ غير متاح أثناء الجلسة.</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">مسح ذاكرة التخزين المؤقت للمظللات</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">يحذف ملفات ذاكرة التخزين المؤقت للتعريف واللعبة.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">لا تُحذف البيانات دون نسخة قابلة للاستعادة وملفات محددة؛ معطّل.</string>
+    <string name="catalog_aot_compilation_224" formatted="false">ترجمة AOT</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">cmd package compile باستخدام المرشح speed أو speed-profile.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">التراجع الدقيق عن المخرجات المترجمة غير متاح؛ مستبعد من الجلسات القابلة للعكس.</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: لمس Game Turbo</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">إعداد لمس خدمة Game Turbo.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">محوّل متحقق من صحته مفقود؛ لا يُستبدل بإعدادات توقيت الضغط.</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: معدل التحديث العالي</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">سياسة معدل التحديث الخاصة بـ One UI.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">محوّل خاص بالإصدار مفقود؛ المعدل القياسي موجود ضمن معدل تحديث الشاشة.</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: الأداء</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">ملف أداء خدمة الشركة المصنّعة.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">محوّل متحقق منه للطراز والنظام مفقود.</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">ملف خدمة Game Time.</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">حالة استعادة الجلسة والإقلاع</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">يقرأ السجل المعلّق؛ استعادة تلقائية عند انتهاء الجلسة وإعادة محاولة عند التشغيل/الإقلاع.</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">فحص الوضع الآمن القابل للعكس</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">يقرأ سياسة لقطة الحالة الإلزامية والتحقق والتراجع؛ لا يمكن تعطيله.</string>
+    <string name="catalog_global_restoration_242" formatted="false">الاستعادة الشاملة</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">ينهي SessionCoordinator الجلسة ويستعيد السجلات المعلّقة؛ متاح دون VIP.</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">فحوصات الاتصال</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: النقل النشط وقدرة الإنترنت وتحقق النظام.</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">فحوصات الأذونات</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">الوصول إلى الاستخدام وسياسة الإشعارات والتراكب؛ يقرأ دون طلب صلاحيات.</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">فحوصات توافق الألعاب</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">يفحص PackageManager التثبيت وإتاحة التشغيل وفئة اللعبة.</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">فحوصات الحرارة</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus؛ لا يستنتج حرارة CPU من البطارية.</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">أولويات nice وoom_score_adj</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">يقرأ عملية اللعبة في /proc؛ يفحص starttime قبل وبعد لاكتشاف إعادة استخدام PID.</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">خارج الفهرس</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">معرّف تاريخي دون تنفيذ مباشر.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">اختر الوظيفة الموحدة المقابلة في الفهرس.</string>
+</resources>

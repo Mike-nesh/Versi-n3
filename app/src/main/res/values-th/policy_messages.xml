@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">เซสชันเกมกำลังทำงาน โฆษณาจะถูกพักไว้ระหว่างเล่นเกม</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">ไม่สามารถตรวจสอบเวลาของบริการรางวัล เชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">รอ %1$s วินาทีก่อนขอโฆษณามีรางวัลอีกครั้ง (อย่างน้อย 30 วินาทีต่อครั้ง)</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">ถึงขีดจำกัดรายวันแล้ว (%1$s รางวัลหรือคำขอที่ค้างอยู่)</string>
+    <string name="policy_message_unknown_recovery_version_8" formatted="false">ไม่รู้จักเวอร์ชันการกู้คืน</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">คีย์ซ้ำกัน</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">สถานะการกู้คืนไม่ถูกต้อง</string>
+    <string name="policy_message_unexpected_journal_data_11" formatted="false">ข้อมูลบันทึกไม่ถูกต้อง</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">ไม่สามารถเขียนทับบันทึกที่เสียหายได้</string>
+    <string name="policy_message_recovery_journal_write_could_not_be_verified_16" formatted="false">ไม่สามารถยืนยันการเขียนบันทึกการกู้คืนได้</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">เรียกกลับการกู้คืนเสร็จสิ้น โปรดตรวจสอบการตั้งค่า: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">เรียกกลับการกู้คืนล้มเหลว: %1$s ต้องตรวจสอบด้วยตนเอง</string>
+</resources>

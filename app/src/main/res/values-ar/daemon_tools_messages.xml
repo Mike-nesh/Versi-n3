@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">أدوات الخدمة</string>
+    <string name="daemon_tools_title">أوامر مع بيانات</string>
+    <string name="daemon_tools_subtitle">أرسل أوامر مع بيانات إلى الخدمة الأصلية واقرأ ردّها: يد التحكم واللمس الافتراضي والصوت والشبكة ومعدل الإطارات وغيرها. تتطلب أوامر التحكم تشغيل الخدمة بصلاحية Root.</string>
+    <string name="daemon_tools_send">إرسال</string>
+    <string name="daemon_tools_sending">جارٍ الإرسال…</string>
+    <string name="daemon_tools_invalid">راجع الحقول: يجب ألا تحتوي على ; أو = وأن يتسع الأمر كاملًا في 256 بايت.</string>
+    <string name="daemon_tools_rejected">رفضت الخدمة الأمر: %1$s</string>
+    <string name="daemon_tools_error">تعذّر الاتصال بالخدمة (%1$s)</string>
+</resources>

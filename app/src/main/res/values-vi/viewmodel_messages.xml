@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">Ủy quyền cho chế độ được yêu cầu rồi chọn lại.</string>
+    <string name="message_selected_mode_1_s_2">Chế độ đã chọn: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: nhật ký phiên và bản chụp nhanh</string>
+    <string name="message_select_an_installed_game_4">Chọn một trò chơi đã cài đặt.</string>
+    <string name="message_surfaceflinger_metrics_5">Chỉ số SurfaceFlinger</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Chọn một trò chơi đã cài đặt trong thẻ Trò chơi trước.</string>
+    <string name="message_could_not_complete_the_operation_14">Không thể hoàn tất thao tác.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">Không thể cập nhật dữ liệu đo từ xa; sẽ thử lại: %1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">Cấp quyền Truy cập sử dụng trong mục Quyền để phát hiện khi nào trò chơi kết thúc và khôi phục cài đặt.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Chọn từ 1 đến 240 phút.</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">Không thể kiểm tra khôi phục. Không có bản ghi nào bị loại bỏ.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Không thể hoàn tất cấu hình lời nhắc. Kiểm tra trạng thái của lời nhắc trước khi cho rằng nó đã thay đổi.</string>
+    <string name="message_could_not_save_the_monitor_position_29">Không thể lưu vị trí trình giám sát.</string>
+    <string name="message_unknown_action_35">Hành động không xác định</string>
+    <string name="message_catalog_36">Danh mục</string>
+    <string name="message_not_executed_37">Chưa thực thi.</string>
+    <string name="message_select_a_valid_value_for_this_function_38">Chọn giá trị hợp lệ cho chức năng này.</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">Xác nhận cảnh báo cài đặt thủ công trước.</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">Chọn Root rõ ràng; kênh sẽ không tự động thay đổi.</string>
+    <string name="message_select_shell_or_root_explicitly_41">Chọn ADB Shell đã xác minh hoặc Root đã ủy quyền rõ ràng.</string>
+</resources>

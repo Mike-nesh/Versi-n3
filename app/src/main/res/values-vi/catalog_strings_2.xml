@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">Bảo vệ ghi hình và phát trực tiếp</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">Thêm các ứng dụng ghi hình đã biết vào danh sách loại trừ; chỉnh sửa được từ danh sách ứng dụng được phép.</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">Tắt phản hồi xúc giác</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; không điều khiển độ rung bên trong trò chơi.</string>
+    <string name="catalog_touch_boost_204" formatted="false">Tăng cường cảm ứng</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">Điều khiển phản hồi cảm ứng đặc thù của OEM.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">Không có bộ điều hợp OEM đã xác minh; multi_press_timeout không phải tăng cường cảm ứng.</string>
+    <string name="catalog_touch_sampling_207" formatted="false">Tần số lấy mẫu cảm ứng</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">Tần số lấy mẫu của bộ điều khiển cảm ứng OEM.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">Không có bộ điều hợp OEM đã xác minh; long_press_timeout không làm đổi tần số lấy mẫu cảm ứng.</string>
+    <string name="catalog_edge_gestures_210" formatted="false">Cử chỉ cạnh màn hình</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">Cấu hình vùng cử chỉ OEM.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">Không có cài đặt toàn cục dùng chung đã kiểm chứng.</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">Chụp màn hình ba ngón tay</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">Cấu hình dịch vụ cử chỉ OEM.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">Thiếu bộ điều hợp chuyên biệt theo phiên bản và kiểu máy.</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">Tắt âm thanh chạm</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Settings.System sound_effects_enabled=0 kèm bản chụp nhanh và đọc lại kiểm chứng.</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM loại bỏ các khối lưu trữ trống.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">Không thể hoàn tác qua bản chụp nhanh cài đặt; không khả dụng trong phiên.</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">Xóa bộ nhớ đệm shader</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">Xóa các tệp đệm của trình điều khiển và trò chơi.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">Không xóa dữ liệu nếu thiếu bản sao khôi phục và tệp đã xác định; đã tắt.</string>
+    <string name="catalog_aot_compilation_224" formatted="false">Biên dịch AOT</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">cmd package compile dùng bộ lọc speed hoặc speed-profile.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">Không thể hoàn tác chính xác các tệp đã biên dịch; đã loại khỏi phiên có thể hoàn tác.</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: cảm ứng Game Turbo</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Cấu hình cảm ứng dịch vụ Game Turbo.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">Thiếu bộ điều hợp đã kiểm chứng; không thay thế bằng cài đặt thời gian nhấn.</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: tần số quét cao</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">Chính sách tần số quét đặc thù của One UI.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">Thiếu bộ điều hợp chuyên biệt theo phiên bản; mức tần số chuẩn nằm trong Tần số quét màn hình.</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: hiệu năng</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">Hồ sơ hiệu năng dịch vụ OEM.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">Thiếu bộ điều hợp đã xác minh cho kiểu máy và firmware.</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Hồ sơ dịch vụ Game Time.</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">Trạng thái khôi phục phiên và khi khởi động</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">Đọc nhật ký đang chờ xử lý; tự động khôi phục khi phiên kết thúc và thử lại lúc khởi động máy.</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">Kiểm tra chế độ an toàn hoàn tác được</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">Đọc chính sách bắt buộc về chụp nhanh, xác minh và hoàn tác; không thể tắt.</string>
+    <string name="catalog_global_restoration_242" formatted="false">Khôi phục toàn bộ</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator kết thúc phiên và khôi phục các nhật ký đang chờ; khả dụng không cần VIP.</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">Kiểm tra kết nối</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: phương thức truyền tải hoạt động, khả năng Internet và xác thực hệ thống.</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">Kiểm tra quyền</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">Quyền truy cập sử dụng, Chính sách thông báo và lớp phủ; đọc mà không yêu cầu đặc quyền.</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">Kiểm tra tương thích trò chơi</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager kiểm tra cài đặt, khả năng khởi chạy và danh mục game.</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">Kiểm tra nhiệt độ</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; không suy diễn nhiệt độ CPU từ pin.</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">Mức ưu tiên nice và oom_score_adj</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">Đọc tiến trình trò chơi trong /proc; kiểm tra starttime trước và sau để phát hiện tái sử dụng PID.</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">Ngoài danh mục</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">Mã định danh lịch sử không hỗ trợ thực thi trực tiếp.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">Hãy chọn chức năng hợp nhất tương ứng trong danh mục.</string>
+</resources>

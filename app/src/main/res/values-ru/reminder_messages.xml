@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Игра</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Напоминание не задано</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Выберите от 1 до 240 минут или 0, чтобы отключить напоминания.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Не удалось сохранить настройки.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Напоминания отключены, таймер отменён.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Интервал сохранён. Разрешите уведомления и проверьте настройки канала, чтобы получать напоминания.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Таймер срабатывает каждую %1$d минуту во время активной сессии. Доставка уведомлений не подтверждена.</item>
+        <item quantity="few">Таймер срабатывает каждые %1$d минуты во время активной сессии. Доставка уведомлений не подтверждена.</item>
+        <item quantity="many">Таймер срабатывает каждые %1$d минут во время активной сессии. Доставка уведомлений не подтверждена.</item>
+        <item quantity="other">Таймер срабатывает каждые %1$d минут во время активной сессии. Доставка уведомлений не подтверждена.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Интервал сохранён для следующей отслеживаемой сессии. Сейчас таймер сессии не активен.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Напоминания о перерыве</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Необязательные напоминания во время игровой сессии</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Время сделать перерыв</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Вы отыграли ещё один интервал в %1$s. Сделайте небольшой перерыв.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Уведомление запрошено. Его видимость зависит от настроек уведомлений Android и режима «Не беспокоить».</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Не удалось запросить напоминание: %1$s</string>
+</resources>

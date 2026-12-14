@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">Топология ЦП и ГП</string>
+    <string name="topology_unknown">Не проверено или нечитаемо</string>
+    <string name="topology_present">Присутствуют</string>
+    <string name="topology_absent">Отсутствуют</string>
+    <string name="topology_gpu_driver">Драйвер ГП (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">Доступные ЦП: %1$s. Активные ЦП: %2$s</string>
+    <string name="topology_policy_note">Группы CPUFreq разделяют управление частотой. Показания описывают UID приложения и не подтверждают прав записи.</string>
+    <string name="topology_policy">%1$s — ЦП %2$s</string>
+    <string name="topology_cpu_frequencies">ЦП кГц — мин. %1$s, макс. %2$s, текущ. %3$s</string>
+    <string name="topology_gpu_frequencies">ГП Гц — мин. %1$s, макс. %2$s, текущ. %3$s</string>
+    <string name="topology_available_khz">Доступные кГц: %1$s</string>
+    <string name="topology_available_hz">Доступные Гц: %1$s</string>
+    <string name="topology_governors">Регулятор: %1$s. Доступные регуляторы: %2$s</string>
+    <string name="topology_gpu_unverified">Узлы частоты ГП не проверены или нечитаемы.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

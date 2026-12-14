@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP acumulado máximo: 24 horas.</string>
+    <string name="gb3_vip_watch_2h">Assista a um anúncio e desbloqueie 2 horas de VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Um anúncio premiado confirmado adiciona 2 horas de VIP. Limite: %1$d anúncios por dia e 24 horas acumuladas. O servidor deve confirmar a recompensa.</string>
+    <string name="gb3_vip_active_message">VIP ativo. Cada anúncio confirmado adiciona 2 horas, até um saldo de 24 horas.</string>
+    <string name="gb3_vip_inactive_message">Assista a um anúncio voluntário para desbloquear 2 horas de VIP assim que o servidor o confirmar.</string>
+    <string name="gb3_vip_expired_label">VIP expirado</string>
+    <string name="gb3_vip_expired_message">O tempo de VIP expirou. Não resta saldo ativo.</string>
+    <string name="gb3_vip_cap_reached">Não há espaço suficiente para uma recompensa completa de 2 horas. Limite de saldo: 24 horas.</string>
+    <string name="gb3_vip_reward_confirmed">Recompensa confirmada: 2 horas de VIP adicionadas.</string>
+    <string name="gb3_vip_ad_closed_without_reward">O anúncio foi fechado antes de a recompensa ser obtida. Nenhum tempo de VIP foi adicionado.</string>
+    <string name="gb3_focus_title">Sem interrupções</string>
+    <string name="gb3_focus_subtitle">Ative o Não Perturbe durante o jogo; requer permissão do Android.</string>
+    <string name="gb3_shield_title">Escudo de Jogo automático (VIP)</string>
+    <string name="gb3_shield_subtitle">Ao iniciar um jogo, bloqueia o acesso à rede dos apps selecionados no Escudo. Autorize a VPN primeiro.</string>
+    <string name="gb3_focus_not_allowed">Sem interrupções: conceda o acesso ao Não Perturbe em Permissões.</string>
+    <string name="gb3_shield_unavailable">Escudo de Jogo: abra o Escudo, escolha os apps e autorize a VPN primeiro.</string>
+    <string name="gb3_shield_requested">Escudo de Jogo: bloqueio automático solicitado para os apps selecionados.</string>
+    <string name="gb3_focus_applied">Sem interrupções: Não Perturbe ativado e verificado.</string>
+    <string name="gb3_session_auto_note">As alterações temporárias da sessão são restauradas quando o fim da sessão de jogo é detectado. Se necessário, use Restaurar tudo.</string>
+</resources>

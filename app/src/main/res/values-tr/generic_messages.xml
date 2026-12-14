@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_message_generic_android_0" formatted="false">Genel Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">Ayrıcalıklı kanal algılandı (%1$s). Her ayar uyumluluk ve sonuç kontrolü gerektirir.</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">Normal mod etkin. Sistem kontrollerini kullanmak için doğrulanmış ADB Shell kurup bağlayın veya açıkça Root yetkisi verin.</string>
+    <string name="generic_message_enabled_through_1_s_3">%1$s üzerinden etkinleştirildi.</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">Genel bir API veya tanılama yeteneği kullanılabilir.</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">ADB Shell bağlayıp doğrulayın veya Root yetkisini açıkça verin.</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">Bu özellik doğrulanmış Root erişimi gerektirir.</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">Özel izni İzinler ekranından verin.</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android bu özellik için güvenli bir yöntem sunmuyor.</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">Kullanılabilir doğrulanmış ADB Shell bağlantısı yok.</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">Bu cihazda Root kullanılamıyor.</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">Geçerli modda kullanılabilir doğrulanmış bir yöntem yok.</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">Sistem API veya etkin ayrıcalıklı kanal.</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ADB bağlantısını, yetkilendirmeyi ve doğrulanmış kabuk UID değerini kontrol edin.</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Root erişimini doğrulayın.</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">Özel izni kontrol edin.</string>
+    <string name="generic_message_not_applicable_17" formatted="false">Uygulanamaz.</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB eşleştirmesini, TLS kimliğini ve kabuk UID doğrulamasını kontrol edin.</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">su ikili dosyasını ve uid=0 değerini kontrol edin.</string>
+    <string name="generic_message_verification_pending_20" formatted="false">Doğrulama bekliyor.</string>
+</resources>

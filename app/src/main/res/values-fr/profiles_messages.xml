@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">Profil par défaut</string>
+    <string name="profiles_not_ready">Les profils ne sont pas encore disponibles.</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">Impossible de lire les profils. Les données d\'origine ont été conservées.</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">Impossible d\'enregistrer le profil.</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">Le nom du paquet est invalide.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">Le nom affiché ne peut pas être vide.</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">Choisissez une cible de FPS entre 30 et 240, ou laissez vide.</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">Taux de rafraîchissement invalide.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">Impossible d\'enregistrer le profil. La version précédente a été conservée.</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">Le stockage des profils n\'a pas besoin de récupération.</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">Restaurer les paramètres enregistrés</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">Instantané partiel enregistré</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">Aucun instantané</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">Restauration incomplète. Certains paramètres sont encore en attente.</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">Tous les paramètres enregistrés ont été restaurés</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Impossible de recueillir le diagnostic de l\'appareil.</string>
+</resources>

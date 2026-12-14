@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager उपलब्ध नहीं है।</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">पिछली Do Not Disturb स्थिति अज्ञात है। बहाली की गारंटी नहीं दी जा सकती।</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager उपलब्ध नहीं है।</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">पिछली स्थिति अज्ञात है। कोई बदलाव लागू नहीं किया गया।</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">व्यवधान फ़िल्टर बदला नहीं जा सका।</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">सभी सूचनाएँ अनुमत</string>
+    <string name="legacy_message_priority_only_22" formatted="false">केवल प्राथमिकता</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">केवल अलार्म</string>
+    <string name="legacy_message_total_silence_24" formatted="false">पूर्ण शांति</string>
+    <string name="legacy_message_unknown_25" formatted="false">अज्ञात</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">होस्ट खाली है।</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">होस्ट %1$s को रिज़ॉल्व नहीं किया जा सका।</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP अनुपलब्ध। TCP पोर्ट %1$s ने भी उत्तर नहीं दिया।</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">%1$s:%2$s से TCP कनेक्शन विफल रहा।</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[सामान्य #20] एकल-गेम मोड (सहायक स्क्रीन पिनिंग)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState और व्यवधान अवरोधन</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">गेम प्राथमिकता सहेजी गई। इस क्रिया ने स्क्रीन पिन नहीं की।</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[सामान्य #21] बैटरी स्तर जांचें</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">अमान्य बैटरी स्तर प्रदान किया गया।</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">बैटरी स्तर उपलब्ध नहीं है। यह रीडिंग बूस्ट की पुष्टि या प्राधिकरण नहीं कर सकती।</string>
+    <string name="legacy_message_current_battery_1_s_67">वर्तमान बैटरी: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">गंभीर बैटरी (%1$s%%)। केवल यह जांच भारी प्रक्रियाओं को नहीं रोकती।</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">बैटरी: %1$s%%। यह रीडिंग सुरक्षा की पुष्टि या बूस्ट को अधिकृत नहीं कर सकती।</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[सामान्य #22] चार्जिंग और थर्मल स्थिति जांचें</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">चार्जिंग=%1$s, थर्मल स्थिति=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[सामान्य #26] ब्रेक रिमाइंडर कॉन्फ़िगर करें (%1$s मिनट)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">सत्र सेवा से जुड़ी स्थायी सेटिंग और टाइमर</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">पिछली सेटिंग इस रिपोर्ट में शामिल नहीं है</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">เครื่องมือดีมอน</string>
+    <string name="daemon_tools_title">คำสั่งที่มีข้อมูล</string>
+    <string name="daemon_tools_subtitle">ส่งคำสั่งที่มีข้อมูลไปยังดีมอนเนทีฟและอ่านคำตอบ เช่น เกมแพด การแตะเสมือน เสียง เครือข่าย อัตราเฟรม และอื่น ๆ คำสั่งควบคุมต้องใช้ดีมอนที่รันด้วย Root</string>
+    <string name="daemon_tools_send">ส่ง</string>
+    <string name="daemon_tools_sending">กำลังส่ง…</string>
+    <string name="daemon_tools_invalid">ตรวจสอบช่อง: ห้ามมี ; หรือ = และคำสั่งทั้งหมดต้องไม่เกิน 256 ไบต์</string>
+    <string name="daemon_tools_rejected">ดีมอนปฏิเสธคำสั่ง: %1$s</string>
+    <string name="daemon_tools_error">เชื่อมต่อดีมอนไม่ได้ (%1$s)</string>
+</resources>

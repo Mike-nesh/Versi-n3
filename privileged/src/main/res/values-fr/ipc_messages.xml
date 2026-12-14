@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Nœud absent : %1$s</string>
+    <string name="ipc_diagnostic_1">Chemin du nœud rejeté</string>
+    <string name="ipc_diagnostic_2">Nœud illisible</string>
+    <string name="ipc_diagnostic_3">Nœud non accessible en écriture</string>
+    <string name="ipc_diagnostic_4">Répertoire manquant</string>
+    <string name="ipc_diagnostic_5">Chemin du répertoire rejeté</string>
+    <string name="ipc_diagnostic_6">Le contenu du répertoire dépasse la limite</string>
+    <string name="ipc_diagnostic_7">Valeur non annoncée par le pilote</string>
+    <string name="ipc_diagnostic_8">La fréquence demandée dépasse la limite configurée</string>
+    <string name="ipc_diagnostic_9">Options du pilote illisibles</string>
+    <string name="ipc_diagnostic_10">La sortie du processus a dépassé la limite.</string>
+    <string name="ipc_unauthorized">Appelant IPC non autorisé</string>
+    <string name="ipc_root_required">Nécessite Root</string>
+    <string name="ipc_timeout">Délai d\'exécution expiré</string>
+    <string name="ipc_failed">Échec IPC</string>
+    <string name="ipc_null_binding">Liaison de service nulle</string>
+    <string name="ipc_service_died">Service interrompu</string>
+</resources>

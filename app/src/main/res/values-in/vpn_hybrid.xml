@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">Kebijakan per aplikasi</string>
+    <string name="vpn_hybrid_policy_explanation">BLOCK adalah satu-satunya mesin VPN yang aktif saat ini. BYPASS dan ALLOW menggunakan jaringan normal Anda; THROTTLE menyimpan batas pilihan Anda hingga validasi proxy penuh selesai.</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK, ALLOW, THROTTLE, dan BYPASS siap digunakan. Mulai VPN Hibrida untuk meneruskan ALLOW, membatasi kecepatan THROTTLE, dan memblokir BLOCK; BYPASS tetap di luar terowongan.</string>
+    <string name="vpn_hybrid_hybrid_active">Terowongan hibrida terverifikasi aktif: BLOCK memblokir, ALLOW meneruskan, THROTTLE menerapkan batas per UID, dan BYPASS menggunakan jaringan langsung.</string>
+    <string name="vpn_hybrid_hybrid_allow">Lalu lintas diteruskan melalui terowongan hibrida terverifikasi.</string>
+    <string name="vpn_hybrid_hybrid_throttle">Batas bandwidth per UID aktif dalam terowongan hibrida terverifikasi.</string>
+    <string name="vpn_hybrid_dns_active">Filter domain DNS lokal aktif di dalam terowongan hibrida; kueri DoT/DoH terenkripsi tidak disadap.</string>
+    <string name="vpn_hybrid_mode_bypass">Bebas</string>
+    <string name="vpn_hybrid_mode_allow">Izinkan</string>
+    <string name="vpn_hybrid_mode_throttle">Batasi</string>
+    <string name="vpn_hybrid_mode_block">Blokir</string>
+    <string name="vpn_hybrid_mode_bypass_detail">Koneksi langsung; dikecualikan dari VPN lokal.</string>
+    <string name="vpn_hybrid_mode_allow_detail">Koneksi langsung untuk saat ini. Proxy ALLOW menunggu validasi.</string>
+    <string name="vpn_hybrid_mode_allow_certified">Diarahkan melalui terowongan hibrida terverifikasi saat VPN Hibrida aktif.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">Kecepatan disimpan. Pembatas bandwidth belum aktif.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">Batas bandwidth disimpan; diterapkan per UID saat VPN Hibrida aktif.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">Aturan THROTTLE akan diterapkan setelah Anda memulai VPN Hibrida.</string>
+    <string name="vpn_hybrid_mode_block_detail">Firewall lokal: aplikasi terpilih tidak memiliki akses internet.</string>
+    <string name="vpn_hybrid_rate_label">Batas bandwidth diminta</string>
+    <string name="vpn_hybrid_custom_rate">Byte per detik (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">Simpan kecepatan</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">Kustom</string>
+    <string name="vpn_hybrid_dns_header">DNS lokal dan privasi</string>
+    <string name="vpn_hybrid_dns_explanation_certified">Simpan domain untuk diblokir secara lokal bagi aplikasi di dalam VPN Hibrida. Tidak mengubah DNS Pribadi Android atau menyadap DoH/DoT terenkripsi.</string>
+    <string name="vpn_hybrid_dns_toggle">Aktifkan pemblokiran domain</string>
+    <string name="vpn_hybrid_dns_domains">Domain, satu per baris (mis. tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">Domain tersimpan: %1$d. Filter DNS lokal berlaku saat VPN Hibrida dimulai.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">Domain tersimpan: %1$d. Pemfilteran DNS lokal hanya aktif bagi aplikasi yang masuk ke terowongan VPN.</string>
+    <string name="vpn_hybrid_dns_save">Simpan preferensi DNS</string>
+    <string name="vpn_hybrid_saving">Menyimpan…</string>
+    <string name="vpn_hybrid_block_switch">Blokir</string>
+</resources>

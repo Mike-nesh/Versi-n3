@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">गेम</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">कोई रिमाइंडर अनुरोधित नहीं</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">1 से 240 मिनट चुनें, या रिमाइंडर बंद करने के लिए 0 चुनें।</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">सेटिंग्स सहेजी नहीं जा सकीं।</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">रिमाइंडर अक्षम किए गए और टाइमर रद्द कर दिया गया।</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">अंतराल सहेजा गया। रिमाइंडर पाने के लिए सूचनाओं की अनुमति दें और चैनल सेटिंग्स जांचें।</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">सक्रिय सत्र के दौरान टाइमर हर %1$d मिनट में चलता है। सूचना वितरण असत्यापित है।</item>
+        <item quantity="other">सक्रिय सत्र के दौरान टाइमर हर %1$d मिनट में चलता है। सूचना वितरण असत्यापित है।</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">अगले निगरानी वाले सत्र के लिए अंतराल सहेजा गया। फ़िलहाल कोई सत्र टाइमर सक्रिय नहीं है।</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">ब्रेक रिमाइंडर</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">गेमिंग सत्र के दौरान वैकल्पिक रिमाइंडर</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">ब्रेक लेने का समय हो गया है</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">आपने %1$s में एक और अंतराल खेला है। ब्रेक लेने पर विचार करें।</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">सूचना अनुरोधित की गई। दृश्यता Android सूचना सेटिंग्स और Do Not Disturb पर निर्भर करती है।</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">रिमाइंडर का अनुरोध नहीं किया जा सका: %1$s</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neon_nav_home">Home</string>
+    <string name="neon_nav_games">Games</string>
+    <string name="neon_nav_tools">Tools</string>
+    <string name="neon_nav_rewards">Rewards</string>
+    <string name="shell_title_settings">Settings</string>
+    <string name="shell_title_adb">Wireless ADB</string>
+    <string name="shell_title_monitoring">Monitoring</string>
+    <string name="shell_title_catalog">Action catalog</string>
+    <string name="shell_title_permissions">Permissions</string>
+    <string name="shell_title_diagnostics">System status</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Active mode: %1$s</string>
+    <string name="shell_tools_subtitle">All tools in one place. Root, ADB, VPN and VIP modes only turn on when the device and its permissions allow it.</string>
+    <string name="shell_tools_select">Select a tool</string>
+    <string name="shell_tools_select_hint">Pick one from the list to open it here.</string>
+    <string name="shell_tool_adb_desc">Pair over Wi-Fi and check the tunnel.</string>
+    <string name="shell_tool_monitoring_desc">Live temperature, RAM, CPU and session state.</string>
+    <string name="shell_tool_catalog_desc">Every verified operation with its requirements.</string>
+    <string name="shell_tool_permissions_desc">Check and grant what the app needs.</string>
+    <string name="shell_tool_diagnostics_desc">Compatibility report and hardware measurements.</string>
+    <string name="neon_nav_network">Network</string>
+    <string name="tool_status_adb_ready">ADB active</string>
+    <string name="tool_status_adb_idle">Standby</string>
+    <string name="tool_status_overlay_on">Overlay active</string>
+    <string name="tool_status_overlay_off">Overlay off</string>
+    <string name="tool_status_catalog_count" tools:ignore="PluralsCandidate">%1$d actions</string>
+    <string name="tool_status_system_ready">Report ready</string>
+    <string name="tool_status_permissions_count" tools:ignore="PluralsCandidate">%1$d / %2$d granted</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">Profili uygula ve oyna</string>
+    <string name="ui_choose_game">Bir oyun seç</string>
+    <string name="ui_game_profile">Oyun profili</string>
+    <string name="ui_hide_manual_entry">Elle girişi gizle</string>
+    <string name="ui_add_package">Paket adıyla ekle</string>
+    <string name="ui_battery_mode">Pil tasarrufu</string>
+    <string name="ui_performance_mode">Performans</string>
+    <string name="ui_original_scale">Özgün</string>
+    <string name="ui_hide_result">Sonucu gizle</string>
+    <string name="ui_show_result">Sonucu göster</string>
+    <string name="ui_reminders_off">Hatırlatıcılar devre dışı</string>
+    <string name="ui_saving_reminder">Kaydediliyor…</string>
+    <string name="ui_save_reminder">Hatırlatıcıyı kaydet</string>
+    <string name="ui_scale_percent">%%%1$d</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="one">Her %1$d dakikada bir hatırlatıcı</item>
+        <item quantity="other">Her %1$d dakikada bir hatırlatıcı</item>
+    </plurals>
+</resources>

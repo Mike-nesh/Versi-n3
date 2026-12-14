@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">已退役设置；仅允许恢复先前快照</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">历史键值仅允许用于恢复</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">日志已损坏；将不会写入设置：%1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">请先恢复先前的设置。</string>
+    <string name="transaction_message_could_not_read_1_s_4">无法读取：%1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">无法恢复先前状态：%1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">设置已匹配；未进行修改。</string>
+    <string name="transaction_message_external_change_1_s_7">外部更改：%1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">写入未确认：%1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">回读值不一致：%1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">配置已读取并验证。这不能证明 FPS 有所提升。</string>
+    <string name="transaction_message_recovery_pending_1_s_11">恢复待处理：%1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">应用未完成：%1$s。%2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">状态未确认；回滚待处理</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">恢复记录已损坏；已保留用于诊断：%1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">无法读取的记录；已保留：%1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">记录已损坏；恢复待处理：%1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">ANGLE 记录不完整；需要手动恢复。</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE 发生外部更改或读取失败。</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE 写入失败。</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE 待处理：%1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">未知启动周期：%1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">无读数：%1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s：已保留外部更改。</string>
+    <string name="transaction_message_recovery_pending_1_s_24">恢复待处理：%1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">来自上一次启动的设置；已保留当前启动状态。</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s：待处理 (%2$s)。</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">恢复已验证。</string>
+</resources>

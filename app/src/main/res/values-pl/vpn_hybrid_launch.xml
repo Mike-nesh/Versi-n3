@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">Hybrydowy VPN TCP/UDP</string>
+    <string name="vpn_hybrid_launch_ready">Lokalny transport hybrydowy przeszedł skonfigurowane bramki walidacyjne. Uruchom go dopiero po udzieleniu zgody VPN Androida; zmiana trybu wymaga zatrzymania poprzedniego tunelu.</string>
+    <string name="vpn_hybrid_launch_local_scope">Tylko lokalnie na urządzeniu: ruch wybranej aplikacji jest przetwarzany tutaj, a dozwolony ruch korzysta z Twojej bieżącej sieci. Nie ma zdalnego serwera VPN, szyfrowanego tunelu zdalnego ani zmiany publicznego IP. To funkcja zapory/kontroli ruchu, a nie VPN zapewniający anonimowość.</string>
+    <string name="vpn_hybrid_launch_action">Uruchom zweryfikowany lokalny tryb hybrydowy</string>
+    <string name="vpn_hybrid_stop_action">Zatrzymaj hybrydowy VPN</string>
+    <string name="vpn_hybrid_active_badge">Hybrydowy VPN aktywny</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Monitorowane: %1$d · Zablokowane: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Skonfiguruj co najmniej jedną regułę aplikacji (ALLOW, THROTTLE lub BLOCK) przed uruchomieniem Hybrydowego VPN.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Zatrzymaj aktywny tunel VPN lub zakończ sesję gry przed przełączeniem na tryb hybrydowy.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Aktywne połączenia: %1$d TCP · %2$d UDP · %3$d ograniczonych UID</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d trafień z cache · %2$d zablokowanych domen</string>
+    <string name="vpn_hybrid_stats_shaping">Ruch gniazd z limitem: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">Hybrydowy VPN aktywny: zatrzymaj sesję hybrydową, aby edytować reguły aplikacji.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">W Androidzie 7–9 niektóre ROM-y ograniczają odczyt /proc/net na UID podczas łączenia reguł Zezwól i Blokuj.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d zablokowanych · %2$d ograniczonych · %3$d dozwolonych</string>
+    <string name="vpn_hybrid_certified_badge">Certyfikowana</string>
+    <string name="vpn_hybrid_not_certified_notice">Weryfikacja w tej sieci nie powiodła się. Ograniczenia przechodzą bezpiecznie na blokowanie lub zezwalanie.</string>
+</resources>

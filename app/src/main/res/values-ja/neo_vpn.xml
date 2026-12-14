@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">即時拒否された接続</string>
+    <string name="neo_vpn_stat_apps">ブロック済みアプリ</string>
+    <string name="neo_vpn_stat_monitored">監視中アプリ</string>
+    <string name="neo_vpn_stat_dropped">破棄されたパケット</string>
+    <string name="neo_vpn_stat_mode">表示モード</string>
+    <string name="neo_vpn_tier_lite">ライト</string>
+    <string name="neo_vpn_tier_balanced">バランス</string>
+    <string name="neo_vpn_tier_ultra">ウルトラ</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s GB RAM · %5$d コア</string>
+    <string name="neo_vpn_oem_title">%1$s がバックグラウンドで VPN を終了する場合があります</string>
+    <string name="neo_vpn_oem_body">画面オフ時もファイアウォールが動作し続けるよう、このアプリの自動起動とバッテリー無制限使用を許可してください。</string>
+    <string name="neo_vpn_oem_action">バックグラウンド設定を開く</string>
+    <string name="neo_vpn_inspected_bytes">検査した通信量: %1$s</string>
+    <string name="neo_vpn_inspected_packets">検査したパケット · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

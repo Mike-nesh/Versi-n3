@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">Per-app policy</string>
+    <string name="vpn_hybrid_policy_explanation">BLOCK is the only active VPN engine right now. BYPASS and ALLOW use your normal network; THROTTLE stores your preferred limit until full proxy validation is completed.</string>
+    <string name="vpn_hybrid_policy_explanation_certified">All rules (Block, Limit, Allow, and Bypass) are ready for both user and system apps.</string>
+    <string name="vpn_hybrid_hybrid_active">Local hybrid tunnel active: enforces Block, per-UID limits, Allow forwarding, and local DNS filtering on-device.</string>
+    <string name="vpn_hybrid_hybrid_allow">Traffic forwarded through the verified hybrid tunnel.</string>
+    <string name="vpn_hybrid_hybrid_throttle">Per-UID bandwidth limit active in the verified hybrid tunnel.</string>
+    <string name="vpn_hybrid_dns_active">Local DNS domain filter active inside the hybrid tunnel; encrypted DoT/DoH queries are not intercepted.</string>
+    <string name="vpn_hybrid_mode_bypass">Bypass</string>
+    <string name="vpn_hybrid_mode_allow">Allow</string>
+    <string name="vpn_hybrid_mode_throttle">Limit</string>
+    <string name="vpn_hybrid_mode_block">Block</string>
+    <string name="vpn_hybrid_mode_bypass_detail">Direct connection; excluded from the local VPN.</string>
+    <string name="vpn_hybrid_mode_allow_detail">Direct connection for now. ALLOW proxy pending validation.</string>
+    <string name="vpn_hybrid_mode_allow_certified">Routed through the verified hybrid tunnel while Hybrid VPN is active.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">Rate saved. The bandwidth limiter is not active yet.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">Saved bandwidth limit; enforced per UID while Hybrid VPN is active.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">Rate-limit rules are enforced once Hybrid VPN starts.</string>
+    <string name="vpn_hybrid_mode_block_detail">Local firewall: the selected app has no Internet access.</string>
+    <string name="vpn_hybrid_rate_label">Requested bandwidth limit</string>
+    <string name="vpn_hybrid_custom_rate">Bytes per second (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">Save rate</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">Custom</string>
+    <string name="vpn_hybrid_dns_header">Local DNS and privacy</string>
+    <string name="vpn_hybrid_dns_explanation_certified">Save domains to block locally for apps inside Hybrid VPN. It does not change Android Private DNS or intercept encrypted DoH/DoT.</string>
+    <string name="vpn_hybrid_dns_toggle">Enable domain blocking</string>
+    <string name="vpn_hybrid_dns_domains">Domains, one per line (e.g. tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">Saved domains: %1$d. Local DNS filter applies when Hybrid VPN starts.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">Saved domains: %1$d. Local DNS filtering is active only for apps captured in the VPN tunnel.</string>
+    <string name="vpn_hybrid_dns_save">Save DNS preferences</string>
+    <string name="vpn_hybrid_saving">Saving…</string>
+    <string name="vpn_hybrid_block_switch">Block</string>
+</resources>

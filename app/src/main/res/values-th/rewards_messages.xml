@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">มีคำขอโฆษณากำลังดำเนินการอยู่แล้ว</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">ปิดการแสดงโฆษณาระหว่างเล่นเกม</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">ตรวจสอบ DNS หรือซอฟต์แวร์บล็อกโฆษณาในการตั้งค่าโทรศัพท์แล้วลองอีกครั้ง GameBooster จะไม่เปลี่ยนการตั้งค่าการเชื่อมต่อสำหรับโฆษณา</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">กำลังโหลดโฆษณา…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">กำลังรอยืนยัน แตะ รีเฟรช ภายหลัง คุณไม่จำเป็นต้องดูโฆษณาซ้ำ</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">ไม่สามารถประมวลผลโฆษณาได้ ลองอีกครั้งจากหน้า VIP</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">มีโฆษณากำลังแสดงอยู่แล้ว</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">โฆษณาก่อนหน้ายังแสดงอยู่</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">ปิดการแสดงโฆษณาระหว่างเล่นเกม</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">ไม่มีหน้าต่างที่ใช้งานอยู่สำหรับแสดงโฆษณา</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">SDK ด้านความเป็นส่วนตัวยังไม่อนุญาตให้ส่งคำขอโฆษณา</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">ไม่มีหน่วยโฆษณา AdMob ที่ถูกต้องกำหนดค่าไว้สำหรับเวอร์ชันนี้</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">หมดเวลาโหลดโฆษณา</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">หน้าต่าง เซสชัน หรือการตั้งค่าความเป็นส่วนตัวเปลี่ยนไปขณะโหลด</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">ไม่ได้รับอนุญาตรางวัล</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">หน้าต่างหรือเซสชันเกมเปลี่ยนไปก่อนที่โฆษณาจะปรากฏ</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">หน้าต่างเปลี่ยนไปก่อนที่โฆษณาจะปรากฏ</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">ไม่สามารถเริ่มต้น AdMob หรือความยินยอมมีการเปลี่ยนแปลง</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (รหัส %2$s)</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">ไม่สามารถโหลดโฆษณา AdMob</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">ไม่สามารถแสดงโฆษณา</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">ไม่สามารถตรวจสอบแคช VIP โปรดเชื่อมต่อเครือข่าย</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare และ Play Integrity จำเป็นต้องกำหนดค่า โฆษณาจริงถูกปิดใช้งานอยู่</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">บริการไม่ได้ส่งคืนการอนุญาตที่ถูกต้อง</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">ไม่พบใบเสร็จที่ลงนามแล้ว</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">การตอบกลับการอนุญาตไม่ถูกต้อง</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">กำหนดค่าบริการรางวัลก่อน</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">บริการรางวัลส่งคืนการตอบกลับที่ไม่ถูกต้อง</string>
+    <string name="rewards_message_vip_confirmed_in_memory_the_cache_could_not_be_saved_32" formatted="false">ยืนยัน VIP ในหน่วยความจำแล้ว แต่ไม่สามารถบันทึกแคชได้</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">บริการส่งคืนใบเสร็จที่ไม่สมบูรณ์หรือผิดรูปแบบ ยังไม่ได้เพิ่ม VIP</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">ใบเสร็จมีการเข้ารหัสไม่ถูกต้อง ยังไม่ได้เพิ่ม VIP</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">ลายเซ็นรางวัลไม่ถูกต้อง</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">การตอบกลับรางวัลไม่ตรงกับคำขอนี้</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">หมดเวลารอการตอบกลับรางวัล</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">มีรางวัลรอดำเนินการ แตะ รีเฟรช เพื่อตรวจสอบสถานะ คุณไม่จำเป็นต้องดูโฆษณาซ้ำ</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">คุณถึงโควตารายวัน 24 รางวัลหรือคำขอค้างแล้ว (นับตามเวลา UTC)</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">รอ 1 นาทีก่อนลองอีกครั้ง</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">ติดตั้งหรืออัปเดตเวอร์ชันทางการจาก Google Play เพื่อขอรับรางวัล</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">อุปกรณ์นี้ไม่ผ่านนโยบายความสมบูรณ์ของรางวัลที่กำหนดไว้</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">บริการรางวัลไม่พร้อมใช้งานในรุ่นนี้</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">ยังไม่สามารถยืนยันรางวัลได้ ตรวจสอบการเชื่อมต่อแล้วแตะ รีเฟรช</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">เชื่อมต่ออินเทอร์เน็ตเพื่อตรวจสอบยอดเวลา VIP ของคุณ</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">รางวัลกำลังรอยืนยัน แตะ รีเฟรช คุณไม่จำเป็นต้องดูโฆษณาอีกครั้ง</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">ไม่สามารถตรวจสอบยอดเวลา VIP ได้</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">ปิดการแสดงโฆษณาระหว่างเล่นเกม</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">ไม่สามารถติดต่อบริการรางวัลได้</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">มีรางวัลรอดำเนินการ แตะ รีเฟรช เพื่อรับรางวัล</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">กำลังรอยืนยัน เปิดหน้า VIP อีกครั้งแล้วแตะ รีเฟรช โฆษณาของคุณจะไม่ถูกนับซ้ำ</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58">ไม่สามารถตรวจสอบ VIP หลังรีสตาร์ตได้ เชื่อมต่ออินเทอร์เน็ตเพื่อยืนยันยอดคงเหลือของคุณ</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">A game session is active. Ads stay paused during gameplay.</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">Could not verify the reward service time. Connect to the internet and retry.</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">Wait %1$s s before requesting another rewarded ad (at least 30 s between ads).</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">Daily limit reached (%1$s rewards or pending attempts).</string>
+    <string name="policy_message_unknown_recovery_version_8" formatted="false">Unknown recovery version</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">Duplicate keys</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">Invalid recovery state</string>
+    <string name="policy_message_unexpected_journal_data_11" formatted="false">Unexpected journal data</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">A corrupt journal cannot be overwritten</string>
+    <string name="policy_message_recovery_journal_write_could_not_be_verified_16" formatted="false">Recovery journal write could not be verified</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">Recovery callback completed. Verify the setting: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">Recovery callback failed: %1$s. Manual review required.</string>
+</resources>

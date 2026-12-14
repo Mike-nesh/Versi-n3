@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Détection du moteur réseau</string>
+    <string name="probe_none">Aucun configuré</string>
+    <string name="probe_observed">Observé</string>
+    <string name="probe_authorization">UID ADB Shell : %1$s. Root vérifié : %2$s. UID Root : %3$s. Chemin su : %4$s</string>
+    <string name="probe_network_scope">Observations en lecture seule pour l\'utilisateur actuel et le canal sélectionné. L\'aide des commandes et les versions des binaires n\'établissent pas un accès en écriture au pare-feu. Android peut masquer les VPN des autres utilisateurs.</string>
+    <string name="probe_vpn">VPN visible : %1$s. UID propriétaire : %2$s</string>
+    <string name="probe_lockdown">VPN permanent : %1$s. Blocage strict : %2$s</string>
+    <string name="probe_dns">DNS privé actif : %1$s. Nom d\'hôte : %2$s</string>
+    <string name="probe_transport">Wi-Fi : %1$s. Données mobiles : %2$s</string>
+    <string name="probe_packages">Énumération des paquets : %1$s. Total : %2$s. Paquets système : %3$s</string>
+</resources>

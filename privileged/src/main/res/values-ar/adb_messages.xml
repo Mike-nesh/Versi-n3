@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">لم يتم العثور على إقران ADB موثق. قم بإقران هذا الجهاز برمز إقران أولاً.</string>
+    <string name="adb_blocker_enrollment_window_expired">انتهت مهلة تفويض TLS الأولية. أنشئ رمز إقران جديدًا وأعد الإقران والاتصال خلال دقيقتين.</string>
+    <string name="adb_pairing_requires_android_11">يتطلب إقران ADB TLS نظام Android 11 أو أحدث.</string>
+    <string name="adb_pairing_rejected">رفض Android محاولة إقران ADB.</string>
+    <string name="adb_pairing_error_port_closed">منفذ الإقران مغلق. افتح رمز إقران جديدًا وتحقق من المنفذ.</string>
+    <string name="adb_pairing_error_timeout">لم يستجب Android في الوقت المحدد. أبقِ نافذة رمز الإقران مفتوحة.</string>
+    <string name="adb_pairing_error_tls_handshake">فشلت مصافحة ADB TLS، وليس بالضرورة بسبب الرمز. أنشئ رمز إقران جديدًا.</string>
+    <string name="adb_pairing_error_eof">أغلق Android جلسة الإقران. أنشئ رمزًا ومنفذًا جديدين.</string>
+    <string name="adb_pairing_error_code_mismatch">رمز الإقران غير متطابق أو انتهت صلاحيته.</string>
+    <string name="adb_pairing_error_exchange_failed">فشل تبادل مفاتيح ADB الآمن (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">انتظر ثانيتين قبل محاولة الإقران مرة أخرى.</string>
+    <string name="adb_pairing_error_identity_prep">تعذر إعداد هوية TLS الآمنة.</string>
+    <string name="adb_pairing_error_generic">لم يكتمل إقران ADB الآمن (%1$s).</string>
+    <string name="adb_connect_requires_android_11">يتطلب ADB TLS نظام Android 11 أو أحدث.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">استجابت قناة ADB، ولكن لم يتم تأكيد shell UID 2000.</string>
+    <string name="adb_connect_error_port_closed">منفذ الاتصال مغلق أو تغير. تحقق من عنوان IP والمنفذ في تصحيح الأخطاء اللاسلكي.</string>
+    <string name="adb_connect_error_timeout">لم يستجب خادم ADB في الوقت المحدد. تحقق من تصحيح الأخطاء اللاسلكي.</string>
+    <string name="adb_connect_error_server_identity_changed">تغيرت شهادة ADB للجهاز. للأمان، أعد إقران Gamebooster برمز جديد في تصحيح الأخطاء اللاسلكي.</string>
+    <string name="adb_connect_error_tls_rejected">رفض Android رابط TLS. تحقق من أن هذا الجهاز لا يزال مقترنًا.</string>
+    <string name="adb_connect_error_security">شهادة خادم ADB غير مصرح بها أو تغيرت. أعد الإقران قبل الوثوق بها.</string>
+    <string name="adb_connect_error_generic">تعذر الاتصال بـ ADB الآمن. تأكد من المنفذ وحالة تصحيح الأخطاء اللاسلكي.</string>
+    <string name="adb_legacy_only_android_7_10">يتوفر RSA ADB الكلاسيكي على Android 7 إلى 10 فقط.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">استجاب ADB الكلاسيكي، ولكن لم يتم تأكيد shell UID 2000.</string>
+    <string name="adb_legacy_error_port_unavailable">منفذ TCP/IP 5555 غير متاح.</string>
+    <string name="adb_legacy_error_timeout">لم يستجب ADB الكلاسيكي في الوقت المحدد.</string>
+    <string name="adb_legacy_error_rsa_denied">لم يصرح Android بهوية RSA الخاصة بـ Gamebooster.</string>
+    <string name="adb_legacy_error_generic">تعذر التحقق من اتصال ADB الكلاسيكي: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">توقف خادم ADB عن تأكيد shell UID 2000.</string>
+    <string name="adb_recheck_identity_changed">تغيرت هوية خادم ADB. أعد الإقران.</string>
+    <string name="adb_recheck_channel_lost">تم فقدان قناة ADB. جارٍ إعادة محاولة الاتصال الموثق.</string>
+</resources>

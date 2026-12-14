@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">Este paquete no es elegible (propia app o paquete inválido).</string>
+    <string name="vpn_clear_all_blocks">Quitar todos los bloqueos guardados (incluso apps ocultas)</string>
+    <string name="vpn_clear_all_confirm_title">¿Quitar todos los bloqueos?</string>
+    <string name="vpn_clear_all_confirm_body">Se quitarán todas las reglas BLOCK, incluso de apps que Android ya no muestra. Si la VPN BLOCK está activa, se detendrá. Las otras políticas seguirán guardadas.</string>
+    <string name="vpn_clear_all_confirm_action">Quitar bloqueos</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">UID compartido (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Comparte UID con %1$d paquetes; Android enruta todos los paquetes de ese UID juntos.</string>
+</resources>

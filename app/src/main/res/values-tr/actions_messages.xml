@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">İzin verilen uygulamalar listesi</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit ardından geri okuma doğrulaması</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">Önce bir oyun profili seçip kaydedin.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">Profili yapılandır</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">Ön ayar kaydedildi. Seçili modla oturum başladığında geçerli olur.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nYapılandırma kaydedildi. Ayrıcalıklı ayarlar henüz uygulanmadı. Sıcaklık ön ayarı geçerli okumayı kullanır.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">Bilinen kayıt uygulamalarını koru</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">Kalıcı hariç tutma listesi. Kayıt kesintisiz devam eder.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">Bekleyen kurtarma günlüğü: %1$s. Hizmet, oturum bittiğinde ayarları geri yükler ve başlangıçta tekrar dener. Zorla durdurma geri yüklemeyi geciktirebilir.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">Zorunlu korumalar etkin. Etkinleştirilen yazma işlemleri anlık görüntü, geri okuma ve kurtarma kullanır. Bu korumalar her modda geçerlidir.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">Ayarlar açıldı. Uçak modunu elle değiştirebilirsiniz. GameBooster bunu değiştirmedi ve otomatik olarak geri yüklemeyecektir.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Android termal durumu: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">Oturum koruması değerlendirildi. Kurtarma raporlarını kontrol edin.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">Tekil okuma. CPU sıcaklığını ölçmez veya performans artışını kanıtlamaz.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">Etkin bir ağ okunamadı.</string>
+    <string name="actions_message_mobile_15" formatted="false">Mobil veri</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"Aktarım=%1$s; İnternet=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">doğrulandı=%1$s. Bu işlem ping ölçmez.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">Kullanım Erişimi=%1$s; Rahatsız Etmeyin=%2$s; yer paylaşımı=%3$s. Herhangi bir izin veya Root erişimi istenmedi.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"Yüklü=true; başlatılabilir=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">oyun kategorisi=%1$s. Bu kategori Oyun Modu desteğini garanti etmez.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">Bilinmeyen tanılama.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">Katalog sorgusu</string>
+    <string name="actions_message_public_android_api_23" formatted="false">Genel Android API</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">Yapılandırma değişikliği onaylanamadı.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">Yer paylaşımını durdur</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop ve hizmet onayı</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">Yer paylaşımı izni</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">İzni verin ve tekrar uygulamayı deneyin.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">Yer paylaşımı yapılandırması kaydedilemedi.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">Yer paylaşımını yapılandır</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">Tercihler ve OverlayService onayı</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS yalnızca ölçülmüş veri mevcut olduğunda gösterilir. Ağ okuması oyun sunucusunu değil 1.1.1.1:443 adresine giden TCP bağlantısını ölçer.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">Özel DNS durumunun tamamı okunamadı. Ayarlara dokunulmadı.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Settings.Global.%1$s okunamadı.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Settings.Global üzerinden oku.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">\'unknown\' modu geçerli bir hedef değil.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">Özel DNS için dns.example.com gibi tam nitelikli bir alan adı girin.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">Önceki ana bilgisayar adı güvenli biçimde geri yüklenemiyor.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Settings.Global değerlerini değiştirmek için doğrulanmış Root erişimi gerekir.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Settings.Global değerlerini geri yüklemek için doğrulanmış Root erişimi gerekir.</string>
+</resources>

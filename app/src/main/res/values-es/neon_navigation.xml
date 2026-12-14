@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Inicio</string>
+    <string name="neon_nav_games">Juegos</string>
+    <string name="neon_nav_tools">Herramientas</string>
+    <string name="neon_nav_rewards">Recompensas</string>
+    <string name="shell_title_settings">Ajustes</string>
+    <string name="shell_title_adb">ADB inalámbrico</string>
+    <string name="shell_title_monitoring">Monitoreo</string>
+    <string name="shell_title_catalog">Catálogo de acciones</string>
+    <string name="shell_title_permissions">Permisos</string>
+    <string name="shell_title_diagnostics">Estado del sistema</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Modo activo: %1$s</string>
+    <string name="shell_tools_subtitle">Todas las herramientas en un solo lugar. Los modos Root, ADB, VPN y VIP solo se activan si el dispositivo y sus permisos lo permiten.</string>
+    <string name="shell_tools_select">Selecciona una herramienta</string>
+    <string name="shell_tools_select_hint">Elige una de la lista para abrirla aquí.</string>
+    <string name="shell_tool_adb_desc">Empareja por Wi-Fi y comprueba el túnel.</string>
+    <string name="shell_tool_monitoring_desc">Temperatura, RAM, CPU y estado de sesión en vivo.</string>
+    <string name="shell_tool_catalog_desc">Todas las operaciones verificadas con sus requisitos.</string>
+    <string name="shell_tool_permissions_desc">Revisa y concede lo que necesita la app.</string>
+    <string name="shell_tool_diagnostics_desc">Reporte de compatibilidad y mediciones del dispositivo.</string>
+    <string name="neon_nav_network">Red</string>
+    <string name="tool_status_adb_ready">ADB activo</string>
+    <string name="tool_status_adb_idle">En espera</string>
+    <string name="tool_status_overlay_on">Overlay activo</string>
+    <string name="tool_status_overlay_off">Overlay inactivo</string>
+    <string name="tool_status_catalog_count">%1$d acciones</string>
+    <string name="tool_status_system_ready">Reporte listo</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d concedidos</string>
+</resources>

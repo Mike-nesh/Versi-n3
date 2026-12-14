@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">ไม่ต้องปรับแต่งเลย</string>
+    <string name="games_never_optimize_hint">เปิดเกมนี้ตามปกติโดยไม่เปลี่ยนการตั้งค่าระบบ</string>
+    <string name="games_profile">โปรไฟล์เกม</string>
+    <string name="games_launched_plain">เปิดเกมโดยไม่ปรับแต่งเนื่องจากเปิดใช้ ไม่ต้องปรับแต่งเลย อยู่</string>
+    <string name="games_never_optimize_failed">ไม่สามารถบันทึกตัวเลือก ไม่ต้องปรับแต่งเลย ได้</string>
+    <string name="games_open_game">เปิดเกม</string>
+    <string name="games_open_failed">เปิด %1$s ไม่ได้ อาจถูกถอนการติดตั้งแล้วหรือไม่มีตัวเปิดแอป</string>
+    <string name="games_in_foreground">แสดงอยู่เบื้องหน้า</string>
+    <string name="games_delete_profile">ลบโปรไฟล์</string>
+    <string name="games_delete_profile_title">ลบโปรไฟล์นี้หรือไม่?</string>
+    <string name="games_delete_profile_message">การตั้งค่าที่บันทึกไว้ของ %1$s จะถูกลบ และเกมจะกลับไปใช้ค่าเริ่มต้น โปรไฟล์จะถูกสร้างใหม่เมื่อคุณเปิดเกมครั้งถัดไป ตัวเลือก «ไม่ต้องปรับแต่งเลย» จะไม่เปลี่ยนแปลง</string>
+    <string name="games_delete_profile_confirm">ลบ</string>
+    <string name="games_delete_profile_busy">%1$s มีเซสชันที่กำลังทำงานหรือกำลังสิ้นสุด โปรดสิ้นสุดเซสชันก่อนลบโปรไฟล์</string>
+    <string name="games_profile_deleted">ลบโปรไฟล์ของ %1$s แล้ว</string>
+    <string name="games_delete_profile_failed">ไม่สามารถลบโปรไฟล์ของ %1$s ได้</string>
+    <string name="home_optimize_never">เกมนี้ตั้งค่าเป็น ไม่ต้องปรับแต่งเลย โปรดปิดตัวเลือกนี้ในหน้า เกม เพื่อปรับแต่ง</string>
+    <string name="profiles_default_title">โปรไฟล์เริ่มต้น</string>
+    <string name="profiles_default_notice">ยังไม่ได้เลือกเกม ค่าเหล่านี้จะเป็นแม่แบบสำหรับเกมใหม่</string>
+    <string name="profiles_change_game">เลือกเกมอื่น</string>
+    <string name="profiles_enable_shell">เชื่อมต่อ ADB เพื่อเปิดใช้ตัวเลือกนี้</string>
+    <string name="profiles_enable_root">ตัวเลือกนี้ต้องใช้สิทธิ์ Root บนเครื่องนี้</string>
+    <string name="profiles_enable_unverified">ไม่สามารถยืนยันตัวเลือกนี้บนเครื่องนี้</string>
+    <string name="profiles_enable_none">ตัวเลือกนี้ไม่พร้อมใช้งานบนเครื่องนี้</string>
+    <string name="profiles_network_title">เครือข่ายและไฟร์วอลล์</string>
+    <string name="profiles_network_hint">การบล็อกอินเทอร์เน็ตแยกตามเกมจัดการได้ในหน้า ไฟร์วอลล์ / VPN โดยไม่อยู่ในโปรไฟล์เกม</string>
+</resources>

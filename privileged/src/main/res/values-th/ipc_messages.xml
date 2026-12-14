@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">ไม่พบโหนด: %1$s</string>
+    <string name="ipc_diagnostic_1">เส้นทางโหนดถูกปฏิเสธ</string>
+    <string name="ipc_diagnostic_2">ไม่สามารถอ่านโหนดได้</string>
+    <string name="ipc_diagnostic_3">ไม่สามารถเขียนลงในโหนดได้</string>
+    <string name="ipc_diagnostic_4">ไม่พบไดเรกทอรี</string>
+    <string name="ipc_diagnostic_5">เส้นทางไดเรกทอรีถูกปฏิเสธ</string>
+    <string name="ipc_diagnostic_6">รายการในไดเรกทอรีเกินขีดจำกัด</string>
+    <string name="ipc_diagnostic_7">ไดรเวอร์ไม่ได้ประกาศค่านี้</string>
+    <string name="ipc_diagnostic_8">ความถี่ที่ร้องขอเกินขีดจำกัดที่กำหนดไว้</string>
+    <string name="ipc_diagnostic_9">ไม่สามารถอ่านตัวเลือกไดรเวอร์ได้</string>
+    <string name="ipc_diagnostic_10">เอาต์พุตของกระบวนการเกินขีดจำกัด</string>
+    <string name="ipc_unauthorized">ผู้เรียก IPC ไม่ได้รับอนุญาต</string>
+    <string name="ipc_root_required">ต้องใช้ Root</string>
+    <string name="ipc_timeout">หมดเวลาการทำงาน</string>
+    <string name="ipc_failed">IPC ล้มเหลว</string>
+    <string name="ipc_null_binding">การเชื่อมต่อบริการเป็นค่าว่าง</string>
+    <string name="ipc_service_died">บริการหยุดทำงาน</string>
+</resources>

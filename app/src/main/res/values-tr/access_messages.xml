@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Rahatsız Etmeyin kullanılamıyor.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">İzinler ekranından Rahatsız Etmeyin erişimi verin.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: odak (yalnızca alarmlar)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: oyun oturumu</string>
+    <string name="access_message_gaming_session_16" formatted="false">Oyun oturumu</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Oturum Rahatsız Etmeyin kuralı etkinleştirildi ve doğrulandı. Oturum bittiğinde geri yüklenecektir.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Rahatsız Etmeyin kuralı doğrulanamadı. Geri yükleme bekliyor.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Geri yükleme bekleyen oturum kuralı yok.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager kullanılamıyor.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Bekleyen kuralı kaldırmak için Rahatsız Etmeyin erişimi verin.</string>
+    <string name="access_message_session_ended_22" formatted="false">Oturum sona erdi</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Oturum kuralı kaldırıldı. Diğer kurallar korundu.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Rahatsız Etmeyin geri yüklemesi bekliyor.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Oyun yüklü değil veya açılamıyor.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Başka bir oturum açmadan önce bekleyen ayarları geri yükleyin.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android, oturum hizmetinin başlatılmasına izin vermedi.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Kurtarma bekliyor: %1$s. Kayıt korundu.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">İşlemin tamamlanması bekleniyor ve ayarlar geri yükleniyor…</string>
+    <string name="access_message_recovery_pending_1_s_39">Kurtarma bekliyor. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Durdurma bekliyor. Bekleme veya geri yükleme sırasında süre doldu. Kayıtlar korundu. Tekrar deneyin.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Kurtarma bekliyor: %1$s. Kayıtlar korundu.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">Rahatsız Etme veya geçici VPN kurtarma işlemi hâlâ beklemede.</string>
+</resources>

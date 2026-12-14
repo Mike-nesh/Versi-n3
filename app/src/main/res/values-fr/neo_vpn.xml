@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">Connexions refusées instantanément</string>
+    <string name="neo_vpn_stat_apps">Apps bloquées</string>
+    <string name="neo_vpn_stat_monitored">Apps surveillées</string>
+    <string name="neo_vpn_stat_dropped">Paquets rejetés</string>
+    <string name="neo_vpn_stat_mode">Mode visuel</string>
+    <string name="neo_vpn_tier_lite">Léger</string>
+    <string name="neo_vpn_tier_balanced">Équilibré</string>
+    <string name="neo_vpn_tier_ultra">Ultra</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s Go de RAM · %5$d cœurs</string>
+    <string name="neo_vpn_oem_title">%1$s peut fermer le VPN en arrière-plan</string>
+    <string name="neo_vpn_oem_body">Autorisez le démarrage automatique et l\'utilisation illimitée de la batterie pour que le pare-feu continue de fonctionner écran éteint.</string>
+    <string name="neo_vpn_oem_action">Ouvrir les paramètres d\'arrière-plan</string>
+    <string name="neo_vpn_inspected_bytes">Trafic inspecté : %1$s</string>
+    <string name="neo_vpn_inspected_packets">Paquets inspectés · IPv4 : %1$s · IPv6 : %2$s</string>
+</resources>

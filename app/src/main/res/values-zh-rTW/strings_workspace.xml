@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">監控與偏好設定</string>
+    <string name="workspace_monitoring">監控</string>
+    <string name="workspace_monitoring_hint">目前工作階段的量測資料、懸浮窗與系統狀態。</string>
+    <string name="workspace_restore_scope">這將結束工作階段並還原所有已記錄的設定。暫不支援個別還原。無法還原的變更將保留為待處理狀態。</string>
+    <string name="workspace_run">執行</string>
+    <string name="vpn_eyebrow">網路控制</string>
+    <string name="vpn_title">應用程式網際網路防火牆</string>
+    <string name="vpn_subtitle">使用 Android 的本地 VPN 防火牆對您選擇的應用程式套用規則。不會連線至遠端 VPN 伺服器，也不會變更您的公開 IP。同一時間僅能啟用一個 VPN。</string>
+    <string name="vpn_local_disclosure_title">本地 VPN 權限的功能說明</string>
+    <string name="vpn_local_disclosure_body">Gamebooster 使用 Android 的 VPN 權限檢查符合您規則之應用程式的封包，並套用本地封鎖或流量原則。此功能不會連線至遠端 VPN 伺服器，也不會變更您的公開 IP。VPN 規則、使用者輸入的 DNS 封鎖規則及計數器皆保留於本裝置上；Gamebooster 不會將您的瀏覽記錄或封包內容傳送至伺服器。選用廣告是由 Gamebooster 在應用程式內主動請求；此防火牆不會向其他應用程式的流量插入廣告或進行重新導向。您可以於此處取消，或稍後從應用程式或 Android 通知中停止防火牆。</string>
+    <string name="vpn_local_disclosure_continue">繼續前往 Android 權限</string>
+    <string name="vpn_active_badge">防火牆運作中</string>
+    <string name="vpn_inactive_badge">防火牆未啟用</string>
+    <string name="vpn_notification_body">已封鎖應用程式：%1$d</string>
+    <string name="vpn_turn_off">關閉 VPN</string>
+    <string name="vpn_search_apps">搜尋應用程式</string>
+    <string name="vpn_user_apps_tab">使用者應用程式 (%1$d)</string>
+    <string name="vpn_system_apps_tab">系統應用程式 (%1$d)</string>
+    <string name="vpn_block_all_visible">封鎖可見應用程式</string>
+    <string name="vpn_allow_all_visible">允許可見應用程式</string>
+    <string name="vpn_select_apps_first">啟用 VPN 前請先選擇至少一個要封鎖的應用程式。</string>
+    <string name="switch_state_on">開啟</string>
+    <string name="switch_state_off">關閉</string>
+</resources>

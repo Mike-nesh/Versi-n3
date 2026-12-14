@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_focus_0" formatted="false">التركيز</string>
+    <string name="catalog_profiles_1" formatted="false">الملفات الشخصية</string>
+    <string name="catalog_resolution_2" formatted="false">الدقة</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS والسلاسة</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">معدل تحديث الشاشة</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">رسوميات GPU</string>
+    <string name="catalog_cpu_6" formatted="false">المعالج CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">الذاكرة والتطبيقات</string>
+    <string name="catalog_network_and_latency_8" formatted="false">الشبكة وزمن الاستجابة</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">البطارية والحرارة</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">التحكم والتجربة</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">التخزين والإدخال/الإخراج</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">الشركات المصنّعة (OEM)</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">السلامة والاستعادة</string>
+    <string name="catalog_diagnostics_14" formatted="false">حالة النظام</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">عدم الإزعاج أثناء اللعب</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">قاعدة AutomaticZenRule للجلسة مع تصفية الأولوية أو المنبّهات والاستعادة عند الانتهاء.</string>
+    <string name="catalog_priority_notifications_17" formatted="false">إشعارات الأولوية</string>
+    <string name="catalog_alarms_only_18" formatted="false">المنبّهات فقط</string>
+    <string name="catalog_silence_selected_apps_19" formatted="false">كتم تطبيقات محددة</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">NotificationListenerService مع تحديد صريح للحزم.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">مستمع إشعارات بتصفية لكل حزمة غير منفّذ.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">حظر الإشعارات من التطبيقات غير المخصصة للألعاب</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">NotificationListenerService مع قائمة ألعاب مستثناة.</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">مستمع بهذا المرشح غير منفّذ؛ عدم الإزعاج لا يصفي حسب التطبيق.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">إخفاء اللافتات والإشعارات المنبثقة العلوية</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">Settings.Global heads_up_notifications_enabled مع لقطة حالة وقراءة تحقق.</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">تذكير الاستراحة الصحية</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">تفضيل دائم ومؤقت لخدمة الجلسة؛ 45 دقيقة.</string>
+    <string name="catalog_pause_account_synchronization_29" formatted="false">إيقاف مزامنة الحسابات مؤقتاً</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">المزامنة الرئيسية ContentResolver لكل مستخدم مع لقطة حالة واستعادة.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">محوّل بصلاحيات مع قراءة تحقق وتراجع لكل مستخدم مفقود.</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">تعطيل Bluetooth أثناء اللعب</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">يقرأ cmd bluetooth_manager disable حالة ON/OFF الفعلية، ينتظر الانتقال، ويستعيد الحالة السابقة.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">تغيير نظام شامل. قد يؤثر على استهلاك الطاقة أو زمن الاستجابة أو الاستقرار. يتم حفظ الحالة السابقة واستعادتها عند الانتهاء. مستبعد من الملفات التلقائية.</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">تعطيل NFC أثناء اللعب</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">cmd nfc status/disable-nfc/enable-nfc حيث يوفر الـ ROM هذه الأوامر، مع لقطة حالة وقراءة تحقق.</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">ملفات تعريف تلقائية لكل لعبة</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">ملف تعريف دائم لكل حزمة يطبّقه SessionCoordinator عند بدء الجلسة.</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">إعداد ملف تعريف اللعبة</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">يحفظ إعدادات مسبقة قابلة للتعديل: تنافسي أو متوازن أو موفر للبطارية أو حراري؛ لا تُطبّق الإعدادات ذات الصلاحيات حتى تبدأ الجلسة.</string>
+    <string name="catalog_competitive_41" formatted="false">تنافسي</string>
+    <string name="catalog_balanced_42" formatted="false">متوازن</string>
+    <string name="catalog_battery_saving_43" formatted="false">توفير البطارية</string>
+    <string name="catalog_temperature_44" formatted="false">الحرارة</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">إعداد ملف التعريف حسب نوع اللعبة</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">يحفظ قيماً صريحة لـ FPS والدقة وعدم الإزعاج حسب النوع؛ لا يعد بتحسينات ويسمح بالتعديل لاحقاً.</string>
+    <string name="catalog_shooter_47" formatted="false">تصويب</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">باتل رويال</string>
+    <string name="catalog_racing_50" formatted="false">سباقات</string>
+    <string name="catalog_game_mode_51" formatted="false">وضع اللعب</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes وcmd game mode؛ وضع الأداء أو البطارية حسب دعم اللعبة.</string>
+    <string name="catalog_performance_53" formatted="false">الأداء</string>
+    <string name="catalog_battery_54" formatted="false">البطارية</string>
+    <string name="catalog_game_state_55" formatted="false">حالة اللعبة</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">يتطلب GameManager.setGameState تكاملاً داخل اللعبة نفسها.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">لا يستطيع المعزز الإعلان بموثوقية عن حالات التحميل أو القائمة أو اللعب أو النتائج للعبة أخرى.</string>
+    <string name="catalog_game_resolution_58" formatted="false">دقة اللعبة</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor؛ %100 أو %85 أو %75؛ يتطلب إعادة تشغيل اللعبة.</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">تدخل ملف تعريف اللعبة</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">يدمج تقليل الدقة وFPS من الملف الشخصي المحفوظ في معاملة واحدة؛ يحافظ على الأوضاع الأخرى.</string>
+    <string name="catalog_target_fps_65" formatted="false">معدل FPS المستهدف</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">تدخل وضع اللعب fps: 30 أو 45 أو 60 أو 90 أو 120 FPS؛ حد مطلوب وليس ضماناً.</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">محدد FPS التكيفي</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">يقلل الحد باستخدام عينات SurfaceFlinger الحديثة وثلاثة قرارات متطابقة وتوقف 30 ثانية بين التغييرات؛ لا يرفع الهدف أبداً.</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">الحد الأولي: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">الحد الأولي: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">الحد الأولي: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">الحد الأولي: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">الحد الأولي: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">التحكم في استقرار الإطارات</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">يقلل الهدف عندما تُظهر الفترات المقاسة توقفات تتجاوز ثلاثة أضعاف المتوسط؛ لا يعد بإزالة التقطيع.</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">مقاييس SurfaceFlinger</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">يلتقط الطوابع الزمنية الفعلية لسطح اللعبة ويحسب زمن الإطار وFPS وP95 وP99.</string>
+    <string name="catalog_refresh_rate_83" formatted="false">معدل التحديث</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate وmin_refresh_rate؛ القيم المعلنة من الشاشة فقط.</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">حاكم أداء GPU</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">devfreq governor=performance فقط على عقدة GPU ذات هوية ودعم حاكم متحقق منهما.</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: خوارزمية GPU البسيطة</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">عقدة خاصة بتعريف KGSL مع قراءة مسبقة.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">لا يوجد محوّل تعريف متحقق منه لهذا الإعداد.</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: إبقاء خطوط الطاقة نشطة</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">KGSL force_rail_on=1 فقط بعد التحقق من هوية GPU؛ لا يغيّر الحدود الحرارية.</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: سياسة خمول GPU</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 يمنع السكون؛ لا يعطّل الاختناق الحراري ولا يضمن تحسينات.</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: تقسيم الناقل</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">KGSL bus_split=1 مع لقطة حالة وقراءة تحقق لعقدة التعريف.</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: سياسة DVFS</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">Rechercher des outils</string>
+    <string name="ui_take_break">Faire une pause</string>
+    <string name="ui_break_minutes">Intervalle en minutes</string>
+    <string name="ui_break_range">Entre 1 et 240. Appuyez sur Enregistrer pour activer le rappel.</string>
+    <string name="ui_break_policy">Les rappels fonctionnent pendant la session et respectent Ne pas déranger ainsi que les préférences Android.</string>
+    <string name="ui_search_game">Rechercher des jeux</string>
+    <string name="ui_refresh_library">Actualiser la bibliothèque</string>
+    <string name="ui_remove_from_collection">Retirer de ma collection</string>
+    <string name="ui_add_game">Ajouter un jeu</string>
+    <string name="ui_choose_installed_app">Sélectionnez une application installée.</string>
+    <string name="ui_search_app">Rechercher des applications</string>
+    <string name="ui_package_name">Nom du paquet</string>
+    <string name="ui_example_game_package">com.exemple.jeu</string>
+    <string name="ui_add_to_collection">Ajouter à ma collection</string>
+    <string name="ui_permissions_revocable">Vous pouvez consulter ou révoquer chaque autorisation dans les paramètres Android.</string>
+    <string name="ui_recover_profiles">Récupérer les profils</string>
+    <string name="ui_recover_profiles_explanation">Une copie du fichier endommagé sera conservée et une liste de profils vide sera créée. Les paramètres système ne changeront pas.</string>
+    <string name="ui_backup_and_reset">Enregistrer une copie et réinitialiser</string>
+    <string name="ui_profile_autosave">Les options ci-dessous sont enregistrées automatiquement dès leur modification. L\'enregistrement n\'applique pas encore les réglages système.</string>
+    <string name="ui_competitive_profile_request" formatted="false">Demande 120 Hz, échelle 85 %, DNS Cloudflare et Ne pas déranger. La prise en charge dépend de la dalle et du jeu.</string>
+    <string name="ui_low_load_profile_request">Demande 60 Hz et une résolution réduite pour diminuer la charge graphique et thermique.</string>
+    <string name="ui_frames_resolution">Cadence d\'images et résolution</string>
+    <string name="ui_requested_game_mode">Mode de jeu demandé</string>
+    <string name="ui_preferred_refresh_hz">Taux de rafraîchissement préféré (Hz)</string>
+    <string name="ui_unchanged">Inchangé</string>
+    <string name="ui_requested_fps_limit">Limite de FPS demandée</string>
+    <string name="ui_no_extra_limit">Aucune limite supplémentaire</string>
+    <string name="ui_game_resolution">Résolution du jeu</string>
+    <string name="ui_resolution_tradeoff">Une résolution plus basse modifie la netteté et la charge graphique. Vérifiez son effet avec une mesure ; le jeu peut ignorer cette préférence.</string>
+    <string name="ui_network_focus">Réseau et concentration</string>
+    <string name="ui_profile_private_dns">DNS privé du profil</string>
+    <string name="ui_dnd_session">Ne pas déranger pendant la session</string>
+    <string name="ui_dnd_permission_explanation">Nécessite l\'accès Ne pas déranger. Respecte les interruptions prioritaires autorisées par Android.</string>
+    <string name="ui_overlay_position">Position du moniteur</string>
+    <string name="ui_consent_form_explanation">Les options de consentement sont gérées via le formulaire Google lorsqu\'il s\'applique.</string>
+    <string name="ui_available_time">Votre temps disponible</string>
+    <string name="ui_reward_history_explanation">Inclut les récompenses confirmées et les tentatives en attente de vérification.</string>
+    <string name="ui_more_game_options">Plus d\'options pour votre jeu</string>
+    <string name="ui_device_options_explanation">Réglages d\'affichage, préférences graphiques et contrôles CPU/GPU lorsqu\'ils sont pris en charge par votre appareil.</string>
+    <string name="ui_vip_not_permission">Le pass n\'accorde pas de privilèges Root et n\'active pas le débogage sans fil. Autorisez-les séparément.</string>
+    <string name="ui_reward_confirmation">Mode d\'attribution des récompenses</string>
+    <string name="ui_reward_pending_explanation">Si la confirmation tarde, actualisez votre solde avant de regarder une autre publicité.</string>
+    <string name="ui_ads_privacy">Confidentialité publicitaire</string>
+    <string name="ui_reward_ads_opt_in">Les publicités avec récompense s\'affichent uniquement à votre demande.</string>
+    <string name="ui_consent_not_automatic">Activer cette option ne donne pas votre consentement à votre place. Le SDK revérifiera vos choix.</string>
+    <string name="ui_app_package_example">Paquet de l\'application, par exemple com.exemple.app</string>
+</resources>

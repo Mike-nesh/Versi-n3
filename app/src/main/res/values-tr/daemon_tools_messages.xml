@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">DAEMON ARAÇLARI</string>
+    <string name="daemon_tools_title">Veri içeren komutlar</string>
+    <string name="daemon_tools_subtitle">Yerel daemon’a veri içeren komutlar gönderin ve yanıtını okuyun: oyun kolu, sanal dokunma, ses, ağ, kare hızı ve daha fazlası. Kontrol komutları Root daemon gerektirir.</string>
+    <string name="daemon_tools_send">GÖNDER</string>
+    <string name="daemon_tools_sending">GÖNDERİLİYOR…</string>
+    <string name="daemon_tools_invalid">Alanları kontrol edin: ; veya = olmamalı ve komutun tamamı 256 bayta sığmalı.</string>
+    <string name="daemon_tools_rejected">Daemon komutu reddetti: %1$s</string>
+    <string name="daemon_tools_error">Daemon’a ulaşılamadı (%1$s)</string>
+</resources>

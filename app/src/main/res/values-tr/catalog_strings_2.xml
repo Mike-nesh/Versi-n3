@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">Kayıt ve yayını koru</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">Bilinen kayıt uygulamalarını hariç tutma listesine ekler; uygulama izin listesinden düzenlenebilir.</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">Dokunsal geri bildirimi kapat</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; oyun içindeki titreşimi kontrol etmez.</string>
+    <string name="catalog_touch_boost_204" formatted="false">Dokunma hızlandırma</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">OEM özel dokunma tepkisi kontrolü.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">Doğrulanmış OEM bağdaştırıcısı yok; multi_press_timeout dokunma hızlandırma değildir.</string>
+    <string name="catalog_touch_sampling_207" formatted="false">Dokunma örneklemesi</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM dokunmatik denetleyici örnekleme frekansı.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">Doğrulanmış OEM bağdaştırıcısı yok; long_press_timeout dokunma örnekleme frekansını değiştirmez.</string>
+    <string name="catalog_edge_gestures_210" formatted="false">Kenar hareketleri</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">OEM hareket alanı yapılandırması.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">Doğrulanmış taşınabilir genel bir ayar yok.</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">Üç parmakla ekran görüntüsü</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">OEM hareket hizmeti yapılandırması.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">Sürüm ve modele özel bir bağdaştırıcı eksik.</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">Dokunma seslerini kapat</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Anlık görüntü ve geri okuma ile Settings.System sound_effects_enabled=0.</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM boş depolama bloklarını atar.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">Ayarlar anlık görüntüsüyle geri alınamaz; oturum sırasında kullanılamaz.</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">Gölgelendirici önbelleğini temizle</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">Sürücü ve oyun önbellek dosyalarını siler.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">Geri yüklenebilir bir kopya ve belirlenmiş dosyalar olmadan veriler silinmez; devre dışı.</string>
+    <string name="catalog_aot_compilation_224" formatted="false">AOT derlemesi</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed veya speed-profile filtresini kullanarak cmd package compile.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">Derlenen yapıların tam geri alınması kullanılamıyor; geri alınabilir oturumlardan hariç tutuldu.</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: Game Turbo dokunma</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo hizmeti dokunma yapılandırması.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">Doğrulanmış bir bağdaştırıcı eksik; basma zamanlaması ayarlarıyla değiştirilmez.</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: yüksek yenileme hızı</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">One UI özel yenileme hızı ilkesi.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">Sürüme özel bağdaştırıcı eksik; standart hız Ekran yenileme hızı altındadır.</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: performans</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">OEM hizmeti performans profili.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">Model ve yazılım için doğrulanmış bir bağdaştırıcı eksik.</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Game Time hizmeti profili.</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">Oturum ve önyükleme kurtarma durumu</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">Bekleyen günlüğü okur; oturum bittiğinde otomatik kurtarma ve başlangıç/önyükleme sırasında yeniden deneme.</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">Geri alınabilir güvenli modu kontrol et</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">Zorunlu anlık görüntü, doğrulama ve geri alma ilkesini okur; devre dışı bırakılamaz.</string>
+    <string name="catalog_global_restoration_242" formatted="false">Genel geri yükleme</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator oturumu sonlandırır ve bekleyen günlükleri kurtarır; VIP olmadan kullanılabilir.</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">Bağlantı kontrolleri</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: etkin aktarım, internet yeteneği ve sistem doğrulaması.</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">İzin kontrolleri</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">Kullanım Erişimi, Bildirim İlkesi ve yer paylaşımı; ayrıcalık istemeden okur.</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">Oyun uyumluluğu kontrolleri</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager kurulumu, başlatma kullanılabilirliğini ve oyun kategorisini kontrol eder.</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">Termal kontroller</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; pilden CPU sıcaklığı çıkarımı yapmaz.</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">nice ve oom_score_adj öncelikleri</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc içindeki oyun işlemini okur; PID yeniden kullanımını algılamak için öncesi ve sonrası starttime değerini kontrol eder.</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">Katalog dışı</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">Doğrudan yürütme olmayan geçmiş tanımlayıcı.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">Katalogda karşılık gelen birleştirilmiş işlevi seçin.</string>
+</resources>

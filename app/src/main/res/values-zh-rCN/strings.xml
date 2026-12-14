@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">显示在其他应用上层</string>
+    <string name="permission_overlay_description">仅用于悬浮性能监测浮窗。未经您的操作绝不会自行开启。</string>
+    <string name="permission_usage_access_title">使用情况访问权限</string>
+    <string name="permission_usage_access_description">仅用于检测前台正在运行的游戏。</string>
+    <string name="permission_dnd_title">勿扰权限</string>
+    <string name="permission_dnd_description">仅当您选择在游戏会话期间开启勿扰模式时才需要。</string>
+    <string name="overlay_notification_title">悬浮监测器运行中</string>
+    <string name="overlay_notification_text">会话监测器正在运行。具体指标取决于已授权限和可用数据源。</string>
+    <string name="overlay_notification_stop">停止</string>
+    <string name="overlay_notification_channel_name">悬浮监测器</string>
+    <string name="overlay_notification_channel_description">持续显示的性能监测器通知。</string>
+    <string name="controls_activate">启用</string>
+    <string name="controls_failed">失败</string>
+    <string name="controls_requirement">必要条件</string>
+    <string name="controls_working">处理中…</string>
+    <string name="controls_unlock_vip_ad">观看广告解锁 VIP</string>
+    <string name="screen_watch_ad_hour">观看广告（+ VIP 时长）</string>
+    <string name="permission_battery_opt_title">无限制电池 / 后台保活</string>
+    <string name="permission_battery_opt_description">防止 MIUI/HyperOS、OneUI、ColorOS 或 EMUI 在游戏过程中关闭本地 VPN 防火墙或无线 ADB 会话。</string>
+    <string name="diag_oem_keepalive_hint">激进的后台策略（MIUI/HyperOS、OneUI、ColorOS、EMUI）可能在对局中终止本地 VPN 防火墙或 ADB 会话。请将 Game Booster 设为不受电池优化限制。</string>
+    <string name="diag_battery_opt_action">允许无限制电池</string>
+    <string name="diag_battery_opt_exempt">无限制</string>
+</resources>

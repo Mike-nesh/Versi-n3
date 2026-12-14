@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">Oyun lobisi</string>
+    <string name="deck_pick">Oturumunuzu ayarlamak için kitaplığınızdan bir oyun seçin.</string>
+    <string name="deck_ready">Oturum ayarlarınızı düzenleyin, ardından oyununuzu başlatın.</string>
+</resources>

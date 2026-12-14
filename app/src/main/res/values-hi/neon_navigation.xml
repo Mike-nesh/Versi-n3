@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">होम</string>
+    <string name="neon_nav_games">गेम्स</string>
+    <string name="neon_nav_tools">उपकरण</string>
+    <string name="neon_nav_rewards">इनाम</string>
+    <string name="shell_title_settings">सेटिंग्स</string>
+    <string name="shell_title_adb">वायरलेस ADB</string>
+    <string name="shell_title_monitoring">निगरानी</string>
+    <string name="shell_title_catalog">उन्नत कैटलॉग</string>
+    <string name="shell_title_permissions">अनुमतियाँ</string>
+    <string name="shell_title_diagnostics">सिस्टम स्थिति</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">सक्रिय मोड: %1$s</string>
+    <string name="shell_tools_subtitle">सभी उपकरण एक ही स्थान पर। Root, ADB, VPN और VIP मोड तभी चालू होते हैं जब डिवाइस और उसकी अनुमतियाँ इसकी आज्ञा दें।</string>
+    <string name="shell_tools_select">कोई उपकरण चुनें</string>
+    <string name="shell_tools_select_hint">इसे यहाँ खोलने के लिए सूची से एक चुनें।</string>
+    <string name="shell_tool_adb_desc">Wi-Fi पर पेयर करें और टनल की जांच करें।</string>
+    <string name="shell_tool_monitoring_desc">लाइव तापमान, RAM, CPU और सत्र स्थिति।</string>
+    <string name="shell_tool_catalog_desc">अपनी आवश्यकताओं के साथ प्रत्येक सत्यापित प्रक्रिया।</string>
+    <string name="shell_tool_permissions_desc">ऐप को जो चाहिए उसे जांचें और अनुमति दें।</string>
+    <string name="shell_tool_diagnostics_desc">संगतता रिपोर्ट और हार्डवेयर माप।</string>
+    <string name="neon_nav_network">नेटवर्क</string>
+    <string name="tool_status_adb_ready">ADB सक्रिय</string>
+    <string name="tool_status_adb_idle">तैयार</string>
+    <string name="tool_status_overlay_on">ओवरले सक्रिय</string>
+    <string name="tool_status_overlay_off">ओवरले बंद</string>
+    <string name="tool_status_catalog_count">%1$d क्रियाएं</string>
+    <string name="tool_status_system_ready">रिपोर्ट तैयार</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d स्वीकृत</string>
+</resources>

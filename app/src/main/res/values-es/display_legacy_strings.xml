@@ -1,0 +1,13 @@
+<resources>
+    <string name="display_lock_none">No se detectó ningún bloqueo de tasa de refresco.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">El ahorro de batería está activo y la pantalla opera a %1$s Hz aunque soporta hasta %2$s Hz.</string>
+    <string name="display_lock_battery_active">El ahorro de batería está activo; algunos fabricantes limitan la tasa de refresco en este modo.</string>
+    <string name="display_lock_thermal">El estado térmico del sistema es %1$s (moderado o superior). Android y los fabricantes pueden reducir la tasa de refresco para bajar la temperatura.</string>
+    <string name="display_lock_peak">Settings.System.%1$s = %2$s Hz, inferior al máximo real de la pantalla (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s = %2$s Hz fuerza una frecuencia mínima superior a la mínima soportada (%3$s Hz).</string>
+    <string name="display_lock_oem">Ajuste de %1$s encontrado: %2$s = %3$s. El significado del valor depende del fabricante; la tasa actual es %4$s Hz y el máximo %5$s Hz.</string>
+    <string name="display_lock_variable">La pantalla podría ser de frecuencia variable, por lo que esto puede ser un comportamiento normal.</string>
+    <string name="display_lock_adaptive">Puede ser el comportamiento normal del sistema cuando el contenido no exige más fotogramas.</string>
+    <string name="display_lock_below">La tasa actual (%1$s Hz) es menor que la máxima soportada (%2$s Hz). %3$s</string>
+</resources>

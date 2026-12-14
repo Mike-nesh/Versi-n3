@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">Bisukan aplikasi pilihan</string>
+    <string name="cat_title_pause_account_sync" formatted="false">Jeda sinkronisasi akun</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">Prioritaskan lalu lintas game</string>
+    <string name="catalog_mute_5m_257" formatted="false">5 mnt</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 mnt</string>
+    <string name="catalog_mute_30m_259" formatted="false">30 mnt</string>
+    <string name="catalog_mute_60m_260" formatted="false">60 mnt</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">Maks 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">Maks 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">Level 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">Level 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">Level 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">Tindakan satu kali: cache yang dibersihkan atau pemeliharaan sistem tidak dapat dikembalikan.</string>
+    <string name="catalog_reset_269" formatted="false">Setel ulang</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">Driver ANGLE</string>
+    <string name="catalog_native_gl_272" formatted="false">Driver GL asli</string>
+    <string name="catalog_system_default_opt_273" formatted="false">Bawaan sistem</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">Fokus RAM (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">Seimbang (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">ZRAM aktif (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">Jangan Ganggu berwaktu</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">Aturan sesi 30, 60, atau 120 menit dan dipulihkan saat selesai.</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">Perpanjang JANGAN GANGGU 5 menit</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">Menyimpan opsi jeda pascasesi agar hening beberapa menit setelah keluar.</string>
+    <string name="catalog_query_game_manager_292" formatted="false">Periksa GameManager (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">Membaca mode GameManager Android 12+ tanpa mengubah setelan.</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">Layar penuh aplikasi</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">Mengalihkan penyembunyian bilah sistem di dalam Game Booster.</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">Bersihkan aplikasi latar idle</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">Memanggil killBackgroundProcesses sambil melindungi daftar pengecualian.</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">Perlindungan sesi aktif</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">Memeriksa pengecualian baterai agar layanan sesi tetap aktif.</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">Riwayat sesi dan metrik</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">Membaca riwayat optimasi tersimpan tanpa mengubah perangkat keras.</string>
+    <string name="catalog_before_after_delta_302" formatted="false">Perbandingan sebelum/sesudah</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">Membandingkan baseline snapshot dengan kondisi perangkat saat ini.</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">Penyesuaian kepadatan DPI</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">Mengatur wm density 90%/85%/reset dari kepadatan fisik dengan pemulihan.</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">Imersif sistem (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Memakai policy_control di Android 7–10 (dihapus di Android 11+).</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">Skala 75% + 90 FPS</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">Menerapkan game_overlay skala 0.75 dan batas 90 FPS.</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">Driver grafis ANGLE per gim</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">Mengatur angle_gl_driver_selection untuk gim yang dipilih.</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">Skala animasi sistem 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">Mengatur skala jendela, transisi, dan animator ke 0.5x.</string>
+    <string name="catalog_global_animations_off_314" formatted="false">Nonaktifkan animasi sistem (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">Mengatur semua 3 skala animasi ke 0.0x dengan pemulihan.</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">Bersihkan cache kode/shader gim</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">Menghapus berkas code_cache sementara melalui ADB atau Root.</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">Batas kecerahan manual</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">Mematikan kecerahan adaptif dan membatasi level 50%, 75%, atau 100%.</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">Perpanjang waktu layar (10 mnt)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">Mengatur screen_off_timeout ke 600.000 md selama bermain.</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">Bebaskan gim dari Doze</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">Menambahkan gim sementara ke deviceidle whitelist dengan pemulihan.</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">Turunkan status siaga aplikasi</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">Menetapkan paket latar terpilih ke bucket Rare (40) secara aman.</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">Naikkan frekuensi min CPU 60%</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">Menulis langkah 60% pada scaling_min_freq dengan pemulihan.</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">Batas bawah uclamp top-app 60%</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">Mengatur cpu.uclamp.min ke 60.00 bila uclamp.max mengizinkan.</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">Kompresi ZRAM LZ4</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">Memeriksa comp_algorithm zram0 dan menerapkan lz4 bila diizinkan kernel.</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">Atur vm.swappiness</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">Mengubah /proc/sys/vm/swappiness (20/60/100) dengan pemulihan.</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">Atur vfs_cache_pressure ke 50</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">Menulis 50 ke vfs_cache_pressure dengan pemulihan otomatis.</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">Atur rasio dirty VM (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">Mengatur dirty_ratio=15 dan dirty_background_ratio=5.</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">Kosongkan cache halaman bersih</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">Menulis 1 ke /proc/sys/vm/drop_caches melalui daemon Root.</string>
+    <string name="catalog_io_scheduler_340" formatted="false">Penjadwal I/O penyimpanan</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">Menerapkan penjadwal antrean blok yang didukung dengan cadangan.</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">Read-ahead penyimpanan blok</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">Mengatur queue/read_ahead_kb ke 256, 512, atau 1024 KB.</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">Tingkatkan antrean I/O (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">Mengubah queue/nr_requests ke 256 pada perangkat penyimpanan.</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">Kurangi overhead iostats blok</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">Menulis 0 ke queue/iostats perangkat penyimpanan fisik.</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">Kontrol kemacetan TCP</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">Menerapkan algoritma BBR atau CUBIC bila didukung kernel.</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">Mode latensi rendah TCP</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">Menulis 1 ke /proc/sys/net/ipv4/tcp_low_latency bila tersedia.</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">Aktifkan TCP Fast Open (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">Mengaktifkan Fast Open pada /proc/sys/net/ipv4/tcp_fastopen.</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">Aktifkan TCP timestamps</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">Menulis 1 ke tcp_timestamps untuk pelacakan RTT akurat.</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">Aktifkan TCP SACK &amp; DSACK</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">Memastikan tcp_sack=1 dan tcp_dsack=1 aktif dengan cadangan.</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">Kurangi bufferbloat TCP (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">Mengatur tcp_notsent_lowat ke 16384 byte dengan cadangan.</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">Kurangi log kernel printk</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">Mengatur /proc/sys/kernel/printk ke \'3 4 1 3\' dengan pemulihan.</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">Reboot otomatis kernel panic (5d)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">Mengatur /proc/sys/kernel/panic ke 5 detik dengan cadangan.</string>
+    <string name="catalog_airplane_settings_364" formatted="false">Buka setelan mode pesawat</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">Membuka layar mode pesawat Android secara langsung.</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Skala render gim Root</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">Menerapkan skala game_overlay 100%, 85%, atau 75%.</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">Bekukan aplikasi latar berat</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">Membatasi atau membekukan aplikasi latar melalui AppOps atau CgroupFreezerDaemon.</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Profil jaringan gim Root</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">Menggabungkan TCP Fast Open, latensi rendah, dan DSCP QoS untuk UID gim.</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">Tidak tersedia: Android membatasi atau menghapus API sistem ini.</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">Diblokir demi keamanan: mencegah crash kernel atau risiko panas berlebih.</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">Sudah aktif atau digantikan oleh fitur terpadu (#16, #76, #153).</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">Saring panggilan non-prioritas</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">Mode cermin streamer</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">Animasi internal aplikasi</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">Rendering GPU aplikasi</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">Batas proses mode Normal</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">Lapor GameState Android 13</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">Tema gelap OLED solid</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">Mode HUD ringkas</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">Bersih cache pasca-boost</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">Nonaktifkan Network Scoring</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">Lapisan Vulkan per paket</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">Paksa akselerasi GPU 2D</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">Nonaktifkan overlay HW</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">Baterai adaptif gim</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">Codec Bluetooth latensi rendah</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">Waktu komposisi SurfaceFlinger</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: mitigasi Joyose</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: profil Powerkeeper</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: mitigasi GOS</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">Aktifkan inti CPU prime/big</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">Hemat daya klaster efisiensi</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">Ubah ukuran ZRAM menjadi 4 GB</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">Kompaksi memori kernel</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">Atur ambang LMK minfree</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">Ubah batas suhu pasif</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">Backpressure GPU SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">Latch unsignaled SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">Offset fase VSync SurfaceFlinger</string>
+</resources>

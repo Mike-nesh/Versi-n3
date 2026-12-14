@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Diaktifkan</string>
+    <string name="phase3_restore_all_button">Pulihkan semua</string>
+    <string name="phase3_n2_title">Sembunyikan notifikasi aplikasi lain</string>
+    <string name="phase3_n5_title">Batasi kecerahan saat bermain</string>
+    <string name="phase3_n6_title">Pertahankan GameBooster aktif</string>
+    <string name="phase3_n7_title">Tanpa haptik atau suara sentuhan</string>
+    <string name="phase3_reason_notification_listener">Memerlukan akses Pendengar Notifikasi untuk menyaring aplikasi lain.</string>
+    <string name="phase3_notification_irreversible_warning">Dengan izin akses notifikasi Anda, GameBooster dapat menutup notifikasi baru dari aplikasi lain saat sesi game aktif. Notifikasi yang sudah ditutup tidak dapat dipulihkan. Mematikan opsi ini hanya menghentikan penutupan berikutnya. Lanjutkan?</string>
+    <string name="phase3_reason_write_settings">Memerlukan izin Ubah pengaturan sistem.</string>
+    <string name="phase3_reason_battery_opt">Memerlukan pengecualian optimasi baterai.</string>
+</resources>

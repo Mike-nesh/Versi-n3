@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Tampilkan pengaturan lanjutan</string>
+    <string name="gb2_hide_advanced">Sembunyikan pengaturan lanjutan</string>
+    <string name="gb2_mode_explanation">Mode normal tidak memerlukan saluran berizin khusus. ADB TLS dan Root hanya bekerja bila diotorisasi secara terpisah.</string>
+    <string name="gb2_permissions">Izin opsional</string>
+    <string name="gb2_assist_title">Kontrol aksesibilitas (opsional)</string>
+    <string name="gb2_assist_description">Tombol mengambang Kembali, Beranda, dan Notifikasi untuk bantuan motorik. Tidak meningkatkan FPS.</string>
+    <string name="gb2_access_enabled">Layanan aksesibilitas aktif</string>
+    <string name="gb2_access_disabled">Layanan aksesibilitas nonaktif</string>
+    <string name="gb2_access_limitations">Kontrol ini memerlukan izin Anda dan dapat disembunyikan kapan saja. Tidak ada fitur performa yang memerlukan akses ini.</string>
+    <string name="gb2_access_review">Tinjau izin dan persetujuan</string>
+    <string name="gb2_access_open_settings">Konfigurasi aksesibilitas di Android</string>
+    <string name="gb2_assist_show_controls">Tampilkan tombol mengambang</string>
+    <string name="gb2_access_revoke_consent">Tarik persetujuan dan sembunyikan tombol</string>
+    <string name="gb2_access_disclosure_title">Persetujuan aksesibilitas</string>
+    <string name="gb2_access_disclosure">GameBooster meminta Aksesibilitas hanya untuk menampilkan tombol bantu mengambang: Kembali, Beranda, dan Notifikasi. Mengetuk tombol akan menjalankan tindakan Android tersebut. Aksesibilitas bersifat sensitif dan dapat mengaktifkan akses layar, tetapi layanan ini tidak membaca konten aplikasi lain, tidak mencatat teks atau gestur, serta tidak membagikan data melalui layanan ini. Anda dapat menolak dan tetap menggunakan GameBooster. Anda dapat menyembunyikan tombol di sini dan menonaktifkan izin di Pengaturan Android kapan saja.</string>
+    <string name="gb2_access_accept">Saya setuju; buka pengaturan</string>
+    <string name="gb2_access_service_description">Kontrol bantu mengambang opsional: Kembali, Beranda, dan notifikasi.</string>
+    <string name="common_back">Kembali</string>
+    <string name="gb2_assist_home">Beranda</string>
+    <string name="gb2_assist_notifications">Peringatan</string>
+    <string name="vpn_error_permission_required">Izin VPN diperlukan. Berikan dari Pengaturan.</string>
+    <string name="vpn_error_other_vpn">VPN lain sedang aktif. Nonaktifkan sebelum memakai Shield.</string>
+    <string name="vpn_error_establish_failed">Android menolak membuat terowongan firewall.</string>
+    <string name="vpn_error_generic">Firewall tidak dapat dijalankan.</string>
+</resources>

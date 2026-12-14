@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">활성화됨</string>
+    <string name="phase3_restore_all_button">모두 복원</string>
+    <string name="phase3_n2_title">다른 앱의 알림 숨기기</string>
+    <string name="phase3_n5_title">게임 중 밝기 제한</string>
+    <string name="phase3_n6_title">GameBooster 활성 유지</string>
+    <string name="phase3_n7_title">촉각 및 터치 소리 끄기</string>
+    <string name="phase3_reason_notification_listener">다른 앱을 필터링하려면 알림 접근 권한이 필요합니다.</string>
+    <string name="phase3_notification_irreversible_warning">알림 접근 권한이 있으면 게임 세션이 활성화된 동안 GameBooster가 다른 앱의 새 알림을 닫을 수 있습니다. 이미 닫힌 알림은 복구할 수 없습니다. 이 옵션을 꺼도 앞으로 닫히는 것만 중지됩니다. 계속할까요?</string>
+    <string name="phase3_reason_write_settings">시스템 설정 수정 권한이 필요합니다.</string>
+    <string name="phase3_reason_battery_opt">배터리 최적화 예외 설정이 필요합니다.</string>
+</resources>

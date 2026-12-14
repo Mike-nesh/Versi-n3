@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root इंजन</string>
+    <string name="root_engine_description">Root और टाइप्ड RootService प्रक्रियाओं के माध्यम से जेनेरिक Root पहुंच। Root केवल तभी मांगा जाता है जब आप इसे सत्यापित करना चुनते हैं।</string>
+    <string name="root_engine_disconnected">ROOT डिस्कनेक्टेड</string>
+    <string name="root_engine_connecting">ROOT कनेक्ट हो रहा है</string>
+    <string name="root_engine_verified">ROOT सत्यापित · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT अनुपलब्ध</string>
+    <string name="root_engine_authorization_required">ROOT प्राधिकरण आवश्यक</string>
+    <string name="root_engine_wrong_uid">ROOT अस्वीकृत · UID 0 अपुष्ट</string>
+    <string name="root_engine_service_unavailable">ROOT सेवा अनुपलब्ध</string>
+    <string name="root_engine_error">ROOT त्रुटि</string>
+    <string name="root_engine_request">ROOT प्राधिकरण मांगें</string>
+    <string name="root_engine_verify">ROOT सत्यापित करें</string>
+    <string name="root_engine_release">ROOT सत्र मुक्त करें</string>
+    <string name="root_engine_uid">प्रभावी UID</string>
+    <string name="root_engine_provider">प्रदाता</string>
+    <string name="root_engine_provider_unknown">अधिकृत su प्रदाता (अज्ञात)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">सत्यापित क्षमताएँ</string>
+    <string name="root_engine_capability_uid">UID 0 सत्यापित</string>
+    <string name="root_engine_capability_shell">Root शेल डायग्नोस्टिक्स</string>
+    <string name="root_engine_capability_service">टाइप्ड RootService Binder</string>
+    <string name="root_engine_capability_selinux">SELinux स्थिति पठनीय</string>
+</resources>

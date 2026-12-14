@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">Chọn quyền truy cập Root trực tiếp để áp dụng cài đặt này.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">Lệnh này nằm ngoài danh mục được phép.</string>
+    <string name="detection_message_current_profile_14" formatted="false">Hồ sơ hiện tại</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">Chỉ có thể truy cập hồ sơ hiện tại. Hồ sơ công việc, Ứng dụng kép, không gian riêng tư và người dùng khác yêu cầu quyền hệ thống hoặc quản lý doanh nghiệp.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager không khả dụng.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">Không thể đọc hoạt động.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">Hệ thống không trả về sự kiện sử dụng nào.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Không thể xác nhận ứng dụng nền trước. Thiếu sự kiện, hoặc không thể phân biệt nhiều hoạt động hay phiên bản.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager không khả dụng.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">Không có mạng hoạt động hoặc bị xung đột VPN.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">Không thể đọc NetworkCapabilities.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">Không phát hiện VPN trên mạng mặc định.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"Đang có VPN hoạt động trên mạng mặc định. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"VPN bên thứ ba có thể ảnh hưởng đến DNS riêng tư, ping và độ trễ. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">Bạn quyết định có thay đổi mạng hay không.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">Không tìm thấy bề mặt hiển thị của trò chơi.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Không có dấu thời gian</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Bộ đệm chưa đầy đủ</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">Đường hầm ADB uid=2000 chưa được kết nối. Hãy ghép nối ADB và đợi trạng thái Sẵn sàng.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">Đường hầm ADB không hỗ trợ thực thi định kiểu. Hãy kết nối lại.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">Đường hầm ADB không phản hồi trong thời gian dự kiến.</string>
+    <string name="detection_adb_tunnel_unavailable">Đường hầm ADB không khả dụng: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">không có chi tiết</string>
+    <string name="detection_auth_root_verified" formatted="false">Root mới được xác minh với UID 0. Quyền được kiểm tra lại theo từng thao tác.</string>
+    <string name="detection_auth_shell_legacy_ready">RSA ADB cổ điển và đường hầm định kiểu hoạt động; shell UID 2000 trên cổng %1$d. Kích hoạt TCP/IP ngoài.</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS và đường hầm định kiểu hoạt động với shell UID 2000 trên cổng %1$d. Sẽ xác thực lại khi chạy.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root chưa được ủy quyền hoặc không khả dụng. Chế độ Bình thường an toàn.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS hoặc đường hầm định kiểu không hoạt động. Chế độ Bình thường an toàn.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">ADB cổ điển hoặc đường hầm định kiểu không hoạt động. Chế độ Bình thường an toàn.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">Không có kênh đặc quyền đã xác minh. Chế độ Bình thường, không cần quyền đặc biệt.</string>
+    <string name="detection_auth_normal_selected" formatted="false">Đã chọn chế độ Bình thường.</string>
+    <string name="detection_auth_unverified" formatted="false">Không có kênh đặc quyền đã xác minh.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">Kênh đã chọn không khả dụng. Hãy xác minh ADB Shell hoặc chọn Root.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS chưa được kết nối.</string>
+</resources>

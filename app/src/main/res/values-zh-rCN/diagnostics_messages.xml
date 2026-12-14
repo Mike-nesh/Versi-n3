@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_charging_38" formatted="false">正在充电</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">正在放电</string>
+    <string name="diagnostics_message_full_40" formatted="false">已充满</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">未在充电</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">未知</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">未知</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">不可用</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager 未报告任何显示模式。</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"屏幕：%1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">（最高 %1$s Hz）。</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">检测到刷新率锁定：%1$s</string>
+</resources>

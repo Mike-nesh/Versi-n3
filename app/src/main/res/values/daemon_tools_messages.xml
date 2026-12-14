@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">DAEMON TOOLS</string>
+    <string name="daemon_tools_title">Commands with data</string>
+    <string name="daemon_tools_subtitle">Send commands with data to the native daemon and read its reply: gamepad, virtual touch, audio, network, frame rate and more. Control commands need the Root daemon.</string>
+    <string name="daemon_tools_send">SEND</string>
+    <string name="daemon_tools_sending">SENDING…</string>
+    <string name="daemon_tools_invalid">Check the fields: they cannot contain ; or = and the whole command must fit in 256 bytes.</string>
+    <string name="daemon_tools_rejected">Daemon rejected the command: %1$s</string>
+    <string name="daemon_tools_error">Could not reach the daemon (%1$s)</string>
+</resources>

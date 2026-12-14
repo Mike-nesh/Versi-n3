@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">ИНСТРУМЕНТЫ ДЕМОНА</string>
+    <string name="daemon_tools_title">Команды с данными</string>
+    <string name="daemon_tools_subtitle">Отправляйте команды с данными нативному демону и читайте ответ: геймпад, виртуальное касание, звук, сеть, частота кадров и другое. Команды управления требуют демона с Root.</string>
+    <string name="daemon_tools_send">ОТПРАВИТЬ</string>
+    <string name="daemon_tools_sending">ОТПРАВКА…</string>
+    <string name="daemon_tools_invalid">Проверьте поля: без ; и =, вся команда должна уместиться в 256 байт.</string>
+    <string name="daemon_tools_rejected">Демон отклонил команду: %1$s</string>
+    <string name="daemon_tools_error">Не удалось связаться с демоном (%1$s)</string>
+</resources>

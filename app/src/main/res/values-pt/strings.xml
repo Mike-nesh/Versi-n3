@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Exibir sobre outros apps</string>
+    <string name="permission_overlay_description">Necessário apenas para a sobreposição de monitoramento flutuante. Nunca é ativado sem a sua ação.</string>
+    <string name="permission_usage_access_title">Acesso ao uso</string>
+    <string name="permission_usage_access_description">Necessário apenas para detectar qual jogo está em primeiro plano.</string>
+    <string name="permission_dnd_title">Acesso ao Não Perturbe</string>
+    <string name="permission_dnd_description">Necessário apenas se você optar por ativar o Não Perturbe durante uma sessão.</string>
+    <string name="overlay_notification_title">Monitor flutuante ativo</string>
+    <string name="overlay_notification_text">Monitor de sessão ativo. As métricas dependem das permissões e fontes disponíveis.</string>
+    <string name="overlay_notification_stop">Parar</string>
+    <string name="overlay_notification_channel_name">Monitor flutuante</string>
+    <string name="overlay_notification_channel_description">Notificação persistente do monitor de desempenho.</string>
+    <string name="controls_activate">Ativar</string>
+    <string name="controls_failed">Falhou</string>
+    <string name="controls_requirement">Requisito</string>
+    <string name="controls_working">Processando…</string>
+    <string name="controls_unlock_vip_ad">Desbloquear VIP assistindo a um anúncio</string>
+    <string name="screen_watch_ad_hour">Assistir ao anúncio (+ tempo VIP)</string>
+    <string name="permission_battery_opt_title">Bateria sem restrições / segundo plano</string>
+    <string name="permission_battery_opt_description">Evita que MIUI/HyperOS, OneUI, ColorOS ou EMUI encerrem o firewall VPN local ou a sessão ADB sem fio durante o jogo.</string>
+    <string name="diag_oem_keepalive_hint">Gerenciadores agressivos (MIUI/HyperOS, OneUI, ColorOS, EMUI) podem encerrar o firewall VPN local ou a sessão ADB no meio da partida. Isente o Game Booster da otimização de bateria.</string>
+    <string name="diag_battery_opt_action">Permitir sem restrições</string>
+    <string name="diag_battery_opt_exempt">Sem restrições</string>
+</resources>

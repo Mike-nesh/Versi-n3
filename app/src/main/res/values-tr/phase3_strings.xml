@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Etkinleştirildi</string>
+    <string name="phase3_restore_all_button">Tümünü geri yükle</string>
+    <string name="phase3_n2_title">Diğer uygulamaların bildirimlerini gizle</string>
+    <string name="phase3_n5_title">Oyun sırasında sınırlı parlaklık</string>
+    <string name="phase3_n6_title">GameBooster uygulamasını etkin tut</string>
+    <string name="phase3_n7_title">Dokunsal geri bildirim veya dokunma sesi yok</string>
+    <string name="phase3_reason_notification_listener">Diğer uygulamaları filtrelemek için Bildirim Dinleyicisi erişimi gerektirir.</string>
+    <string name="phase3_notification_irreversible_warning">Bildirim erişim izninizle GameBooster, bir oyun oturumu etkinken diğer uygulamalardan gelen yeni bildirimleri kapatabilir. Daha önce kapatılan bildirimler geri getirilemez. Bu seçeneği kapatmak yalnızca gelecekteki kapatmaları durdurur. Devam edilsin mi?</string>
+    <string name="phase3_reason_write_settings">Sistem ayarlarını değiştirme izni gerektirir.</string>
+    <string name="phase3_reason_battery_opt">Pil optimizasyonu istisnası gerektirir.</string>
+</resources>

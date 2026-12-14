@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">应用配置并开始游戏</string>
+    <string name="ui_choose_game">选择游戏</string>
+    <string name="ui_game_profile">游戏配置</string>
+    <string name="ui_hide_manual_entry">隐藏手动输入</string>
+    <string name="ui_add_package">按包名添加</string>
+    <string name="ui_battery_mode">省电模式</string>
+    <string name="ui_performance_mode">性能模式</string>
+    <string name="ui_original_scale">原始分辨率</string>
+    <string name="ui_hide_result">隐藏结果</string>
+    <string name="ui_show_result">查看结果</string>
+    <string name="ui_reminders_off">提醒已停用</string>
+    <string name="ui_saving_reminder">正在保存…</string>
+    <string name="ui_save_reminder">保存提醒</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">每 %1$d 分钟提醒一次</item>
+    </plurals>
+</resources>

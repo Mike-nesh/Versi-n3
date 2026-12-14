@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">السياسة لكل تطبيق</string>
+    <string name="vpn_hybrid_policy_explanation">BLOCK هو محرك VPN النشط الوحيد حالياً. يستخدم BYPASS وALLOW شبكتك العادية؛ يحفظ THROTTLE حدّك المفضل حتى يكتمل التحقق الكامل من الوكيل.</string>
+    <string name="vpn_hybrid_policy_explanation_certified">أوضاع BLOCK وALLOW وTHROTTLE وBYPASS جاهزة. شغّل VPN الهجين لتمرير ALLOW وتقييد سرعة THROTTLE وحظر BLOCK؛ يبقى BYPASS خارج النفق.</string>
+    <string name="vpn_hybrid_hybrid_active">النفق الهجين المتحقق منه نشط: BLOCK يحظر، وALLOW يمرّر، وTHROTTLE يطبّق الحدود لكل UID، وBYPASS يستخدم الشبكة المباشرة.</string>
+    <string name="vpn_hybrid_hybrid_allow">حركة البيانات ممرّرة عبر النفق الهجين المتحقق منه.</string>
+    <string name="vpn_hybrid_hybrid_throttle">حد النطاق الترددي لكل UID نشط في النفق الهجين المتحقق منه.</string>
+    <string name="vpn_hybrid_dns_active">مرشح نطاقات DNS المحلي نشط داخل النفق الهجين؛ لا يتم اعتراض استعلامات DoT/DoH المشفرة.</string>
+    <string name="vpn_hybrid_mode_bypass">تجاوز</string>
+    <string name="vpn_hybrid_mode_allow">سماح</string>
+    <string name="vpn_hybrid_mode_throttle">تقييد</string>
+    <string name="vpn_hybrid_mode_block">حظر</string>
+    <string name="vpn_hybrid_mode_bypass_detail">اتصال مباشر؛ مستثنى من VPN المحلي.</string>
+    <string name="vpn_hybrid_mode_allow_detail">اتصال مباشر حالياً. وكيل ALLOW بانتظار التحقق.</string>
+    <string name="vpn_hybrid_mode_allow_certified">موجّه عبر النفق الهجين المتحقق منه أثناء نشاط VPN الهجين.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">السرعة محفوظة. محدد النطاق الترددي غير نشط بعد.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">حد النطاق الترددي محفوظ؛ يُطبّق لكل UID أثناء نشاط VPN الهجين.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">ستُطبّق قواعد THROTTLE بمجرد تشغيل VPN الهجين.</string>
+    <string name="vpn_hybrid_mode_block_detail">جدار حماية محلي: لا يملك التطبيق المحدد وصولاً إلى الإنترنت.</string>
+    <string name="vpn_hybrid_rate_label">حد النطاق الترددي المطلوب</string>
+    <string name="vpn_hybrid_custom_rate">بايت في الثانية (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">حفظ السرعة</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">مخصص</string>
+    <string name="vpn_hybrid_dns_header">DNS المحلي والخصوصية</string>
+    <string name="vpn_hybrid_dns_explanation_certified">احفظ النطاقات لحظرها محلياً للتطبيقات داخل VPN الهجين. لا يغيّر DNS الخاص لنظام Android ولا يعترض DoH/DoT المشفر.</string>
+    <string name="vpn_hybrid_dns_toggle">تفعيل حظر النطاقات</string>
+    <string name="vpn_hybrid_dns_domains">النطاقات، واحد في كل سطر (مثال: tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">النطاقات المحفوظة: %1$d. يُطبّق مرشح DNS المحلي عند بدء VPN الهجين.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">النطاقات المحفوظة: %1$d. تصفية DNS المحلية نشطة فقط للتطبيقات المشمولة في نفق VPN.</string>
+    <string name="vpn_hybrid_dns_save">حفظ تفضيلات DNS</string>
+    <string name="vpn_hybrid_saving">جارٍ الحفظ…</string>
+    <string name="vpn_hybrid_block_switch">حظر</string>
+</resources>

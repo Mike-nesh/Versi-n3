@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">Surveillance et préférences</string>
+    <string name="workspace_monitoring">Surveillance</string>
+    <string name="workspace_monitoring_hint">Mesures, overlays et état du système pour votre session en cours.</string>
+    <string name="workspace_restore_scope">Ceci met fin à la session et restaure tous les réglages enregistrés. La restauration individuelle n\'est pas encore disponible. Les modifications non restaurables restent en attente.</string>
+    <string name="workspace_run">Exécuter</string>
+    <string name="vpn_eyebrow">Contrôle réseau</string>
+    <string name="vpn_title">Pare-feu Internet par application</string>
+    <string name="vpn_subtitle">Utilisez le pare-feu VPN local d\'Android pour appliquer des règles aux applications sélectionnées. Il ne se connecte à aucun serveur VPN distant et ne modifie pas votre IP publique. Un seul VPN peut être actif à la fois.</string>
+    <string name="vpn_local_disclosure_title">Rôle de l\'autorisation VPN locale</string>
+    <string name="vpn_local_disclosure_body">Gamebooster utilise l\'autorisation VPN d\'Android pour inspecter les paquets des applications visées par vos règles et appliquer localement vos politiques de blocage ou de trafic. Cette fonctionnalité ne se connecte à aucun serveur VPN distant et ne modifie pas votre IP publique. Les règles VPN, les domaines DNS bloqués saisis et les compteurs restent sur cet appareil ; Gamebooster n\'envoie ni votre historique de navigation ni le contenu des paquets à ses serveurs. Les publicités volontaires sont demandées dans l\'application ; ce pare-feu n\'insère aucune publicité et ne redirige pas le trafic des autres applications. Vous pouvez annuler ici ou arrêter le pare-feu plus tard depuis l\'application ou sa notification Android.</string>
+    <string name="vpn_local_disclosure_continue">Continuer vers l\'autorisation Android</string>
+    <string name="vpn_active_badge">Pare-feu actif</string>
+    <string name="vpn_inactive_badge">Pare-feu inactif</string>
+    <string name="vpn_notification_body">Applications bloquées : %1$d</string>
+    <string name="vpn_turn_off">Désactiver le VPN</string>
+    <string name="vpn_search_apps">Rechercher des applications</string>
+    <string name="vpn_user_apps_tab">Apps utilisateur (%1$d)</string>
+    <string name="vpn_system_apps_tab">Apps système (%1$d)</string>
+    <string name="vpn_block_all_visible">Bloquer les apps visibles</string>
+    <string name="vpn_allow_all_visible">Autoriser les apps visibles</string>
+    <string name="vpn_select_apps_first">Sélectionnez au moins une application à bloquer avant d\'activer le VPN.</string>
+    <string name="switch_state_on">ACTIF</string>
+    <string name="switch_state_off">INACTIF</string>
+</resources>

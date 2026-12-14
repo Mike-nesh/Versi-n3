@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">Skupienie rywalizacji</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">Wycisz wyskakujące powiadomienia, dopuszczając priorytetowe kontakty i alarmy.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Tylko alarmy</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">Wycisz połączenia i czaty, dopuszczając alarmy systemowe.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">Tryb streamera</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">Wycisz powiadomienia, aby prywatne banery nie pojawiały się na transmisji.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">Przyznaj dostęp do trybu Nie przeszkadzać na ekranie Uprawnienia.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">Ochrona przed zakłóceniami aktywna (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">Powiadomienia są obecnie dozwolone (%1$s).</string>
+    <string name="models_message_unavailable_53" formatted="false">Niedostępne</string>
+    <string name="models_message_unspecified_61" formatted="false">Nieokreślone</string>
+    <string name="models_message_private_dns_off_62" formatted="false">Prywatny DNS wyłączony.</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">Oportunistyczny prywatny DNS (automatyczny DoT).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">Prywatny DNS aktywny z nazwą hosta %1$s.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">Tryb prywatnego DNS nieznany (nieczytelny).</string>
+    <string name="models_message_no_throttling_66" formatted="false">Brak dławienia</string>
+    <string name="models_message_light_67" formatted="false">Lekki</string>
+    <string name="models_message_moderate_68" formatted="false">Umiarkowany</string>
+    <string name="models_message_severe_69" formatted="false">Wysoki</string>
+    <string name="models_message_critical_70" formatted="false">Krytyczny</string>
+    <string name="models_message_emergency_71" formatted="false">Awaryjny</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">Wkrótce wyłączenie</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Czujnik jest zawieszony lub podaje niemożliwe wartości. Odczyty termiczne są niewiarygodne.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">System zgłasza stan termiczny %1$s. Dławienie wydajności jest aktywne.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Zapas termiczny (%1$s) jest bliski progu silnego dławienia (1.00).</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">System zgłasza lekkie dławienie wydajności.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Zapas termiczny %1$s: urządzenie jest ciepłe bez zgłoszonego dławienia.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">Duży zapas termiczny i brak zgłoszonego dławienia.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">Zapas termiczny i stan termiczny nie są dostępne przez publiczne API na tym urządzeniu.</string>
+</resources>

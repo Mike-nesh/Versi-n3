@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preset_unknown">พรีเซ็ตที่ไม่รู้จัก</string>
+    <string name="outcome_not_executed">ไม่ได้ดำเนินการ</string>
+    <string name="outcome_applied">ปรับใช้แล้ว</string>
+    <string name="outcome_partial">ปรับใช้บางส่วน</string>
+    <string name="outcome_failed">ล้มเหลว</string>
+</resources>

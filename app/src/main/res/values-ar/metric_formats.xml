@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="metric_degrees">%1$.1f °C</string>
+    <string name="metric_mb">%1$s MB</string>
+    <string name="metric_decimal">%1$.1f</string>
+    <string name="metric_missing">--</string>
+    <string name="metric_missing_degrees">-- °C</string>
+    <string name="metric_missing_mb">-- MB</string>
+    <string name="overlay_fps">FPS %1$s</string>
+    <string name="overlay_battery">البطارية %1$s%%</string>
+    <string name="overlay_ram">RAM %1$s%%</string>
+    <string name="overlay_temperature">حرارة البطارية %1$s °C</string>
+    <string name="overlay_tcp">TCP 1.1.1.1:443 %1$s ms</string>
+    <string name="overlay_jitter">تذبذب TCP %1$s ms</string>
+    <string name="recovery_advanced_failed">تم الاحتفاظ بالاستعادة المميّزة: %1$s</string>
+    <string name="recovery_dnd_pending">عدم الإزعاج معلّق: %1$s</string>
+</resources>

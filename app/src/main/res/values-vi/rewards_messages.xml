@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">Đã có một yêu cầu quảng cáo đang xử lý.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">Quảng cáo được tắt trong khi chơi game.</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">Hãy kiểm tra DNS hoặc phần mềm chặn quảng cáo trong cài đặt điện thoại rồi thử lại. GameBooster giữ nguyên cài đặt kết nối của bạn đối với quảng cáo.</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">Đang tải quảng cáo…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">Đang chờ xác nhận. Hãy nhấn Làm mới sau. Bạn không cần xem lại quảng cáo.</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">Không thể xử lý quảng cáo. Hãy thử lại từ mục VIP.</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">Đang có một quảng cáo chạy.</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">Quảng cáo trước vẫn đang hiển thị.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">Quảng cáo được tắt trong khi chơi game.</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">Không có cửa sổ hoạt động nào để hiển thị quảng cáo.</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">SDK quyền riêng tư hiện chưa cho phép yêu cầu quảng cáo.</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">Chưa cấu hình đơn vị AdMob hợp lệ cho phiên bản này.</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">Hết thời gian tải quảng cáo.</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">Cửa sổ, phiên hoặc cài đặt quyền riêng tư đã thay đổi trong lúc tải.</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">Phần thưởng chưa được ủy quyền.</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">Cửa sổ hoặc phiên trò chơi đã thay đổi trước khi quảng cáo kịp hiển thị.</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">Cửa sổ đã thay đổi trước khi quảng cáo kịp hiển thị.</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">Không thể khởi tạo AdMob hoặc trạng thái đồng ý đã thay đổi.</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (mã %2$s)</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">Không thể tải quảng cáo AdMob.</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">Không thể hiển thị quảng cáo.</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">Không thể xác minh bộ nhớ đệm VIP. Hãy kết nối mạng.</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cần cấu hình Cloudflare và Play Integrity. Quảng cáo trực tiếp đang tắt.</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">Dịch vụ không trả về ủy quyền hợp lệ.</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">Thiếu biên nhận đã ký.</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">Phản hồi ủy quyền không hợp lệ.</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">Hãy cấu hình dịch vụ phần thưởng trước.</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">Dịch vụ phần thưởng đã trả về phản hồi không hợp lệ.</string>
+    <string name="rewards_message_vip_confirmed_in_memory_the_cache_could_not_be_saved_32" formatted="false">Đã xác nhận VIP trong bộ nhớ. Không thể lưu bộ nhớ đệm.</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">Dịch vụ đã trả về biên nhận không đầy đủ hoặc sai định dạng. VIP chưa được cộng.</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">Biên nhận có mã hóa không hợp lệ. VIP chưa được cộng.</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">Chữ ký phần thưởng không hợp lệ.</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">Phản hồi phần thưởng không khớp với yêu cầu này.</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">Phản hồi phần thưởng đã hết thời gian chờ.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">Có phần thưởng đang chờ xử lý. Nhấn Làm mới để kiểm tra trạng thái. Bạn không cần xem lại quảng cáo.</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">Bạn đã đạt hạn mức 24 phần thưởng hoặc lượt đang chờ mỗi ngày (tính theo giờ UTC).</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">Chờ một phút trước khi thử lại.</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">Cài đặt hoặc cập nhật phiên bản chính thức từ Google Play để yêu cầu phần thưởng.</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">Thiết bị này không đáp ứng chính sách toàn vẹn phần thưởng đã cấu hình.</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">Dịch vụ phần thưởng không khả dụng trong bản dựng này.</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">Chưa thể xác nhận phần thưởng. Kiểm tra kết nối và nhấn Làm mới.</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">Kết nối internet để kiểm tra số dư VIP của bạn.</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">Phần thưởng đang chờ xác nhận. Nhấn Làm mới. Bạn không cần xem lại quảng cáo.</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">Không thể kiểm tra số dư VIP.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">Quảng cáo được tắt trong khi chơi game.</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">Không thể kết nối tới dịch vụ phần thưởng.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">Có phần thưởng đang chờ xử lý. Nhấn Làm mới để nhận.</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">Đang chờ xác nhận. Mở lại mục VIP và nhấn Làm mới. Quảng cáo sẽ không bị lặp lại.</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58">Không thể xác minh VIP sau khi khởi động lại. Hãy kết nối internet để xác nhận số dư của bạn.</string>
+</resources>

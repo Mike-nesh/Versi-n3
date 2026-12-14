@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">최적화 안 함</string>
+    <string name="games_never_optimize_hint">시스템 설정을 변경하지 않고 이 게임을 있는 그대로 실행합니다.</string>
+    <string name="games_profile">게임 프로필</string>
+    <string name="games_launched_plain">‘최적화 안 함’이 켜져 있어 최적화 없이 게임을 실행했습니다.</string>
+    <string name="games_never_optimize_failed">‘최적화 안 함’ 선택을 저장하지 못했습니다.</string>
+    <string name="games_open_game">게임 열기</string>
+    <string name="games_open_failed">%1$s을(를) 열 수 없습니다. 삭제되었거나 실행 화면이 없을 수 있습니다.</string>
+    <string name="games_in_foreground">포그라운드</string>
+    <string name="games_delete_profile">프로필 삭제</string>
+    <string name="games_delete_profile_title">이 프로필을 삭제할까요?</string>
+    <string name="games_delete_profile_message">%1$s의 저장된 설정이 삭제되고 게임은 기본값으로 돌아갑니다. 다음에 게임을 열 때 프로필이 다시 만들어집니다. ‘최적화 안 함’ 선택은 바뀌지 않습니다.</string>
+    <string name="games_delete_profile_confirm">삭제</string>
+    <string name="games_delete_profile_busy">%1$s의 세션이 활성 상태이거나 종료 중입니다. 프로필을 삭제하기 전에 세션을 종료하세요.</string>
+    <string name="games_profile_deleted">%1$s의 프로필을 삭제했습니다.</string>
+    <string name="games_delete_profile_failed">%1$s의 프로필을 삭제하지 못했습니다.</string>
+    <string name="home_optimize_never">이 게임은 ‘최적화 안 함’으로 설정되어 있습니다. 최적화하려면 게임 탭에서 끄세요.</string>
+    <string name="profiles_default_title">기본 프로필</string>
+    <string name="profiles_default_notice">선택된 게임이 없습니다. 이 값들은 새 게임의 템플릿입니다.</string>
+    <string name="profiles_change_game">다른 게임 선택</string>
+    <string name="profiles_enable_shell">이 옵션을 켜려면 ADB를 연결하세요.</string>
+    <string name="profiles_enable_root">이 옵션은 이 휴대폰의 Root 접근 권한이 필요합니다.</string>
+    <string name="profiles_enable_unverified">이 휴대폰에서 이 옵션을 검증하지 못했습니다.</string>
+    <string name="profiles_enable_none">이 휴대폰에서는 이 옵션을 사용할 수 없습니다.</string>
+    <string name="profiles_network_title">네트워크 및 방화벽</string>
+    <string name="profiles_network_hint">게임별 네트워크 접근 차단은 방화벽 / VPN 화면에서 관리되며 게임 프로필의 일부가 아닙니다.</string>
+</resources>

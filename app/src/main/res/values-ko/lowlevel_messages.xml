@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">잘못된 제한 시간</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">%1$s ms 후 프로세스 시간이 초과되었습니다</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">출력이 불완전하거나 한도를 초과하여 사용할 수 없습니다.</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">로컬 읽기가 중단되었습니다</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">로컬 프로세스 출력을 읽을 수 없습니다</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">지정된 NTP 서버가 없습니다.</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">%1$s에 대한 NTP 쿼리에 실패했습니다.</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">예기치 않은 NTP 소스</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">비어 있는 NTP 타임스탬프</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">잘린 NTP 응답</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">유효하지 않은 NTP 지연 시간</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">NTP 서버가 동기화되지 않았습니다</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">잘못된 NTP 모드 또는 버전</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">잘못된 NTP 스트래텀</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">NTP 응답이 다른 요청에 속합니다</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">일관되지 않은 NTP 타임스탬프</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">NTP 오프셋이 너무 큽니다. 기기 시계를 확인하세요.</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">대기 중인 타이머는 교체할 수 없습니다</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">비어 있는 티켓</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">티켓이 이미 존재합니다</string>
+</resources>

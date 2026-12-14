@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">해상도 배율(%1$d%%)은 %2$d%%에서 %3$d%% 사이여야 합니다.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">밀도(%1$d DPI)는 %2$d에서 %3$d DPI 사이여야 합니다.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">목표 FPS(%1$d)는 %2$d에서 %3$d 사이여야 합니다.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ZRAM 크기(%1$d MB)는 %2$d에서 %3$d MB 사이여야 합니다.</string>
+    <string name="validation_profile_backup_missing">손상된 프로필 파일을 찾지 못했습니다.</string>
+</resources>

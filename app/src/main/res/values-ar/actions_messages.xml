@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">قائمة التطبيقات المسموح بها</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit متبوعاً بالتحقق بالقراءة</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">اختر ملف تعريف لعبة واحفظه أولاً.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">إعداد ملف التعريف</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">تم حفظ الإعداد المسبق. يسري مفعوله عند بدء الجلسة بالوضع المحدد.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nتم حفظ الإعدادات. لم تُطبّق الإعدادات ذات الصلاحيات بعد. يعتمد الإعداد الحراري على القراءة الحالية.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">حماية تطبيقات التسجيل المعروفة</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">قائمة استثناء دائمة. يستمر التسجيل دون انقطاع.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">سجل الاستعادة المعلّق: %1$s. تستعيد الخدمة الإعدادات عند انتهاء الجلسة وتعيد المحاولة عند بدء التشغيل. قد يؤخر الإيقاف الإجباري الاستعادة.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">وسائل الحماية الإلزامية نشطة. تستخدم عمليات الكتابة المتاحة لقطة حالة وقراءة تحقق واستعادة في كل الأوضاع.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">تم فتح الإعدادات. يمكنك تغيير وضع الطيران يدوياً. لم يغيّره GameBooster ولن يستعيده تلقائياً.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"الحالة الحرارية في Android: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">تم تقييم حماية الجلسة. راجع تقارير الاستعادة.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">قراءة منفردة. لا تقيس حرارة المعالج ولا تثبت تحسّناً في الأداء.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">تعذرت قراءة شبكة نشطة.</string>
+    <string name="actions_message_mobile_15" formatted="false">بيانات الجوال</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"النقل=%1$s؛ الإنترنت=%2$s؛ "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">تم التحقق=%1$s. هذا لا يقيس البينغ.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">إذن الاستخدام=%1$s؛ عدم الإزعاج=%2$s؛ التراكب=%3$s. لم تُطلب أذونات أو صلاحيات Root.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"مثبّت=true؛ قابل للتشغيل=%1$s؛ "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">فئة اللعبة=%1$s. لا تضمن هذه الفئة دعم وضع الألعاب.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">تشخيص غير معروف.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">استعلام الفهرس</string>
+    <string name="actions_message_public_android_api_23" formatted="false">واجهة Android العامة</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">تعذر تأكيد تغيير الإعدادات.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">إيقاف التراكب</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop وتأكيد الخدمة</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">إذن العرض فوق التطبيقات</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">امنح الإذن ثم أعد محاولة التطبيق.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">تعذر حفظ إعدادات التراكب.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">إعداد التراكب</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">التفضيلات وتأكيد OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nيُعرض معدل FPS فقط عند توفر بيانات مقاسة. تقيس قراءة الشبكة اتصال TCP إلى 1.1.1.1:443 وليس خادم اللعبة.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">تعذرت قراءة حالة DNS الخاص بالكامل. تم الإبقاء على الإعدادات دون تغيير.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">تعذرت قراءة Settings.Global.%1$s.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">تمت القراءة من Settings.Global.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">الوضع \'unknown\' ليس هدفاً صالحاً.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">أدخل اسم نطاق مؤهل بالكامل لنظام DNS الخاص، مثل dns.example.com.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">لا يمكن استعادة اسم المضيف السابق بأمان.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">يلزم وصول Root متحقق منه لتعديل Settings.Global.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">يلزم وصول Root متحقق منه لاستعادة Settings.Global.</string>
+</resources>

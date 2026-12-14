@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">Politica frequenza driver Mali basata sulle modalità dichiarate.</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">Manca un adattatore driver Mali verificato.</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">Frequenza minima GPU</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">devfreq min_freq allo step intermedio dichiarato senza superare max_freq; conserva governor e protezione termica.</string>
+    <string name="catalog_gpu_profile_104" formatted="false">Profilo GPU</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">Governor termico msm-adreno-tz e frequenza minima bassa o media in base al preset e agli step del driver.</string>
+    <string name="catalog_cpu_governor_106" formatted="false">Governor CPU</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: performance o schedutil, solo se dichiarato dal kernel.</string>
+    <string name="catalog_performance_108" formatted="false">Prestazioni</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">Limita frequenza massima CPU all\'85%</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">cpufreq scaling_max_freq allo step disponibile sotto l\'85%; rispetta il minimo.</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">Priorità CPU e I/O del gioco</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">renice e ionice su processi con identità verificata; include priorità moderata.</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">Mancano snapshot e ripristino protetti contro il riutilizzo di PID; rilevare un PID non ne cambia la priorità.</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">Affinità CPU big/prime</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">taskset basato sulla topologia verificata del SoC.</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">Mancano snapshot/ripristino di affinità per thread e controlli identità processo.</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">Spinta uclamp per top-app</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">cpu.uclamp.min=60% per il cgroup top-app se max lo consente, con snapshot e ripristino. Interessa il gruppo in primo piano.</string>
+    <string name="catalog_cpu_profile_120" formatted="false">Profilo CPU</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">Piano atomico di governor, frequenza minima e massima per ogni cluster; competitivo, bilanciato o risparmio batteria in base agli step reali.</string>
+    <string name="catalog_app_allowlist_122" formatted="false">Elenco app consentite</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">Aggiungi o rimuovi un pacchetto dall\'elenco di esclusione permanente; le app essenziali restano protette.</string>
+    <string name="catalog_add_124" formatted="false">Aggiungi</string>
+    <string name="catalog_remove_125" formatted="false">Rimuovi</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">Iberna app selezionate</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">Controlla gli stati dei pacchetti selezionati escludendo le app essenziali.</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">L\'arresto forzato non ripristina l\'esecuzione precedente; non è usato come ibernazione reversibile.</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">Riduci processi nella cache</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory chiede al processo di liberare memoria.</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">La memoria liberata non può essere ripristinata da uno snapshot.</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">App Standby Bucket</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">am get/set-standby-bucket working_set per l\'utente Android attuale, con snapshot.</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">Congelatore app in cache</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Configurazione del congelatore processi in base alla versione Android.</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">Supporto e attivazione effettiva non sono verificati; creare una chiave non dimostra compatibilità.</string>
+    <string name="catalog_background_process_limit_137" formatted="false">Limite processi in background</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">ActivityManager setProcessLimit con rilettura e ripristino.</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">Non è implementato un adattatore ActivityManager con ripristino.</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">Protezione OOM del gioco</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">oom_score_adj per processo con verifica identità e valore precedente.</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">Manca un ripristino protetto dal riutilizzo PID; mai automatico.</string>
+    <string name="catalog_private_dns_143" formatted="false">DNS privato</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare, Google, Quad9 o DoT opportunistico.</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">DoT opportunistico</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">Limita rete in background</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">NetworkPolicy per UID con snapshot del criterio precedente.</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">Manca il ripristino transazionale per UID.</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">Limitazione scansioni Wi-Fi</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Controllo frequenza scansione Wi-Fi in base ad Android.</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">Disattivarlo non riduce il ping; il supporto effettivo non è verificato.</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">Scansione BLE in background</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">Criterio globale di sistema per la scansione BLE.</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">Supporto del servizio e ripristino effettivo non verificati.</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">Coda Wi-Fi</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">Configurazione coda driver o qdisc per la reale interfaccia di rete.</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">Non esiste un adattatore driver con supporto snapshot della coda.</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">Risparmio energia Wi-Fi</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">Controllo nl80211 del risparmio energetico dell\'interfaccia.</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">Mancano rilevamento interfaccia, supporto driver e ripristino; non simulato tramite Settings.</string>
+    <string name="catalog_prioritize_game_traffic_164" formatted="false">Dai priorità al traffico di gioco</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">Politica traffico per UID sull\'interfaccia di rete.</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">Un adattatore QoS per UID non è implementato.</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">Metti in pausa aggiornamenti automatici</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">Configurazione del gestore download o dello store di app pertinente.</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">Non esiste un controllo universale reversibile per store di terze parti.</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">Svuota cache rotte e DNS</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">Invalida le cache di kernel e resolver.</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">Il contenuto precedente non può essere ripristinato; disabilitato.</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">Protezione batteria critica</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager e protezione sessione: blocca impostazioni privilegiate e ripristina al 15% o meno.</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">Adattamento ricarica e temperatura</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging e PowerManager.currentThermalStatus.</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">La query esistente non applica un profilo di ricarica; manca l\'adattamento specifico.</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">Protezione termica di sessione</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">Stato termico PowerManager: sospende impostazioni e richiede il ripristino da stato grave in su.</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">Sensori termici accessibili</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">Legge tipo e temperatura fino a 24 zone sysfs accessibili; non presuppone accesso a tutti i sensori OEM.</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">Profilo termico preventivo</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">Riduce gli FPS in stato termico moderato; ripristina tutto allo stato grave senza alterare protezioni OEM.</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">Limita corrente di ricarica</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" tools:ignore="Typos" formatted="false">POCO X6 23122PCD1G/garnet: constant_charge_current in microampere; limita al massimo a 1,5 A senza aumentare il valore precedente.</string>
+    <string name="catalog_bypass_charging_186" formatted="false">Ricarica bypass</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">Nodo OEM di alimentazione diretta verificato per il modello esatto.</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">Non esiste elenco verificato di modelli e nodi; input_suspend non dimostra ricarica bypass.</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">Profilo ricarica durante il gioco</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">Combina limite di corrente da 1,5 A con profilo CPU bilanciato; mantiene protezioni OEM e guardia termica di sessione.</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">Sovrapposizione metriche</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">Monitor mobile configurabile: FPS misurati disponibili, batteria, RAM, temperatura batteria e latenza/jitter TCP verso 1.1.1.1:443.</string>
+    <string name="catalog_fps_193" formatted="false">FPS</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/jitter</string>
+    <string name="catalog_all_196" formatted="false">Tutte</string>
+    <string name="catalog_turn_off_197" formatted="false">Disattiva</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">Configurazione sovrapposizione</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">Configura angolo, dimensione testo e colore; salva impostazioni e conferma il servizio se attivo.</string>
+</resources>

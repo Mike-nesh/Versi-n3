@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">Seleziona l\'accesso Root diretto per applicare questa impostazione.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">Questo comando è fuori dal catalogo consentito.</string>
+    <string name="detection_message_current_profile_14" formatted="false">Profilo attuale</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">È accessibile solo il profilo attuale. Profili di lavoro, app clonate, spazi privati e altri utenti richiedono permessi di sistema o aziendali.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager non è disponibile.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">Impossibile leggere l\'attività.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">Il sistema non ha restituito eventi di utilizzo.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Impossibile confermare l\'app in primo piano. Mancano eventi o più istanze non sono distinguibili.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager non è disponibile.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">Nessuna rete attiva o conflitto VPN.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">Impossibile leggere NetworkCapabilities.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">Nessuna VPN rilevata sulla rete predefinita.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"Una VPN è attiva sulla rete predefinita. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"Una VPN di terze parti può influire su DNS privato, ping e latenza. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">Decidi tu se cambiare rete.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">Nessuna superficie di gioco trovata.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Nessun timestamp</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Buffer incompleto</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">Il tunnel ADB uid=2000 non è connesso. Abbina ADB e attendi lo stato Pronto.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">Il tunnel ADB non supporta l\'esecuzione tipizzata. Riconnettilo.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">Il tunnel ADB non ha risposto entro il tempo previsto.</string>
+    <string name="detection_adb_tunnel_unavailable">Tunnel ADB non disponibile: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">nessun dettaglio</string>
+    <string name="detection_auth_root_verified" formatted="false">Root verificato di recente con UID 0. Permessi riconvalidati per ogni operazione.</string>
+    <string name="detection_auth_shell_legacy_ready">ADB RSA classico e tunnel tipizzato attivi; UID shell 2000 sulla porta %1$d. Attivazione TCP/IP esterna.</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS e tunnel tipizzato attivi con UID shell 2000 sulla porta %1$d. Riconvalidato all\'esecuzione.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root non autorizzato o non disponibile. Modalità Normale sicura.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS o il suo tunnel tipizzato non è operativo. Modalità Normale sicura.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">ADB classico o il suo tunnel tipizzato non è operativo. Modalità Normale sicura.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">Nessun canale privilegiato verificato. Modalità Normale, senza permessi speciali.</string>
+    <string name="detection_auth_normal_selected" formatted="false">Modalità Normale selezionata.</string>
+    <string name="detection_auth_unverified" formatted="false">Nessun canale privilegiato verificato.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">Il canale scelto non è disponibile. Verifica ADB Shell o seleziona Root.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS non è connesso.</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">Concentración Competitiva</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">Silencia notificaciones emergentes permitiendo contactos y alarmas prioritarias.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Solo Alarmas (Sin Mensajería)</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">Bloquea llamadas y chats; solo suenan las alarmas del sistema.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">Modo Streamer (Cero Interrupciones)</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">Silencio absoluto para evitar que aparezcan banners privados en directo.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">Falta conceder el permiso \'Acceso a No molestar\' en la pantalla de Permisos.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">Protección contra interrupciones activa (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">Las notificaciones están permitidas actualmente (%1$s).</string>
+    <string name="models_message_unavailable_53" formatted="false">No disponible</string>
+    <string name="models_message_unspecified_61" formatted="false">Sin especificar</string>
+    <string name="models_message_private_dns_off_62" formatted="false">DNS privado desactivado.</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">DNS privado oportunista (DoT automático).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">DNS privado activo con hostname: %1$s.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">Modo de DNS privado desconocido (no legible).</string>
+    <string name="models_message_no_throttling_66" formatted="false">Sin estrangulamiento</string>
+    <string name="models_message_light_67" formatted="false">Ligero</string>
+    <string name="models_message_moderate_68" formatted="false">Moderado</string>
+    <string name="models_message_severe_69" formatted="false">Severo</string>
+    <string name="models_message_critical_70" formatted="false">Crítico</string>
+    <string name="models_message_emergency_71" formatted="false">Emergencia</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">Apagado inminente</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Se detectó un sensor congelado o con valores imposibles. Las lecturas térmicas no son confiables.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">El sistema reporta estado térmico \"%1$s\": el estrangulamiento está activo.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">El margen térmico (%1$s) está cerca del umbral de estrangulamiento severo (1.00).</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">El sistema reporta estrangulamiento ligero.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Margen térmico de %1$s: el dispositivo está tibio pero sin estrangulamiento.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">Margen térmico amplio y sin estrangulamiento reportado.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">Este dispositivo no expone margen térmico ni estado térmico mediante API pública.</string>
+</resources>

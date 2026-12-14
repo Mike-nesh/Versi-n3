@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">首页</string>
+    <string name="neon_nav_games">游戏</string>
+    <string name="neon_nav_tools">工具</string>
+    <string name="neon_nav_rewards">奖励</string>
+    <string name="shell_title_settings">设置</string>
+    <string name="shell_title_adb">无线 ADB</string>
+    <string name="shell_title_monitoring">性能监测</string>
+    <string name="shell_title_catalog">高级功能目录</string>
+    <string name="shell_title_permissions">权限</string>
+    <string name="shell_title_diagnostics">系统状态</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">当前模式：%1$s</string>
+    <string name="shell_tools_subtitle">所有工具一站集合。Root、ADB、VPN 和 VIP 模式仅在设备及相应权限允许时启用。</string>
+    <string name="shell_tools_select">选择一个工具</string>
+    <string name="shell_tools_select_hint">从列表中点击一项以在此处打开。</string>
+    <string name="shell_tool_adb_desc">通过 Wi-Fi 配对并检查隧道状态。</string>
+    <string name="shell_tool_monitoring_desc">实时温度、内存、CPU 与会话状态。</string>
+    <string name="shell_tool_catalog_desc">列出每项已验证操作及其前置条件。</string>
+    <string name="shell_tool_permissions_desc">检查并授予应用所需的权限。</string>
+    <string name="shell_tool_diagnostics_desc">兼容性报告与硬件测量数据。</string>
+    <string name="neon_nav_network">网络</string>
+    <string name="tool_status_adb_ready">ADB 已连接</string>
+    <string name="tool_status_adb_idle">待连接</string>
+    <string name="tool_status_overlay_on">悬浮窗开启</string>
+    <string name="tool_status_overlay_off">悬浮窗关闭</string>
+    <string name="tool_status_catalog_count">%1$d 项操作</string>
+    <string name="tool_status_system_ready">报告就绪</string>
+    <string name="tool_status_permissions_count">已授予 %1$d / %2$d</string>
+</resources>

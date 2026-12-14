@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Le mode Ne pas déranger est indisponible.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">Accordez l\'accès Ne pas déranger dans Autorisations.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster : concentration (alarmes uniquement)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster : session de jeu</string>
+    <string name="access_message_gaming_session_16" formatted="false">Session de jeu</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Règle Ne pas déranger de session activée et vérifiée. Elle sera restaurée à la fin de la session.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Impossible de vérifier la règle Ne pas déranger. Restauration en attente.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Aucune règle de session en attente de restauration.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager est indisponible.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Accordez l\'accès Ne pas déranger pour supprimer la règle en attente.</string>
+    <string name="access_message_session_ended_22" formatted="false">Session terminée</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Règle de session supprimée. Les autres règles ont été conservées.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Restauration du mode Ne pas déranger en attente.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Le jeu n\'est pas installé ou ne peut pas être ouvert.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Restaurez les paramètres en attente avant d\'ouvrir une autre session.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android n\'a pas autorisé le démarrage du service de session.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Restauration en attente : %1$s. L\'enregistrement a été conservé.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">Attente de l\'opération et restauration des paramètres…</string>
+    <string name="access_message_recovery_pending_1_s_39">Restauration en attente. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Arrêt en attente. Le délai a expiré pendant l\'attente ou la restauration. Les enregistrements ont été conservés. Réessayez.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Restauration en attente : %1$s. Les enregistrements ont été conservés.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">La restauration du mode Ne pas déranger ou du VPN temporaire est toujours en attente.</string>
+</resources>

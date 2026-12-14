@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">Topologia CPU i GPU</string>
+    <string name="topology_unknown">Niezweryfikowano lub nieczytelne</string>
+    <string name="topology_present">Obecne</string>
+    <string name="topology_absent">Brak</string>
+    <string name="topology_gpu_driver">Sterownik GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">Obecne CPU: %1$s. CPU online: %2$s</string>
+    <string name="topology_policy_note">Grupy CPUFreq współdzielą sterowanie częstotliwością. Odczyty opisują UID aplikacji i nie potwierdzają prawa zapisu.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — minimum %1$s, maksimum %2$s, bieżąca %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — minimum %1$s, maksimum %2$s, bieżąca %3$s</string>
+    <string name="topology_available_khz">Dostępne kHz: %1$s</string>
+    <string name="topology_available_hz">Dostępne Hz: %1$s</string>
+    <string name="topology_governors">Zarządca: %1$s. Dostępni zarządcy: %2$s</string>
+    <string name="topology_gpu_unverified">Węzły częstotliwości GPU są niezweryfikowane lub nieczytelne.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

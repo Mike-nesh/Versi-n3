@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">게임 로비</string>
+    <string name="deck_pick">라이브러리에서 게임을 선택하여 세션을 준비하세요.</string>
+    <string name="deck_ready">세션 설정을 조정한 후 게임을 실행하세요.</string>
+</resources>

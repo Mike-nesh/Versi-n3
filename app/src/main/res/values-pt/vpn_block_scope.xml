@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">BLOCK indisponível para apps do sistema, UIDs compartilhados ou identidades de app não verificadas. Os outros modos continuam apenas como configuração.</string>
+    <string name="vpn_clear_all_blocks">Limpar todas as regras BLOCK salvas (incluindo apps ocultos)</string>
+    <string name="vpn_clear_all_confirm_title">Remover todas as regras BLOCK?</string>
+    <string name="vpn_clear_all_confirm_body">Todas as regras BLOCK salvas serão removidas, inclusive de apps que o Android não lista mais. Uma VPN BLOCK ativa será interrompida. As demais políticas continuarão salvas.</string>
+    <string name="vpn_clear_all_confirm_action">Remover bloqueios</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">UID compartilhado (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Compartilha um UID entre %1$d pacotes; o Android roteia processos com o mesmo UID juntos.</string>
+</resources>

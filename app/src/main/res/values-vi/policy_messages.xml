@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">Phiên trò chơi đang diễn ra. Quảng cáo tạm dừng trong suốt lúc chơi.</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">Không thể xác minh thời gian dịch vụ phần thưởng. Kết nối internet và thử lại.</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">Chờ %1$s giây trước khi yêu cầu quảng cáo có thưởng tiếp theo (tối thiểu 30 giây giữa các quảng cáo).</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">Đã đạt giới hạn hằng ngày (%1$s phần thưởng hoặc lượt đang chờ).</string>
+    <string name="policy_message_unknown_recovery_version_8" formatted="false">Phiên bản khôi phục không xác định</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">Khóa trùng lặp</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">Trạng thái khôi phục không hợp lệ</string>
+    <string name="policy_message_unexpected_journal_data_11" formatted="false">Dữ liệu nhật ký không hợp lệ</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">Không thể ghi đè nhật ký bị hỏng</string>
+    <string name="policy_message_recovery_journal_write_could_not_be_verified_16" formatted="false">Không thể xác minh việc ghi nhật ký khôi phục</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">Đã hoàn tất gọi lại khôi phục. Hãy kiểm tra cài đặt: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">Gọi lại khôi phục thất bại: %1$s. Cần kiểm tra thủ công.</string>
+</resources>

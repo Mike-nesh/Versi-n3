@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">DAEMON-WERKZEUGE</string>
+    <string name="daemon_tools_title">Befehle mit Daten</string>
+    <string name="daemon_tools_subtitle">Sende Befehle mit Daten an den nativen Daemon und lies die Antwort: Gamepad, virtuelle Berührung, Audio, Netzwerk, Bildrate und mehr. Steuerbefehle benötigen den Root-Daemon.</string>
+    <string name="daemon_tools_send">SENDEN</string>
+    <string name="daemon_tools_sending">WIRD GESENDET…</string>
+    <string name="daemon_tools_invalid">Felder prüfen: kein ; oder = erlaubt, der ganze Befehl darf höchstens 256 Byte haben.</string>
+    <string name="daemon_tools_rejected">Der Daemon hat den Befehl abgelehnt: %1$s</string>
+    <string name="daemon_tools_error">Daemon nicht erreichbar (%1$s)</string>
+</resources>

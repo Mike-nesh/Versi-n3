@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">كتم إشعارات التطبيقات المحددة</string>
+    <string name="cat_title_pause_account_sync" formatted="false">إيقاف مزامنة الحسابات مؤقتاً</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">أولوية حركة مرور اللعبة</string>
+    <string name="catalog_mute_5m_257" formatted="false">5 دقائق</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 دقيقة</string>
+    <string name="catalog_mute_30m_259" formatted="false">30 دقيقة</string>
+    <string name="catalog_mute_60m_260" formatted="false">60 دقيقة</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">الحد الأقصى 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">الحد الأقصى 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">المستوى 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">المستوى 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">المستوى 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">إجراء أحادي التنفيذ: لا يمكن استرجاع ذاكرة التخزين المؤقت المحررة عبر لقطة الإعدادات.</string>
+    <string name="catalog_reset_269" formatted="false">إعادة ضبط</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">مشغّل ANGLE</string>
+    <string name="catalog_native_gl_272" formatted="false">المشغّل الأصلي</string>
+    <string name="catalog_system_default_opt_273" formatted="false">افتراضي النظام</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">أولوية RAM (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">متوازن (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">ZRAM نشط (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">عدم الإزعاج المؤقت</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">قاعدة جلسة لمدة 30 أو 60 أو 120 دقيقة تُستعاد عند الخروج.</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">تمديد عدم الإزعاج 5 دقائق</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">يحفظ خيار التهدئة لإبقاء الصمت 5 دقائق بعد إنهاء الجلسة.</string>
+    <string name="catalog_query_game_manager_292" formatted="false">فحص GameManager (أندرويد 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">يقرأ وضع GameManager في أندرويد 12+ دون تعديل إعدادات النظام.</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">شاشة غامرة للتطبيق</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">يبدّل إخفاء أشرطة النظام داخل التطبيق باستخدام WindowInsetsController.</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">تنظيف التطبيقات الخلفية الخاملة</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">يستدعي killBackgroundProcesses مع احترام قائمة الاستثناءات واللعبة.</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">حماية بقاء الجلسة نشطة</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">يتحقق من استثناء البطارية لضمان ثبات خدمة الجلسة في الخلفية.</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">سجل الجلسات والقياسات</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">يعرض سجلات الجلسات وحالة اللقطات المحفوظة دون تعديل العتاد.</string>
+    <string name="catalog_before_after_delta_302" formatted="false">مقارنة قبل وبعد التعزيز</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">يقارن خط الأساس المحفوظ مع الحالة النشطة الحالية للجهاز.</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">ضبط كثافة العرض التناسبية</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">يضبط wm density إلى 90% أو 85% أو الإعادة مع استعادة تلقائية.</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">وضع النظام الغامر (أندرويد 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">يستخدم policy_control على أندرويد 7–10 وقد أُوقف في أندرويد 11+.</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">دقة 75% + حد 90 إطارًا</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">يطبق device_config game_overlay بمقياس 0.75 وحد 90 FPS.</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">مشغّل الرسوميات ANGLE</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">يضبط angle_gl_driver_selection للعبة المختارة مع إمكانية الاستعادة.</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">رسوم النظام المتحركة 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">يضبط مقاييس النوافذ والانتقال والمحرك إلى 0.5x مع الاستعادة.</string>
+    <string name="catalog_global_animations_off_314" formatted="false">إيقاف رسوم النظام (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">يضبط مقاييس الرسوم المتحركة الثلاثة إلى 0.0x مع الاسترجاع.</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">مسح ذاكرة كود وتظليل اللعبة</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">يزيل ملفات code_cache المؤقتة للحزمة عبر ADB أو الجذر.</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">تثبيت السطوع اليدوي</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">يعطل السطوع التكيفي ويحد المستوى إلى 50% أو 75% أو 100%.</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">تمديد مهلة الشاشة (10 د)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">يضبط screen_off_timeout على 600,000 مللي ثانية مع الاستعادة.</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">استثناء اللعبة من السبات Doze</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">يضيف اللعبة مؤقتًا إلى قائمة deviceidle whitelist ثم يزيلها عند الاسترجاع.</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">تقييد استعداد تطبيق خلفي</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">يضع الحزمة الخلفية غير اللعبة في فئة Rare (40) مع الاسترجاع.</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">رفع أدنى تردد للمعالج 60%</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">يضبط scaling_min_freq على عتبة 60% عبر الخادم أو المعاملات الآمنة.</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">أرضية EAS uclamp (60%)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">يضبط cpu.uclamp.min على 60.00 إذا سمح uclamp.max.</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">ضغط ZRAM LZ4 منخفض الكمون</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">يفحص comp_algorithm في zram0 ويطبّق lz4 إن سمحت النواة.</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">ضبط vm.swappiness</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">يضبط /proc/sys/vm/swappiness (20 أو 60 أو 100) مع التراجع.</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">ضبط vfs_cache_pressure إلى 50</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">يكتب 50 في vfs_cache_pressure للحفاظ على ذاكرة النظام المؤقتة.</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">ضبط نسب الكتابة dirty (15/5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">يضبط dirty_ratio (15) و dirty_background_ratio (5) مع الاسترجاع.</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">تحرير ذاكرة الصفحات المؤقتة</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">يكتب 1 في /proc/sys/vm/drop_caches عبر خادم الجذر.</string>
+    <string name="catalog_io_scheduler_340" formatted="false">مجدول إدخال/إخراج التخزين</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">يطبق مجدول قائمة الانتظار المدعوم مع نسخة احتياطية.</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">حجم القراءة المسبقة للقرص</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">يضبط queue/read_ahead_kb على 256 أو 512 أو 1024 ك.ب مع الاسترجاع.</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">توسيع طابور طلبات الإدخال/الإخراج</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">يزيد queue/nr_requests إلى 256 على أجهزة التخزين الفعلية.</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">تعطيل إحصاءات القرص iostats</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">يكتب 0 في queue/iostats مع الاسترجاع التلقائي.</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">التحكم في ازدحام TCP</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">يطبّق BBR أو CUBIC على tcp_congestion_control مع التراجع.</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">وضع TCP منخفض الكمون</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">يكتب 1 في tcp_low_latency إذا وفرته النواة.</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">تفعيل TCP Fast Open</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">يفعّل Fast Open في tcp_fastopen مع النسخ الاحتياطي.</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">تفعيل الطوابع الزمنية TCP</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">يكتب 1 في tcp_timestamps لتحسين دقة زمن الذهاب والإياب.</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">تفعيل استرداد TCP SACK و DSACK</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">يضبط tcp_sack=1 و tcp_dsack=1 لاسترجاع الحزم بسرعة.</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">تقليل تضخم المخزن المؤقت TCP (16 ك.ب)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">يضبط tcp_notsent_lowat على 16384 بايت مع الاسترجاع.</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">تقليل سجلات printk للنواة</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">يضبط /proc/sys/kernel/printk إلى \'3 4 1 3\' مع الاستعادة.</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">إعادة التشغيل التلقائي عند تعطل النواة (5 ث)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">يضبط /proc/sys/kernel/panic على 5 ثوانٍ مع الاسترجاع.</string>
+    <string name="catalog_airplane_settings_364" formatted="false">فتح إعدادات وضع الطيران</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">يفتح شاشة وضع الطيران مباشرةً للتحكم اليدوي بالشبكات.</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">نسبة دقة العرض Root للعبة</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">يطبّق مقياس 100% أو 85% أو 75% قابل للاسترجاع.</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">تجميد / تقييد التطبيقات الخلفية</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">يقيّد أو يجمّد الحزم الخلفية عبر AppOps أو CgroupFreezerDaemon.</string>
+    <string name="catalog_network_profile_root_370" formatted="false">ملف شبكة الألعاب منخفض الكمون Root</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">يجمع Fast Open و low latency و QoS DSCP لـ UID اللعبة.</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">غير متاح: يقيد أندرويد واجهة النظام هذه أو أزالها في الإصدارات الحديثة.</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">محظور للسلامة: تعديل ZRAM حيًا أو نقاط الحرارة أو النوى يسبب عدم استقرار.</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">مُفعّل افتراضيًا أو مُستبدل بالميزات الموحدة (#16 / #76 / #153).</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">تصفية المكالمات غير المهمة</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">إخفاء النوافذ أثناء البث</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">سرعة رسوم التطبيق</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">تصيير GPU للتطبيق</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">تقييد العمليات (الوضع العادي)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">إبلاغ GameState (أندرويد 13)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">الوضع الداكن OLED</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">وضع HUD العائم المصغّر</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">تنظيف الذاكرة بعد التعزيز</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">تعطيل Network Scoring</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">طبقة Vulkan للحزمة</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">فرض تسريع 2D GPU</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">تعطيل طبقات HW</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">البطارية التكيفية للعبة</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">تفضيل ترميز بلوتوث منخفض الكمون</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">أزمنة تركيب SurfaceFlinger</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">شاومي: تخفيف قيود Joyose</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">شاومي: ملف Powerkeeper</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">سامسونج: تخفيف قيود GOS</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">تفعيل أنوية المعالج الكبرى</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">توفير طاقة أنوية الكفاءة</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">تغيير حجم ZRAM إلى 4 ج.ب</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">ضغط ذاكرة النظام المجزأة</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">ضبط عتبات LMK minfree</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">تعديل عتبة الحرارة الحرجة</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">تعطيل backpressure في SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">تفعيل latch unsignaled</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">تعديل إزاحة طور VSync</string>
+</resources>

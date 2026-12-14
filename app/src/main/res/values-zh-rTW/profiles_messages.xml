@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">預設設定檔</string>
+    <string name="profiles_not_ready">設定檔尚未就緒。</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">無法讀取設定檔。已保留原始資料。</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">無法儲存設定檔。</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">套件名稱無效。</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">顯示名稱不能為空。</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">請選擇 30 至 240 之間的目標 FPS，或保留為未設定。</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">無效的螢幕更新率。</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">無法儲存設定檔。已保留先前版本。</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">設定檔存放區不需要復原。</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">還原已記錄的設定</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">已記錄部分快照</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">沒有快照</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">復原未完成。部分設定仍處於待處理狀態。</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">已還原全部已記錄設定</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">無法收集裝置診斷資料。</string>
+</resources>

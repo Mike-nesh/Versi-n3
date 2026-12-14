@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">Réglage retiré ; seule la restauration de l\'instantané précédent est autorisée</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">Clé historique autorisée uniquement pour la restauration</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">Journal corrompu ; aucun réglage ne sera écrit : %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">Restaurez d\'abord le réglage précédent.</string>
+    <string name="transaction_message_could_not_read_1_s_4">Impossible de lire : %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">L\'état précédent ne peut pas être restauré : %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">Le réglage correspond déjà ; aucune modification effectuée.</string>
+    <string name="transaction_message_external_change_1_s_7">Modification externe : %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">Écriture non confirmée : %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">La relecture diffère : %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">Configuration lue et vérifiée. Cela ne démontre aucune hausse des FPS.</string>
+    <string name="transaction_message_recovery_pending_1_s_11">Restauration en attente : %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">Application incomplète : %1$s. %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">État non confirmé ; annulation en attente</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">Enregistrement de restauration corrompu ; conservé pour le diagnostic : %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">Enregistrement illisible ; conservé : %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">Enregistrement corrompu ; restauration en attente : %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">Enregistrement ANGLE incomplet ; restauration manuelle requise.</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">Modification externe ou échec de lecture dans ANGLE.</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">Échec d\'écriture dans ANGLE.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE en attente : %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">Démarrage inconnu : %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">Aucune lecture : %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s : la modification externe est préservée.</string>
+    <string name="transaction_message_recovery_pending_1_s_24">Restauration en attente : %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">Réglage issu d\'un autre démarrage ; le démarrage actuel est préservé.</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s : en attente (%2$s).</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">Restauration vérifiée.</string>
+</resources>

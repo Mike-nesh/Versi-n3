@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">プライバシー設定を確認しました。広告を再度リクエストするには「任意広告を有効にする」を選択してください。</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">設定を保存できませんでした: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">任意広告が有効になりました。次の広告をリクエストする際にプライバシーフォームに回答してください。</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">広告を有効にできませんでした: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">広告を無効にし、設定を保存しました。</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">このセッションの広告は無効になりました。設定を保存できませんでした: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">報酬を確認して広告をリクエストしています…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">プライベート DNS 有効</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">リクエストを完了できませんでした。「更新」をタップして保留中の報酬を確認してください。</string>
+</resources>

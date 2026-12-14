@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Ограничения частоты обновления не обнаружены.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Включено энергосбережение. Экран работает на %1$s Гц и поддерживает до %2$s Гц.</string>
+    <string name="display_lock_battery_active">Включено энергосбережение. Некоторые производители ограничивают частоту обновления в этом режиме.</string>
+    <string name="display_lock_thermal">Тепловой статус системы — %1$s (умеренный или выше). Android или производитель могут снижать частоту обновления для охлаждения устройства.</string>
+    <string name="display_lock_peak">Settings.System.%1$s равно %2$s Гц, ниже максимума экрана (%3$s Гц).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s равно %2$s Гц, выше минимальной поддерживаемой частоты (%3$s Гц).</string>
+    <string name="display_lock_oem">Найдена настройка %1$s: %2$s = %3$s. Её значение зависит от производителя. Текущая частота — %4$s Гц, максимальная — %5$s Гц.</string>
+    <string name="display_lock_variable">Экран может поддерживать переменную частоту обновления; такое поведение может быть нормальным.</string>
+    <string name="display_lock_adaptive">Это может быть нормальным, когда контент не требует более высокой частоты кадров.</string>
+    <string name="display_lock_below">Текущая частота (%1$s Гц) ниже поддерживаемого максимума (%2$s Гц). %3$s</string>
+</resources>

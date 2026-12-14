@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">在系统 PATH 中未找到 su 二进制文件。</string>
+    <string name="root_probe_1">su 二进制文件存在，但访问被拒绝或请求超时。</string>
+    <string name="root_probe_2">Root 可用 (UID 0)。</string>
+    <string name="root_probe_3">命令返回了有效 UID %1$d。</string>
+    <string name="root_probe_4">Root Shell 已验证 UID 0，但强类型 RootService Binder 未验证 UID 0。</string>
+    <string name="root_engine_not_requested">尚未请求 Root。</string>
+    <string name="root_engine_verifying">正在验证 Root 授权和 UID 0。</string>
+    <string name="root_engine_released">已释放 Root 会话。</string>
+    <string name="root_engine_release_cancelled">Root 会话释放已在确认前取消。</string>
+    <string name="root_engine_release_failed">无法确认 Root 会话是否已释放。</string>
+    <string name="root_engine_verification_cancelled">Root 验证已取消。</string>
+    <string name="root_engine_verification_failed">Root 验证失败。</string>
+    <string name="root_engine_invalid_timeout">Root 命令超时超出允许范围。</string>
+    <string name="root_engine_operation_not_allowed">操作不在强类型 Root 目录中。</string>
+    <string name="integrity_0">空命令。</string>
+    <string name="integrity_1">命令以 %1$s 下的游戏文件为目标。</string>
+    <string name="integrity_2">命令包含禁止的操作 %1$s。</string>
+    <string name="integrity_3">命令不会修改游戏文件和注入机制。</string>
+    <string name="integrity_4">目标包为空。</string>
+    <string name="integrity_5">GameBooster 不能对自己执行破坏性操作。</string>
+    <string name="integrity_6">有效目标包。</string>
+    <string name="command_result_0">%1$s 毫秒后超时</string>
+    <string name="command_result_1">退出码 %1$s：%2$s</string>
+    <string name="command_result_2">确定</string>
+</resources>

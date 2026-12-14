@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">認証済みのADBペアリングが見つかりません。先にペアリングコードでこの端末をペアリングしてください。</string>
+    <string name="adb_blocker_enrollment_window_expired">初期TLS認証の有効期限が切れました。新しいペアリングコードを生成し、2分以内に再ペアリングと接続を行ってください。</string>
+    <string name="adb_pairing_requires_android_11">ADB TLSペアリングにはAndroid 11以降が必要です。</string>
+    <string name="adb_pairing_rejected">AndroidがADBペアリング要求を拒否しました。</string>
+    <string name="adb_pairing_error_port_closed">ペアリングポートが閉じています。新しいコードを開きポートを確認してください。</string>
+    <string name="adb_pairing_error_timeout">Androidが時間内に応答しませんでした。ペアリングコード画面を開いたままにしてください。</string>
+    <string name="adb_pairing_error_tls_handshake">ADB TLSハンドシェイクに失敗しました。コード以外の原因の可能性があります。新しいコードを生成してください。</string>
+    <string name="adb_pairing_error_eof">Androidがペアリングセッションを終了しました。新しいコードとポートを生成してください。</string>
+    <string name="adb_pairing_error_code_mismatch">ペアリングコードが一致しないか有効期限が切れています。</string>
+    <string name="adb_pairing_error_exchange_failed">安全なADB鍵交換に失敗しました (%1$s)。</string>
+    <string name="adb_pairing_error_rate_limited">2秒待ってから再試行してください。</string>
+    <string name="adb_pairing_error_identity_prep">安全なTLS IDを準備できませんでした。</string>
+    <string name="adb_pairing_error_generic">安全なADBペアリングが完了しませんでした (%1$s)。</string>
+    <string name="adb_connect_requires_android_11">ADB TLSにはAndroid 11以降が必要です。</string>
+    <string name="adb_connect_shell_uid_unconfirmed">ADBチャネルは応答しましたが、shell UID 2000が確認されませんでした。</string>
+    <string name="adb_connect_error_port_closed">接続ポートが閉じているか変更されました。ワイヤレスADBのIPアドレスとポートを確認してください。</string>
+    <string name="adb_connect_error_timeout">ADBサーバーが時間内に応答しませんでした。ワイヤレスADBを確認してください。</string>
+    <string name="adb_connect_error_server_identity_changed">端末のADB証明書が変更されました。安全のため、新しいコードでGameboosterを再ペアリングしてください。</string>
+    <string name="adb_connect_error_tls_rejected">AndroidがTLSリンクを拒否しました。端末がまだペアリング済みか確認してください。</string>
+    <string name="adb_connect_error_security">ADBサーバー証明書が未承認または変更されています。信頼する前に再ペアリングしてください。</string>
+    <string name="adb_connect_error_generic">安全なADBに接続できませんでした。ポートとワイヤレスADBの状態を確認してください。</string>
+    <string name="adb_legacy_only_android_7_10">クラシックRSA ADBはAndroid 7〜10でのみ利用可能です。</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">クラシックADBは応答しましたが、shell UID 2000が確認されませんでした。</string>
+    <string name="adb_legacy_error_port_unavailable">TCP/IPポート5555が利用できません。</string>
+    <string name="adb_legacy_error_timeout">クラシックADBが時間内に応答しませんでした。</string>
+    <string name="adb_legacy_error_rsa_denied">AndroidがGameboosterのRSA IDを承認しませんでした。</string>
+    <string name="adb_legacy_error_generic">クラシックADB接続を検証できませんでした: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">ADBサーバーがshell UID 2000の確認を停止しました。</string>
+    <string name="adb_recheck_identity_changed">ADBサーバーのIDが変更されました。再ペアリングしてください。</string>
+    <string name="adb_recheck_channel_lost">ADBチャネルが切断されました。検証済み接続を再試行しています。</string>
+</resources>

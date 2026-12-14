@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">Resolution scale (%1$d%%) must be between %2$d%% and %3$d%%.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">Density (%1$d DPI) must be between %2$d and %3$d DPI.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">Target FPS (%1$d) must be between %2$d and %3$d.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ZRAM size (%1$d MB) must be between %2$d and %3$d MB.</string>
+    <string name="validation_profile_backup_missing">Could not find the damaged profile file.</string>
+</resources>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_focus_0" formatted="false">Odak</string>
+    <string name="catalog_profiles_1" formatted="false">Profiller</string>
+    <string name="catalog_resolution_2" formatted="false">Çözünürlük</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS ve akıcılık</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">Ekran yenileme hızı</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">GPU grafikleri</string>
+    <string name="catalog_cpu_6" formatted="false">CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">Bellek ve uygulamalar</string>
+    <string name="catalog_network_and_latency_8" formatted="false">Ağ ve gecikme</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">Pil ve sıcaklıklar</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">Kontroller ve deneyim</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">Depolama ve I/O</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">OEM üreticiler</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">Güvenlik ve kurtarma</string>
+    <string name="catalog_diagnostics_14" formatted="false">Sistem durumu</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">Oyun oynarken Rahatsız Etmeyin</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">Öncelik veya alarm filtrelemesi ve bitişte geri yükleme ile oturum AutomaticZenRule kuralı.</string>
+    <string name="catalog_priority_notifications_17" formatted="false">Öncelikli bildirimler</string>
+    <string name="catalog_alarms_only_18" formatted="false">Yalnızca alarmlar</string>
+    <string name="catalog_silence_selected_apps_19" formatted="false">Seçili uygulamaları sessize al</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">Açık paket seçimiyle NotificationListenerService.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">Paket başına filtrelemeye sahip bir bildirim dinleyicisi uygulanmamıştır.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">Oyun dışı uygulamalardan bildirimleri engelle</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">Hariç tutulan oyunlar listesiyle NotificationListenerService.</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">Bu filtreye sahip bir dinleyici uygulanmamıştır; Rahatsız Etmeyin uygulama başına filtreleme değildir.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">Başlık ve açılır bildirimleri gizle</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">Anlık görüntü ve geri okuma ile Settings.Global heads_up_notifications_enabled.</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">Sağlıklı mola hatırlatıcısı</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">Kalıcı tercih ve oturum hizmeti zamanlayıcısı; 45 dakika.</string>
+    <string name="catalog_pause_account_synchronization_29" formatted="false">Hesap senkronizasyonunu duraklat</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">Anlık görüntü ve geri yükleme ile kullanıcı başına ContentResolver ana senkronizasyonu.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">Kullanıcı başına geri okuma ve geri alma özelliğine sahip ayrıcalıklı bir bağdaştırıcı eksik.</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">Oyun oynarken Bluetooth kapat</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable gerçek AÇIK/KAPALI durumunu okur, geçişi bekler ve önceki durumu geri yükler.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">Genel sistem değişikliği. Güç tüketimini, gecikmeyi veya kararlılığı etkileyebilir. Önceki durum kaydedilir ve bitişte geri yüklenir. Otomatik profillerin dışında tutulur.</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">Oyun oynarken NFC kapat</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">ROM bu komutları sağladığında anlık görüntü ve geri okuma ile cmd nfc status/disable-nfc/enable-nfc.</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">Oyun başına otomatik profiller</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">Bir oturum başladığında SessionCoordinator tarafından uygulanan kalıcı paket başına profil.</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">Oyun profilini yapılandır</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">Düzenlenebilir rekabetçi, dengeli, pil tasarrufu veya sıcaklığa dayalı ön ayarları kaydeder; oturum başlayana kadar ayrıcalıklı ayarlar uygulanmaz.</string>
+    <string name="catalog_competitive_41" formatted="false">Rekabetçi</string>
+    <string name="catalog_balanced_42" formatted="false">Dengeli</string>
+    <string name="catalog_battery_saving_43" formatted="false">Pil tasarrufu</string>
+    <string name="catalog_temperature_44" formatted="false">Sıcaklık</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">Oyun türüne göre profil yapılandır</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">Türe göre açık FPS, çözünürlük ve Rahatsız Etmeyin değerlerini kaydeder; iyileşme vadetmez ve sonradan düzenlemeye izin verir.</string>
+    <string name="catalog_shooter_47" formatted="false">NİŞANCI</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">BATTLE ROYALE</string>
+    <string name="catalog_racing_50" formatted="false">YARIŞ</string>
+    <string name="catalog_game_mode_51" formatted="false">Oyun Modu</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes ve cmd game mode; oyun desteğine göre performans veya pil modu.</string>
+    <string name="catalog_performance_53" formatted="false">Performans</string>
+    <string name="catalog_battery_54" formatted="false">Pil</string>
+    <string name="catalog_game_state_55" formatted="false">Oyun Durumu</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState oyun içindeki entegrasyonu gerektirir.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">Hızlandırıcı başka bir oyun için yükleme, menü, oynanış veya sonuç durumlarını güvenilir biçimde bildiremez.</string>
+    <string name="catalog_game_resolution_58" formatted="false">Oyun çözünürlüğü</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; %100, %85 veya %75; oyunu yeniden başlatmayı gerektirir.</string>
+    <string name="catalog_value_100_60" formatted="false">%100</string>
+    <string name="catalog_value_85_61" formatted="false">%85</string>
+    <string name="catalog_value_75_62" formatted="false">%75</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">Profil Oyun Müdahalesi</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">Kayıtlı profilden ölçek düşürme ve FPS değerlerini tek bir işlemde birleştirir; diğer modları korur.</string>
+    <string name="catalog_target_fps_65" formatted="false">Hedef FPS</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">Oyun Modu müdahalesi fps: 30, 45, 60, 90 veya 120 FPS; bir garanti değil istenen sınırdır.</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">Uyarlanabilir FPS sınırlayıcı</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">Son SurfaceFlinger örneklerini, üç eşleşen kararı ve değişiklikler arasında 30 saniyelik duraklamayı kullanarak sınırı düşürür; hedefi asla yükseltmez.</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">Başlangıç sınırı: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">Başlangıç sınırı: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">Başlangıç sınırı: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">Başlangıç sınırı: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">Başlangıç sınırı: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">Kare kararlılığı kontrolü</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">Ölçülen aralıklar ortalamanın üç katını aşan duraklamalar gösterdiğinde hedefi düşürür; takılmaları gidermeyi vadetmez.</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">SurfaceFlinger metrikleri</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">Gerçek oyun yüzeyi zaman damgalarını yakalar ve kare süresi, FPS, P95 ile P99 değerlerini hesaplar.</string>
+    <string name="catalog_refresh_rate_83" formatted="false">Yenileme hızı</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate ve min_refresh_rate; yalnızca ekranın bildirdiği değerler.</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">GPU performans yöneticisi</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">Yalnızca kimliği ve yönetici desteği doğrulanmış bir GPU düğümünde devfreq governor=performance.</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: basit GPU algoritması</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">Önceden okuma yapılan KGSL sürücüsüne özel düğüm.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">Bu ayar için doğrulanmış bir sürücü bağdaştırıcısı yok.</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: güç hatlarını etkin tut</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">Yalnızca GPU kimliği doğrulandıktan sonra KGSL force_rail_on=1; termal sınırları değiştirmez.</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: GPU uyku ilkesi</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 uykuyu önler; termal kısıtlamayı devre dışı bırakmaz ve iyileştirme garanti etmez.</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: veri yolu bölme</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">Anlık görüntü ve sürücü düğümü geri okuması ile KGSL bus_split=1.</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: DVFS ilkesi</string>
+</resources>

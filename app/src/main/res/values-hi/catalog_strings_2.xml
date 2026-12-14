@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">रिकॉर्डिंग और स्ट्रीमिंग सुरक्षित रखें</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">अपवर्जन सूची में ज्ञात रिकॉर्डर जोड़ता है; अनुमत ऐप्स सूची से संपादन योग्य।</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">हैप्टिक फ़ीडबैक अक्षम करें</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; गेम के भीतर कंपन को नियंत्रित नहीं करता।</string>
+    <string name="catalog_touch_boost_204" formatted="false">टच बूस्ट</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">OEM-विशिष्ट स्पर्श प्रतिक्रिया नियंत्रण।</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">कोई सत्यापित OEM अडैप्टर नहीं; multi_press_timeout टच बूस्ट नहीं है।</string>
+    <string name="catalog_touch_sampling_207" formatted="false">टच सैंपलिंग</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM टच नियंत्रक सैंपलिंग आवृत्ति।</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">कोई सत्यापित OEM अडैप्टर नहीं; long_press_timeout टच सैंपलिंग आवृत्ति नहीं बदलता।</string>
+    <string name="catalog_edge_gestures_210" formatted="false">किनारे के जेस्चर</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">OEM जेस्चर क्षेत्र कॉन्फ़िगरेशन।</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">कोई मान्य पोर्टेबल वैश्विक सेटिंग मौजूद नहीं है।</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">तीन-उंगली स्क्रीनशॉट</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">OEM जेस्चर सेवा कॉन्फ़िगरेशन।</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">संस्करण- और मॉडल-विशिष्ट अडैप्टर अनुपस्थित है।</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">स्पर्श ध्वनियाँ अक्षम करें</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">स्नैपशॉट और रीडबैक के साथ Settings.System sound_effects_enabled=0।</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM मुक्त स्टोरेज ब्लॉक को हटाता है।</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">सेटिंग्स स्नैपशॉट द्वारा प्रतिवर्ती नहीं; सत्र के दौरान अनुपलब्ध।</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">शेडर कैश साफ़ करें</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">ड्राइवर और गेम कैश फ़ाइलें हटाता है।</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">बहाल करने योग्य प्रति और पहचानी गई फ़ाइलों के बिना डेटा नहीं हटाया जाता; अक्षम।</string>
+    <string name="catalog_aot_compilation_224" formatted="false">AOT संकलन</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed या speed-profile फ़िल्टर का उपयोग करके cmd package compile।</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">संकलित कलाकृतियों का सटीक रोलबैक अनुपलब्ध है; प्रतिवर्ती सत्रों से बाहर रखा गया।</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: Game Turbo स्पर्श</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo सेवा स्पर्श कॉन्फ़िगरेशन।</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">मान्य अडैप्टर अनुपस्थित है; इसे प्रेस टाइमिंग सेटिंग्स से नहीं बदला जाता।</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: उच्च रीफ़्रेश दर</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">One UI-विशिष्ट रीफ़्रेश दर नीति।</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">संस्करण-विशिष्ट अडैप्टर अनुपस्थित है; मानक दर डिस्प्ले रीफ़्रेश दर के अंतर्गत है।</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: प्रदर्शन</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">OEM सेवा प्रदर्शन प्रोफ़ाइल।</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">मॉडल और फ़र्मवेयर के लिए सत्यापित अडैप्टर अनुपस्थित है।</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Game Time सेवा प्रोफ़ाइल।</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">सत्र और बूट रिकवरी स्थिति</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">लंबित जर्नल पढ़ता है; सत्र समाप्त होने पर स्वचालित रिकवरी और स्टार्टअप/बूट पर पुनः प्रयास।</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">प्रतिवर्ती सुरक्षित मोड जांचें</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">अनिवार्य स्नैपशॉट, सत्यापन और रोलबैक नीति पढ़ता है; अक्षम नहीं किया जा सकता।</string>
+    <string name="catalog_global_restoration_242" formatted="false">वैश्विक बहाली</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator सत्र समाप्त करता है और लंबित जर्नल बहाल करता है; VIP के बिना उपलब्ध।</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">कनेक्शन जांच</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: सक्रिय ट्रांसपोर्ट, इंटरनेट क्षमता और सिस्टम सत्यापन।</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">अनुमति जांच</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">उपयोग पहुंच, सूचना नीति और ओवरले; विशेषाधिकार मांगे बिना पढ़ता है।</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">गेम संगतता जांच</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager इंस्टॉलेशन, लॉन्च उपलब्धता और गेम श्रेणी जांचता है।</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">थर्मल जांच</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; बैटरी से CPU तापमान का अनुमान नहीं लगाता।</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">nice और oom_score_adj प्राथमिकताएँ</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc में गेम प्रक्रिया पढ़ता है; PID पुनरुपयोग का पता लगाने के लिए पहले और बाद में starttime जांचता है।</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">कैटलॉग के बाहर</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">प्रत्यक्ष निष्पादन के बिना ऐतिहासिक पहचानकर्ता।</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">कैटलॉग में संबंधित एकीकृत फ़ंक्शन चुनें।</string>
+</resources>

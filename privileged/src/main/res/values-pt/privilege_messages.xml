@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">O binário su não foi encontrado no PATH do sistema.</string>
+    <string name="root_probe_1">O binário su existe, mas o acesso foi negado ou o tempo limite expirou.</string>
+    <string name="root_probe_2">Root disponível (UID 0).</string>
+    <string name="root_probe_3">O comando retornou o UID efetivo %1$d.</string>
+    <string name="root_probe_4">O Shell Root verificou UID 0, mas o RootService Binder tipado não verificou UID 0.</string>
+    <string name="root_engine_not_requested">O Root não foi solicitado.</string>
+    <string name="root_engine_verifying">Verificando autorização Root e UID 0.</string>
+    <string name="root_engine_released">Sessão Root liberada.</string>
+    <string name="root_engine_release_cancelled">A liberação da sessão Root foi cancelada antes da confirmação.</string>
+    <string name="root_engine_release_failed">Não foi possível confirmar a liberação da sessão Root.</string>
+    <string name="root_engine_verification_cancelled">Verificação Root cancelada.</string>
+    <string name="root_engine_verification_failed">Falha na verificação Root.</string>
+    <string name="root_engine_invalid_timeout">O tempo limite do comando Root está fora do intervalo permitido.</string>
+    <string name="root_engine_operation_not_allowed">A operação não está no catálogo Root tipado.</string>
+    <string name="integrity_0">Comando vazio.</string>
+    <string name="integrity_1">O comando tem como alvo arquivos do jogo em %1$s.</string>
+    <string name="integrity_2">O comando contém a operação proibida %1$s.</string>
+    <string name="integrity_3">O comando mantém intactos os arquivos do jogo e mecanismos de injeção.</string>
+    <string name="integrity_4">Pacote de destino vazio.</string>
+    <string name="integrity_5">O GameBooster não pode atingir a si mesmo com operações destrutivas.</string>
+    <string name="integrity_6">Pacote de destino válido.</string>
+    <string name="command_result_0">Tempo esgotado após %1$s ms</string>
+    <string name="command_result_1">Código de saída %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

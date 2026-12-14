@@ -1,0 +1,24 @@
+<resources>
+    <string name="root_engine_title">Motor Root de GameBooster</string>
+    <string name="root_engine_description">Acceso Root genérico mediante Root y operaciones tipadas de RootService. Solo se solicita Root cuando eliges verificarlo.</string>
+    <string name="root_engine_disconnected">ROOT DESCONECTADO</string>
+    <string name="root_engine_connecting">ROOT CONECTANDO</string>
+    <string name="root_engine_verified">ROOT VERIFICADO · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT NO DISPONIBLE</string>
+    <string name="root_engine_authorization_required">ROOT REQUIERE AUTORIZACIÓN</string>
+    <string name="root_engine_wrong_uid">ROOT RECHAZADO · UID 0 NO CONFIRMADO</string>
+    <string name="root_engine_service_unavailable">SERVICIO ROOT NO DISPONIBLE</string>
+    <string name="root_engine_error">ERROR ROOT</string>
+    <string name="root_engine_request">SOLICITAR AUTORIZACIÓN ROOT</string>
+    <string name="root_engine_verify">VERIFICAR ROOT</string>
+    <string name="root_engine_release">LIBERAR SESIÓN ROOT</string>
+    <string name="root_engine_uid">UID efectivo</string>
+    <string name="root_engine_provider">Proveedor</string>
+    <string name="root_engine_provider_unknown">Proveedor su autorizado (sin identificar)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">Capacidades verificadas</string>
+    <string name="root_engine_capability_uid">UID 0 verificado</string>
+    <string name="root_engine_capability_shell">Diagnósticos de Root Shell</string>
+    <string name="root_engine_capability_service">Binder RootService tipado</string>
+    <string name="root_engine_capability_selinux">Estado de SELinux legible</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">應用程式允許清單</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit 後進行回讀驗證</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">請先選擇並儲存一個遊戲設定檔。</string>
+    <string name="actions_message_configure_profile_3" formatted="false">設定設定檔</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">預設組態已儲存。以所選模式啟動工作階段時即會生效。</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\n組態已儲存。特權設定尚未套用。溫度預設組態使用目前的讀數。</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">保護已知的錄影應用程式</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">永久排除清單。錄製將不受中斷繼續進行。</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">待復原日誌：%1$s。服務會在工作階段結束時還原設定，並在啟動時重試。強制停止可能會延遲復原。</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">必要的安全防護已啟用。已啟用的寫入操作會使用快照、回讀驗證與復原機制。這些保護在所有模式下均生效。</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">已開啟設定。您可以手動變更飛航模式。GameBooster 未更改此設定，也不會自動還原。</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Android 溫控狀態：%1$s。"</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">已評估工作階段保護狀態。請查看復原報告。</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">單次讀數。它不會測量 CPU 溫度，亦無法證明效能有所提升。</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">無法讀取目前連線中的網路。</string>
+    <string name="actions_message_mobile_15" formatted="false">行動數據</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"傳輸=%1$s；網際網路=%2$s；"</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">已驗證=%1$s。此項目不會測量 Ping 延遲。</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">使用情況存取=%1$s；勿擾=%2$s；懸浮視窗=%3$s。未要求任何權限或 Root 存取。</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"已安裝=true；可啟動=%1$s；"</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">遊戲類別=%1$s。此類別並不保證支援遊戲模式。</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">未知的診斷項目。</string>
+    <string name="actions_message_catalog_query_22" formatted="false">目錄查詢</string>
+    <string name="actions_message_public_android_api_23" formatted="false">公開 Android API</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">無法確認組態變更。</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">停止懸浮視窗</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop 與服務確認</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">懸浮視窗權限</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">請授予權限後再嘗試套用。</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">無法儲存懸浮視窗組態。</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">設定懸浮視窗</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">偏好設定與 OverlayService 確認</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\n僅當具備實測資料時才會顯示 FPS。網路讀數測量的是連線至 1.1.1.1:443 的 TCP 連線，而非遊戲伺服器。</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">無法讀取完整的私人 DNS 狀態。設定保持未變更。</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">無法讀取 Settings.Global.%1$s。</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">從 Settings.Global 讀取。</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">\'unknown\' 模式不是有效的目標。</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">請輸入私人 DNS 的完整網域名稱，例如 dns.example.com。</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">無法安全還原先前的主機名稱。</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">修改 Settings.Global 需要已驗證的 Root 存取權限。</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">還原 Settings.Global 需要已驗證的 Root 存取權限。</string>
+</resources>

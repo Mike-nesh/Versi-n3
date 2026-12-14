@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Brak węzła: %1$s</string>
+    <string name="ipc_diagnostic_1">Ścieżka węzła odrzucona</string>
+    <string name="ipc_diagnostic_2">Węzeł nieczytelny</string>
+    <string name="ipc_diagnostic_3">Węzeł tylko do odczytu</string>
+    <string name="ipc_diagnostic_4">Brak katalogu</string>
+    <string name="ipc_diagnostic_5">Ścieżka katalogu odrzucona</string>
+    <string name="ipc_diagnostic_6">Lista katalogu przekracza limit</string>
+    <string name="ipc_diagnostic_7">Wartość nieudostępniana przez sterownik</string>
+    <string name="ipc_diagnostic_8">Żądana częstotliwość przekracza skonfigurowany limit</string>
+    <string name="ipc_diagnostic_9">Opcje sterownika nieczytelne</string>
+    <string name="ipc_diagnostic_10">Wyjście procesu przekroczyło limit.</string>
+    <string name="ipc_unauthorized">Nieautoryzowany wywołujący IPC</string>
+    <string name="ipc_root_required">Wymaga Root</string>
+    <string name="ipc_timeout">Przekroczono limit czasu wykonania</string>
+    <string name="ipc_failed">Błąd IPC</string>
+    <string name="ipc_null_binding">Puste powiązanie usługi</string>
+    <string name="ipc_service_died">Usługa została zakończona</string>
+</resources>

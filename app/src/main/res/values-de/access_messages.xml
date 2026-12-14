@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">„Bitte nicht stören“ ist nicht verfügbar.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">Erteile den Zugriff auf „Bitte nicht stören“ unter Berechtigungen.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: Fokus (nur Wecker)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: Spielsitzung</string>
+    <string name="access_message_gaming_session_16" formatted="false">Spielsitzung</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Sitzungsregel für „Bitte nicht stören“ aktiviert und geprüft. Sie wird am Ende der Sitzung zurückgesetzt.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Die Regel für „Bitte nicht stören“ konnte nicht geprüft werden. Wiederherstellung steht aus.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Keine Sitzungsregel wartet auf Wiederherstellung.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager ist nicht verfügbar.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Erteile den Zugriff auf „Bitte nicht stören“, um die ausstehende Regel zu entfernen.</string>
+    <string name="access_message_session_ended_22" formatted="false">Sitzung beendet</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Sitzungsregel entfernt. Andere Regeln blieben erhalten.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Wiederherstellung von „Bitte nicht stören“ ausstehend.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Das Spiel ist nicht installiert oder kann nicht geöffnet werden.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Stelle ausstehende Einstellungen wieder her, bevor du eine neue Sitzung startest.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android hat den Start des Sitzungsdienstes nicht zugelassen.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Wiederherstellung ausstehend: %1$s. Der Eintrag wurde beibehalten.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">Warte auf Vorgang und stelle Einstellungen wieder her…</string>
+    <string name="access_message_recovery_pending_1_s_39">Wiederherstellung ausstehend. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Stopp ausstehend. Zeitlimit beim Warten oder Wiederherstellen abgelaufen. Einträge wurden beibehalten. Versuche es erneut.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Wiederherstellung ausstehend: %1$s. Die Einträge wurden beibehalten.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">Die Wiederherstellung von Bitte nicht stören oder des temporären VPN steht noch aus.</string>
+</resources>

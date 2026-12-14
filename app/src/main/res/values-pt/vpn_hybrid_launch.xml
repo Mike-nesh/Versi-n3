@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">VPN híbrida TCP/UDP</string>
+    <string name="vpn_hybrid_launch_ready">O transporte híbrido local passou nos critérios de validação configurados. Inicie-o somente após o consentimento de VPN do Android; trocar de modo exige parar o túnel anterior.</string>
+    <string name="vpn_hybrid_launch_local_scope">Somente no dispositivo local: o tráfego dos apps selecionados é processado aqui e o tráfego permitido usa sua rede atual. Não há servidor VPN remoto, túnel remoto criptografado nem alteração de IP público. Este é um recurso de firewall e controle de tráfego, não uma VPN de anonimato.</string>
+    <string name="vpn_hybrid_launch_action">Iniciar modo híbrido local verificado</string>
+    <string name="vpn_hybrid_stop_action">Parar VPN híbrida</string>
+    <string name="vpn_hybrid_active_badge">VPN híbrida ativa</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Monitorados: %1$d · Bloqueados: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Configure pelo menos uma regra de app (ALLOW, THROTTLE ou BLOCK) antes de iniciar a VPN híbrida.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Pare o túnel VPN ativo ou encerre a sessão de jogo antes de mudar para o modo híbrido.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Conexões ativas: %1$d TCP · %2$d UDP · %3$d UIDs limitados</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d acertos em cache · %2$d domínios bloqueados</string>
+    <string name="vpn_hybrid_stats_shaping">Tráfego de soquete por cota: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">VPN híbrida ativa: pare a sessão híbrida para editar regras por app.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">No Android 7–9 algumas ROMs restringem leituras de /proc/net por UID ao misturar regras Permitir e Bloquear.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d bloqueados · %2$d limitados · %3$d permitidos</string>
+    <string name="vpn_hybrid_certified_badge">Certificada</string>
+    <string name="vpn_hybrid_not_certified_notice">A validação em execução falhou nesta rede. Os limites revertem com segurança para bloquear ou permitir.</string>
+</resources>

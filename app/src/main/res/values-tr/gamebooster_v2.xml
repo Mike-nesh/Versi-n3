@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb2_show_advanced">Gelişmiş ayarları göster</string>
+    <string name="gb2_hide_advanced">Gelişmiş ayarları gizle</string>
+    <string name="gb2_mode_explanation" tools:ignore="Typos">Normal mod ayrıcalıklı kanal gerektirmez. ADB TLS ve Root yalnızca ayrı ayrı yetkilendirildiğinde çalışır.</string>
+    <string name="gb2_permissions">İsteğe bağlı izinler</string>
+    <string name="gb2_assist_title">Erişilebilirlik kontrolleri (isteğe bağlı)</string>
+    <string name="gb2_assist_description">Motor destek amaçlı kayan Geri, Ana Ekran ve Bildirimler düğmeleri. FPS artırmazlar.</string>
+    <string name="gb2_access_enabled">Erişilebilirlik hizmeti etkin</string>
+    <string name="gb2_access_disabled">Erişilebilirlik hizmeti devre dışı</string>
+    <string name="gb2_access_limitations">Bu kontroller izninizi gerektirir ve istendiğinde gizlenebilir. Hiçbir performans özelliği bu erişimi gerektirmez.</string>
+    <string name="gb2_access_review">İzni ve onayı incele</string>
+    <string name="gb2_access_open_settings">Android üzerinden erişilebilirliği yapılandır</string>
+    <string name="gb2_assist_show_controls">Kayan düğmeleri göster</string>
+    <string name="gb2_access_revoke_consent">Onayı geri çek ve düğmeleri gizle</string>
+    <string name="gb2_access_disclosure_title">Erişilebilirlik onayı</string>
+    <string name="gb2_access_disclosure">GameBooster, Erişilebilirlik iznini yalnızca yardımcı kayan düğmeleri (Geri, Ana Ekran ve Bildirimler) göstermek için ister. Bir düğmeye dokunmak o Android eylemini gerçekleştirir. Erişilebilirlik hassastır ve ekran erişimini mümkün kılabilir; ancak bu hizmet diğer uygulamaların içeriğini okumaz, metin ya da hareket kaydı tutmaz ve bu hizmet aracılığıyla veri paylaşmaz. Reddedip GameBooster uygulamasını kullanmaya devam edebilirsiniz. Dilediğiniz zaman buradan düğmeleri gizleyebilir ve Android Ayarları üzerinden izni devre dışı bırakabilirsiniz.</string>
+    <string name="gb2_access_accept">Kabul ediyorum; ayarları aç</string>
+    <string name="gb2_access_service_description">İsteğe bağlı kayan yardımcı kontroller: Geri, Ana Ekran ve bildirimler.</string>
+    <string name="common_back">Geri</string>
+    <string name="gb2_assist_home">Ana Ekran</string>
+    <string name="gb2_assist_notifications">Uyarılar</string>
+    <string name="vpn_error_permission_required">VPN izni gerekir. Ayarlar bölümünden izin verin.</string>
+    <string name="vpn_error_other_vpn">Başka bir VPN etkin. Kalkan özelliğini kullanmadan önce onu kapatın.</string>
+    <string name="vpn_error_establish_failed">Android güvenlik duvarı tünelini kurmayı reddetti.</string>
+    <string name="vpn_error_generic">Güvenlik duvarı başlatılamadı.</string>
+</resources>

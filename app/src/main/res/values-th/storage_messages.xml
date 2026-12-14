@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">ไม่สามารถบันทึกการเพิกถอนได้</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">ไม่สามารถบันทึกการตั้งค่าได้</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">ไม่สามารถบันทึกการเพิกถอนภายในเครื่องได้</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">ไม่สามารถบันทึกการตั้งค่าภายในเครื่องได้</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">ไม่สามารถบันทึกตัวตนรางวัลได้</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">ไม่สามารถบันทึกสถานะรอดำเนินการได้</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: การอ่านและเขียนภายในเครื่อง ผลลัพธ์ที่โฆษณาไว้ยังไม่ได้รับการยืนยัน</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">การดำเนินการนี้ไม่ได้ตรวจสอบสถานะจริงก่อนหน้า</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">บันทึกการตั้งค่าในเครื่องแล้ว ฟังก์ชันที่โฆษณาและการปรับปรุงการเล่นเกมยังไม่ได้รับการยืนยัน</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">ไม่สามารถยืนยันการเปลี่ยนแปลงจริงของการตั้งค่าในเครื่อง</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">ไม่สามารถยืนยันการเขียนการตั้งค่าในเครื่อง</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">การตั้งค่าที่บันทึกไว้ตรงกับค่าที่ร้องขอ</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">ค่าที่อ่านตรวจสอบซ้ำไม่ตรงกัน</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">อนุญาตสิทธิ์ห้ามรบกวนในหน้าสิทธิ์</string>
+</resources>

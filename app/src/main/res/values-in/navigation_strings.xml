@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">Pilih game dan mode akses.</string>
+    <string name="state_other">Lainnya</string>
+    <string name="state_active_value">Aktif=%1$s</string>
+</resources>

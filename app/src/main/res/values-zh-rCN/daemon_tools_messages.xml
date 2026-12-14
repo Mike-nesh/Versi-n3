@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">守护进程工具</string>
+    <string name="daemon_tools_title">带数据的命令</string>
+    <string name="daemon_tools_subtitle">向原生守护进程发送带数据的命令并读取响应：游戏手柄、虚拟触摸、音频、网络、帧率等。控制命令需要 Root 守护进程。</string>
+    <string name="daemon_tools_send">发送</string>
+    <string name="daemon_tools_sending">发送中…</string>
+    <string name="daemon_tools_invalid">请检查输入：不能包含 ; 或 =，整条命令不得超过 256 字节。</string>
+    <string name="daemon_tools_rejected">守护进程拒绝了命令：%1$s</string>
+    <string name="daemon_tools_error">无法连接守护进程 (%1$s)</string>
+</resources>

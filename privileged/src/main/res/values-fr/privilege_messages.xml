@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Le binaire su est introuvable dans le PATH système.</string>
+    <string name="root_probe_1">Le binaire su existe, mais l\'accès a été refusé ou le délai a expiré.</string>
+    <string name="root_probe_2">Root est disponible (UID 0).</string>
+    <string name="root_probe_3">La commande a renvoyé l\'UID effectif %1$d.</string>
+    <string name="root_probe_4">Le shell Root a vérifié l\'UID 0, mais pas le RootService Binder typé.</string>
+    <string name="root_engine_not_requested">Root n\'a pas été demandé.</string>
+    <string name="root_engine_verifying">Vérification de l\'autorisation Root et de l\'UID 0.</string>
+    <string name="root_engine_released">Session Root libérée.</string>
+    <string name="root_engine_release_cancelled">La libération de la session Root a été annulée avant confirmation.</string>
+    <string name="root_engine_release_failed">Impossible de confirmer la libération de la session Root.</string>
+    <string name="root_engine_verification_cancelled">Vérification Root annulée.</string>
+    <string name="root_engine_verification_failed">Échec de la vérification Root.</string>
+    <string name="root_engine_invalid_timeout">Le délai d\'attente Root est hors de la plage autorisée.</string>
+    <string name="root_engine_operation_not_allowed">L\'opération ne figure pas dans le catalogue Root typé.</string>
+    <string name="integrity_0">Commande vide.</string>
+    <string name="integrity_1">La commande cible des fichiers du jeu sous %1$s.</string>
+    <string name="integrity_2">La commande contient l\'opération interdite %1$s.</string>
+    <string name="integrity_3">La commande laisse intacts les fichiers du jeu et les mécanismes d\'injection.</string>
+    <string name="integrity_4">Paquet cible vide.</string>
+    <string name="integrity_5">GameBooster ne peut pas se cibler lui-même avec des opérations destructrices.</string>
+    <string name="integrity_6">Paquet cible valide.</string>
+    <string name="command_result_0">Délai dépassé après %1$s ms</string>
+    <string name="command_result_1">Code de sortie %1$s : %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

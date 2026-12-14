@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">CPU और GPU टोपोलॉजी</string>
+    <string name="topology_unknown">असत्यापित या अपठनीय</string>
+    <string name="topology_present">उपस्थित</string>
+    <string name="topology_absent">अनुपस्थित</string>
+    <string name="topology_gpu_driver">GPU ड्राइवर (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">उपस्थित CPU: %1$s। ऑनलाइन CPU: %2$s</string>
+    <string name="topology_policy_note">CPUFreq समूह आवृत्ति नियंत्रण साझा करते हैं। रीडिंग ऐप UID का वर्णन करती हैं और लेखन पहुंच सिद्ध नहीं करतीं।</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — न्यूनतम %1$s, अधिकतम %2$s, वर्तमान %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — न्यूनतम %1$s, अधिकतम %2$s, वर्तमान %3$s</string>
+    <string name="topology_available_khz">उपलब्ध kHz: %1$s</string>
+    <string name="topology_available_hz">उपलब्ध Hz: %1$s</string>
+    <string name="topology_governors">गवर्नर: %1$s। उपलब्ध गवर्नर: %2$s</string>
+    <string name="topology_gpu_unverified">GPU आवृत्ति नोड असत्यापित या अपठनीय हैं।</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

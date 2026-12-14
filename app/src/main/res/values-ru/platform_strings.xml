@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">Ожидание следующего интервала замера теплового запаса.</string>
+    <string name="platform_adpf_title">ADPF для этого приложения</string>
+    <string name="platform_freezer_title">Обнаружение заморозки приложений</string>
+    <string name="platform_oem_title">Определение зарядки и обхода батареи OEM</string>
+    <string name="platform_scope">Возможности платформы, наблюдаемые в канале %1$s</string>
+    <string name="platform_game">Игровой режим для GameBooster: %1$s. Поддержка других пакетов проверяется отдельно для каждой игры.</string>
+    <string name="platform_adpf">Предпочтительный интервал подсказок ADPF (нс): %1$s. Этот API предназначен для вызывающего приложения.</string>
+    <string name="platform_thermal">Тепловой запас: %1$s. Тепловой статус: %2$s</string>
+    <string name="platform_dns_freezer">Настройка частного DNS: %1$s. Заморозка кэшированных приложений: %2$s</string>
+    <string name="platform_candidates">Кандидаты ядра и производителя. Чтение или запись узлов не подтверждают сквозную зарядку (bypass) и не разрешают изменение.</string>
+    <string name="platform_node">%1$s — %2$s. Прочитано: %3$s. Заявлен доступ записи: %4$s</string>
+    <string name="platform_root">Реализация Root: %1$s. Данные о версии: %2$s</string>
+    <string name="compat_gate_title">Проверка совместимости</string>
+    <string name="compat_gate_unknown">Не удалось подтвердить операцию или возможность устройства.</string>
+    <string name="compat_gate_channel">Выбранный канал недоступен или его UID изменился. Авторизуйте его повторно.</string>
+    <string name="compat_gate_permission">Перед применением предоставьте разрешение, необходимое этой функции.</string>
+    <string name="compat_gate_selection">Запрошенное значение не заявлено этим устройством.</string>
+</resources>

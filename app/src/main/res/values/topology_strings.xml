@@ -1,0 +1,17 @@
+<resources>
+    <string name="topology_title">CPU and GPU topology</string>
+    <string name="topology_unknown">Unverified or unreadable</string>
+    <string name="topology_present">Present</string>
+    <string name="topology_absent">Absent</string>
+    <string name="topology_gpu_driver">GPU driver (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">Present CPUs: %1$s. Online CPUs: %2$s</string>
+    <string name="topology_policy_note">CPUFreq groups share frequency control. Readings describe the app UID and do not establish write access.</string>
+    <string name="topology_policy">%1$s — CPUs %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — minimum %1$s, maximum %2$s, current %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — minimum %1$s, maximum %2$s, current %3$s</string>
+    <string name="topology_available_khz">Available kHz: %1$s</string>
+    <string name="topology_available_hz">Available Hz: %1$s</string>
+    <string name="topology_governors">Governor: %1$s. Available governors: %2$s</string>
+    <string name="topology_gpu_unverified">GPU frequency nodes are unverified or unreadable.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

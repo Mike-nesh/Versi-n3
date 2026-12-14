@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">アプリ別ポリシー</string>
+    <string name="vpn_hybrid_policy_explanation">現在有効な VPN エンジンは BLOCK のみです。BYPASS と ALLOW は通常ネットワークを使用し、THROTTLE は完全なプロキシ検証が完了するまで希望上限を保存します。</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK、ALLOW、THROTTLE、BYPASS の準備が整いました。ハイブリッド VPN を開始すると ALLOW を転送し、THROTTLE を帯域制限し、BLOCK を遮断します。BYPASS はトンネル外に留まります。</string>
+    <string name="vpn_hybrid_hybrid_active">検証済みハイブリッドトンネル有効: BLOCK は遮断、ALLOW は転送、THROTTLE は UID ごとの制限を適用、BYPASS は直接ネットワークを使用します。</string>
+    <string name="vpn_hybrid_hybrid_allow">検証済みハイブリッドトンネル経由で転送されたトラフィック。</string>
+    <string name="vpn_hybrid_hybrid_throttle">検証済みハイブリッドトンネルで UID 別帯域幅制限が有効です。</string>
+    <string name="vpn_hybrid_dns_active">ハイブリッドトンネル内でローカル DNS ドメインフィルターが有効です。暗号化された DoT/DoH クエリは傍受されません。</string>
+    <string name="vpn_hybrid_mode_bypass">除外</string>
+    <string name="vpn_hybrid_mode_allow">許可</string>
+    <string name="vpn_hybrid_mode_throttle">制限</string>
+    <string name="vpn_hybrid_mode_block">遮断</string>
+    <string name="vpn_hybrid_mode_bypass_detail">直接接続。ローカル VPN から除外されます。</string>
+    <string name="vpn_hybrid_mode_allow_detail">現在は直接接続。ALLOW プロキシは検証待ちです。</string>
+    <string name="vpn_hybrid_mode_allow_certified">ハイブリッド VPN 有効時に検証済みハイブリッドトンネル経由でルーティングされます。</string>
+    <string name="vpn_hybrid_mode_throttle_detail">速度を保存しました。帯域幅リミッターはまだ有効ではありません。</string>
+    <string name="vpn_hybrid_mode_throttle_certified">帯域幅制限を保存しました。ハイブリッド VPN 有効時に UID ごとに適用されます。</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">ハイブリッド VPN を開始すると THROTTLE ルールが適用されます。</string>
+    <string name="vpn_hybrid_mode_block_detail">ローカルファイアウォール: 選択したアプリはインターネットに接続できません。</string>
+    <string name="vpn_hybrid_rate_label">要求帯域幅上限</string>
+    <string name="vpn_hybrid_custom_rate">バイト/秒 (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">速度を保存</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d KiB/s</string>
+    <string name="vpn_hybrid_custom">カスタム</string>
+    <string name="vpn_hybrid_dns_header">ローカル DNS とプライバシー</string>
+    <string name="vpn_hybrid_dns_explanation_certified">ハイブリッド VPN 内のアプリ向けにローカルブロックするドメインを保存します。Android のプライベート DNS を変更したり、暗号化された DoH/DoT を傍受したりしません。</string>
+    <string name="vpn_hybrid_dns_toggle">ドメインブロックを有効化</string>
+    <string name="vpn_hybrid_dns_domains">ドメイン（1 行につき 1 つ、例: tracker.example.com）</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">保存済みドメイン: %1$d。ハイブリッド VPN 開始時にローカル DNS フィルターが適用されます。</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">保存済みドメイン: %1$d。ローカル DNS フィルタリングは VPN トンネルに取り込まれたアプリにのみ有効です。</string>
+    <string name="vpn_hybrid_dns_save">DNS 設定を保存</string>
+    <string name="vpn_hybrid_saving">保存中…</string>
+    <string name="vpn_hybrid_block_switch">ブロック</string>
+</resources>

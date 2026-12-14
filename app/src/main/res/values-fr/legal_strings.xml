@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Confidentialité &amp; Conditions</string>
+    <string name="legal_version_badge">Version %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100 % sur l\'appareil · Aucune donnée personnelle collectée</string>
+    <string name="legal_update_notice">Application mise à jour vers %1$s (%2$d). Veuillez confirmer la Politique de confidentialité et les Conditions pour cette version.</string>
+    <string name="legal_tab_privacy">Confidentialité</string>
+    <string name="legal_tab_terms">Conditions d\'utilisation</string>
+
+    <string name="legal_privacy_section_1_title">1. Garantie zéro collecte de données</string>
+    <string name="legal_privacy_section_1_body">GameBooster ne collecte, n\'envoie, ne stocke sur des serveurs distants, ne vend ni ne partage vos informations personnelles, contacts, messages, localisation, historique d\'utilisation ou contenu des paquets réseau. Tout s\'exécute exclusivement sur votre appareil.</string>
+    <string name="legal_privacy_section_2_title">2. Traitement 100 % local réseau, ADB, Root et Daemon</string>
+    <string name="legal_privacy_section_2_body">Le pare-feu VPN et les règles DNS filtrent le trafic uniquement via l\'interface TUN locale d\'Android sur votre appareil. L\'ADB sans fil/classique, les contrôles Root et l\'IPC du daemon maître (gb_masterd) restent strictement sur les sockets locaux déclenchés uniquement par vos actions explicites.</string>
+    <string name="legal_privacy_section_3_title">3. Autorisations et transparence</string>
+    <string name="legal_privacy_section_3_body">Les autorisations système facultatives (Superposition, Accès aux données d\'utilisation, Ne pas déranger, Accessibilité pour détecter le lancement de jeux sans lire l\'écran ni la saisie, Notifications et Réseau local Android 17 pour la découverte ADB locale) servent uniquement en local pour les fonctions que vous activez.</string>
+    <string name="legal_privacy_section_4_title">4. Synchronisation de version et préférences locales</string>
+    <string name="legal_privacy_section_4_body">Cette politique se synchronise automatiquement avec la version installée %1$s (%2$d). Seules vos préférences locales, profils, règles et preuve d\'acceptation pour cette version sont enregistrés localement sur votre appareil.</string>
+
+    <string name="legal_terms_section_1_title">1. Portée de l\'utilitaire local</string>
+    <string name="legal_terms_section_1_body">GameBooster fournit l\'état local de l\'appareil, l\'optimisation des sessions de jeu, le filtrage réseau, le pont ADB Shell, les contrôles Root et l\'état du daemon natif pour une utilisation autorisée sur votre propre appareil Android.</string>
+    <string name="legal_terms_section_2_title">2. Liberté et responsabilité de l\'utilisateur</string>
+    <string name="legal_terms_section_2_body">Dans le pare-feu VPN, les applications et services système sont déverrouillés afin que vous décidiez librement lesquels autoriser, limiter ou bloquer. Bloquer des services système Android essentiels ou Google Play peut interrompre temporairement la connectivité jusqu\'à modification de la règle. Les actions Root et ADB ne s\'appliquent que sur votre instruction explicite.</string>
+    <string name="legal_terms_section_3_title">3. Réversibilité et mises à jour</string>
+    <string name="legal_terms_section_3_body">Les optimisations de session incluent une restauration locale par instantané lorsqu\'elle est prise en charge. Chaque mise à jour synchronise automatiquement la version active %1$s (%2$d) et enregistre votre confirmation pour cette version.</string>
+
+    <string name="legal_accept_checkbox">Je confirme avoir lu et accepté la Politique de confidentialité et les Conditions d\'utilisation pour la version %1$s (%2$d), et je reconnais que GameBooster fonctionne localement sans collecter mes données personnelles.</string>
+    <string name="legal_accept_continue">Accepter et continuer</string>
+    <string name="legal_decline_exit">Refuser et quitter</string>
+    <string name="legal_open_privacy_terms">Confidentialité &amp; Conditions</string>
+    <string name="legal_status_accepted_for">Acceptée pour la version %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">Confirmation requise pour la version %1$s (%2$d)</string>
+</resources>

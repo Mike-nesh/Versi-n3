@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">NARZĘDZIA DAEMONA</string>
+    <string name="daemon_tools_title">Polecenia z danymi</string>
+    <string name="daemon_tools_subtitle">Wysyłaj polecenia z danymi do natywnego daemona i czytaj odpowiedź: gamepad, wirtualny dotyk, dźwięk, sieć, liczba klatek i więcej. Polecenia sterujące wymagają daemona z Root.</string>
+    <string name="daemon_tools_send">WYŚLIJ</string>
+    <string name="daemon_tools_sending">WYSYŁANIE…</string>
+    <string name="daemon_tools_invalid">Sprawdź pola: bez ; i =, całe polecenie musi mieścić się w 256 bajtach.</string>
+    <string name="daemon_tools_rejected">Daemon odrzucił polecenie: %1$s</string>
+    <string name="daemon_tools_error">Nie można połączyć się z daemonem (%1$s)</string>
+</resources>

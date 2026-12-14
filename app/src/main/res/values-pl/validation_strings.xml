@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">Skala rozdzielczości (%1$d%%) musi mieścić się w zakresie od %2$d%% do %3$d%%.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">Gęstość (%1$d DPI) musi mieścić się w zakresie od %2$d do %3$d DPI.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">Docelowy FPS (%1$d) musi mieścić się w zakresie od %2$d do %3$d.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">Rozmiar ZRAM (%1$d MB) musi mieścić się w zakresie od %2$d do %3$d MB.</string>
+    <string name="validation_profile_backup_missing">Nie udało się znaleźć uszkodzonego pliku profili.</string>
+</resources>

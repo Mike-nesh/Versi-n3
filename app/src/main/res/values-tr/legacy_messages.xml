@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager kullanılamıyor.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">Önceki Rahatsız Etmeyin durumu bilinmiyor. Geri yükleme garanti edilemez.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager kullanılamıyor.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">Önceki durum bilinmiyor. Hiçbir değişiklik uygulanmadı.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Kesinti filtresi değiştirilemedi.</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">Tüm bildirimlere izin veriliyor</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Yalnızca öncelikli</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">Yalnızca alarmlar</string>
+    <string name="legacy_message_total_silence_24" formatted="false">Tam sessizlik</string>
+    <string name="legacy_message_unknown_25" formatted="false">Bilinmiyor</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">Ana bilgisayar boş.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">%1$s ana bilgisayarı çözümlenemedi.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP kullanılamıyor. %1$s TCP bağlantı noktası da yanıt vermedi.</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">%1$s:%2$s adresine TCP bağlantısı başarısız oldu.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Normal #20] Tek oyun modu (yardımlı ekran sabitleme)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState ve dikkat dağıtma engelleme</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Oyun tercihi kaydedildi. Bu işlem ekranı sabitlemedi.</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[Normal #21] Pil seviyesini kontrol et</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Geçersiz pil seviyesi sağlandı.</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">Pil seviyesi kullanılamıyor. Bu okuma güçlendirmeyi onaylayamaz veya yetkilendiremez.</string>
+    <string name="legacy_message_current_battery_1_s_67">Geçerli pil: %%%1$s</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Kritik pil seviyesi (%%%1$s). Bu kontrol tek başına yoğun işlemleri engellemez.</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Pil: %%%1$s. Bu okuma korumayı onaylayamaz veya güçlendirmeyi yetkilendiremez.</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[Normal #22] Şarj ve termal durumu kontrol et</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">Şarj=%1$s, termal durum=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[Normal #26] Mola hatırlatıcısını yapılandır (%1$s dk)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Oturum hizmetine bağlı kalıcı ayar ve zamanlayıcı</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">Önceki ayar bu rapora dahil edilmedi</string>
+</resources>

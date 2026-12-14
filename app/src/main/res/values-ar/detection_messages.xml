@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">اختر وصول Root المباشر لتطبيق هذا الإعداد.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">هذا الأمر خارج الفهرس المسموح به.</string>
+    <string name="detection_message_current_profile_14" formatted="false">الملف الشخصي الحالي</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">الملف الشخصي الحالي فقط متاح. تتطلب ملفات العمل والتطبيقات المنسوخة والمساحات الخاصة والمستخدمون الآخرون أذونات نظام أو مؤسسة.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager غير متاح.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">تعذرت قراءة النشاط.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">لم يُرجع النظام أي أحداث استخدام.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">تعذر تأكيد التطبيق النشط في المقدمة. الأحداث مفقودة أو يصعب التمييز بين عدة مثيلات.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager غير متاح.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">لا توجد شبكة نشطة أو يوجد تعارض VPN.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">تعذرت قراءة NetworkCapabilities.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">لم يتم اكتشاف أي VPN على الشبكة الافتراضية.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"توجد شبكة VPN نشطة على الشبكة الافتراضية. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"قد يؤثر VPN من طرف ثالث على DNS الخاص والبينغ وزمن الاستجابة. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">القرار لك في تغيير الشبكة.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">لم يتم العثور على سطح عرض للعبة.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">لا توجد طوابع زمنية</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">مخزن مؤقت غير مكتمل</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">نفق ADB uid=2000 غير متصل. قم بإقران ADB وانتظر حالة الجاهزية.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">لا يوفر نفق ADB التنفيذ المحدد. أعد توصيله.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">لم يستجب نفق ADB خلال الوقت المتوقع.</string>
+    <string name="detection_adb_tunnel_unavailable">نفق ADB غير متاح: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">بدون تفاصيل</string>
+    <string name="detection_auth_root_verified" formatted="false">تم التحقق من Root مؤخرًا بـ UID 0. تتم إعادة التحقق من الأذونات لكل عملية.</string>
+    <string name="detection_auth_shell_legacy_ready">ADB RSA الكلاسيكي والنفق المحدد نشطان؛ shell UID 2000 على المنفذ %1$d. تم التفعيل عبر TCP/IP خارجي.</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS والنفق المحدد نشطان مع shell UID 2000 على المنفذ %1$d. يُعاد التحقق عند التنفيذ.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">صلاحية Root غير مصرح بها أو غير متاحة. الوضع العادي الآمن.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS أو نفقه المحدد غير نشط. الوضع العادي الآمن.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">ADB الكلاسيكي أو نفقه المحدد غير نشط. الوضع العادي الآمن.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">لا توجد قناة مميزة موثقة. الوضع العادي، بدون أذونات خاصة.</string>
+    <string name="detection_auth_normal_selected" formatted="false">تم تحديد الوضع العادي.</string>
+    <string name="detection_auth_unverified" formatted="false">لا توجد قناة مميزة موثقة.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">القناة المحددة غير متاحة. تحقق من ADB Shell أو اختر Root.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS غير متصل.</string>
+</resources>

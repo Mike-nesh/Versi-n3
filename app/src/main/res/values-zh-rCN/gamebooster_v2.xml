@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">显示高级设置</string>
+    <string name="gb2_hide_advanced">隐藏高级设置</string>
+    <string name="gb2_mode_explanation">普通模式不需要特权通道。ADB TLS 和 Root 仅在独立授权后才会工作。</string>
+    <string name="gb2_permissions">可选权限</string>
+    <string name="gb2_assist_title">无障碍辅助控制（可选）</string>
+    <string name="gb2_assist_description">用于操作辅助的悬浮返回、主页和通知按钮。不会提升帧率 FPS。</string>
+    <string name="gb2_access_enabled">无障碍服务已启用</string>
+    <string name="gb2_access_disabled">无障碍服务已停用</string>
+    <string name="gb2_access_limitations">这些控制按钮需要您的授权，并可随时隐藏。任何性能优化功能都不需要此权限。</string>
+    <string name="gb2_access_review">检查权限与同意声明</string>
+    <string name="gb2_access_open_settings">在 Android 中配置无障碍</string>
+    <string name="gb2_assist_show_controls">显示悬浮按钮</string>
+    <string name="gb2_access_revoke_consent">撤回同意并隐藏按钮</string>
+    <string name="gb2_access_disclosure_title">无障碍授权说明</string>
+    <string name="gb2_access_disclosure">GameBooster 请求无障碍权限仅用于显示辅助悬浮按钮：返回、主页和通知。轻触按钮即可执行对应的 Android 操作。无障碍属于敏感权限且可获得屏幕访问能力，但本服务不会读取其他应用的内容、不会记录文本或手势，也不会通过此服务共享数据。您可以拒绝并继续使用 GameBooster，也可以随时在此隐藏按钮并在 Android 设置中关闭此权限。</string>
+    <string name="gb2_access_accept">我同意；打开设置</string>
+    <string name="gb2_access_service_description">可选的悬浮辅助控制：返回、主页和提醒。</string>
+    <string name="common_back">返回</string>
+    <string name="gb2_assist_home">主页</string>
+    <string name="gb2_assist_notifications">通知</string>
+    <string name="vpn_error_permission_required">需要 VPN 权限。请在设置中授予。</string>
+    <string name="vpn_error_other_vpn">已有其他 VPN 正在运行。使用护盾前请先关闭它。</string>
+    <string name="vpn_error_establish_failed">Android 拒绝建立防火墙隧道。</string>
+    <string name="vpn_error_generic">防火墙无法启动。</string>
+</resources>

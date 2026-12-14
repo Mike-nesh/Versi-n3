@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">कोई सत्यापित ADB पेयरिंग नहीं मिली। पहले पेयरिंग कोड से इस डिवाइस को पेयर करें।</string>
+    <string name="adb_blocker_enrollment_window_expired">प्रारंभिक TLS प्राधिकरण समय समाप्त हो गया। नया पेयरिंग कोड बनाएं, फिर से पेयर करें और दो मिनट के भीतर कनेक्ट करें।</string>
+    <string name="adb_pairing_requires_android_11">ADB TLS पेयरिंग के लिए Android 11 या नया संस्करण आवश्यक है।</string>
+    <string name="adb_pairing_rejected">Android ने ADB पेयरिंग प्रयास को अस्वीकार कर दिया।</string>
+    <string name="adb_pairing_error_port_closed">पेयरिंग पोर्ट बंद है। नया पेयरिंग कोड खोलें और पोर्ट जांचें।</string>
+    <string name="adb_pairing_error_timeout">Android ने समय पर जवाब नहीं दिया। पेयरिंग कोड संवाद खुला रखें।</string>
+    <string name="adb_pairing_error_tls_handshake">ADB TLS हैंडशेक विफल रहा, जरूरी नहीं कि कोड गलत हो। नया पेयरिंग कोड बनाएं।</string>
+    <string name="adb_pairing_error_eof">Android ने पेयरिंग सत्र बंद कर दिया। नया कोड और पोर्ट बनाएं।</string>
+    <string name="adb_pairing_error_code_mismatch">पेयरिंग कोड मेल नहीं खाया या समाप्त हो गया है।</string>
+    <string name="adb_pairing_error_exchange_failed">सुरक्षित ADB कुंजी विनिमय विफल रहा (%1$s)।</string>
+    <string name="adb_pairing_error_rate_limited">पुनः पेयर करने से पहले दो सेकंड प्रतीक्षा करें।</string>
+    <string name="adb_pairing_error_identity_prep">सुरक्षित TLS पहचान तैयार नहीं की जा सकी।</string>
+    <string name="adb_pairing_error_generic">सुरक्षित ADB पेयरिंग पूरी नहीं हुई (%1$s)।</string>
+    <string name="adb_connect_requires_android_11">ADB TLS के लिए Android 11 या नया संस्करण आवश्यक है।</string>
+    <string name="adb_connect_shell_uid_unconfirmed">ADB चैनल ने जवाब दिया, लेकिन shell UID 2000 की पुष्टि नहीं हुई।</string>
+    <string name="adb_connect_error_port_closed">कनेक्शन पोर्ट बंद है या बदल गया है। वायरलेस ADB सेटिंग में IP पता और पोर्ट जांचें।</string>
+    <string name="adb_connect_error_timeout">ADB सर्वर ने समय पर जवाब नहीं दिया। वायरलेस ADB सेटिंग जांचें।</string>
+    <string name="adb_connect_error_server_identity_changed">डिवाइस का ADB प्रमाणपत्र बदल गया है। सुरक्षा के लिए नए कोड के साथ Gamebooster को फिर से पेयर करें।</string>
+    <string name="adb_connect_error_tls_rejected">Android ने TLS लिंक अस्वीकार कर दिया। सुनिश्चित करें कि यह डिवाइस अभी भी पेयर है।</string>
+    <string name="adb_connect_error_security">ADB सर्वर प्रमाणपत्र अनधिकृत है या बदल गया है। भरोसा करने से पहले फिर से पेयर करें।</string>
+    <string name="adb_connect_error_generic">सुरक्षित ADB से कनेक्ट नहीं हो सका। पोर्ट और वायरलेस ADB स्थिति की पुष्टि करें।</string>
+    <string name="adb_legacy_only_android_7_10">क्लासिक RSA ADB केवल Android 7–10 पर उपलब्ध है।</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">क्लासिक ADB ने जवाब दिया, लेकिन shell UID 2000 की पुष्टि नहीं हुई।</string>
+    <string name="adb_legacy_error_port_unavailable">TCP/IP पोर्ट 5555 अनुपलब्ध है।</string>
+    <string name="adb_legacy_error_timeout">क्लासिक ADB ने समय पर जवाब नहीं दिया।</string>
+    <string name="adb_legacy_error_rsa_denied">Android ने Gamebooster RSA पहचान को अधिकृत नहीं किया।</string>
+    <string name="adb_legacy_error_generic">क्लासिक ADB कनेक्शन सत्यापित नहीं हो सका: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">ADB सर्वर ने shell UID 2000 की पुष्टि करना बंद कर दिया है।</string>
+    <string name="adb_recheck_identity_changed">ADB सर्वर पहचान बदल गई। फिर से पेयर करें।</string>
+    <string name="adb_recheck_channel_lost">ADB चैनल खो गया। सत्यापित कनेक्शन पुनः प्रयास किया जा रहा है।</string>
+</resources>

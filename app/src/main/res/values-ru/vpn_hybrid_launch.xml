@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">Гибридный TCP/UDP VPN</string>
+    <string name="vpn_hybrid_launch_ready">Локальный гибридный транспорт прошёл настроенные проверки валидации. Запускайте его только после согласия VPN в Android; переключение режима требует остановки предыдущего туннеля.</string>
+    <string name="vpn_hybrid_launch_local_scope">Только локально на устройстве: трафик выбранных приложений обрабатывается здесь, а разрешённый трафик идёт через текущую сеть. Нет удалённого VPN-сервера, зашифрованного внешнего туннеля или смены публичного IP. Это брандмауэр и контроль трафика, а не VPN для анонимности.</string>
+    <string name="vpn_hybrid_launch_action">Запустить проверенный локальный гибридный режим</string>
+    <string name="vpn_hybrid_stop_action">Остановить гибридный VPN</string>
+    <string name="vpn_hybrid_active_badge">Гибридный VPN активен</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Под наблюдением: %1$d · Заблокировано: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Настройте хотя бы одно правило для приложения (ALLOW, THROTTLE или BLOCK) перед запуском гибридного VPN.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Остановите активный VPN-туннель или завершите игровую сессию перед переходом в гибридный режим.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Активные соединения: %1$d TCP · %2$d UDP · %3$d ограниченных UID</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d попаданий в кэш · %2$d заблокированных доменов</string>
+    <string name="vpn_hybrid_stats_shaping">Трафик с ограничением квоты: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">Гибридный VPN активен: остановите гибридную сессию для изменения правил приложений.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">На Android 7–9 некоторые прошивки ограничивают чтение /proc/net по UID при смешивании правил Разрешить и Блокировать.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d заблокировано · %2$d ограничено · %3$d разрешено</string>
+    <string name="vpn_hybrid_certified_badge">Сертифицировано</string>
+    <string name="vpn_hybrid_not_certified_notice">Проверка среды выполнения не пройдена. Ограничения безопасно заменяются блокировкой или разрешением.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">BLOCK không khả dụng cho ứng dụng hệ thống, UID dùng chung hoặc danh tính ứng dụng chưa xác minh. Các chế độ khác chỉ lưu cấu hình.</string>
+    <string name="vpn_clear_all_blocks">Xóa mọi quy tắc BLOCK đã lưu (kể cả ứng dụng bị ẩn)</string>
+    <string name="vpn_clear_all_confirm_title">Xóa toàn bộ quy tắc BLOCK?</string>
+    <string name="vpn_clear_all_confirm_body">Tất cả quy tắc BLOCK đã lưu sẽ bị xóa, bao gồm các ứng dụng Android không còn liệt kê. VPN BLOCK đang bật sẽ dừng. Các chính sách khác vẫn được giữ lại.</string>
+    <string name="vpn_clear_all_confirm_action">Xóa các quy tắc chặn</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">UID dùng chung (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Dùng chung UID qua %1$d gói; Android định tuyến chung các tiến trình có cùng UID.</string>
+</resources>

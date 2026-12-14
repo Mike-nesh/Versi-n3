@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">Çözünürlük ölçeği (%%%1$d) %%%2$d ile %%%3$d arasında olmalıdır.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">Yoğunluk (%1$d DPI) %2$d ile %3$d DPI arasında olmalıdır.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">Hedef FPS (%1$d) %2$d ile %3$d arasında olmalıdır.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ZRAM boyutu (%1$d MB) %2$d ile %3$d MB arasında olmalıdır.</string>
+    <string name="validation_profile_backup_missing">Bozuk profil dosyası bulunamadı.</string>
+</resources>

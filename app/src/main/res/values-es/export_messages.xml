@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_message_gamebooster_compatibility_report_0" formatted="false">=== GAMEBOOSTER COMPATIBILITY REPORT ===</string>
+    <string name="export_message_timestamp_1_s_1">Timestamp: %1$s</string>
+    <string name="export_message_device_2" formatted="false">== DISPOSITIVO ==</string>
+    <string name="export_message_device_1_s_3">Dispositivo: %1$s</string>
+    <string name="export_message_brand_product_1_s_2_s_3_s_4">Marca / Producto: %1$s / %2$s (%3$s)</string>
+    <string name="export_message_android_1_s_5">Android: %1$s</string>
+    <string name="export_message_rom_1_s_6">ROM: %1$s</string>
+    <string name="export_message_soc_1_s_7">SoC: %1$s</string>
+    <string name="export_message_gpu_1_s_8">GPU: %1$s</string>
+    <string name="export_message_kernel_1_s_9">Kernel: %1$s</string>
+    <string name="export_message_total_ram_1_s_low_ram_2_s_10">RAM Total: %1$s (Low RAM: %2$s)</string>
+    <string name="export_message_abis_1_s_11">ABIs: %1$s</string>
+    <string name="export_message_display_12" formatted="false">== PANTALLA ==</string>
+    <string name="export_message_active_resolution_1_s_13">Resolución activa: %1$s</string>
+    <string name="export_message_current_maximum_refresh_rate_1_s_hz_2_s_hz_14">Frecuencia actual / máxima: %1$s Hz / %2$s Hz</string>
+    <string name="export_message_supported_refresh_rates_1_s_15">Frecuencias soportadas: %1$s</string>
+    <string name="export_message_ltpo_assessment_1_s_16">Evaluación LTPO: %1$s</string>
+    <string name="export_message_refresh_rate_locks_1_s_17">Bloqueos de refresco: %1$s</string>
+    <string name="export_message_authorization_and_kernel_18" formatted="false">== AUTORIZACIÓN Y KERNEL ==</string>
+    <string name="export_message_mode_1_s_19">Modo: %1$s</string>
+    <string name="export_message_details_1_s_20">Detalle: %1$s</string>
+    <string name="export_message_kernel_locks_1_s_21">Kernel Locks: %1$s</string>
+    <string name="export_message_oem_adapter_22" formatted="false">== ADAPTADOR OEM ==</string>
+    <string name="export_message_adapter_1_s_2_s_23">Adaptador: %1$s (%2$s)</string>
+    <string name="export_message_verification_1_s_24">Verificación: %1$s</string>
+    <string name="export_message_1_s_25">- %1$s</string>
+    <string name="export_message_feature_matrix_1_s_2_s_supported_26">== MATRIZ DE FUNCIONES (%1$s/%2$s compatibles) ==</string>
+    <string name="export_message_1_s_2_s_27">* %1$s: [%2$s]</string>
+    <string name="export_message_reason_1_s_28">"  Razón: %1$s"</string>
+    <string name="export_message_method_1_s_29">"  Método: %1$s"</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">Reporte de Compatibilidad — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">Exportar reporte de compatibilidad</string>
+</resources>

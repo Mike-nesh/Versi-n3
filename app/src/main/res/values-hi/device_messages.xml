@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s पर केवल एक रीफ़्रेश दर उपलब्ध है। परिवर्तनीय रीफ़्रेश अपुष्ट है।</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"डिस्प्ले मोड %3$s पर %1$s Hz से %2$s Hz तक हैं। ये मोड "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO के अनुरूप हैं, लेकिन सार्वजनिक Android API पैनल प्रकार की पुष्टि नहीं कर सकता।</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s पर कई निश्चित दरें (%1$s) उपलब्ध हैं। यह LTPO समर्थन सिद्ध नहीं करता।</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() के लिए Android 11 (API 30) या बाद का संस्करण आवश्यक है।</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager उपलब्ध नहीं है।</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">सिस्टम ने थर्मल हेडरूम रीडिंग अस्वीकार कर दी।</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">डिवाइस ने एक अमान्य थर्मल हेडरूम मान वापस किया।</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"सक्रिय रिकॉर्डिंग मिली (चैनल: %1$s)। "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">रुकावटों से बचने के लिए कैप्चर प्रक्रियाओं को सुरक्षित रखा जाएगा।</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">कोई सक्रिय माइक्रोफ़ोन या आंतरिक ऑडियो कैप्चर नहीं मिला।</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">कोई मान्य APK साइनिंग प्रमाणपत्र नहीं मिला।</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">पैकेज पहचान बेमेल (pkg=%1$s, versionCode=%2$s)।</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">एकाधिक अनधिकृत APK हस्ताक्षरकर्ता मिले।</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">इस संस्करण में कोई मान्य आधिकारिक SHA-256 फ़िंगरप्रिंट कॉन्फ़िगर नहीं है। सत्यापन अनुपलब्ध है।</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK SHA-256 हस्ताक्षर कॉन्फ़िगर किए गए आधिकारिक हस्ताक्षर से भिन्न है।</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">APK पहचान और SHA-256 प्रमाणपत्र सत्यापित (%1$s…)।</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK हस्ताक्षर सत्यापन विफल: %1$s।</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Google Play से इंस्टॉल (%1$s)।</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Amazon Appstore से इंस्टॉल (%1$s)।</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"मैन्युअल इंस्टॉलेशन का पता चला (%1$s)। "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">जब मूल APK हस्ताक्षर मान्य होता है तब पहुंच की अनुमति होती है।</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">कनेक्शन असत्यापित है। Wi-Fi, मोबाइल डेटा या साइन-इन पोर्टल जांचें।</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"विज्ञापन लोड नहीं हो सके। संभावित कारणों में विज्ञापन उपलब्धता, कनेक्टिविटी, VPN या फ़िल्टरिंग शामिल हैं। "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">विज्ञापन अवरोधक अपुष्ट है। मुफ़्त मोड और पहले से पुष्ट VIP पहुंच उपलब्ध रहते हैं।</string>
+</resources>

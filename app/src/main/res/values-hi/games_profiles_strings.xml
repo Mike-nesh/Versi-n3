@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">कभी ऑप्टिमाइज़ न करें</string>
+    <string name="games_never_optimize_hint">इस गेम को सिस्टम सेटिंग्स में बिना कोई बदलाव किए ज्यों का त्यों खोलता है।</string>
+    <string name="games_profile">गेम प्रोफ़ाइल</string>
+    <string name="games_launched_plain">«कभी ऑप्टिमाइज़ न करें» चालू होने के कारण गेम बिना ऑप्टिमाइज़ेशन के खोला गया।</string>
+    <string name="games_never_optimize_failed">«कभी ऑप्टिमाइज़ न करें» विकल्प सहेजा नहीं जा सका।</string>
+    <string name="games_open_game">गेम खोलें</string>
+    <string name="games_open_failed">%1$s नहीं खुल सका। हो सकता है उसे अनइंस्टॉल कर दिया गया हो या उसमें लॉन्चर न हो।</string>
+    <string name="games_in_foreground">अग्रभूमि में</string>
+    <string name="games_delete_profile">प्रोफ़ाइल हटाएं</string>
+    <string name="games_delete_profile_title">यह प्रोफ़ाइल हटाएं?</string>
+    <string name="games_delete_profile_message">%1$s की सहेजी गई सेटिंग हटा दी जाएंगी और गेम डिफ़ॉल्ट मानों पर लौट आएगा। अगली बार गेम खोलने पर प्रोफ़ाइल फिर से बन जाएगी। «कभी ऑप्टिमाइज़ न करें» विकल्प नहीं बदलेगा।</string>
+    <string name="games_delete_profile_confirm">हटाएं</string>
+    <string name="games_delete_profile_busy">%1$s का सत्र सक्रिय है या समाप्त हो रहा है। प्रोफ़ाइल हटाने से पहले सत्र समाप्त करें।</string>
+    <string name="games_profile_deleted">%1$s की प्रोफ़ाइल हटा दी गई।</string>
+    <string name="games_delete_profile_failed">%1$s की प्रोफ़ाइल नहीं हटाई जा सकी।</string>
+    <string name="home_optimize_never">यह गेम «कभी ऑप्टिमाइज़ न करें» पर सेट है। इसे ऑप्टिमाइज़ करने के लिए गेम्स टैब में इसे बंद करें।</string>
+    <string name="profiles_default_title">डिफ़ॉल्ट प्रोफ़ाइल</string>
+    <string name="profiles_default_notice">कोई गेम चयनित नहीं है। ये मान नए गेम्स के लिए टेम्पलेट हैं।</string>
+    <string name="profiles_change_game">अन्य गेम चुनें</string>
+    <string name="profiles_enable_shell">इस विकल्प को सक्षम करने के लिए ADB कनेक्ट करें।</string>
+    <string name="profiles_enable_root">इस विकल्प के लिए इस फ़ोन पर Root पहुंच आवश्यक है।</string>
+    <string name="profiles_enable_unverified">इस फ़ोन पर यह विकल्प सत्यापित नहीं हो सका।</string>
+    <string name="profiles_enable_none">यह विकल्प इस फ़ोन पर उपलब्ध नहीं है।</string>
+    <string name="profiles_network_title">नेटवर्क और फ़ायरवॉल</string>
+    <string name="profiles_network_hint">प्रति-गेम नेटवर्क पहुंच को अवरुद्ध करना फ़ायरवॉल / VPN स्क्रीन में प्रबंधित किया जाता है। यह गेम प्रोफ़ाइल का हिस्सा नहीं है।</string>
+</resources>

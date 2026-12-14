@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">उन्नत सेटिंग्स दिखाएँ</string>
+    <string name="gb2_hide_advanced">उन्नत सेटिंग्स छिपाएँ</string>
+    <string name="gb2_mode_explanation">सामान्य मोड को किसी विशेषाधिकार प्राप्त चैनल की आवश्यकता नहीं होती। ADB TLS और Root केवल स्वतंत्र रूप से अधिकृत होने पर ही काम करते हैं।</string>
+    <string name="gb2_permissions">वैकल्पिक अनुमतियाँ</string>
+    <string name="gb2_assist_title">एक्सेसिबिलिटी नियंत्रण (वैकल्पिक)</string>
+    <string name="gb2_assist_description">मोटर सहायता के लिए फ़्लोटिंग बैक, होम और नोटिफ़िकेशन बटन। ये FPS में सुधार नहीं करते।</string>
+    <string name="gb2_access_enabled">एक्सेसिबिलिटी सेवा सक्रिय है</string>
+    <string name="gb2_access_disabled">एक्सेसिबिलिटी सेवा अक्षम है</string>
+    <string name="gb2_access_limitations">इन नियंत्रणों के लिए आपकी अनुमति आवश्यक है और इन्हें कभी भी छिपाया जा सकता है। किसी भी प्रदर्शन सुविधा के लिए इस पहुंच की आवश्यकता नहीं है।</string>
+    <string name="gb2_access_review">अनुमति और सहमति की समीक्षा करें</string>
+    <string name="gb2_access_open_settings">Android में एक्सेसिबिलिटी कॉन्फ़िगर करें</string>
+    <string name="gb2_assist_show_controls">फ़्लोटिंग बटन दिखाएँ</string>
+    <string name="gb2_access_revoke_consent">सहमति वापस लें और बटन छिपाएँ</string>
+    <string name="gb2_access_disclosure_title">एक्सेसिबिलिटी सहमति</string>
+    <string name="gb2_access_disclosure">GameBooster केवल सहायक फ़्लोटिंग बटन (बैक, होम और नोटिफ़िकेशन) दिखाने के लिए एक्सेसिबिलिटी का अनुरोध करता है। किसी बटन पर टैप करने से वह Android क्रिया होती है। एक्सेसिबिलिटी संवेदनशील है और स्क्रीन पहुंच सक्षम कर सकती है, लेकिन यह सेवा अन्य ऐप्स की सामग्री नहीं पढ़ती, टेक्स्ट या जेस्चर लॉग नहीं करती और इस सेवा के माध्यम से डेटा साझा नहीं करती। आप इसे अस्वीकार कर सकते हैं और GameBooster का उपयोग जारी रख सकते हैं। आप किसी भी समय यहाँ बटन छिपा सकते हैं और Android सेटिंग्स में अनुमति अक्षम कर सकते हैं।</string>
+    <string name="gb2_access_accept">मैं सहमत हूँ; सेटिंग्स खोलें</string>
+    <string name="gb2_access_service_description">वैकल्पिक फ़्लोटिंग सहायक नियंत्रण: बैक, होम और अलर्ट।</string>
+    <string name="common_back">बैक</string>
+    <string name="gb2_assist_home">होम</string>
+    <string name="gb2_assist_notifications">अलर्ट</string>
+    <string name="vpn_error_permission_required">VPN अनुमति आवश्यक है। सेटिंग्स से अनुमति दें।</string>
+    <string name="vpn_error_other_vpn">कोई अन्य VPN सक्रिय है। Shield उपयोग करने से पहले उसे बंद करें।</string>
+    <string name="vpn_error_establish_failed">Android ने फ़ायरवॉल टनल स्थापित करने से इनकार कर दिया।</string>
+    <string name="vpn_error_generic">फ़ायरवॉल शुरू नहीं हो सका।</string>
+</resources>

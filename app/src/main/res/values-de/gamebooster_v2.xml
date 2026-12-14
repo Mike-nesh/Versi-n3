@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Erweiterte Einstellungen anzeigen</string>
+    <string name="gb2_hide_advanced">Erweiterte Einstellungen ausblenden</string>
+    <string name="gb2_mode_explanation">Der Normalmodus benötigt keinen privilegierten Kanal. ADB TLS und Root funktionieren nur nach separater Autorisierung.</string>
+    <string name="gb2_permissions">Optionale Berechtigungen</string>
+    <string name="gb2_assist_title">Bedienungshilfen-Steuerung (optional)</string>
+    <string name="gb2_assist_description">Schwebende Tasten für Zurück, Start und Benachrichtigungen zur motorischen Unterstützung. Sie erhöhen die FPS nicht.</string>
+    <string name="gb2_access_enabled">Bedienungshilfedienst aktiviert</string>
+    <string name="gb2_access_disabled">Bedienungshilfedienst deaktiviert</string>
+    <string name="gb2_access_limitations">Diese Steuerelemente erfordern deine Zustimmung und lassen sich jederzeit ausblenden. Keine Leistungsfunktion benötigt diesen Zugriff.</string>
+    <string name="gb2_access_review">Berechtigung und Zustimmung prüfen</string>
+    <string name="gb2_access_open_settings">Bedienungshilfen in Android öffnen</string>
+    <string name="gb2_assist_show_controls">Schwebende Tasten anzeigen</string>
+    <string name="gb2_access_revoke_consent">Zustimmung widerrufen und Tasten ausblenden</string>
+    <string name="gb2_access_disclosure_title">Zustimmung zur Bedienungshilfe</string>
+    <string name="gb2_access_disclosure">GameBooster fordert die Bedienungshilfe ausschließlich an, um schwebende Hilfstasten einzublenden: Zurück, Start und Benachrichtigungen. Ein Tippen führt die jeweilige Android-Aktion aus. Bedienungshilfen sind sensibel und können Bildschirmzugriff ermöglichen, doch dieser Dienst liest keine Inhalte anderer Apps, protokolliert weder Text noch Gesten und gibt keine Daten weiter. Du kannst ablehnen und GameBooster normal weiternutzen. Du kannst die Tasten hier jederzeit ausblenden und die Berechtigung in den Android-Einstellungen deaktivieren.</string>
+    <string name="gb2_access_accept">Ich stimme zu; Einstellungen öffnen</string>
+    <string name="gb2_access_service_description">Optionale schwebende Hilfstasten: Zurück, Start und Benachrichtigungen.</string>
+    <string name="common_back">Zurück</string>
+    <string name="gb2_assist_home">Start</string>
+    <string name="gb2_assist_notifications">Meldungen</string>
+    <string name="vpn_error_permission_required">VPN-Berechtigung erforderlich. Erteile sie in den Einstellungen.</string>
+    <string name="vpn_error_other_vpn">Ein anderes VPN ist aktiv. Deaktiviere es, bevor du den Schutz nutzt.</string>
+    <string name="vpn_error_establish_failed">Android hat den Aufbau des Firewall-Tunnels abgelehnt.</string>
+    <string name="vpn_error_generic">Die Firewall konnte nicht gestartet werden.</string>
+</resources>

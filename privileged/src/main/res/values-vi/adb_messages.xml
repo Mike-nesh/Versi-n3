@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">Không tìm thấy ghép nối ADB nào đã xác thực. Trước tiên hãy ghép nối thiết bị này bằng mã ghép nối.</string>
+    <string name="adb_blocker_enrollment_window_expired">Cửa sổ ủy quyền TLS ban đầu đã hết hạn. Tạo mã ghép nối mới, ghép nối lại và kết nối trong vòng hai phút.</string>
+    <string name="adb_pairing_requires_android_11">Ghép nối ADB TLS yêu cầu Android 11 trở lên.</string>
+    <string name="adb_pairing_rejected">Android đã từ chối yêu cầu ghép nối ADB.</string>
+    <string name="adb_pairing_error_port_closed">Cổng ghép nối đã đóng. Mở mã ghép nối mới và kiểm tra cổng.</string>
+    <string name="adb_pairing_error_timeout">Android không phản hồi kịp thời. Giữ hộp thoại mã ghép nối luôn mở.</string>
+    <string name="adb_pairing_error_tls_handshake">Bắt tay ADB TLS thất bại, không nhất thiết do mã. Hãy tạo mã ghép nối mới.</string>
+    <string name="adb_pairing_error_eof">Android đã đóng phiên ghép nối. Tạo mã và cổng mới.</string>
+    <string name="adb_pairing_error_code_mismatch">Mã ghép nối không khớp hoặc đã hết hạn.</string>
+    <string name="adb_pairing_error_exchange_failed">Trao đổi khóa ADB bảo mật thất bại (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">Đợi hai giây trước khi thử ghép nối lại.</string>
+    <string name="adb_pairing_error_identity_prep">Không thể chuẩn bị danh tính TLS bảo mật.</string>
+    <string name="adb_pairing_error_generic">Ghép nối ADB bảo mật chưa hoàn tất (%1$s).</string>
+    <string name="adb_connect_requires_android_11">ADB TLS yêu cầu Android 11 trở lên.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">Kênh ADB đã phản hồi nhưng chưa xác nhận được shell UID 2000.</string>
+    <string name="adb_connect_error_port_closed">Cổng kết nối đã đóng hoặc thay đổi. Kiểm tra địa chỉ IP và cổng trong ADB không dây.</string>
+    <string name="adb_connect_error_timeout">Máy chủ ADB không phản hồi kịp thời. Kiểm tra trạng thái ADB không dây.</string>
+    <string name="adb_connect_error_server_identity_changed">Chứng chỉ ADB của thiết bị đã thay đổi. Để bảo mật, hãy ghép nối lại Gamebooster bằng mã mới.</string>
+    <string name="adb_connect_error_tls_rejected">Android đã từ chối liên kết TLS. Xác minh rằng thiết bị này vẫn đang được ghép nối.</string>
+    <string name="adb_connect_error_security">Chứng chỉ máy chủ ADB không được ủy quyền hoặc đã thay đổi. Ghép nối lại trước khi tin cậy.</string>
+    <string name="adb_connect_error_generic">Không thể kết nối tới ADB bảo mật. Xác nhận cổng và trạng thái ADB không dây.</string>
+    <string name="adb_legacy_only_android_7_10">RSA ADB cổ điển chỉ khả dụng trên Android 7–10.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">ADB cổ điển đã phản hồi nhưng chưa xác nhận được shell UID 2000.</string>
+    <string name="adb_legacy_error_port_unavailable">Cổng TCP/IP 5555 không khả dụng.</string>
+    <string name="adb_legacy_error_timeout">ADB cổ điển không phản hồi kịp thời.</string>
+    <string name="adb_legacy_error_rsa_denied">Android không ủy quyền danh tính RSA của Gamebooster.</string>
+    <string name="adb_legacy_error_generic">Không thể xác thực kết nối ADB cổ điển: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">Máy chủ ADB đã ngừng xác nhận shell UID 2000.</string>
+    <string name="adb_recheck_identity_changed">Danh tính máy chủ ADB đã thay đổi. Hãy ghép nối lại.</string>
+    <string name="adb_recheck_channel_lost">Đã mất kênh ADB. Đang thử lại kết nối đã xác thực.</string>
+</resources>

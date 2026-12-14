@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root Motoru</string>
+    <string name="root_engine_description">Root ve tipli RootService işlemleri aracılığıyla genel Root erişimi. Root yalnızca siz doğrulamayı seçtiğinizde istenir.</string>
+    <string name="root_engine_disconnected">ROOT BAĞLI DEĞİL</string>
+    <string name="root_engine_connecting">ROOT BAĞLANIYOR</string>
+    <string name="root_engine_verified">ROOT DOĞRULANDI · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT KULLANILAMIYOR</string>
+    <string name="root_engine_authorization_required">ROOT YETKİSİ GEREKLİ</string>
+    <string name="root_engine_wrong_uid">ROOT REDDEDİLDİ · UID 0 DOĞRULANMADI</string>
+    <string name="root_engine_service_unavailable">ROOT HİZMETİ KULLANILAMIYOR</string>
+    <string name="root_engine_error">ROOT HATASI</string>
+    <string name="root_engine_request">ROOT YETKİSİ İSTE</string>
+    <string name="root_engine_verify">ROOT DOĞRULA</string>
+    <string name="root_engine_release">ROOT OTURUMUNU SERBEST BIRAK</string>
+    <string name="root_engine_uid">Etkin UID</string>
+    <string name="root_engine_provider">Sağlayıcı</string>
+    <string name="root_engine_provider_unknown">Yetkili su sağlayıcısı (tanımlanamadı)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">Doğrulanmış yetenekler</string>
+    <string name="root_engine_capability_uid">UID 0 doğrulandı</string>
+    <string name="root_engine_capability_shell">Root kabuk tanılamaları</string>
+    <string name="root_engine_capability_service">Tipli RootService Binder</string>
+    <string name="root_engine_capability_selinux">SELinux durumu okunabilir</string>
+</resources>

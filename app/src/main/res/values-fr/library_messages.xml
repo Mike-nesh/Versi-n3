@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">Aucune application installée et lançable n\'a été trouvée pour ce paquet.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">Jeu / Application « %1$s » ajouté manuellement à votre bibliothèque.</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">Application « %1$s » retirée de la liste manuelle.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">Accordez l\'Accès aux données d\'utilisation dans Autorisations pour démarrer une session récupérable.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">Le jeu n\'est plus installé ou ne peut pas être ouvert.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">Jeu ouvert. Consultez les réglages confirmés sur l\'écran Accueil.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">Impossible d\'ouvrir le jeu ; une restauration de la session a été tentée.</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">Session terminée. Vérifiez la restauration sur l\'écran Accueil si des réglages restent en attente.</string>
+    <string name="library_message_scanning_game_library_8">Analyse de la bibliothèque de jeux…</string>
+    <string name="library_message_categorized_as_game_9">CLASSÉ COMME JEU</string>
+    <string name="library_message_added_manually_10">AJOUTÉ MANUELLEMENT</string>
+    <string name="library_message_hidden_app_11">APPLICATION MASQUÉE</string>
+    <string name="library_message_hidden_package_12">PAQUET MASQUÉ</string>
+    <plurals name="library_games_ready">
+        <item quantity="one">%1$d jeu prêt dans la bibliothèque.</item>
+        <item quantity="many">%1$d jeux prêts dans la bibliothèque.</item>
+        <item quantity="other">%1$d jeux prêts dans la bibliothèque.</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">Profils réinitialisés. Copie de récupération conservée : %1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">Impossible de récupérer le fichier.</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">Préférences compétitives enregistrées ; les réglages système s\'appliqueront au lancement de %1$s.</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">Préférences d\'économie de batterie enregistrées ; les réglages système s\'appliqueront au lancement de %1$s.</string>
+    <string name="library_message_profile_1_s_selected_22">Profil « %1$s » sélectionné.</string>
+    <string name="library_message_profile_reset_to_default_values_23">Profil réinitialisé aux valeurs par défaut.</string>
+</resources>

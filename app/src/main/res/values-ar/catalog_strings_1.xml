@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">سياسة تردد تعريف Mali بناءً على الأوضاع المعلنة.</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">محوّل تعريف Mali متحقق منه مفقود.</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">الحد الأدنى لتردد GPU</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">devfreq min_freq عند الدرجة الوسطى المعلنة دون تجاوز max_freq؛ يحافظ على الحاكم والحماية الحرارية.</string>
+    <string name="catalog_gpu_profile_104" formatted="false">ملف تعريف GPU</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">الحاكم الحراري msm-adreno-tz وحد أدنى منخفض أو متوسط للتردد حسب الإعداد المسبق ودرجات التعريف.</string>
+    <string name="catalog_cpu_governor_106" formatted="false">حاكم CPU</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: performance أو schedutil، فقط إذا أعلنتهما النواة.</string>
+    <string name="catalog_performance_108" formatted="false">الأداء</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">تحديد أقصى تردد لـ CPU عند 85%</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">cpufreq scaling_max_freq عند الدرجة المتاحة تحت 85%؛ يحترم الحد الأدنى.</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">أولوية CPU والإدخال/الإخراج للعبة</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">renice وionice على العمليات ذات الهوية المتحقق منها؛ يشمل أولوية متوسطة.</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">لقطة الحالة والتراجع المحميان من إعادة استخدام PID مفقودان؛ اكتشاف PID لا يغيّر أولويته.</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">تثبيت نوى CPU الكبيرة/الرئيسية</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">taskset استناداً إلى بنية SoC المتحقق منها.</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">لقطة/استعادة الارتباط لكل خيط وفحص هوية العملية مفقودة.</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">تعزيز uclamp للتطبيق الأمامي</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">cpu.uclamp.min=60% لمجموعة top-app إذا سمح الحد الأقصى، مع لقطة حالة واستعادة. يؤثر على مجموعة المقدمة.</string>
+    <string name="catalog_cpu_profile_120" formatted="false">ملف تعريف CPU</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">خطة ذرية للحاكم والحد الأدنى والأقصى للتردد لكل عنقود؛ تنافسي أو متوازن أو موفر للبطارية حسب درجات التردد الفعلية.</string>
+    <string name="catalog_app_allowlist_122" formatted="false">قائمة التطبيقات المسموح بها</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">إضافة حزمة أو إزالتها من قائمة الاستثناء الدائمة؛ تبقى التطبيقات الأساسية محمية.</string>
+    <string name="catalog_add_124" formatted="false">إضافة</string>
+    <string name="catalog_remove_125" formatted="false">إزالة</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">إسبات التطبيقات المحددة</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">التحكم في حالات الحزم المحددة مع استبعاد التطبيقات الأساسية.</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">لا يستطيع الإيقاف الإجباري استعادة التنفيذ السابق؛ لذا لا يُستخدم كإسبات قابل للعكس.</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">تقليص العمليات المخزنة مؤقتاً</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">يطلب am send-trim-memory من العملية تحرير الذاكرة.</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">لا يمكن استعادة الذاكرة المحررة من لقطة حالة.</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">فئة استعداد التطبيق</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">am get/set-standby-bucket working_set لمستخدم Android الحالي، مع لقطة حالة.</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">مجمّد التطبيقات المخزنة مؤقتاً</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">إعداد مجمّد العمليات حسب إصدار Android.</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">الدعم والتفعيل الفعلي غير متحقق منهما؛ إنشاء مفتاح لا يثبت الدعم.</string>
+    <string name="catalog_background_process_limit_137" formatted="false">حد عمليات الخلفية</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">ActivityManager setProcessLimit مع قراءة تحقق واستعادة.</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">محوّل ActivityManager مع تراجع غير منفّذ.</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">حماية اللعبة من OOM</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">oom_score_adj لكل عملية مع فحص الهوية والقيمة السابقة.</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">التراجع المحمي من إعادة استخدام PID مفقود؛ لا يتم تلقائياً أبداً.</string>
+    <string name="catalog_private_dns_143" formatted="false">DNS الخاص</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare أو Google أو Quad9 أو DoT انتهازي.</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">DoT انتهازي</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">تقييد وصول الشبكة في الخلفية</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">NetworkPolicy لكل UID مع لقطة للسياسة السابقة.</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">الاستعادة المعاملاتية لكل UID مفقودة.</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">تقييد فحص Wi-Fi</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">التحكم في وتيرة فحص Wi-Fi حسب Android.</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">تعطيله لا يقلل البينغ؛ الدعم الفعلي غير متحقق منه.</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">فحص BLE في الخلفية</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">سياسة فحص BLE العامة للنظام.</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">دعم الخدمة والتراجع الفعلي غير متحقق منهما.</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">رتل Wi-Fi</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">إعداد رتل التعريف أو qdisc لواجهة الشبكة الفعلية.</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">لا يوجد محوّل تعريف يدعم لقطة حالة الرتل.</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">توفير طاقة Wi-Fi</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">التحكم عبر nl80211 في توفير طاقة الواجهة.</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">اكتشاف الواجهة ودعم التعريف والتراجع مفقودة؛ لا يُحاكى عبر Settings.</string>
+    <string name="catalog_prioritize_game_traffic_164" formatted="false">إعطاء الأولوية لحركة بيانات اللعبة</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">سياسة حركة بيانات لكل UID على واجهة الشبكة.</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">محوّل QoS لكل UID غير منفّذ.</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">إيقاف التحديثات التلقائية مؤقتاً</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">إعداد مدير التنزيلات أو متجر التطبيقات المعني.</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">لا يوجد تحكم عالمي قابل للعكس لمتاجر الطرف الثالث.</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">مسح ذاكرات المسار وDNS</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">يبطل ذاكرات النواة والمحلل.</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">لا يمكن استعادة المحتويات السابقة؛ معطّل.</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">حماية البطارية الحرجة</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager وحارس الجلسة: يمنع الإعدادات ذات الصلاحيات ويستعيدها عند 15% أو أقل.</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">تكييف الشحن والحرارة</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging وPowerManager.currentThermalStatus.</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">الاستعلام الحالي لا يطبّق ملف شحن؛ التكييف الخاص مفقود.</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">الحماية الحرارية للجلسة</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">حالة حرارة PowerManager: يوقف الإعدادات ويطلب التراجع عند الحالة الشديدة أو أعلى.</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">المستشعرات الحرارية المتاحة</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">يقرأ النوع والحرارة من ما يصل إلى 24 منطقة sysfs متاحة؛ لا يفترض الوصول لكل مستشعر من الشركة المصنّعة.</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">ملف حراري وقائي</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">يخفض FPS عند الحالة الحرارية المتوسطة؛ يستعيد كل شيء عند الحالة الشديدة دون تغيير حمايات الشركة المصنّعة.</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">تحديد تيار الشحن</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" tools:ignore="Typos" formatted="false">POCO X6 23122PCD1G/garnet: constant_charge_current بالميكروأمبير؛ يحدد إلى 1.5 A كحد أقصى دون زيادة القيمة السابقة.</string>
+    <string name="catalog_bypass_charging_186" formatted="false">الشحن التمريري (Bypass)</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">عقدة الطاقة المباشرة للشركة المصنّعة متحقق منها للطراز المحدد بالضبط.</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">لا توجد قائمة سماح للطرازات والعقد المتحقق منها؛ input_suspend لا يثبت الشحن التمريري.</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">ملف الشحن أثناء اللعب</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">يدمج حد تيار 1.5 A مع ملف CPU متوازن؛ يحافظ على حمايات الشركة المصنّعة والحارس الحراري للجلسة.</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">تراكب المقاييس</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">مراقب عائم قابل للضبط: FPS المقاس المتاح، البطارية، الذاكرة العشوائية، حرارة البطارية، وتأخير/تذبذب TCP إلى 1.1.1.1:443.</string>
+    <string name="catalog_fps_193" formatted="false">FPS</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/jitter</string>
+    <string name="catalog_all_196" formatted="false">الكل</string>
+    <string name="catalog_turn_off_197" formatted="false">إيقاف</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">إعداد التراكب</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">يضبط الزاوية وحجم النص واللون؛ يحفظ الإعدادات ويؤكد الخدمة إذا كانت نشطة.</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager は利用できません。</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">以前のサイレントモード状態が不明です。復元は保証できません。</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager は利用できません。</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">以前の状態が不明なため、変更は適用されませんでした。</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">割り込みフィルターを変更できませんでした。</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">すべての通知を許可</string>
+    <string name="legacy_message_priority_only_22" formatted="false">優先のみ</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">アラームのみ</string>
+    <string name="legacy_message_total_silence_24" formatted="false">完全サイレント</string>
+    <string name="legacy_message_unknown_25" formatted="false">不明</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">ホストが空です。</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">ホスト %1$s を名前解決できませんでした。</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP 利用不可。TCP ポート %1$s からも応答がありませんでした。</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">%1$s:%2$s への TCP 接続に失敗しました。</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[通常 #20] シングルゲームモード（画面固定支援）</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState と割り込みブロック</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">ゲーム設定を保存しました。この操作では画面を固定していません。</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[通常 #21] バッテリー残量を確認</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">無効なバッテリー残量が指定されました。</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">バッテリー残量を取得できません。この読み取り値ではブーストを確認または認可できません。</string>
+    <string name="legacy_message_current_battery_1_s_67">現在のバッテリー: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">バッテリー危険低下 (%1$s%%)。この確認だけでは高負荷操作をブロックしません。</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">バッテリー: %1$s%%。この読み取り値では保護確認やブースト認可はできません。</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[通常 #22] 充電とサーマル状態を確認</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">充電中=%1$s、サーマル状態=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[通常 #26] 休憩リマインダーを設定 (%1$s 分)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">セッションサービスに紐づく永続設定とタイマー</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">以前の設定はこのレポートに含まれていません</string>
+</resources>

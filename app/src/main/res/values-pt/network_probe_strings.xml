@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Detecção do backend de rede</string>
+    <string name="probe_none">Nenhum configurado</string>
+    <string name="probe_observed">Observado</string>
+    <string name="probe_authorization">UID do ADB Shell: %1$s. Root verificado: %2$s. UID do Root: %3$s. Caminho do su: %4$s</string>
+    <string name="probe_network_scope">Observações somente leitura para o usuário atual e o canal selecionado. A ajuda de comandos e as versões de binários não estabelecem acesso de gravação ao firewall. O Android pode ocultar as VPNs de outros usuários.</string>
+    <string name="probe_vpn">VPN visível: %1$s. UID do proprietário: %2$s</string>
+    <string name="probe_lockdown">VPN sempre ativa: %1$s. Bloqueio: %2$s</string>
+    <string name="probe_dns">DNS privado ativo: %1$s. Host: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Dados móveis: %2$s</string>
+    <string name="probe_packages">Enumeração de pacotes: %1$s. Total: %2$s. Pacotes do sistema: %3$s</string>
+</resources>

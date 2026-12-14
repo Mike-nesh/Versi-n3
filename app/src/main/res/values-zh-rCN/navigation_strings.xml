@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">请选择一款游戏和访问模式。</string>
+    <string name="state_other">其他</string>
+    <string name="state_active_value">活跃=%1$s</string>
+</resources>

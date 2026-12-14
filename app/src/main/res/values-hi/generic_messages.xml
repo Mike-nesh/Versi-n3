@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_message_generic_android_0" formatted="false">जेनेरिक Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">विशेषाधिकार प्राप्त चैनल मिला (%1$s)। प्रत्येक सेटिंग के लिए संगतता और परिणाम की जांच आवश्यक है।</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">सामान्य मोड सक्रिय है। सिस्टम नियंत्रणों का उपयोग करने के लिए सत्यापित ADB Shell सेटअप और कनेक्ट करें, या स्पष्ट रूप से Root को अधिकृत करें।</string>
+    <string name="generic_message_enabled_through_1_s_3">%1$s के माध्यम से सक्रिय।</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">एक सार्वजनिक API या डायग्नोस्टिक क्षमता उपलब्ध है।</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">ADB Shell कनेक्ट और सत्यापित करें, या स्पष्ट रूप से Root को अधिकृत करें।</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">इस सुविधा के लिए सत्यापित Root पहुंच आवश्यक है।</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">अनुमतियाँ अनुभाग में विशेष अनुमति दें।</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android इस सुविधा के लिए कोई सुरक्षित विधि उपलब्ध नहीं कराता।</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">कोई सत्यापित ADB Shell कनेक्शन उपलब्ध नहीं है।</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">इस डिवाइस पर Root उपलब्ध नहीं है।</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">वर्तमान मोड में कोई सत्यापित विधि उपलब्ध नहीं है।</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">सिस्टम API या सक्रिय विशेषाधिकार प्राप्त चैनल।</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ADB कनेक्शन, प्राधिकरण और सत्यापित शेल UID की जांच करें।</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Root पहुंच सत्यापित करें।</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">विशेष अनुमति जांचें।</string>
+    <string name="generic_message_not_applicable_17" formatted="false">लागू नहीं।</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB पेयरिंग, TLS पहचान और शेल UID सत्यापन की जांच करें।</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">su बाइनरी और uid=0 की जांच करें।</string>
+    <string name="generic_message_verification_pending_20" formatted="false">सत्यापन लंबित है।</string>
+</resources>

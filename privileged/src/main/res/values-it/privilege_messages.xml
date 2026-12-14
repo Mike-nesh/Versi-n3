@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Il binario su non è stato trovato nel PATH di sistema.</string>
+    <string name="root_probe_1">Il binario su esiste, ma l\'accesso è stato negato o la richiesta è scaduta.</string>
+    <string name="root_probe_2">Root disponibile (UID 0).</string>
+    <string name="root_probe_3">Il comando ha restituito l\'UID effettivo %1$d.</string>
+    <string name="root_probe_4">La shell Root ha verificato UID 0, ma il RootService Binder tipizzato non lo ha verificato.</string>
+    <string name="root_engine_not_requested">Root non è stato richiesto.</string>
+    <string name="root_engine_verifying">Verifica dell\'autorizzazione Root e dell\'UID 0 in corso.</string>
+    <string name="root_engine_released">Sessione Root rilasciata.</string>
+    <string name="root_engine_release_cancelled">Rilascio della sessione Root annullato prima della conferma.</string>
+    <string name="root_engine_release_failed">Impossibile confermare il rilascio della sessione Root.</string>
+    <string name="root_engine_verification_cancelled">Verifica Root annullata.</string>
+    <string name="root_engine_verification_failed">Verifica Root non riuscita.</string>
+    <string name="root_engine_invalid_timeout">Il timeout del comando Root è fuori dall\'intervallo consentito.</string>
+    <string name="root_engine_operation_not_allowed">L\'operazione non fa parte del catalogo Root tipizzato.</string>
+    <string name="integrity_0">Comando vuoto.</string>
+    <string name="integrity_1">Il comando prende di mira i file di gioco in %1$s.</string>
+    <string name="integrity_2">Il comando contiene l\'operazione vietata %1$s.</string>
+    <string name="integrity_3">Il comando lascia intatti i file di gioco e i meccanismi di iniezione.</string>
+    <string name="integrity_4">Pacchetto di destinazione vuoto.</string>
+    <string name="integrity_5">GameBooster non può prendere di mira se stesso con operazioni distruttive.</string>
+    <string name="integrity_6">Pacchetto di destinazione valido.</string>
+    <string name="command_result_0">Timeout dopo %1$s ms</string>
+    <string name="command_result_1">Codice di uscita %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">Tắt tiếng ứng dụng đã chọn</string>
+    <string name="cat_title_pause_account_sync" formatted="false">Tạm dừng đồng bộ tài khoản</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">Ưu tiên lưu lượng trò chơi</string>
+    <string name="catalog_mute_5m_257" formatted="false">5 phút</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 phút</string>
+    <string name="catalog_mute_30m_259" formatted="false">30 phút</string>
+    <string name="catalog_mute_60m_260" formatted="false">60 phút</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">Tối đa 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">Tối đa 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">Mức 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">Mức 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">Mức 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">Tác vụ một lần: bộ nhớ đệm đã xóa hoặc bảo trì hệ thống không thể hoàn tác bằng bản lưu.</string>
+    <string name="catalog_reset_269" formatted="false">Mặc định</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">Trình điều khiển ANGLE</string>
+    <string name="catalog_native_gl_272" formatted="false">Trình điều khiển GL gốc</string>
+    <string name="catalog_system_default_opt_273" formatted="false">Mặc định hệ thống</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">Ưu tiên RAM (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">Cân bằng (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">Ưu tiên ZRAM (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">Không làm phiền hẹn giờ</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">Bật quy tắc 30, 60 hoặc 120 phút và khôi phục khi thoát.</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">Gia hạn Không làm phiền 5 phút</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">Lưu tùy chọn giữ yên lặng thêm 5 phút sau khi thoát trò chơi.</string>
+    <string name="catalog_query_game_manager_292" formatted="false">Kiểm tra GameManager (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">Đọc chế độ GameManager Android 12+ mà không chỉnh sửa hệ thống.</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">Toàn màn hình ứng dụng</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">Ẩn thanh hệ thống bên trong Game Booster qua WindowInsetsController.</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">Dọn ứng dụng nền nhàn rỗi</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">Gọi killBackgroundProcesses đồng thời giữ nguyên danh sách ngoại lệ và game.</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">Bảo vệ phiên hoạt động</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">Kiểm tra miễn trừ tối ưu hóa pin để dịch vụ không bị hệ thống tắt.</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">Lịch sử phiên và chỉ số</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">Đọc nhật ký tối ưu và bản sao lưu đã lưu mà không sửa phần cứng.</string>
+    <string name="catalog_before_after_delta_302" formatted="false">So sánh trước / sau tối ưu</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">So sánh giá trị gốc đã lưu với trạng thái thiết bị hiện tại.</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">Điều chỉnh mật độ DPI</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">Áp dụng wm density 90%/85%/mặc định theo mật độ vật lý.</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">Toàn màn hình hệ thống (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Dùng policy_control trên Android 7–10 (Android 11+ đã gỡ bỏ).</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">Tỷ lệ 75% + 90 FPS</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">Áp dụng game_overlay tỷ lệ 0.75 và giới hạn 90 FPS.</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">Trình điều khiển đồ họa ANGLE</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">Cấu hình angle_gl_driver_selection cho trò chơi đã chọn.</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">Tỷ lệ hoạt ảnh 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">Đặt tỷ lệ hoạt ảnh cửa sổ và chuyển cảnh về 0.5x.</string>
+    <string name="catalog_global_animations_off_314" formatted="false">Tắt hoạt ảnh hệ thống (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">Đặt cả 3 tỷ lệ hoạt ảnh về 0.0x kèm khôi phục.</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">Xóa bộ nhớ đệm mã và shader game</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">Xóa tệp code_cache tạm của gói đã chọn qua ADB hoặc Root.</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">Giới hạn độ sáng thủ công</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">Tắt độ sáng thích ứng và giới hạn ở mức 50%, 75% hoặc 100%.</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">Kéo dài thời gian tắt màn hình (10p)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">Đặt screen_off_timeout thành 600.000 ms kèm hoàn tác.</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">Miễn trừ trò chơi khỏi Doze</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">Tạm thời thêm trò chơi vào deviceidle whitelist và gỡ khi hoàn tác.</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">Hạ mức chờ ứng dụng nền</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">Đưa gói ứng dụng nền đã chọn vào nhóm chờ Rare (40).</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">Nâng mức xung nhịp CPU tối thiểu 60%</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">Áp dụng mức 60% cho scaling_min_freq kèm sao lưu hoàn tác.</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">Mức sàn top-app uclamp (60%)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">Đặt cpu.uclamp.min thành 60.00 nếu uclamp.max cho phép.</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">Nén ZRAM LZ4 độ trễ thấp</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">Kiểm tra zram0 comp_algorithm và áp dụng lz4 nếu nhân cho phép.</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">Điều chỉnh vm.swappiness</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">Cập nhật /proc/sys/vm/swappiness kèm sao lưu hoàn tác.</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">Đặt vfs_cache_pressure thành 50</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">Đặt vfs_cache_pressure thành 50 để giữ bộ đệm hệ thống tệp.</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">Tinh chỉnh tỷ lệ dirty VM (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">Đặt dirty_ratio=15 và dirty_background_ratio=5 kèm hoàn tác.</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">Giải phóng bộ đệm trang sạch</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">Ghi 1 vào /proc/sys/vm/drop_caches qua daemon Root.</string>
+    <string name="catalog_io_scheduler_340" formatted="false">Bộ lập lịch I/O lưu trữ</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">Áp dụng bộ lập lịch khối được hỗ trợ kèm bản sao lưu.</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">Đọc trước bộ nhớ (KB)</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">Đặt queue/read_ahead_kb thành 256, 512 hoặc 1024 KB.</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">Tăng hàng đợi yêu cầu I/O (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">Đặt queue/nr_requests thành 256 trên bộ nhớ vật lý.</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">Giảm chi phí thống kê iostats</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">Ghi 0 vào queue/iostats của bộ nhớ vật lý.</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">Kiểm soát tắc nghẽn TCP</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">Áp dụng thuật toán BBR hoặc CUBIC được nhân hỗ trợ.</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">Chế độ TCP độ trễ thấp</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">Ghi 1 vào /proc/sys/net/ipv4/tcp_low_latency nếu khả dụng.</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">Bật TCP Fast Open (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">Bật Fast Open trong /proc/sys/net/ipv4/tcp_fastopen.</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">Bật dấu thời gian TCP chính xác</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">Ghi 1 vào tcp_timestamps để theo dõi RTT chính xác.</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">Bật khôi phục TCP SACK &amp; DSACK</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">Đảm bảo tcp_sack=1 và tcp_dsack=1 kèm hoàn tác.</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">Giảm đệm TCP chưa gửi (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">Đặt tcp_notsent_lowat thành 16384 byte kèm sao lưu.</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">Giảm log printk của nhân</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">Đặt /proc/sys/kernel/printk thành \'3 4 1 3\' kèm hoàn tác.</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">Tự khởi động lại khi kernel panic (5s)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">Đặt /proc/sys/kernel/panic thành 5 giây.</string>
+    <string name="catalog_airplane_settings_364" formatted="false">Mở cài đặt chế độ máy bay</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">Mở trực tiếp màn hình chế độ máy bay của Android.</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Tỷ lệ kết xuất trò chơi Root</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">Áp dụng tỷ lệ game_overlay 100%, 85% hoặc 75%.</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">Đóng băng / hạn chế ứng dụng nền nặng</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">Hạn chế hoặc đóng băng ứng dụng nền qua AppOps hoặc daemon.</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Hồ sơ mạng Root độ trễ thấp</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">Kết hợp TCP Fast Open, giảm đệm và QoS DSCP cho UID trò chơi.</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">Không khả dụng: Android giới hạn hoặc đã gỡ API hệ thống này.</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">Bị chặn vì an toàn phần cứng: tránh mất ổn định nhân hoặc quá nhiệt.</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">Đã bật mặc định hoặc được thay bằng tính năng hợp nhất (#16, #76, #153).</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">Chặn cuộc gọi không ưu tiên</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">Ẩn cửa sổ bật lên khi phát</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">Tốc độ hoạt ảnh ứng dụng</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">Kết xuất GPU giao diện</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">Giới hạn tiến trình (Chế độ thường)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">Báo cáo GameState Android 13</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">Giao diện tối OLED thuần</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">Chế độ HUD thu gọn</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">Dọn bộ đệm sau khi tăng tốc</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">Tắt chấm điểm mạng nền</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">Lớp Vulkan theo gói</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">Ép tăng tốc GPU 2D</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">Tắt lớp phủ phần cứng</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">Pin thích ứng cho trò chơi</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">Ưu tiên codec Bluetooth trễ thấp</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">Thời gian kết hợp SurfaceFlinger</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: giảm bóp hiệu năng Joyose</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: hồ sơ Powerkeeper</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: giảm bóp GOS</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">Bắt buộc bật nhân Prime/Big</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">Tiết kiệm nhân hiệu suất thấp</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">Thay đổi kích thước ZRAM 4 GB</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">Nén phân mảnh bộ nhớ nhân</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">Chỉnh ngưỡng LMK minfree</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">Thay đổi ngưỡng nhiệt độ</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">Backpressure GPU SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">Latch unsignaled SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">Độ lệch pha VSync SurfaceFlinger</string>
+</resources>

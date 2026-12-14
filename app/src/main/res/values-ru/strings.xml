@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Поверх других приложений</string>
+    <string name="permission_overlay_description">Требуется только для плавающего оверлея мониторинга. Никогда не включается без вашего действия.</string>
+    <string name="permission_usage_access_title">Доступ к статистике использования</string>
+    <string name="permission_usage_access_description">Требуется только для определения активной игры на переднем плане.</string>
+    <string name="permission_dnd_title">Доступ к «Не беспокоить»</string>
+    <string name="permission_dnd_description">Требуется только если вы решите включать «Не беспокоить» во время сессии.</string>
+    <string name="overlay_notification_title">Плавающий монитор активен</string>
+    <string name="overlay_notification_text">Монитор сессии активен. Показатели зависят от доступных разрешений и датчиков.</string>
+    <string name="overlay_notification_stop">Остановить</string>
+    <string name="overlay_notification_channel_name">Плавающий монитор</string>
+    <string name="overlay_notification_channel_description">Постоянное уведомление монитора производительности.</string>
+    <string name="controls_activate">Активировать</string>
+    <string name="controls_failed">Ошибка</string>
+    <string name="controls_requirement">Требование</string>
+    <string name="controls_working">Выполняется…</string>
+    <string name="controls_unlock_vip_ad">Открыть VIP за просмотр рекламы</string>
+    <string name="screen_watch_ad_hour">Смотреть рекламу (+ время VIP)</string>
+    <string name="permission_battery_opt_title">Батарея без ограничений / фон</string>
+    <string name="permission_battery_opt_description">Не позволяет MIUI/HyperOS, OneUI, ColorOS и EMUI завершать локальный VPN-брандмауэр или беспроводную сессию ADB во время игры.</string>
+    <string name="diag_oem_keepalive_hint">Агрессивные энергосберегающие оболочки (MIUI/HyperOS, OneUI, ColorOS, EMUI) могут остановить VPN-брандмауэр или ADB-сессию в игре. Исключите Game Booster из оптимизации батареи.</string>
+    <string name="diag_battery_opt_action">Разрешить без ограничений</string>
+    <string name="diag_battery_opt_exempt">Без ограничений</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">ネットワークバックエンド検出</string>
+    <string name="probe_none">未設定</string>
+    <string name="probe_observed">観測済み</string>
+    <string name="probe_authorization">ADB シェル UID: %1$s。Root 確認済み: %2$s。Root UID: %3$s。su パス: %4$s</string>
+    <string name="probe_network_scope">現在のユーザーと選択済みチャネルに対する読み取り専用の観測です。コマンドヘルプやバイナリバージョンはファイアウォール書き込み権限を証明しません。Android は他ユーザーの VPN を非表示にする場合があります。</string>
+    <string name="probe_vpn">可視 VPN: %1$s。所有者 UID: %2$s</string>
+    <string name="probe_lockdown">常時接続 VPN: %1$s。ロックダウン: %2$s</string>
+    <string name="probe_dns">有効なプライベート DNS: %1$s。ホスト名: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s。モバイルデータ: %2$s</string>
+    <string name="probe_packages">パッケージ列挙: %1$s。合計: %2$s。システムパッケージ: %3$s</string>
+</resources>

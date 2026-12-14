@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">अधिकतम संचित VIP: 24 घंटे।</string>
+    <string name="gb3_vip_watch_2h">विज्ञापन देखें और 2 VIP घंटे अनलॉक करें</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">एक सत्यापित पुरस्कृत विज्ञापन 2 VIP घंटे जोड़ता है। सीमा: प्रतिदिन %1$d विज्ञापन और अधिकतम 24 संचित घंटे। सर्वर द्वारा इनाम की पुष्टि आवश्यक है।</string>
+    <string name="gb3_vip_active_message">VIP सक्रिय है। प्रत्येक सत्यापित विज्ञापन 2 घंटे जोड़ता है, अधिकतम 24 घंटे के बैलेंस तक।</string>
+    <string name="gb3_vip_inactive_message">सर्वर से पुष्टि होने पर 2 VIP घंटे अनलॉक करने के लिए स्वैच्छिक विज्ञापन देखें।</string>
+    <string name="gb3_vip_expired_label">VIP समाप्त</string>
+    <string name="gb3_vip_expired_message">VIP समय समाप्त हो गया है। कोई सक्रिय बैलेंस शेष नहीं है।</string>
+    <string name="gb3_vip_cap_reached">पूरे 2 घंटे के इनाम के लिए पर्याप्त जगह नहीं है। बैलेंस सीमा: 24 घंटे।</string>
+    <string name="gb3_vip_reward_confirmed">पुष्ट इनाम: 2 VIP घंटे जोड़े गए।</string>
+    <string name="gb3_vip_ad_closed_without_reward">इनाम मिलने से पहले ही विज्ञापन बंद कर दिया गया। कोई VIP समय नहीं जोड़ा गया।</string>
+    <string name="gb3_focus_title">कोई व्यवधान नहीं</string>
+    <string name="gb3_focus_subtitle">गेम के दौरान Do Not Disturb सक्रिय करें; Android अनुमति आवश्यक है।</string>
+    <string name="gb3_shield_title">स्वचालित गेम शील्ड (VIP)</string>
+    <string name="gb3_shield_subtitle">गेम शुरू होने पर Shield में चुने गए ऐप्स की नेटवर्क पहुंच ब्लॉक करें। पहले VPN को अधिकृत करें।</string>
+    <string name="gb3_focus_not_allowed">कोई व्यवधान नहीं: अनुमतियाँ अनुभाग में जाकर Do Not Disturb की अनुमति दें।</string>
+    <string name="gb3_shield_unavailable">गेम शील्ड: पहले Shield खोलें, ऐप्स चुनें और VPN को अधिकृत करें।</string>
+    <string name="gb3_shield_requested">गेम शील्ड: चयनित ऐप्स के लिए स्वचालित अवरोधन का अनुरोध किया गया।</string>
+    <string name="gb3_focus_applied">कोई व्यवधान नहीं: Do Not Disturb सक्रिय और सत्यापित हो गया।</string>
+    <string name="gb3_session_auto_note">गेम सत्र समाप्त होने का पता चलने पर अस्थायी सत्र परिवर्तन बहाल हो जाते हैं। यदि आवश्यक हो, तो «सभी बहाल करें» का उपयोग करें।</string>
+</resources>

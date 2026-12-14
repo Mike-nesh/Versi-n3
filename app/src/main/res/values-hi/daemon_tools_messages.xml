@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">डेमन टूल</string>
+    <string name="daemon_tools_title">डेटा वाले कमांड</string>
+    <string name="daemon_tools_subtitle">नेटिव डेमन को डेटा वाले कमांड भेजें और उसका उत्तर पढ़ें: गेमपैड, वर्चुअल टच, ऑडियो, नेटवर्क, फ़्रेम रेट और बहुत कुछ। कंट्रोल कमांड के लिए Root डेमन चाहिए।</string>
+    <string name="daemon_tools_send">भेजें</string>
+    <string name="daemon_tools_sending">भेजा जा रहा है…</string>
+    <string name="daemon_tools_invalid">फ़ील्ड जाँचें: उनमें ; या = नहीं हो सकता और पूरा कमांड 256 बाइट में समाना चाहिए।</string>
+    <string name="daemon_tools_rejected">डेमन ने कमांड अस्वीकार किया: %1$s</string>
+    <string name="daemon_tools_error">डेमन से संपर्क नहीं हो सका (%1$s)</string>
+</resources>

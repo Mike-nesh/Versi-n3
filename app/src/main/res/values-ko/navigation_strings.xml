@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">게임과 접근 모드를 선택하세요.</string>
+    <string name="state_other">기타</string>
+    <string name="state_active_value">활성=%1$s</string>
+</resources>

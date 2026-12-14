@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="verification_verified">Aplicado y verificado</string>
+    <string name="verification_unconfirmed">Aplicado sin confirmación</string>
+    <string name="verification_failed">Verificación fallida</string>
+    <string name="verification_unsupported">No compatible en este dispositivo</string>
+    <string name="verification_vip">Requiere VIP activo</string>
+    <string name="verification_shell">Requiere un canal ADB Shell verificado</string>
+    <string name="verification_root">Requiere Root activo</string>
+    <string name="verification_denied">Autorización denegada</string>
+    <string name="verification_rollback_pending">Confirmación o reversión pendiente</string>
+    <string name="verification_rollback_failed">Fallo al restaurar valor previo</string>
+    <string name="verification_unverified">Sin verificar</string>
+    <string name="verification_not_applicable">No aplicable</string>
+</resources>

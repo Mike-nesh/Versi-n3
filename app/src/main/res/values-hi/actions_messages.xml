@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">अनुमत ऐप्स की सूची</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit और उसके बाद रीडबैक सत्यापन</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">पहले कोई गेम प्रोफ़ाइल चुनें और सहेजें।</string>
+    <string name="actions_message_configure_profile_3" formatted="false">प्रोफ़ाइल कॉन्फ़िगर करें</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">प्रीसेट सहेजा गया। चयनित मोड के साथ सत्र शुरू होने पर यह लागू होगा।</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nकॉन्फ़िगरेशन सहेजा गया। विशेषाधिकार प्राप्त सेटिंग्स अभी लागू नहीं की गई हैं। तापमान प्रीसेट वर्तमान रीडिंग का उपयोग करता है।</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">ज्ञात रिकॉर्डिंग ऐप्स को सुरक्षित रखें</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">स्थायी अपवर्जन सूची। रिकॉर्डिंग जारी रहती है।</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">लंबित रिकवरी जर्नल: %1$s। सत्र समाप्त होने पर सेवा सेटिंग्स बहाल करती है और स्टार्टअप पर पुनः प्रयास करती है। फ़ोर्स-स्टॉप करने से बहाली में देरी हो सकती है।</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">आवश्यक सुरक्षा उपाय सक्रिय हैं। सक्षम किए गए बदलाव स्नैपशॉट, रीडबैक और रिकवरी का उपयोग करते हैं। ये सुरक्षा हर मोड में लागू होती हैं।</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">सेटिंग्स खुल गई हैं। आप एयरप्लेन मोड मैन्युअल रूप से बदल सकते हैं। GameBooster ने इसे नहीं बदला है और इसे स्वचालित रूप से बहाल नहीं करेगा।</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Android थर्मल स्थिति: %1$s। "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">सत्र सुरक्षा का मूल्यांकन कर लिया गया है। रिकवरी रिपोर्ट देखें।</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">एकल रीडिंग। यह CPU तापमान नहीं मापती और न ही सुधार सिद्ध करती है।</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">सक्रिय नेटवर्क पढ़ा नहीं जा सका।</string>
+    <string name="actions_message_mobile_15" formatted="false">मोबाइल डेटा</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"ट्रांसपोर्ट=%1$s; इंटरनेट=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">सत्यापित=%1$s। इससे पिंग (ping) नहीं मापा जाता।</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">उपयोग पहुंच=%1$s; परेशान न करें=%2$s; ओवरले=%3$s। कोई अनुमति या Root पहुंच नहीं मांगी गई।</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"इंस्टॉल=सही; लॉन्च योग्य=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">गेम श्रेणी=%1$s। यह श्रेणी Game Mode समर्थन की गारंटी नहीं देती।</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">अज्ञात डायग्नोस्टिक।</string>
+    <string name="actions_message_catalog_query_22" formatted="false">कैटलॉग क्वेरी</string>
+    <string name="actions_message_public_android_api_23" formatted="false">सार्वजनिक Android API</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">कॉन्फ़िगरेशन परिवर्तन की पुष्टि नहीं हो सकी।</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">ओवरले रोकें</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop और सेवा पुष्टि</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">ओवरले अनुमति</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">अनुमति दें और पुनः लागू करने का प्रयास करें।</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">ओवरले कॉन्फ़िगरेशन सहेजा नहीं जा सका।</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">ओवरले कॉन्फ़िगर करें</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">प्राथमिकताएँ और OverlayService पुष्टि</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS केवल तभी दिखाया जाता है जब मापा गया डेटा उपलब्ध हो। नेटवर्क रीडिंग गेम सर्वर को नहीं, बल्कि 1.1.1.1:443 पर TCP कनेक्शन को मापती है।</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">पूर्ण निजी DNS स्थिति पढ़ी नहीं जा सकी। सेटिंग्स में कोई बदलाव नहीं किया गया।</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Settings.Global.%1$s पढ़ा नहीं जा सका।</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Settings.Global से पढ़ें।</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">\'unknown\' मोड एक मान्य लक्ष्य नहीं है।</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">निजी DNS के लिए एक पूर्ण डोमेन नाम (FQDN) दर्ज करें, जैसे dns.example.com।</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">पिछले होस्टनाम को सुरक्षित रूप से बहाल नहीं किया जा सकता।</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Settings.Global को बदलने के लिए सत्यापित Root पहुंच आवश्यक है।</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Settings.Global को बहाल करने के लिए सत्यापित Root पहुंच आवश्यक है।</string>
+</resources>

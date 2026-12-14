@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">永不最佳化</string>
+    <string name="games_never_optimize_hint">依原樣啟動此遊戲，不變更任何系統設定。</string>
+    <string name="games_profile">遊戲設定檔</string>
+    <string name="games_launched_plain">因「永不最佳化」已開啟，遊戲未經最佳化直接啟動。</string>
+    <string name="games_never_optimize_failed">無法儲存「永不最佳化」選項。</string>
+    <string name="games_open_game">開啟遊戲</string>
+    <string name="games_open_failed">無法開啟 %1$s。它可能已被解除安裝或沒有啟動入口。</string>
+    <string name="games_in_foreground">前景執行中</string>
+    <string name="games_delete_profile">刪除設定檔</string>
+    <string name="games_delete_profile_title">要刪除此設定檔嗎？</string>
+    <string name="games_delete_profile_message">%1$s 已儲存的設定將被刪除，遊戲會恢復為預設值。下次開啟遊戲時會重新建立設定檔。「永不最佳化」選項不會變更。</string>
+    <string name="games_delete_profile_confirm">刪除</string>
+    <string name="games_delete_profile_busy">%1$s 有進行中或正在結束的工作階段。請先結束工作階段，再刪除其設定檔。</string>
+    <string name="games_profile_deleted">已刪除 %1$s 的設定檔。</string>
+    <string name="games_delete_profile_failed">無法刪除 %1$s 的設定檔。</string>
+    <string name="home_optimize_never">此遊戲已設為「永不最佳化」。若要最佳化，請在「遊戲」分頁中關閉該選項。</string>
+    <string name="profiles_default_title">預設設定檔</string>
+    <string name="profiles_default_notice">未選取任何遊戲。這些數值是新遊戲的範本。</string>
+    <string name="profiles_change_game">選擇其他遊戲</string>
+    <string name="profiles_enable_shell">連接 ADB 以啟用此選項。</string>
+    <string name="profiles_enable_root">此選項需要本手機上的 Root 存取權限。</string>
+    <string name="profiles_enable_unverified">無法在此手機上驗證此選項。</string>
+    <string name="profiles_enable_none">此選項不適用於本手機。</string>
+    <string name="profiles_network_title">網路與防火牆</string>
+    <string name="profiles_network_hint">各遊戲的網路存取封鎖是在「防火牆 / VPN」畫面中管理，並不屬於遊戲設定檔的一部分。</string>
+</resources>

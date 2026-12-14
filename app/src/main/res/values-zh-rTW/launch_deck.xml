@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">遊戲大廳</string>
+    <string name="deck_pick">從您的媒體庫選擇一款遊戲以準備工作階段。</string>
+    <string name="deck_ready">調整您的工作階段設定，然後啟動遊戲。</string>
+</resources>

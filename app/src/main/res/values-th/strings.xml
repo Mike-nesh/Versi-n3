@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">แสดงทับแอปอื่น</string>
+    <string name="permission_overlay_description">จำเป็นเฉพาะสำหรับโอเวอร์เลย์ตรวจสอบแบบลอยเท่านั้น จะไม่เปิดใช้โดยไม่มีคำสั่งจากคุณ</string>
+    <string name="permission_usage_access_title">การเข้าถึงการใช้งาน</string>
+    <string name="permission_usage_access_description">จำเป็นเฉพาะสำหรับตรวจจับว่าเกมใดอยู่เบื้องหน้า</string>
+    <string name="permission_dnd_title">สิทธิ์เข้าถึงโหมดห้ามรบกวน</string>
+    <string name="permission_dnd_description">จำเป็นเฉพาะเมื่อคุณเลือกเปิดโหมดห้ามรบกวนระหว่างเซสชัน</string>
+    <string name="overlay_notification_title">ตัวตรวจสอบแบบลอยกำลังทำงาน</string>
+    <string name="overlay_notification_text">ตัวตรวจสอบเซสชันกำลังทำงาน ตัวเลขขึ้นอยู่กับสิทธิ์และแหล่งข้อมูลที่ใช้ได้</string>
+    <string name="overlay_notification_stop">หยุด</string>
+    <string name="overlay_notification_channel_name">ตัวตรวจสอบแบบลอย</string>
+    <string name="overlay_notification_channel_description">การแจ้งเตือนต่อเนื่องของตัวตรวจสอบประสิทธิภาพ</string>
+    <string name="controls_activate">เปิดใช้งาน</string>
+    <string name="controls_failed">ล้มเหลว</string>
+    <string name="controls_requirement">ข้อกำหนด</string>
+    <string name="controls_working">กำลังทำงาน…</string>
+    <string name="controls_unlock_vip_ad">ปลดล็อก VIP ด้วยการดูโฆษณา</string>
+    <string name="screen_watch_ad_hour">ดูโฆษณา (+ เวลา VIP)</string>
+    <string name="permission_battery_opt_title">แบตเตอรี่ไม่จำกัด / ทำงานต่อเนื่อง</string>
+    <string name="permission_battery_opt_description">ป้องกันไม่ให้ MIUI/HyperOS, OneUI, ColorOS หรือ EMUI ปิดไฟร์วอลล์ VPN ในเครื่องหรือเซสชัน ADB ไร้สายระหว่างเล่นเกม</string>
+    <string name="diag_oem_keepalive_hint">ระบบจัดการแบตเตอรี่เชิงรุก (MIUI/HyperOS, OneUI, ColorOS, EMUI) อาจปิดไฟร์วอลล์ VPN หรือเซสชัน ADB ระหว่างเล่นเกม โปรดยกเว้น Game Booster จากการประหยัดแบตเตอรี่</string>
+    <string name="diag_battery_opt_action">อนุญาตแบบไม่จำกัด</string>
+    <string name="diag_battery_opt_exempt">ไม่จำกัด</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">正在等待下一個溫控餘量取樣間隔。</string>
+    <string name="platform_adpf_title">此應用程式的 ADPF</string>
+    <string name="platform_freezer_title">凍結器 (Freezer) 偵測</string>
+    <string name="platform_oem_title">OEM 充電與旁路供電偵測</string>
+    <string name="platform_scope">在通道 %1$s 上觀察到的平台能力</string>
+    <string name="platform_game">GameBooster 遊戲模式：%1$s。其他套件的支援性需逐款遊戲檢查。</string>
+    <string name="platform_adpf">ADPF 偏好提示速率 (ns)：%1$s。此 API 僅針對呼叫端應用程式。</string>
+    <string name="platform_thermal">溫控餘量：%1$s。溫控狀態：%2$s</string>
+    <string name="platform_dns_freezer">私人 DNS 設定：%1$s。快取應用程式凍結器設定：%2$s</string>
+    <string name="platform_candidates">核心與 OEM 候選節點。可讀或可寫節點並不代表已驗證充電旁路或授權變更。</string>
+    <string name="platform_node">%1$s — %2$s。讀取數值：%3$s。回報寫入權限：%4$s</string>
+    <string name="platform_root">Root 實作：%1$s。版本證據：%2$s</string>
+    <string name="compat_gate_title">相容性檢查</string>
+    <string name="compat_gate_unknown">無法驗證該操作或裝置能力。</string>
+    <string name="compat_gate_channel">所選通道無法使用或其 UID 已變更。請重新授權。</string>
+    <string name="compat_gate_permission">套用前請先授予此功能所需的權限。</string>
+    <string name="compat_gate_selection">此裝置未宣告所要求的數值。</string>
+</resources>

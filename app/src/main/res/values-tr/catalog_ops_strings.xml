@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">Seçili uygulamaları sessize al</string>
+    <string name="cat_title_pause_account_sync" formatted="false">Hesap eşitlemesini duraklat</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">Oyun trafiğine öncelik ver</string>
+    <string name="catalog_mute_5m_257" formatted="false">5 dk</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 dk</string>
+    <string name="catalog_mute_30m_259" formatted="false">30 dk</string>
+    <string name="catalog_mute_60m_260" formatted="false">60 dk</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">En fazla 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">En fazla 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">Seviye 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">Seviye 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">Seviye 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">Tek seferlik işlem: temizlenen önbellek veya bakım değişiklikleri anlık görüntüyle geri alınamaz.</string>
+    <string name="catalog_reset_269" formatted="false">Varsayılan</string>
+    <string name="catalog_value_90_270" formatted="false">%90</string>
+    <string name="catalog_angle_271" formatted="false">ANGLE sürücüsü</string>
+    <string name="catalog_native_gl_272" formatted="false">Yerel GL sürücüsü</string>
+    <string name="catalog_system_default_opt_273" formatted="false">Sistem varsayılanı</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">RAM Odaklı (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">Dengeli (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">ZRAM Yoğun (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">Zamanlı Rahatsız Etmeyin</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">30, 60 veya 120 dk oturum kuralı açılır ve çıkışta geri alınır.</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">Oturum sonrası 5 dk uzat</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">Çıkıştan sonra bildirimsiz 5 dk bekleme tercihini kaydeder.</string>
+    <string name="catalog_query_game_manager_292" formatted="false">GameManager Sorgula (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">Android 12+ GameManager durumunu ayar değiştirmeden okur.</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">Tam ekran uygulama çubukları</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">Uygulama içinde sistem çubuklarını gizlemeyi açar/kapatır.</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">Arka plandaki boş uygulamaları temizle</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">İzin listesini ve aktif oyunu koruyarak arka plan işlemlerini sonlandırır.</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">Etkin oturum koruması</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">Arka planda kapanmayı önlemek için pil optimizasyon muafiyetini doğrular.</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">Oturum geçmişi ölçümleri</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">Donanımı değiştirmeden kayıtlı oturum geçmişini okur.</string>
+    <string name="catalog_before_after_delta_302" formatted="false">Boost öncesi / sonrası farkı</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">Kaydedilen başlangıç değerlerini mevcut durumla karşılaştırır.</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">Orantılı DPI yoğunluğu ayarı</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">Fiziksel DPI üzerinden wm density %90/%85 uygular ve geri alır.</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">Sistem tam ekran (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Android 7–10 sürümlerinde policy_control kullanır.</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">%75 ölçek + 90 FPS</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">game_overlay 0.75 ölçek ve 90 FPS sınırını uygular.</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">Uygulamaya özel ANGLE sürücüsü</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">Seçili oyun için angle_gl_driver_selection ayarlar.</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">Sistem animasyon ölçeği 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">Pencere ve geçiş animasyonlarını 0.5x yapar ve geri alır.</string>
+    <string name="catalog_global_animations_off_314" formatted="false">Sistem animasyonlarını kapat (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">Üç animasyon ölçeğini 0.0x olarak ayarlar ve yedekler.</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">Oyun kod/gölgelendirici önbelleğini temizle</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">Seçilen paketin code_cache dosyalarını ADB veya Root ile temizler.</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">Sabit manuel parlaklık sınırı</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">Uyarlanabilir parlaklığı kapatır ve seviyeyi sınırlar.</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">Ekran zaman aşımını uzat (10 dk)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">Oyun sırasında screen_off_timeout değerini 600.000 ms yapar.</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">Aktif oyunu Doze\'dan muaf tut</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">Oyunu geçici olarak deviceidle beyaz listesine ekler ve geri alır.</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">Arka plan uygulamasını bekleme moduna al</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">Seçilen arka plan paketini Rare (40) bekleme kovasına alır.</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">CPU taban frekansını %60\'a çıkar</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">scaling_min_freq düğümünü %60 adımına çıkarır ve yedekler.</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">Top-app uclamp alt sınırı (%60)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">uclamp.max izin verirse cpu.uclamp.min\'i 60.00 yapar.</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">ZRAM LZ4 sıkıştırma</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">zram0 comp_algorithm düğümünü kontrol eder ve destekleniyorsa lz4 seçer.</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">vm.swappiness ayarı</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">/proc/sys/vm/swappiness değerini yedekli olarak günceller.</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">vfs_cache_pressure değerini 50 yap</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">vfs_cache_pressure düğümüne 50 yazar ve geri almayı korur.</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">VM dirty yazma oranları (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">dirty_ratio=15 ve dirty_background_ratio=5 uygular.</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">Temiz sayfa önbelleğini boşalt</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">Root daemon ile /proc/sys/vm/drop_caches düğümüne 1 yazar.</string>
+    <string name="catalog_io_scheduler_340" formatted="false">Depolama G/Ç zamanlayıcısı</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">Desteklenen blok kuyruk zamanlayıcısını yedekli uygular.</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">Blok depolama okuma önbelleği</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">queue/read_ahead_kb değerini 256/512/1024 KB yapar.</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">G/Ç istek kuyruğunu artır (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">Fiziksel disklerde queue/nr_requests değerini 256 yapar.</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">Disk iostats yükünü azalt</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">Fiziksel depolamada queue/iostats değerini 0 yapar.</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">TCP tıkanıklık denetimi</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">Desteklenen BBR veya CUBIC TCP denetimini uygular.</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">TCP düşük gecikme modu</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">Çekirdek sunuyorsa tcp_low_latency düğümünü 1 yapar.</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">TCP Fast Open\'ı etkinleştir (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">tcp_fastopen için istemci+sunucu Fast Open açar.</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">TCP zaman damgalarını aç</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">Doğru RTT takibi için tcp_timestamps\'ı 1 yapar.</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">TCP SACK ve DSACK\'ı aç</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">Paket kurtarma için tcp_sack=1 ve tcp_dsack=1 ayarlar.</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">TCP arabellek şişmesini azalt (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">tcp_notsent_lowat düğümünü 16384 bayta sınırlar.</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">Çekirdek printk günlüklerini azalt</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">/proc/sys/kernel/printk değerini \'3 4 1 3\' yapar.</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">Kernel panic sonrası yeniden başlatma (5 sn)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">/proc/sys/kernel/panic değerini 5 saniye yapar.</string>
+    <string name="catalog_airplane_settings_364" formatted="false">Uçak modu ayarlarını aç</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">Android Uçak Modu ayar ekranını doğrudan açar.</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Root oyun çözünürlük ölçeği</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">Oyun çözünürlük ölçeğini %100/%85/%75 olarak uygular.</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">Ağır arka plan uygulamalarını dondur</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">AppOps veya Root CgroupFreezerDaemon üzerinden güvenli dondurma uygular.</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Root düşük gecikme ağ profili</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">TCP Fast Open, düşük gecikme ve DSCP QoS birleşik uygular.</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">Kullanılamıyor: Android bu sistem API\'sini kısıtlıyor veya kaldırdı.</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">Donanım güvenliği için engellendi: çekirdek ve termal kararlılığı korur.</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">Zaten etkin veya birleşik işlevlerle (#16, #76, #153) kapsanıyor.</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">Önceliksiz çağrı engelleme</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">Yayıncı bildirim gizleme</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">Uygulama içi animasyon hızı</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">Donanımsal GPU arayüz çizimi</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">Normal mod işlem sınırı</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">GameState bildirimi (Android 13)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">Koyu OLED karanlık tema</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">Kompakt HUD modu</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">Boost sonrası önbellek temizliği</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">Ağ puanlamasını devre dışı bırak</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">Paket için Vulkan katmanı</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">2D GPU hızlandırmayı zorla</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">Donanım katmanlarını kapat</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">Oyun uyumlu pil modu</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">Düşük gecikmeli BT ses kodeği</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">SurfaceFlinger birleştirme süreleri</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: Joyose kısıtlaması</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: Powerkeeper profili</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: GOS kısıtlaması</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">Prime/big CPU çekirdeklerini açık tut</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">Verimlilik çekirdeği güç tasarrufu</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">ZRAM boyutunu 4 GB yap</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">Çekirdek bellek sıkıştırma</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">LMK minfree eşiklerini ayarla</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">Pasif termal eşiği değiştir</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">SurfaceFlinger geri basıncı</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">SurfaceFlinger latch unsignaled</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">SurfaceFlinger VSync faz farkı</string>
+</resources>

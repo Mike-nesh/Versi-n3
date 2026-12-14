@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">Retired setting; only recovery of the previous snapshot is allowed</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">Historical key allowed only for recovery</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">Corrupt journal; settings will not be written: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">Restore the previous setting first.</string>
+    <string name="transaction_message_could_not_read_1_s_4">Could not read: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">Previous state cannot be recovered: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">The setting already matches; no modification was made.</string>
+    <string name="transaction_message_external_change_1_s_7">External change: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">Write not confirmed: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">Readback differs: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">Configuration read and verified. This does not demonstrate improved FPS.</string>
+    <string name="transaction_message_recovery_pending_1_s_11">Recovery pending: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">Application incomplete: %1$s. %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">State unconfirmed; rollback pending</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">Corrupt recovery record; retained for diagnostics: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">Unreadable record; retained: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">Corrupt record; recovery pending: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">Incomplete ANGLE record; manual recovery required.</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">External change or failed read in ANGLE.</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE write failed.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE pending: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">Unknown boot: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">No reading: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: the external change is preserved.</string>
+    <string name="transaction_message_recovery_pending_1_s_24">Recovery pending: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">Setting from another boot; the current boot is preserved.</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: pending (%2$s).</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">Restoration verified.</string>
+</resources>

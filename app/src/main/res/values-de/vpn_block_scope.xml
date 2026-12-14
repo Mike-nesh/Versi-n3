@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">BLOCK ist für System-Apps, geteilte UIDs oder ungeprüfte App-Identitäten nicht verfügbar. Andere Modi dienen derzeit nur der Konfiguration.</string>
+    <string name="vpn_clear_all_blocks">Alle gespeicherten BLOCK-Regeln löschen (einschließlich verborgener Apps)</string>
+    <string name="vpn_clear_all_confirm_title">Alle BLOCK-Regeln entfernen?</string>
+    <string name="vpn_clear_all_confirm_body">Alle gespeicherten BLOCK-Regeln werden entfernt, einschließlich Apps, die Android nicht mehr auflistet. Ein aktives BLOCK-VPN wird gestoppt. Andere Richtlinien bleiben gespeichert.</string>
+    <string name="vpn_clear_all_confirm_action">Sperren entfernen</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">Geteilte UID (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Teilt eine UID über %1$d Pakete; Android leitet Prozesse mit derselben UID gemeinsam weiter.</string>
+</resources>

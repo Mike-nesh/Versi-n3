@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">Движок Root GameBooster</string>
+    <string name="root_engine_description">Универсальный Root-доступ через Root и типизированные операции RootService. Root запрашивается только при вашем выборе проверки.</string>
+    <string name="root_engine_disconnected">ROOT ОТКЛЮЧЁН</string>
+    <string name="root_engine_connecting">ПОДКЛЮЧЕНИЕ ROOT</string>
+    <string name="root_engine_verified">ROOT ПОДТВЕРЖДЁН · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT НЕДОСТУПЕН</string>
+    <string name="root_engine_authorization_required">ТРЕБУЕТСЯ АВТОРИЗАЦИЯ ROOT</string>
+    <string name="root_engine_wrong_uid">ROOT ОТКЛОНЁН · UID 0 НЕ ПОДТВЕРЖДЁН</string>
+    <string name="root_engine_service_unavailable">СЛУЖБА ROOT НЕДОСТУПНА</string>
+    <string name="root_engine_error">ОШИБКА ROOT</string>
+    <string name="root_engine_request">ЗАПРОСИТЬ АВТОРИЗАЦИЮ ROOT</string>
+    <string name="root_engine_verify">ПРОВЕРИТЬ ROOT</string>
+    <string name="root_engine_release">ОСВОБОДИТЬ СЕССИЮ ROOT</string>
+    <string name="root_engine_uid">Эффективный UID</string>
+    <string name="root_engine_provider">Провайдер</string>
+    <string name="root_engine_provider_unknown">Авторизованный провайдер su (не опознан)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">Подтверждённые возможности</string>
+    <string name="root_engine_capability_uid">UID 0 подтверждён</string>
+    <string name="root_engine_capability_shell">Диагностика Shell Root</string>
+    <string name="root_engine_capability_service">Типизированный Binder RootService</string>
+    <string name="root_engine_capability_selinux">Статус SELinux читаем</string>
+</resources>

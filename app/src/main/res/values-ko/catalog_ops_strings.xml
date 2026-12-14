@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">선택한 앱 알림 끄기</string>
+    <string name="cat_title_pause_account_sync" formatted="false">계정 동기화 일시중지</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">게임 트래픽 우선 처리</string>
+    <string name="catalog_mute_5m_257" formatted="false">5분</string>
+    <string name="catalog_mute_15m_258" formatted="false">15분</string>
+    <string name="catalog_mute_30m_259" formatted="false">30분</string>
+    <string name="catalog_mute_60m_260" formatted="false">60분</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">최대 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">최대 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">레벨 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">레벨 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">레벨 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">단발성 작업: 정리된 캐시나 유지 관리 변경 사항은 스냅샷으로 되돌릴 수 없습니다.</string>
+    <string name="catalog_reset_269" formatted="false">기본값 재설정</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">ANGLE 드라이버</string>
+    <string name="catalog_native_gl_272" formatted="false">네이티브 GL</string>
+    <string name="catalog_system_default_opt_273" formatted="false">시스템 기본</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">RAM 우선 (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">균형 (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">ZRAM 활성 (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">타이머 방해 금지</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">30·60·120분 세션 규칙을 적용하고 종료 시 복원합니다.</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">종료 후 5분 방해 금지 유지</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">게임 종료 후 5분간 알림 차단을 유지하도록 저장합니다.</string>
+    <string name="catalog_query_game_manager_292" formatted="false">GameManager 조회 (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">Android 12+ GameManager 상태를 시스템 변경 없이 읽습니다.</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">앱 전체 화면 몰입 모드</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">앱 내부 시스템 바 숨김을 WindowInsetsController로 전환합니다.</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">백그라운드 유휴 앱 정리</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">허용 목록과 실행 중인 게임을 제외하고 백그라운드 프로세스를 정리합니다.</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">세션 유지 보호</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">세션 유지 안정성을 위해 배터리 최적화 제외 상태를 확인합니다.</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">세션 기록 및 지표</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">저장된 최적화 기록 및 스냅샷 복구 상태를 읽습니다.</string>
+    <string name="catalog_before_after_delta_302" formatted="false">최적화 전후 비교</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">저장된 기준 스냅샷과 현재 기기 상태를 비교합니다.</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">비율 DPI 밀도 조정</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">물리 DPI 기준으로 wm density(90%/85%/초기화)를 복원 가능하게 적용합니다.</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">시스템 전체 몰입 (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Android 7~10에서 policy_control 적용(Android 11+ 미지원).</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">75% 해상도 + 90 FPS 제한</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">game_overlay에 0.75 배율 및 90 FPS 제한을 적용합니다.</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">앱별 ANGLE 그래픽 드라이버</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">선택한 게임에 angle_gl_driver_selection을 설정합니다.</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">시스템 애니메이션 0.5배속</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">창·전환·애니메이터 배율을 0.5x로 설정하며 복원을 지원합니다.</string>
+    <string name="catalog_global_animations_off_314" formatted="false">시스템 애니메이션 끄기 (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">3가지 전역 애니메이션 배율을 0.0x로 설정하며 복원됩니다.</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">게임 코드/셰이더 캐시 정리</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">선택한 패키지의 code_cache 파일을 ADB 또는 Root로 정리합니다.</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">수동 밝기 상한 설정</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">자동 밝기를 끄고 50%, 75%, 100% 상한으로 제한하며 복원합니다.</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">화면 꺼짐 시간 연장 (10분)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">게임 중 screen_off_timeout을 600,000ms로 설정하고 복원합니다.</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">게임을 Doze 절전 제외</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">대상 게임을 임시로 deviceidle whitelist에 추가 후 복원 시 제거합니다.</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">백그라운드 앱 대기 버킷 제한</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">선택한 비게임 백그라운드 앱을 Rare(40) 대기 버킷으로 전환합니다.</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">CPU 최소 클럭 60% 하한 설정</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">daemon/9-step 롤백을 통해 scaling_min_freq를 60% 단계로 올립니다.</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">top-app uclamp 최소 보장 (60%)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">uclamp.max 허용 범위 내에서 cpu.uclamp.min을 60.00으로 설정합니다.</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">ZRAM LZ4 압축 적용</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">zram0 comp_algorithm을 확인하고 커널이 허용할 때 lz4를 적용합니다.</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">vm.swappiness 조절</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">백업 롤백을 포함해 /proc/sys/vm/swappiness를 설정합니다.</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">vfs_cache_pressure 50 설정</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">inode/dentry 캐시를 유지하도록 vfs_cache_pressure를 50으로 설정합니다.</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">VM dirty 쓰기 비율 조정 (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">dirty_ratio=15 및 dirty_background_ratio=5를 적용하고 복원합니다.</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">커널 페이지 캐시 해제</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">Root 데몬을 통해 /proc/sys/vm/drop_caches에 1을 기록합니다.</string>
+    <string name="catalog_io_scheduler_340" formatted="false">저장소 I/O 스케줄러</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">지원되는 블록 큐 스케줄러(mq-deadline, kyber, none)를 적용합니다.</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">블록 스토리지 미리 읽기 KB</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">queue/read_ahead_kb를 256, 512 또는 1024KB로 조정합니다.</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">I/O 요청 큐 깊이 확장 (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">물리 스토리지 queue/nr_requests를 256으로 확장합니다.</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">블록 큐 iostats 오버헤드 감소</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">물리 블록 장치의 queue/iostats를 0으로 설정하고 복원합니다.</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">TCP 혼잡 제어 알고리즘</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">커널이 지원하는 BBR 또는 CUBIC 혼잡 제어를 적용합니다.</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">TCP 저지연 모드</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">노드가 제공될 경우 tcp_low_latency를 1로 설정합니다.</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">TCP Fast Open 활성화 (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">tcp_fastopen에 3을 적용하여 초기 핸드셰이크를 최적화합니다.</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">정밀 TCP 타임스탬프 활성화</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">정확한 RTT 측정을 위해 tcp_timestamps를 1로 설정합니다.</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">TCP SACK 및 DSACK 활성화</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">패킷 복구를 위해 tcp_sack=1 및 tcp_dsack=1을 설정합니다.</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">TCP 버퍼블로트 감소 (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">지연을 줄이기 위해 tcp_notsent_lowat을 16384바이트로 설정합니다.</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">커널 printk 로그 출력 축소</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">/proc/sys/kernel/printk를 \'3 4 1 3\'으로 설정하고 복원합니다.</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">커널 패닉 5초 자동 재부팅</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">/proc/sys/kernel/panic을 5초로 설정합니다.</string>
+    <string name="catalog_airplane_settings_364" formatted="false">비행기 탑승 모드 설정 열기</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">Android 비행기 모드 설정 화면을 바로 엽니다.</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Root 게임 해상도 배율</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">100%, 85%, 75% game_overlay 해상도 스케일을 복원 가능하게 적용합니다.</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">무거운 백그라운드 앱 일시 중지</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">AppOps 또는 루트 CgroupFreezerDaemon을 통해 안전하게 제한/일시중지합니다.</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Root 게이밍 네트워크 프로파일</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">TCP Fast Open, 저지연 설정 및 게임 UID DSCP QoS를 함께 적용합니다.</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">비활성화됨: Android 시스템 정책상 제한되거나 제거된 API입니다.</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">하드웨어 안전을 위해 차단됨: 커널 불안정 및 과열 위험을 방지합니다.</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">다크 OLED 테마에 기본 적용되었거나 통합 기능(#16/#76/#153)에 포함됨.</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">비우선 통화 차단</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">스트리머 팝업 숨기기</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">앱 내부 애니메이션 배율</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">하드웨어 GPU UI 렌더링</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">백그라운드 프로세스 제한 (일반)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">GameState 보고 (Android 13)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">OLED 다크 테마</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">소형 HUD 오버레이 모드</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">부스트 후 캐시 정리</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">네트워크 스코어링 비활성화</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">패키지별 Vulkan 레이어</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">2D GPU 가속 강제</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">하드웨어 오버레이 끄기</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">게임 적응형 배터리</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">저지연 블루투스 코덱 우선</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">SurfaceFlinger 합성 시간</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO Joyose 제한 완화</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO Powerkeeper 프로파일</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: GOS 제한 완화</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">빅/프라임 코어 강제 활성화</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">효율 코어 클러스터 절전</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">ZRAM 4GB 실시간 크기 변경</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">커널 메모리 조각 모음</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">LMK minfree 임계값 조정</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">열 제한 임계 온도 변경</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">SurfaceFlinger 백프레셔</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">SurfaceFlinger 언시그널 래치</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">SurfaceFlinger VSync 위상 오프셋</string>
+</resources>

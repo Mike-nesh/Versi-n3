@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">프로필 적용 후 플레이</string>
+    <string name="ui_choose_game">게임 선택</string>
+    <string name="ui_game_profile">게임 프로필</string>
+    <string name="ui_hide_manual_entry">수동 입력 숨기기</string>
+    <string name="ui_add_package">패키지 이름으로 추가</string>
+    <string name="ui_battery_mode">배터리 절약</string>
+    <string name="ui_performance_mode">성능</string>
+    <string name="ui_original_scale">원본</string>
+    <string name="ui_hide_result">결과 숨기기</string>
+    <string name="ui_show_result">결과 보기</string>
+    <string name="ui_reminders_off">알림 비활성화됨</string>
+    <string name="ui_saving_reminder">저장 중…</string>
+    <string name="ui_save_reminder">알림 저장</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">%1$d분마다 휴식 알림</item>
+    </plurals>
+</resources>

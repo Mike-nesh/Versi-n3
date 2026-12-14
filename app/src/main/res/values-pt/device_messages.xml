@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">Apenas uma taxa de atualização está disponível em %1$s. A taxa variável não foi confirmada.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"Os modos de tela variam de %1$s Hz a %2$s Hz em %3$s. Esses modos são consistentes com "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO, mas a API pública do Android não pode confirmar o tipo de painel.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">Várias taxas fixas (%1$s) estão disponíveis em %2$s. Isso não comprova suporte a LTPO.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() requer Android 11 (API 30) ou superior.</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">O PowerManager está indisponível.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">O sistema rejeitou a leitura da margem térmica.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">O dispositivo retornou um valor inválido de margem térmica.</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"Gravação ativa detectada (canais: %1$s). "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">Os processos de captura serão protegidos para evitar interrupções.</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">Nenhuma captura ativa de microfone ou áudio interno foi detectada.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">Nenhum certificado válido de assinatura do APK foi encontrado.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">Divergência na identidade do pacote (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">Vários signatários não autorizados de APK detectados.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">Esta versão não tem uma impressão digital oficial SHA-256 válida configurada. A verificação está indisponível.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">A assinatura SHA-256 do APK difere da assinatura oficial configurada.</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">Identidade do APK e certificado SHA-256 verificados (%1$s…).</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">Falha na verificação da assinatura do APK: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Instalado pela Google Play (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Instalado pela Amazon Appstore (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"Instalação manual detectada (%1$s). "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">O acesso é permitido quando a assinatura original do APK é válida.</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">A conexão não foi validada. Verifique o Wi-Fi, os dados móveis ou o portal de login.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"Não foi possível carregar os anúncios. As causas possíveis incluem disponibilidade, conectividade, VPN ou filtragem. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">Um bloqueador de anúncios não foi confirmado. O modo gratuito e o acesso VIP confirmado anteriormente continuam disponíveis.</string>
+</resources>

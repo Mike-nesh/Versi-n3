@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">उपकरण खोजें</string>
+    <string name="ui_take_break">ब्रेक लें</string>
+    <string name="ui_break_minutes">मिनटों में अंतराल</string>
+    <string name="ui_break_range">1 और 240 के बीच। रिमाइंडर सक्षम करने के लिए सहेजें पर टैप करें।</string>
+    <string name="ui_break_policy">रिमाइंडर सत्र के दौरान चलते हैं और Do Not Disturb व Android प्राथमिकताओं का सम्मान करते हैं।</string>
+    <string name="ui_search_game">गेम्स खोजें</string>
+    <string name="ui_refresh_library">लाइब्रेरी ताज़ा करें</string>
+    <string name="ui_remove_from_collection">मेरे संग्रह से हटाएँ</string>
+    <string name="ui_add_game">गेम जोड़ें</string>
+    <string name="ui_choose_installed_app">इंस्टॉल किया हुआ ऐप चुनें।</string>
+    <string name="ui_search_app">ऐप्स खोजें</string>
+    <string name="ui_package_name">पैकेज नाम</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">मेरे संग्रह में जोड़ें</string>
+    <string name="ui_permissions_revocable">आप Android सेटिंग्स में प्रत्येक अनुमति की समीक्षा कर सकते हैं या उसे वापस ले सकते हैं।</string>
+    <string name="ui_recover_profiles">प्रोफ़ाइल बहाल करें</string>
+    <string name="ui_recover_profiles_explanation">क्षतिग्रस्त फ़ाइल की एक प्रति सुरक्षित रखी जाएगी और एक खाली प्रोफ़ाइल सूची बनाई जाएगी। सिस्टम सेटिंग्स नहीं बदलेंगी।</string>
+    <string name="ui_backup_and_reset">प्रति सहेजें और रीसेट करें</string>
+    <string name="ui_profile_autosave">नीचे दिए गए विकल्प बदलने पर स्वतः सहेजे जाते हैं। सहेजने से सिस्टम सेटिंग्स अभी लागू नहीं होतीं।</string>
+    <string name="ui_competitive_profile_request" formatted="false">120 Hz, 85% स्केल, Cloudflare DNS और Do Not Disturb का अनुरोध करता है। समर्थन पैनल और गेम पर निर्भर करता है।</string>
+    <string name="ui_low_load_profile_request">ग्राफ़िक्स और थर्मल लोड कम करने के लिए 60 Hz और कम रिज़ॉल्यूशन का अनुरोध करता है।</string>
+    <string name="ui_frames_resolution">फ़्रेम टाइमिंग और रिज़ॉल्यूशन</string>
+    <string name="ui_requested_game_mode">अनुरोधित गेम मोड</string>
+    <string name="ui_preferred_refresh_hz">पसंदीदा रीफ़्रेश दर (Hz)</string>
+    <string name="ui_unchanged">अपरिवर्तित</string>
+    <string name="ui_requested_fps_limit">अनुरोधित FPS सीमा</string>
+    <string name="ui_no_extra_limit">कोई अतिरिक्त सीमा नहीं</string>
+    <string name="ui_game_resolution">गेम रिज़ॉल्यूशन</string>
+    <string name="ui_resolution_tradeoff">कम रिज़ॉल्यूशन शार्पनेस और ग्राफ़िक्स लोड बदलता है। माप के साथ इसके प्रभाव की जांच करें; गेम इस प्राथमिकता को अनदेखा कर सकता है।</string>
+    <string name="ui_network_focus">नेटवर्क और फ़ोकस</string>
+    <string name="ui_profile_private_dns">प्रोफ़ाइल निजी DNS</string>
+    <string name="ui_dnd_session">सत्र के दौरान Do Not Disturb</string>
+    <string name="ui_dnd_permission_explanation">Do Not Disturb अनुमति आवश्यक है। Android द्वारा अनुमत प्राथमिकता व्यवधानों का सम्मान करता है।</string>
+    <string name="ui_overlay_position">मॉनिटर की स्थिति</string>
+    <string name="ui_consent_form_explanation">लागू होने पर सहमति विकल्प Google के फ़ॉर्म के माध्यम से प्रबंधित किए जाते हैं।</string>
+    <string name="ui_available_time">आपका उपलब्ध समय</string>
+    <string name="ui_reward_history_explanation">इसमें पुष्ट किए गए इनाम और सत्यापन की प्रतीक्षा कर रहे प्रयास शामिल हैं।</string>
+    <string name="ui_more_game_options">आपके गेम के लिए अधिक विकल्प</string>
+    <string name="ui_device_options_explanation">जब आपका डिवाइस समर्थन करे तो डिस्प्ले सेटिंग्स, ग्राफ़िक्स प्राथमिकताएँ और CPU/GPU नियंत्रण।</string>
+    <string name="ui_vip_not_permission">पास Root विशेषाधिकार नहीं देता और न ही वायरलेस डीबगिंग सक्रिय करता है। उन्हें अलग से अधिकृत करें।</string>
+    <string name="ui_reward_confirmation">इनाम कैसे क्रेडिट किए जाते हैं</string>
+    <string name="ui_reward_pending_explanation">यदि पुष्टि में देरी होती है, तो दूसरा विज्ञापन देखने से पहले अपना बैलेंस ताज़ा करें।</string>
+    <string name="ui_ads_privacy">विज्ञापन गोपनीयता</string>
+    <string name="ui_reward_ads_opt_in">पुरस्कृत विज्ञापन तब दिखाए जाते हैं जब आप उनका अनुरोध करते हैं।</string>
+    <string name="ui_consent_not_automatic">इसे सक्षम करने से आपकी ओर से सहमति नहीं दी जाती। SDK आपकी पसंद की फिर से जांच करेगा।</string>
+    <string name="ui_app_package_example">ऐप पैकेज, उदाहरण के लिए com.example.app</string>
+</resources>

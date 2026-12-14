@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">العقدة غير موجودة: %1$s</string>
+    <string name="ipc_diagnostic_1">تم رفض مسار العقدة</string>
+    <string name="ipc_diagnostic_2">العقدة غير قابلة للقراءة</string>
+    <string name="ipc_diagnostic_3">العقدة غير قابلة للكتابة</string>
+    <string name="ipc_diagnostic_4">المجلد مفقود</string>
+    <string name="ipc_diagnostic_5">تم رفض مسار المجلد</string>
+    <string name="ipc_diagnostic_6">قائمة المجلد تتجاوز الحد المسموح</string>
+    <string name="ipc_diagnostic_7">القيمة غير معلن عنها من برنامج التشغيل</string>
+    <string name="ipc_diagnostic_8">التردد المطلوب يتجاوز الحد المكون</string>
+    <string name="ipc_diagnostic_9">خيارات برنامج التشغيل غير قابلة للقراءة</string>
+    <string name="ipc_diagnostic_10">تجاوز مخرج العملية الحد المسموح.</string>
+    <string name="ipc_unauthorized">مستدعي IPC غير مصرح له</string>
+    <string name="ipc_root_required">يتطلب Root</string>
+    <string name="ipc_timeout">انتهت مهلة التنفيذ</string>
+    <string name="ipc_failed">فشل IPC</string>
+    <string name="ipc_null_binding">ربط خدمة فارغ</string>
+    <string name="ipc_service_died">توقفت الخدمة</string>
+</resources>

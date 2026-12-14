@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">Sua coleção começa aqui</string>
+    <string name="screen_no_matches">Nenhum resultado</string>
+    <string name="screen_collection_hint">Adicione seus jogos instalados para encontrá-los em um só lugar.</string>
+    <string name="screen_search_hint">Tente outro nome ou adicione o jogo manualmente.</string>
+    <string name="screen_added_manually">Adicionado por você</string>
+    <string name="screen_installed_game">Jogo instalado</string>
+    <string name="screen_battery_temp_short">Temp. da bateria</string>
+    <string name="screen_free_ram">RAM livre</string>
+    <string name="screen_no_reading">Sem leitura</string>
+    <string name="screen_granted">Concedida</string>
+    <string name="screen_not_granted">Não concedida</string>
+    <string name="screen_attention_needed">Requer atenção</string>
+    <string name="screen_review_permission">Revisar permissão</string>
+    <string name="screen_open_settings">Abrir configurações</string>
+    <string name="screen_requires_root">Requer Root</string>
+    <string name="screen_requires_verified_shell_or_root">Requer ADB Shell verificado ou Root</string>
+    <string name="screen_requires_game">Requer um jogo selecionado</string>
+    <string name="screen_top_left">Superior esquerdo</string>
+    <string name="screen_top_right">Superior direito</string>
+    <string name="screen_bottom_left">Inferior esquerdo</string>
+    <string name="screen_bottom_right">Inferior direito</string>
+    <string name="screen_vip_active">VIP ativo</string>
+    <string name="screen_no_active_time">Sem tempo ativo</string>
+    <string name="screen_preparing_ad">Preparando anúncio…</string>
+    <string name="screen_hide_options">Ocultar opções</string>
+    <string name="screen_manage_preferences">Gerenciar preferências</string>
+    <string name="screen_no_changes">Sem alterações</string>
+    <string name="screen_game_fps">FPS do jogo</string>
+    <string name="screen_original_resolution">Resolução original</string>
+    <string name="screen_selected">Selecionado</string>
+    <string name="screen_use_profile">Usar este perfil</string>
+    <string name="screen_floating_monitor">Monitor flutuante</string>
+    <string name="screen_readings_while_playing">Veja leituras enquanto joga.</string>
+    <string name="screen_permission_granted">Permissão concedida</string>
+    <string name="screen_overlay_permission_needed">Requer permissão de sobreposição</string>
+    <string name="screen_requires_vip">Requer VIP</string>
+</resources>

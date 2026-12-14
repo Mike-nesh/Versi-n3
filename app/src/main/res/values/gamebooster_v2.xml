@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Show extra options</string>
+    <string name="gb2_hide_advanced">Hide extra options</string>
+    <string name="gb2_mode_explanation">Normal mode requires no privileged channel. ADB TLS and Root work only when independently authorized.</string>
+    <string name="gb2_permissions">Optional permissions</string>
+    <string name="gb2_assist_title">Accessibility controls (optional)</string>
+    <string name="gb2_assist_description">Floating Back, Home and Notifications buttons for motor assistance. They do not improve FPS.</string>
+    <string name="gb2_access_enabled">Accessibility service enabled</string>
+    <string name="gb2_access_disabled">Accessibility service disabled</string>
+    <string name="gb2_access_limitations">These controls require your permission and can be hidden anytime. No performance feature requires this access.</string>
+    <string name="gb2_access_review">Review permission and consent</string>
+    <string name="gb2_access_open_settings">Configure accessibility in Android</string>
+    <string name="gb2_assist_show_controls">Show floating buttons</string>
+    <string name="gb2_access_revoke_consent">Withdraw consent and hide buttons</string>
+    <string name="gb2_access_disclosure_title">Accessibility consent</string>
+    <string name="gb2_access_disclosure">GameBooster requests Accessibility only to show assistive floating buttons: Back, Home and Notifications. Tapping a button performs that Android action. Accessibility is sensitive and can enable screen access, but this service does not read other apps content, log text or gestures, or share data through this service. You can decline and continue using GameBooster. You can hide buttons here and disable the permission in Android Settings at any time.</string>
+    <string name="gb2_access_accept">I agree; open settings</string>
+    <string name="gb2_access_service_description">Optional floating assistive controls: Back, Home and notifications.</string>
+    <string name="common_back">Back</string>
+    <string name="gb2_assist_home">Home</string>
+    <string name="gb2_assist_notifications">Alerts</string>
+    <string name="vpn_error_permission_required">VPN permission is required. Grant it from Settings.</string>
+    <string name="vpn_error_other_vpn">Another VPN is active. Disable it before using Shield.</string>
+    <string name="vpn_error_establish_failed">Android refused to establish the firewall tunnel.</string>
+    <string name="vpn_error_generic">The firewall could not start.</string>
+</resources>

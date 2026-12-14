@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">有効化済み</string>
+    <string name="phase3_restore_all_button">すべて復元</string>
+    <string name="phase3_n2_title">他アプリの通知を非表示</string>
+    <string name="phase3_n5_title">ゲーム中の輝度を制限</string>
+    <string name="phase3_n6_title">GameBooster をアクティブに維持</string>
+    <string name="phase3_n7_title">触覚フィードバック・タッチ音なし</string>
+    <string name="phase3_reason_notification_listener">他アプリをフィルタリングするには通知リスナーアクセス権が必要です。</string>
+    <string name="phase3_notification_irreversible_warning">通知アクセス権により、ゲームセッション中に他アプリからの新しい通知を GameBooster が消去する場合があります。すでに消去された通知は復元できません。このオプションをオフにしても停止されるのは今後の消去のみです。続行しますか？</string>
+    <string name="phase3_reason_write_settings">システム設定の変更権限が必要です。</string>
+    <string name="phase3_reason_battery_opt">バッテリー最適化の除外設定が必要です。</string>
+</resources>

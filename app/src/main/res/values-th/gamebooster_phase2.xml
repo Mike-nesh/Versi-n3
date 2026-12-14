@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">สะสม VIP สูงสุด: 24 ชั่วโมง</string>
+    <string name="gb3_vip_watch_2h">ดูโฆษณาเพื่อปลดล็อก VIP 2 ชั่วโมง</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">โฆษณาที่มีรางวัลที่ยืนยันแล้ว 1 ครั้งจะเพิ่ม VIP 2 ชั่วโมง จำกัด %1$d โฆษณาต่อวัน และสะสมสูงสุด 24 ชั่วโมง เซิร์ฟเวอร์ต้องยืนยันรางวัล</string>
+    <string name="gb3_vip_active_message">VIP กำลังใช้งาน โฆษณาที่ยืนยันแล้วแต่ละครั้งจะเพิ่ม 2 ชั่วโมง สูงสุด 24 ชั่วโมง</string>
+    <string name="gb3_vip_inactive_message">ดูโฆษณาโดยสมัครใจเพื่อปลดล็อก VIP 2 ชั่วโมงเมื่อเซิร์ฟเวอร์ยืนยัน</string>
+    <string name="gb3_vip_expired_label">VIP หมดอายุแล้ว</string>
+    <string name="gb3_vip_expired_message">เวลา VIP หมดอายุแล้ว ไม่มีเวลาคงเหลือ</string>
+    <string name="gb3_vip_cap_reached">พื้นที่คงเหลือไม่พอสำหรับรางวัลเต็ม 2 ชั่วโมง ขีดจำกัดยอดคงเหลือ: 24 ชั่วโมง</string>
+    <string name="gb3_vip_reward_confirmed">ยืนยันรางวัลแล้ว: เพิ่มเวลา VIP 2 ชั่วโมง</string>
+    <string name="gb3_vip_ad_closed_without_reward">โฆษณาถูกปิดก่อนได้รับรางวัล จึงไม่มีการเพิ่มเวลา VIP</string>
+    <string name="gb3_focus_title">ห้ามรบกวน</string>
+    <string name="gb3_focus_subtitle">เปิดโหมดห้ามรบกวนระหว่างเล่นเกม ต้องได้รับสิทธิ์จาก Android</string>
+    <string name="gb3_shield_title">Game Shield อัตโนมัติ (VIP)</string>
+    <string name="gb3_shield_subtitle">เมื่อเริ่มเกม ให้บล็อกการเข้าถึงเครือข่ายของแอปที่เลือกใน Shield โปรดอนุญาต VPN ก่อน</string>
+    <string name="gb3_focus_not_allowed">ห้ามรบกวน: อนุญาตสิทธิ์เข้าถึงโหมดห้ามรบกวนในหน้าสิทธิ์</string>
+    <string name="gb3_shield_unavailable">Game Shield: เปิด Shield เลือกแอป และอนุญาต VPN ก่อน</string>
+    <string name="gb3_shield_requested">Game Shield: ส่งคำขอบล็อกอัตโนมัติสำหรับแอปที่เลือกแล้ว</string>
+    <string name="gb3_focus_applied">ห้ามรบกวน: เปิดใช้งานและยืนยันโหมดห้ามรบกวนแล้ว</string>
+    <string name="gb3_session_auto_note">การเปลี่ยนแปลงชั่วคราวของเซสชันจะถูกกู้คืนเมื่อตรวจพบว่าเซสชันเกมสิ้นสุดลง หากจำเป็นให้ใช้ กู้คืนทั้งหมด</string>
+</resources>

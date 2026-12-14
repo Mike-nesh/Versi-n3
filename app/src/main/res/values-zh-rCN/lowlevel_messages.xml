@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">无效的超时时间</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">进程在 %1$s ms 后超时</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">输出不完整或超出上限，无法使用。</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">本地读取已中断</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">无法读取本地进程输出</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">未指定 NTP 服务器。</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">%1$s 的 NTP 查询失败。</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">意外的 NTP 来源</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">NTP 时间戳为空</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">NTP 响应被截断</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">无效的 NTP 延迟</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">NTP 服务器未同步</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">无效的 NTP 模式或版本</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">无效的 NTP 层级</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">NTP 响应属于另一个请求</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">NTP 时间戳不一致</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">NTP 时间偏差过大。请检查设备时钟。</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">无法替换待处理的计时器</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">空凭据</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">凭据已存在</string>
+</resources>

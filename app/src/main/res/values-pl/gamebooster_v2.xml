@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Pokaż ustawienia zaawansowane</string>
+    <string name="gb2_hide_advanced">Ukryj ustawienia zaawansowane</string>
+    <string name="gb2_mode_explanation">Tryb zwykły nie wymaga kanału uprzywilejowanego. ADB TLS i Root działają wyłącznie po niezależnej autoryzacji.</string>
+    <string name="gb2_permissions">Uprawnienia opcjonalne</string>
+    <string name="gb2_assist_title">Przyciski ułatwień dostępu (opcjonalne)</string>
+    <string name="gb2_assist_description">Pływające przyciski Wstecz, Ekran główny i Powiadomienia wspomagające obsługę. Nie zwiększają FPS.</string>
+    <string name="gb2_access_enabled">Usługa ułatwień dostępu włączona</string>
+    <string name="gb2_access_disabled">Usługa ułatwień dostępu wyłączona</string>
+    <string name="gb2_access_limitations">Przyciski te wymagają Twojej zgody i można je ukryć w dowolnym momencie. Żadna funkcja wydajności nie wymaga tego dostępu.</string>
+    <string name="gb2_access_review">Sprawdź uprawnienia i zgodę</string>
+    <string name="gb2_access_open_settings">Skonfiguruj ułatwienia dostępu w Androidzie</string>
+    <string name="gb2_assist_show_controls">Pokaż pływające przyciski</string>
+    <string name="gb2_access_revoke_consent">Wycofaj zgodę i ukryj przyciski</string>
+    <string name="gb2_access_disclosure_title">Zgoda na ułatwienia dostępu</string>
+    <string name="gb2_access_disclosure">GameBooster prosi o dostęp do Ułatwień dostępu wyłącznie w celu wyświetlania pomocniczych przycisków pływających: Wstecz, Ekran główny i Powiadomienia. Dotknięcie przycisku wykonuje tę akcję Androida. Ułatwienia dostępu są wrażliwym uprawnieniem i mogą umożliwiać dostęp do ekranu, jednak ta usługa nie odczytuje zawartości innych aplikacji, nie rejestruje tekstu ani gestów i nie udostępnia danych za pośrednictwem tej usługi. Możesz odmówić i nadal korzystać z GameBooster. W dowolnym momencie możesz ukryć przyciski tutaj lub wyłączyć uprawnienie w ustawieniach Androida.</string>
+    <string name="gb2_access_accept">Zgadzam się; otwórz ustawienia</string>
+    <string name="gb2_access_service_description">Opcjonalne pływające przyciski pomocnicze: Wstecz, Ekran główny i powiadomienia.</string>
+    <string name="common_back">Wstecz</string>
+    <string name="gb2_assist_home">Ekran główny</string>
+    <string name="gb2_assist_notifications">Alerty</string>
+    <string name="vpn_error_permission_required">Wymagane jest uprawnienie VPN. Przyznaj je w Ustawieniach.</string>
+    <string name="vpn_error_other_vpn">Inny VPN jest aktywny. Wyłącz go przed użyciem Shield.</string>
+    <string name="vpn_error_establish_failed">Android odmówił utworzenia tunelu zapory.</string>
+    <string name="vpn_error_generic">Nie udało się uruchomić zapory.</string>
+</resources>

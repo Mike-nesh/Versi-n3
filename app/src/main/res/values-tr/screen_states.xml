@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">Koleksiyonunuz burada başlar</string>
+    <string name="screen_no_matches">Eşleşme yok</string>
+    <string name="screen_collection_hint">Tek bir yerde bulmak için yüklü oyunlarınızı ekleyin.</string>
+    <string name="screen_search_hint">Başka bir ad deneyin veya oyunu elle ekleyin.</string>
+    <string name="screen_added_manually">Siz eklediniz</string>
+    <string name="screen_installed_game">Yüklü oyun</string>
+    <string name="screen_battery_temp_short">Pil sıcaklığı</string>
+    <string name="screen_free_ram">Boş RAM</string>
+    <string name="screen_no_reading">Okuma yok</string>
+    <string name="screen_granted">Verildi</string>
+    <string name="screen_not_granted">Verilmedi</string>
+    <string name="screen_attention_needed">İlginiz gerekiyor</string>
+    <string name="screen_review_permission">İzni incele</string>
+    <string name="screen_open_settings">Ayarları aç</string>
+    <string name="screen_requires_root">Root gerektirir</string>
+    <string name="screen_requires_verified_shell_or_root">Doğrulanmış ADB Shell veya Root gerektirir</string>
+    <string name="screen_requires_game">Seçili oyun gerektirir</string>
+    <string name="screen_top_left">Sol üst</string>
+    <string name="screen_top_right">Sağ üst</string>
+    <string name="screen_bottom_left">Sol alt</string>
+    <string name="screen_bottom_right">Sağ alt</string>
+    <string name="screen_vip_active">VIP etkin</string>
+    <string name="screen_no_active_time">Etkin süre yok</string>
+    <string name="screen_preparing_ad">Reklam hazırlanıyor…</string>
+    <string name="screen_hide_options">Seçenekleri gizle</string>
+    <string name="screen_manage_preferences">Tercihleri yönet</string>
+    <string name="screen_no_changes">Değişiklik yok</string>
+    <string name="screen_game_fps">Oyun FPS değeri</string>
+    <string name="screen_original_resolution">Özgün çözünürlük</string>
+    <string name="screen_selected">Seçili</string>
+    <string name="screen_use_profile">Bu profili kullan</string>
+    <string name="screen_floating_monitor">Kayan izleyici</string>
+    <string name="screen_readings_while_playing">Oynarken okumaları görün.</string>
+    <string name="screen_permission_granted">İzin verildi</string>
+    <string name="screen_overlay_permission_needed">Yer paylaşımı izni gerekiyor</string>
+    <string name="screen_requires_vip">VIP gerektirir</string>
+</resources>

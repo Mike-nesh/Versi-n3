@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">इस सेटिंग को लागू करने के लिए डायरेक्ट Root पहुंच चुनें।</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">यह कमांड अनुमत कैटलॉग से बाहर है।</string>
+    <string name="detection_message_current_profile_14" formatted="false">वर्तमान प्रोफ़ाइल</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">केवल वर्तमान प्रोफ़ाइल ही सुलभ है। वर्क प्रोफ़ाइल, ड्यूल ऐप्स, निजी स्पेस और अन्य उपयोगकर्ताओं के लिए सिस्टम या एंटरप्राइज़ प्रबंधन अनुमतियों की आवश्यकता होती है।</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager उपलब्ध नहीं है।</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">गतिविधि पढ़ी नहीं जा सकी।</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">सिस्टम ने कोई उपयोग ईवेंट वापस नहीं किया।</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">अग्रभूमि ऐप की पुष्टि नहीं हो सकी। ईवेंट अनुपस्थित हैं, या एकाधिक गतिविधियाँ या इंस्टेंस अलग नहीं पहचाने जा सके।</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager उपलब्ध नहीं है।</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">कोई सक्रिय नेटवर्क नहीं है या VPN टकराव है।</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">NetworkCapabilities पढ़ा नहीं जा सका।</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">डिफ़ॉल्ट नेटवर्क पर कोई VPN नहीं मिला।</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"डिफ़ॉल्ट नेटवर्क पर एक VPN सक्रिय है। "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"कोई तृतीय-पक्ष VPN निजी DNS, पिंग और विलंबता को प्रभावित कर सकता है। "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">आप तय करें कि नेटवर्क बदलना है या नहीं।</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">गेम की कोई सतह (surface) नहीं मिली।</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">कोई टाइमस्टैम्प नहीं है</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">अधूरा बफ़र</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ADB uid=2000 टनल कनेक्ट नहीं है। ADB पेयर करें और तैयार स्थिति की प्रतीक्षा करें।</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ADB टनल टाइप्ड निष्पादन प्रदान नहीं करती। पुनः कनेक्ट करें।</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ADB टनल ने अपेक्षित समय में जवाब नहीं दिया।</string>
+    <string name="detection_adb_tunnel_unavailable">ADB टनल अनुपलब्ध है: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">कोई विवरण नहीं</string>
+    <string name="detection_auth_root_verified" formatted="false">UID 0 के साथ हाल ही में Root सत्यापित हुआ। प्रत्येक कार्रवाई पर अनुमतियां पुनः जांची जाती हैं।</string>
+    <string name="detection_auth_shell_legacy_ready">क्लासिक RSA ADB और टाइप्ड टनल सक्रिय; पोर्ट %1$d पर shell UID 2000। बाहरी TCP/IP सक्रिय।</string>
+    <string name="detection_auth_shell_tls_ready">पोर्ट %1$d पर shell UID 2000 के साथ ADB TLS और टाइप्ड टनल सक्रिय। निष्पादन पर पुनः जांच की जाएगी।</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root अनधिकृत या अनुपलब्ध। सुरक्षित सामान्य मोड।</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS या इसकी टाइप्ड टनल सक्रिय नहीं है। सुरक्षित सामान्य मोड।</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">क्लासिक ADB या इसकी टाइप्ड टनल सक्रिय नहीं है। सुरक्षित सामान्य मोड।</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">कोई सत्यापित विशेषाधिकार चैनल नहीं। सामान्य मोड, बिना किसी विशेष अनुमति के।</string>
+    <string name="detection_auth_normal_selected" formatted="false">सामान्य मोड चयनित।</string>
+    <string name="detection_auth_unverified" formatted="false">कोई सत्यापित विशेषाधिकार चैनल नहीं।</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">चयनित चैनल अनुपलब्ध है। ADB Shell सत्यापित करें या Root चुनें।</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS कनेक्ट नहीं है।</string>
+</resources>

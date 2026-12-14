@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">Standardprofil</string>
+    <string name="profiles_not_ready">Profile sind noch nicht verfügbar.</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">Profile konnten nicht gelesen werden. Die Originaldaten blieben erhalten.</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">Das Profil konnte nicht gespeichert werden.</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">Der Paketname ist ungültig.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">Der Anzeigename darf nicht leer sein.</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">Wähle Ziel-FPS zwischen 30 und 240 oder lasse das Feld frei.</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">Ungültige Bildwiederholrate.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">Profil konnte nicht gespeichert werden. Die vorherige Version blieb erhalten.</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">Der Profilspeicher benötigt keine Wiederherstellung.</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">Protokollierte Einstellungen wiederherstellen</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">Teil-Snapshot protokolliert</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">Kein Snapshot</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">Wiederherstellung unvollständig. Einige Einstellungen stehen noch aus.</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">Alle protokollierten Einstellungen wiederhergestellt</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Gerätediagnose konnte nicht erfasst werden.</string>
+</resources>

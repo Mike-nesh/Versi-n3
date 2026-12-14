@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_refused_label">Соединений отклонено мгновенно</string>
+    <string name="neo_vpn_stat_apps">Заблокировано прил.</string>
+    <string name="neo_vpn_stat_monitored">Под наблюдением</string>
+    <string name="neo_vpn_stat_dropped">Отброшено пакетов</string>
+    <string name="neo_vpn_stat_mode">Режим отображения</string>
+    <string name="neo_vpn_tier_lite">Лёгкий</string>
+    <string name="neo_vpn_tier_balanced">Сбалансированный</string>
+    <string name="neo_vpn_tier_ultra">Ультра</string>
+    <string name="neo_vpn_device_line" tools:ignore="PluralsCandidate">%1$s · Android %2$s (API %3$d) · %4$s ГБ ОЗУ · %5$d ядер</string>
+    <string name="neo_vpn_oem_title">%1$s может закрывать VPN в фоне</string>
+    <string name="neo_vpn_oem_body">Разрешите автозапуск и работу батареи без ограничений для этого приложения, чтобы брандмауэр работал даже при выключенном экране.</string>
+    <string name="neo_vpn_oem_action">Открыть фоновые настройки</string>
+    <string name="neo_vpn_inspected_bytes">Проверенный трафик: %1$s</string>
+    <string name="neo_vpn_inspected_packets">Проверенные пакеты · IPv4: %1$s · IPv6: %2$s</string>
+</resources>

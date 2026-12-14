@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">Tìm công cụ</string>
+    <string name="ui_take_break">Nghỉ ngơi một chút</string>
+    <string name="ui_break_minutes">Chu kỳ theo phút</string>
+    <string name="ui_break_range">Từ 1 đến 240. Nhấn Lưu để bật lời nhắc.</string>
+    <string name="ui_break_policy">Lời nhắc chạy trong phiên và tôn trọng chế độ Không làm phiền cũng như tùy chọn Android.</string>
+    <string name="ui_search_game">Tìm trò chơi</string>
+    <string name="ui_refresh_library">Làm mới thư viện</string>
+    <string name="ui_remove_from_collection">Xóa khỏi bộ sưu tập</string>
+    <string name="ui_add_game">Thêm trò chơi</string>
+    <string name="ui_choose_installed_app">Chọn một ứng dụng đã cài đặt.</string>
+    <string name="ui_search_app">Tìm ứng dụng</string>
+    <string name="ui_package_name">Tên gói</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Thêm vào bộ sưu tập</string>
+    <string name="ui_permissions_revocable">Bạn có thể xem lại hoặc thu hồi từng quyền trong cài đặt Android.</string>
+    <string name="ui_recover_profiles">Khôi phục hồ sơ</string>
+    <string name="ui_recover_profiles_explanation">Bản sao của tệp bị hỏng sẽ được giữ lại và danh sách hồ sơ trống mới sẽ được tạo. Cài đặt hệ thống không thay đổi.</string>
+    <string name="ui_backup_and_reset">Lưu bản sao và đặt lại</string>
+    <string name="ui_profile_autosave">Các tùy chọn bên dưới tự động lưu khi thay đổi. Lưu chưa áp dụng cài đặt hệ thống ngay.</string>
+    <string name="ui_competitive_profile_request" formatted="false">Yêu cầu 120 Hz, tỷ lệ 85%, DNS Cloudflare và Không làm phiền. Hỗ trợ thực tế phụ thuộc vào màn hình và trò chơi.</string>
+    <string name="ui_low_load_profile_request">Yêu cầu 60 Hz và độ phân giải thấp hơn để giảm tải đồ họa và nhiệt độ.</string>
+    <string name="ui_frames_resolution">Nhịp khung hình và độ phân giải</string>
+    <string name="ui_requested_game_mode">Chế độ trò chơi yêu cầu</string>
+    <string name="ui_preferred_refresh_hz">Tần số quét ưu tiên (Hz)</string>
+    <string name="ui_unchanged">Không thay đổi</string>
+    <string name="ui_requested_fps_limit">Giới hạn FPS yêu cầu</string>
+    <string name="ui_no_extra_limit">Không thêm giới hạn</string>
+    <string name="ui_game_resolution">Độ phân giải trò chơi</string>
+    <string name="ui_resolution_tradeoff">Độ phân giải thấp hơn làm thay đổi độ sắc nét và tải đồ họa. Hãy kiểm tra hiệu quả bằng phép đo; trò chơi có thể bỏ qua tùy chọn này.</string>
+    <string name="ui_network_focus">Mạng và tập trung</string>
+    <string name="ui_profile_private_dns">DNS riêng tư của hồ sơ</string>
+    <string name="ui_dnd_session">Không làm phiền trong phiên</string>
+    <string name="ui_dnd_permission_explanation">Cần quyền truy cập Không làm phiền. Tôn trọng các gián đoạn ưu tiên được Android cho phép.</string>
+    <string name="ui_overlay_position">Vị trí trình giám sát</string>
+    <string name="ui_consent_form_explanation">Các tùy chọn đồng ý được quản lý qua biểu mẫu của Google khi áp dụng.</string>
+    <string name="ui_available_time">Thời gian khả dụng của bạn</string>
+    <string name="ui_reward_history_explanation">Bao gồm các phần thưởng đã xác nhận và những lượt đang chờ xác minh.</string>
+    <string name="ui_more_game_options">Thêm tùy chọn cho trò chơi của bạn</string>
+    <string name="ui_device_options_explanation">Cài đặt hiển thị, tùy chọn đồ họa và điều khiển CPU/GPU khi thiết bị hỗ trợ.</string>
+    <string name="ui_vip_not_permission">Gói VIP không cấp quyền Root hay bật gỡ lỗi không dây. Hãy ủy quyền riêng cho chúng.</string>
+    <string name="ui_reward_confirmation">Cách cộng phần thưởng</string>
+    <string name="ui_reward_pending_explanation">Nếu việc xác nhận bị chậm, hãy làm mới số dư trước khi xem quảng cáo khác.</string>
+    <string name="ui_ads_privacy">Quyền riêng tư quảng cáo</string>
+    <string name="ui_reward_ads_opt_in">Quảng cáo có thưởng chỉ hiển thị khi bạn yêu cầu.</string>
+    <string name="ui_consent_not_automatic">Bật mục này không tự động thay bạn đồng ý. SDK sẽ kiểm tra lại các lựa chọn của bạn.</string>
+    <string name="ui_app_package_example">Gói ứng dụng, ví dụ com.example.app</string>
+</resources>

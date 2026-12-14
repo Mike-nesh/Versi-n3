@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Trang chủ</string>
+    <string name="neon_nav_games">Trò chơi</string>
+    <string name="neon_nav_tools">Công cụ</string>
+    <string name="neon_nav_rewards">Phần thưởng</string>
+    <string name="shell_title_settings">Cài đặt</string>
+    <string name="shell_title_adb">ADB không dây</string>
+    <string name="shell_title_monitoring">Giám sát</string>
+    <string name="shell_title_catalog">Danh mục nâng cao</string>
+    <string name="shell_title_permissions">Quyền</string>
+    <string name="shell_title_diagnostics">Trạng thái hệ thống</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Chế độ đang dùng: %1$s</string>
+    <string name="shell_tools_subtitle">Mọi công cụ ở cùng một nơi. Các chế độ Root, ADB, VPN và VIP chỉ bật khi thiết bị và quyền cho phép.</string>
+    <string name="shell_tools_select">Chọn công cụ</string>
+    <string name="shell_tools_select_hint">Chọn một mục từ danh sách để mở tại đây.</string>
+    <string name="shell_tool_adb_desc">Ghép nối qua Wi-Fi và kiểm tra đường hầm.</string>
+    <string name="shell_tool_monitoring_desc">Nhiệt độ, RAM, CPU và trạng thái phiên trực tiếp.</string>
+    <string name="shell_tool_catalog_desc">Mọi thao tác đã xác minh kèm theo yêu cầu.</string>
+    <string name="shell_tool_permissions_desc">Kiểm tra và cấp các quyền ứng dụng cần.</string>
+    <string name="shell_tool_diagnostics_desc">Báo cáo tương thích và các chỉ số phần cứng.</string>
+    <string name="neon_nav_network">Mạng</string>
+    <string name="tool_status_adb_ready">ADB hoạt động</string>
+    <string name="tool_status_adb_idle">Chờ kết nối</string>
+    <string name="tool_status_overlay_on">Lớp phủ bật</string>
+    <string name="tool_status_overlay_off">Lớp phủ tắt</string>
+    <string name="tool_status_catalog_count">%1$d tác vụ</string>
+    <string name="tool_status_system_ready">Báo cáo sẵn sàng</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d đã cấp</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">混合 TCP/UDP VPN</string>
+    <string name="vpn_hybrid_launch_ready">本地混合傳輸已通過設定的驗證關卡。僅在授予 Android VPN 同意後才啟動；切換模式需要先停止先前的通道。</string>
+    <string name="vpn_hybrid_launch_local_scope">僅限本地裝置：所選應用程式的流量會在此裝置上處理，且允許的流量會使用您目前的網路。沒有遠端 VPN 伺服器、加密遠端通道或公開 IP 變更。這是防火牆/流量控制功能，而非匿名用途的 VPN。</string>
+    <string name="vpn_hybrid_launch_action">啟動已驗證的本地混合模式</string>
+    <string name="vpn_hybrid_stop_action">停止混合 VPN</string>
+    <string name="vpn_hybrid_active_badge">混合 VPN 運作中</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">已監控：%1$d · 已封鎖：%2$d</string>
+    <string name="vpn_hybrid_prereq_rules">啟動混合 VPN 前請至少設定一條應用程式規則（ALLOW、THROTTLE 或 BLOCK）。</string>
+    <string name="vpn_hybrid_prereq_stop_other">切換至混合模式前，請停止使用中的 VPN 通道或結束遊戲工作階段。</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">即時連線：%1$d TCP · %2$d UDP · %3$d 個受限 UID</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS：%1$d 次快取命中 · %2$d 個已封鎖網域</string>
+    <string name="vpn_hybrid_stats_shaping">配額整形通訊端流量：↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">混合 VPN 運作中：請先停止混合工作階段再編輯個別應用程式規則。</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">在 Android 7–9 上，混用允許與封鎖規則時部分 ROM 會限制依 UID 讀取 /proc/net。</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d 已封鎖 · %2$d 已限速 · %3$d 已允許</string>
+    <string name="vpn_hybrid_certified_badge">已認證</string>
+    <string name="vpn_hybrid_not_certified_notice">目前網路未通過執行階段驗證。限速規則已安全降級為封鎖或允許。</string>
+</resources>

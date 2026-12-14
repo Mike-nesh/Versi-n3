@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Maximum stacked VIP: 24 hours.</string>
+    <string name="gb3_vip_watch_2h">Watch an ad and unlock 2 VIP hours</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">One confirmed rewarded ad adds 2 VIP hours. Limit: %1$d ads per day and 24 stacked hours. The server must confirm the reward.</string>
+    <string name="gb3_vip_active_message">VIP active. Each confirmed ad adds 2 hours, up to a 24-hour balance.</string>
+    <string name="gb3_vip_inactive_message">Watch a voluntary ad to unlock 2 VIP hours once the server confirms it.</string>
+    <string name="gb3_vip_expired_label">VIP expired</string>
+    <string name="gb3_vip_expired_message">VIP time has expired. No active balance remains.</string>
+    <string name="gb3_vip_cap_reached">Not enough room for a full 2-hour reward. Balance limit: 24 hours.</string>
+    <string name="gb3_vip_reward_confirmed">Confirmed reward: 2 VIP hours added.</string>
+    <string name="gb3_vip_ad_closed_without_reward">The ad closed before the reward was earned. No VIP time was added.</string>
+    <string name="gb3_focus_title">No interruptions</string>
+    <string name="gb3_focus_subtitle">Enable Do Not Disturb during the game; requires Android permission.</string>
+    <string name="gb3_shield_title">Automatic Game Shield (VIP)</string>
+    <string name="gb3_shield_subtitle">When starting a game, block network access for apps selected in Shield. Authorize the VPN first.</string>
+    <string name="gb3_focus_not_allowed">No interruptions: grant Do Not Disturb access in Permissions.</string>
+    <string name="gb3_shield_unavailable">Game Shield: open Shield, choose apps and authorize VPN first.</string>
+    <string name="gb3_shield_requested">Game Shield: requested automatic blocking for selected apps.</string>
+    <string name="gb3_focus_applied">No interruptions: Do Not Disturb enabled and verified.</string>
+    <string name="gb3_session_auto_note">Temporary session changes are restored when the game session is detected as finished. If necessary, use Restore all.</string>
+</resources>

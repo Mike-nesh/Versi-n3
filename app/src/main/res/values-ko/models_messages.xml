@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">경쟁 집중</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">우선순위 연락처와 알람은 허용하면서 팝업 알림을 무음으로 설정합니다.</string>
+    <string name="models_message_alarms_only_31" formatted="false">알람만 허용</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">시스템 알람은 허용하면서 통화와 채팅 알림을 무음으로 설정합니다.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">스트리머 모드</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">방송 화면에 비공개 배너가 나타나지 않도록 알림을 무음으로 설정합니다.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">권한 화면에서 방해 금지 접근을 허용하세요.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">방해 보호 활성 (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">현재 알림이 허용되어 있습니다 (%1$s).</string>
+    <string name="models_message_unavailable_53" formatted="false">사용 불가</string>
+    <string name="models_message_unspecified_61" formatted="false">지정되지 않음</string>
+    <string name="models_message_private_dns_off_62" formatted="false">개인 DNS 꺼짐.</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">기회주의적 개인 DNS (자동 DoT).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">호스트 이름 %1$s(으)로 개인 DNS 활성화됨.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">개인 DNS 모드 알 수 없음 (읽을 수 없음).</string>
+    <string name="models_message_no_throttling_66" formatted="false">스로틀링 없음</string>
+    <string name="models_message_light_67" formatted="false">약함</string>
+    <string name="models_message_moderate_68" formatted="false">보통</string>
+    <string name="models_message_severe_69" formatted="false">심함</string>
+    <string name="models_message_critical_70" formatted="false">위험</string>
+    <string name="models_message_emergency_71" formatted="false">긴급</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">종료 임박</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">센서가 멈췄거나 비현실적인 값을 보고하고 있습니다. 발열 측정값을 신뢰할 수 없습니다.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">시스템이 발열 상태 %1$s을(를) 보고하고 있습니다. 스로틀링이 작동 중입니다.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Thermal headroom(%1$s)이 심한 스로틀링 임계값(1.00)에 근접했습니다.</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">시스템이 약한 스로틀링을 보고하고 있습니다.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Thermal headroom %1$s: 보고된 스로틀링은 없으나 기기가 따뜻해졌습니다.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">발열 여유가 충분하며 보고된 스로틀링이 없습니다.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">이 기기에서는 공개 API를 통해 Thermal headroom 및 발열 상태를 사용할 수 없습니다.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">डिफ़ॉल्ट प्रोफ़ाइल</string>
+    <string name="profiles_not_ready">प्रोफ़ाइल अभी उपलब्ध नहीं हैं।</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">प्रोफ़ाइल पढ़ी नहीं जा सकीं। मूल डेटा सुरक्षित रखा गया।</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">प्रोफ़ाइल सहेजी नहीं जा सकी।</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">पैकेज नाम अमान्य है।</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">प्रदर्शन नाम खाली नहीं हो सकता।</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">30 और 240 के बीच का लक्ष्य FPS चुनें, या इसे बिना सेट किए छोड़ दें।</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">अमान्य डिस्प्ले रीफ़्रेश दर।</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">प्रोफ़ाइल सहेजी नहीं जा सकी। पिछला संस्करण सुरक्षित रखा गया।</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">प्रोफ़ाइल स्टोर को रिकवरी की आवश्यकता नहीं है।</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">दर्ज सेटिंग्स बहाल करें</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">आंशिक स्नैपशॉट दर्ज किया गया</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">कोई स्नैपशॉट नहीं</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">रिकवरी अधूरी है। कुछ सेटिंग्स अभी भी लंबित हैं।</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">सभी दर्ज सेटिंग्स बहाल की गईं</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">डिवाइस डायग्नोस्टिक्स एकत्र नहीं किए जा सके।</string>
+</resources>

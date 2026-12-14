@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster-Root-Engine</string>
+    <string name="root_engine_description">Generischer Root-Zugriff über Root und typisierte RootService-Vorgänge. Root wird nur angefordert, wenn du die Prüfung selbst startest.</string>
+    <string name="root_engine_disconnected">ROOT GETRENNT</string>
+    <string name="root_engine_connecting">ROOT VERBINDET</string>
+    <string name="root_engine_verified">ROOT VERIFIZIERT · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT NICHT VERFÜGBAR</string>
+    <string name="root_engine_authorization_required">ROOT-AUTORISIERUNG ERFORDERLICH</string>
+    <string name="root_engine_wrong_uid">ROOT ABGELEHNT · UID 0 NICHT BESTÄTIGT</string>
+    <string name="root_engine_service_unavailable">ROOT-DIENST NICHT VERFÜGBAR</string>
+    <string name="root_engine_error">ROOT-FEHLER</string>
+    <string name="root_engine_request">ROOT-AUTORISIERUNG ANFORDERN</string>
+    <string name="root_engine_verify">ROOT PRÜFEN</string>
+    <string name="root_engine_release">ROOT-SITZUNG FREIGEBEN</string>
+    <string name="root_engine_uid">Effektive UID</string>
+    <string name="root_engine_provider">Anbieter</string>
+    <string name="root_engine_provider_unknown">Autorisierter su-Anbieter (nicht identifiziert)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">Bestätigte Fähigkeiten</string>
+    <string name="root_engine_capability_uid">UID 0 bestätigt</string>
+    <string name="root_engine_capability_shell">Root-Shell-Diagnose</string>
+    <string name="root_engine_capability_service">Typisierter RootService-Binder</string>
+    <string name="root_engine_capability_selinux">SELinux-Status lesbar</string>
+</resources>

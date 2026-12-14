@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Do Not Disturb (परेशान न करें) उपलब्ध नहीं है।</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">अनुमतियाँ अनुभाग में जाकर Do Not Disturb की अनुमति दें।</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: फोकस (केवल अलार्म)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: गेमिंग सत्र</string>
+    <string name="access_message_gaming_session_16" formatted="false">गेमिंग सत्र</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">सत्र के लिए Do Not Disturb नियम सक्रिय और सत्यापित हो गया है। सत्र समाप्त होने पर इसे पहले जैसा कर दिया जाएगा।</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Do Not Disturb नियम को सत्यापित नहीं किया जा सका। रिकवरी लंबित है।</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">कोई भी सत्र नियम रिकवरी की प्रतीक्षा में नहीं है।</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager उपलब्ध नहीं है।</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">लंबित नियम को हटाने के लिए Do Not Disturb की अनुमति दें।</string>
+    <string name="access_message_session_ended_22" formatted="false">सत्र समाप्त हुआ</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">सत्र नियम हटा दिया गया। अन्य नियम सुरक्षित रखे गए।</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Do Not Disturb रिकवरी लंबित है।</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">गेम इंस्टॉल नहीं है या इसे खोला नहीं जा सकता।</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">नया सत्र शुरू करने से पहले लंबित सेटिंग्स बहाल करें।</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android ने सत्र सेवा को शुरू करने की अनुमति नहीं दी।</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">रिकवरी लंबित: %1$s। रिकॉर्ड सुरक्षित रखा गया।</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">प्रक्रिया पूरी होने और सेटिंग्स बहाल होने की प्रतीक्षा की जा रही है…</string>
+    <string name="access_message_recovery_pending_1_s_39">रिकवरी लंबित। %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">रोकना लंबित है। प्रतीक्षा या बहाली के दौरान समय-सीमा समाप्त हो गई। रिकॉर्ड सुरक्षित रखे गए। पुनः प्रयास करें।</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">रिकवरी लंबित: %1$s। रिकॉर्ड सुरक्षित रखे गए।</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">डू नॉट डिस्टर्ब या अस्थायी VPN की पुनर्प्राप्ति अभी भी लंबित है।</string>
+</resources>

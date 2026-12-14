@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">Cấu trúc liên kết CPU và GPU</string>
+    <string name="topology_unknown">Chưa xác minh hoặc không thể đọc</string>
+    <string name="topology_present">Hiện diện</string>
+    <string name="topology_absent">Vắng mặt</string>
+    <string name="topology_gpu_driver">Trình điều khiển GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">CPU hiện diện: %1$s. CPU trực tuyến: %2$s</string>
+    <string name="topology_policy_note">Các nhóm CPUFreq dùng chung điều khiển tần số. Thông số mô tả theo UID ứng dụng và không chứng minh quyền ghi.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — tối thiểu %1$s, tối đa %2$s, hiện tại %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — tối thiểu %1$s, tối đa %2$s, hiện tại %3$s</string>
+    <string name="topology_available_khz">Mức kHz khả dụng: %1$s</string>
+    <string name="topology_available_hz">Mức Hz khả dụng: %1$s</string>
+    <string name="topology_governors">Bộ điều tốc: %1$s. Bộ điều tốc khả dụng: %2$s</string>
+    <string name="topology_gpu_unverified">Các nút tần số GPU chưa được xác minh hoặc không thể đọc.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

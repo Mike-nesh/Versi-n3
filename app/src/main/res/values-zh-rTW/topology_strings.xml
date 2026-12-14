@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">CPU 與 GPU 拓樸</string>
+    <string name="topology_unknown">未驗證或無法讀取</string>
+    <string name="topology_present">存在</string>
+    <string name="topology_absent">無</string>
+    <string name="topology_gpu_driver">GPU 驅動程式 (OpenGL)：%1$s</string>
+    <string name="topology_cpu_ids">存在的 CPU：%1$s。線上 CPU：%2$s</string>
+    <string name="topology_policy_note">CPUFreq 群組共用頻率控制。讀數描述應用程式 UID 的視角，並不證明寫入權限。</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — 最低 %1$s、最高 %2$s、目前 %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — 最低 %1$s、最高 %2$s、目前 %3$s</string>
+    <string name="topology_available_khz">可用 kHz：%1$s</string>
+    <string name="topology_available_hz">可用 Hz：%1$s</string>
+    <string name="topology_governors">調速器：%1$s。可用調速器：%2$s</string>
+    <string name="topology_gpu_unverified">GPU 頻率節點未驗證或無法讀取。</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">Biner su tidak ditemukan di PATH sistem.</string>
+    <string name="root_probe_1">Biner su ada, tetapi akses ditolak atau permintaan habis waktu.</string>
+    <string name="root_probe_2">Root tersedia (UID 0).</string>
+    <string name="root_probe_3">Perintah mengembalikan UID efektif %1$d.</string>
+    <string name="root_probe_4">Root Shell memverifikasi UID 0, tetapi RootService Binder tidak memverifikasi UID 0.</string>
+    <string name="root_engine_not_requested">Root belum diminta.</string>
+    <string name="root_engine_verifying">Memverifikasi otorisasi Root dan UID 0.</string>
+    <string name="root_engine_released">Sesi Root dilepas.</string>
+    <string name="root_engine_release_cancelled">Pelepasan sesi Root dibatalkan sebelum dapat dikonfirmasi.</string>
+    <string name="root_engine_release_failed">Sesi Root tidak dapat dikonfirmasi telah dilepas.</string>
+    <string name="root_engine_verification_cancelled">Verifikasi Root dibatalkan.</string>
+    <string name="root_engine_verification_failed">Verifikasi Root gagal.</string>
+    <string name="root_engine_invalid_timeout">Batas waktu perintah Root berada di luar rentang yang diizinkan.</string>
+    <string name="root_engine_operation_not_allowed">Operasi tidak terdapat dalam katalog Root bertipe.</string>
+    <string name="integrity_0">Perintah kosong.</string>
+    <string name="integrity_1">Perintah menargetkan file game di bawah %1$s.</string>
+    <string name="integrity_2">Perintah mengandung operasi terlarang %1$s.</string>
+    <string name="integrity_3">Perintah menjaga file game dan mekanisme injeksi tetap utuh.</string>
+    <string name="integrity_4">Paket target kosong.</string>
+    <string name="integrity_5">GameBooster tidak dapat menargetkan dirinya sendiri dengan operasi destruktif.</string>
+    <string name="integrity_6">Paket target valid.</string>
+    <string name="command_result_0">Habis waktu setelah %1$s ms</string>
+    <string name="command_result_1">Kode keluar %1$s: %2$s</string>
+    <string name="command_result_2">OK</string>
+</resources>

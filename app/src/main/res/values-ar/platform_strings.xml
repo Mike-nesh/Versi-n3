@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">بانتظار فترة أخذ العينات التالية للهامش الحراري.</string>
+    <string name="platform_adpf_title">ADPF لهذا التطبيق</string>
+    <string name="platform_freezer_title">اكتشاف مجمّد التطبيقات</string>
+    <string name="platform_oem_title">اكتشاف الشحن والتجاوز لدى المصنّع</string>
+    <string name="platform_scope">قدرات المنصة المرصودة على القناة %1$s</string>
+    <string name="platform_game">وضع الألعاب لتطبيق GameBooster: %1$s. يتطلب دعم الحزم الأخرى فحصاً لكل لعبة.</string>
+    <string name="platform_adpf">معدل تلميح ADPF المفضّل (نانو ثانية): %1$s. تستهدف هذه الواجهة التطبيق المستدعي.</string>
+    <string name="platform_thermal">الهامش الحراري: %1$s. الحالة الحرارية: %2$s</string>
+    <string name="platform_dns_freezer">إعداد DNS الخاص: %1$s. إعداد مجمّد التطبيقات المخزّنة: %2$s</string>
+    <string name="platform_candidates">مرشحات النواة والمصنّع. العقد القابلة للقراءة أو الكتابة لا تثبت الشحن المباشر ولا تصرّح بالتعديل.</string>
+    <string name="platform_node">%1$s — %2$s. القيمة المقروءة: %3$s. صلاحية الكتابة المُبلّغ عنها: %4$s</string>
+    <string name="platform_root">تنفيذ Root: %1$s. دليل الإصدار: %2$s</string>
+    <string name="compat_gate_title">فحص التوافق</string>
+    <string name="compat_gate_unknown">تعذر التحقق من العملية أو إمكانية الجهاز.</string>
+    <string name="compat_gate_channel">القناة المحددة غير متاحة أو تغير معرّف UID الخاص بها. أعد تفويضها.</string>
+    <string name="compat_gate_permission">امنح الإذن المطلوب لهذه الميزة قبل تطبيقها.</string>
+    <string name="compat_gate_selection">القيمة المطلوبة غير معلنة من هذا الجهاز.</string>
+</resources>

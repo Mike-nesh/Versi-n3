@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">Pemantauan dan preferensi</string>
+    <string name="workspace_monitoring">Pemantauan</string>
+    <string name="workspace_monitoring_hint">Pengukuran, overlay, dan status sistem untuk sesi Anda saat ini.</string>
+    <string name="workspace_restore_scope">Ini mengakhiri sesi dan memulihkan semua pengaturan yang tercatat. Pemulihan satuan belum tersedia. Perubahan yang tidak dapat dipulihkan tetap tertunda.</string>
+    <string name="workspace_run">Jalankan</string>
+    <string name="vpn_eyebrow">Kontrol jaringan</string>
+    <string name="vpn_title">Firewall internet aplikasi</string>
+    <string name="vpn_subtitle">Gunakan firewall VPN lokal Android untuk menerapkan aturan pada aplikasi yang Anda pilih. Fitur ini tidak terhubung ke server VPN jarak jauh dan tidak mengubah IP publik Anda. Hanya satu VPN yang dapat aktif pada satu waktu.</string>
+    <string name="vpn_local_disclosure_title">Fungsi izin VPN lokal</string>
+    <string name="vpn_local_disclosure_body">Gamebooster menggunakan izin VPN Android untuk memeriksa paket dari aplikasi yang tercakup dalam aturan Anda dan menerapkan pemblokiran lokal atau kebijakan lalu lintas. Fitur ini tidak terhubung ke server VPN jarak jauh dan tidak mengubah IP publik Anda. Aturan VPN, aturan blokir DNS yang dimasukkan pengguna, serta penghitung tetap berada di perangkat ini; Gamebooster tidak mengirimkan riwayat penelusuran atau isi paket Anda ke servernya. Iklan opsional diminta oleh Gamebooster di dalam aplikasi; firewall ini tidak menyisipkan iklan atau mengalihkan lalu lintas aplikasi lain. Anda dapat membatalkan di sini atau menghentikan firewall nanti dari aplikasi atau notifikasi Android-nya.</string>
+    <string name="vpn_local_disclosure_continue">Lanjutkan ke izin Android</string>
+    <string name="vpn_active_badge">Firewall aktif</string>
+    <string name="vpn_inactive_badge">Firewall nonaktif</string>
+    <string name="vpn_notification_body">Aplikasi diblokir: %1$d</string>
+    <string name="vpn_turn_off">Matikan VPN</string>
+    <string name="vpn_search_apps">Cari aplikasi</string>
+    <string name="vpn_user_apps_tab">Aplikasi pengguna (%1$d)</string>
+    <string name="vpn_system_apps_tab">Aplikasi sistem (%1$d)</string>
+    <string name="vpn_block_all_visible">Blokir aplikasi yang terlihat</string>
+    <string name="vpn_allow_all_visible">Izinkan aplikasi yang terlihat</string>
+    <string name="vpn_select_apps_first">Pilih setidaknya satu aplikasi untuk diblokir sebelum mengaktifkan VPN.</string>
+    <string name="switch_state_on">NYALA</string>
+    <string name="switch_state_off">MATI</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_policy_header">Политика для приложений</string>
+    <string name="vpn_hybrid_policy_explanation">BLOCK сейчас является единственным активным движком VPN. BYPASS и ALLOW используют обычную сеть; THROTTLE сохраняет желаемый лимит до завершения полной валидации прокси.</string>
+    <string name="vpn_hybrid_policy_explanation_certified">BLOCK, ALLOW, THROTTLE и BYPASS готовы. Запустите гибридный VPN, чтобы пропускать ALLOW, ограничивать THROTTLE и блокировать BLOCK; BYPASS остаётся вне туннеля.</string>
+    <string name="vpn_hybrid_hybrid_active">Проверенный гибридный туннель активен: BLOCK блокирует, ALLOW пропускает, THROTTLE ограничивает скорость по UID, BYPASS идёт напрямую.</string>
+    <string name="vpn_hybrid_hybrid_allow">Трафик пересылается через проверенный гибридный туннель.</string>
+    <string name="vpn_hybrid_hybrid_throttle">Ограничение пропускной способности по UID активно в проверенном гибридном туннеле.</string>
+    <string name="vpn_hybrid_dns_active">Локальный DNS-фильтр доменов активен внутри гибридного туннеля; шифрованные запросы DoT/DoH не перехватываются.</string>
+    <string name="vpn_hybrid_mode_bypass">Обход</string>
+    <string name="vpn_hybrid_mode_allow">Разрешить</string>
+    <string name="vpn_hybrid_mode_throttle">Лимит</string>
+    <string name="vpn_hybrid_mode_block">Блок</string>
+    <string name="vpn_hybrid_mode_bypass_detail">Прямое подключение; исключено из локального VPN.</string>
+    <string name="vpn_hybrid_mode_allow_detail">Пока прямое подключение. Прокси ALLOW ожидает валидации.</string>
+    <string name="vpn_hybrid_mode_allow_certified">Направляется через проверенный гибридный туннель, пока активен гибридный VPN.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">Скорость сохранена. Ограничитель трафика пока не активен.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">Сохранённый лимит скорости; применяется по UID, пока активен гибридный VPN.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">Правила THROTTLE вступят в силу сразу после запуска гибридного VPN.</string>
+    <string name="vpn_hybrid_mode_block_detail">Локальный брандмауэр: у выбранного приложения нет доступа к Интернету.</string>
+    <string name="vpn_hybrid_rate_label">Запрошенный лимит скорости</string>
+    <string name="vpn_hybrid_custom_rate">Байт в секунду (1024–16777216)</string>
+    <string name="vpn_hybrid_save_rate">Сохранить скорость</string>
+    <string name="vpn_hybrid_bytes_rate">%1$d КиБ/с</string>
+    <string name="vpn_hybrid_custom">Своя</string>
+    <string name="vpn_hybrid_dns_header">Локальный DNS и приватность</string>
+    <string name="vpn_hybrid_dns_explanation_certified">Сохраните домены для локальной блокировки в приложениях внутри гибридного VPN. Не меняет частный DNS Android и не перехватывает шифрованный DoH/DoT.</string>
+    <string name="vpn_hybrid_dns_toggle">Включить блокировку доменов</string>
+    <string name="vpn_hybrid_dns_domains">Домены, по одному на строке (напр. tracker.example.com)</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">Сохранено доменов: %1$d. Локальный DNS-фильтр применяется при запуске гибридного VPN.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">Сохранено доменов: %1$d. Локальная фильтрация DNS активна только для приложений внутри туннеля VPN.</string>
+    <string name="vpn_hybrid_dns_save">Сохранить настройки DNS</string>
+    <string name="vpn_hybrid_saving">Сохранение…</string>
+    <string name="vpn_hybrid_block_switch">Блокировать</string>
+</resources>

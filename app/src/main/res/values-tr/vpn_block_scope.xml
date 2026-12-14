@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">Sistem uygulamaları, paylaşılan UID değerleri veya doğrulanmamış uygulama kimlikleri için BLOCK kullanılamaz. Diğer modlar yalnızca yapılandırma olarak kalır.</string>
+    <string name="vpn_clear_all_blocks">Kayıtlı tüm BLOCK kurallarını temizle (gizli uygulamalar dahil)</string>
+    <string name="vpn_clear_all_confirm_title">Tüm BLOCK kuralları kaldırılsın mı?</string>
+    <string name="vpn_clear_all_confirm_body">Android tarafından artık listelenmeyen uygulamalar dahil kayıtlı tüm BLOCK kuralları kaldırılacaktır. Etkin bir BLOCK VPN duracaktır. Diğer ilkeler kayıtlı kalır.</string>
+    <string name="vpn_clear_all_confirm_action">Engelleri kaldır</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">Paylaşılan UID (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">%1$d paket arasında bir UID paylaşır; Android aynı UID\'ye sahip işlemleri birlikte yönlendirir.</string>
+</resources>

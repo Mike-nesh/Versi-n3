@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Wyświetlanie nad innymi aplikacjami</string>
+    <string name="permission_overlay_description">Wymagane wyłącznie dla pływającej nakładki monitorującej. Nigdy nie jest włączane bez Twojego działania.</string>
+    <string name="permission_usage_access_title">Dostęp do użycia</string>
+    <string name="permission_usage_access_description">Wymagany wyłącznie do wykrywania, która gra znajduje się na pierwszym planie.</string>
+    <string name="permission_dnd_title">Dostęp do trybu Nie przeszkadzać</string>
+    <string name="permission_dnd_description">Wymagany wyłącznie, jeśli włączysz tryb Nie przeszkadzać podczas sesji.</string>
+    <string name="overlay_notification_title">Pływający monitor aktywny</string>
+    <string name="overlay_notification_text">Monitor sesji jest aktywny. Wskaźniki zależą od dostępnych uprawnień i źródeł.</string>
+    <string name="overlay_notification_stop">Zatrzymaj</string>
+    <string name="overlay_notification_channel_name">Pływający monitor</string>
+    <string name="overlay_notification_channel_description">Stałe powiadomienie monitora wydajności.</string>
+    <string name="controls_activate">Aktywuj</string>
+    <string name="controls_failed">Niepowodzenie</string>
+    <string name="controls_requirement">Wymaganie</string>
+    <string name="controls_working">Przetwarzanie…</string>
+    <string name="controls_unlock_vip_ad">Odblokuj VIP, oglądając reklamę</string>
+    <string name="screen_watch_ad_hour">Obejrzyj reklamę (+ czas VIP)</string>
+    <string name="permission_battery_opt_title">Bateria bez ograniczeń / podtrzymanie</string>
+    <string name="permission_battery_opt_description">Zapobiega zamykaniu lokalnej zapory VPN lub bezprzewodowej sesji ADB przez MIUI/HyperOS, OneUI, ColorOS i EMUI podczas gry.</string>
+    <string name="diag_oem_keepalive_hint">Agresywne menedżery baterii (MIUI/HyperOS, OneUI, ColorOS, EMUI) mogą zatrzymać zaporę VPN lub sesję ADB podczas meczu. Wyklucz Game Booster z optymalizacji baterii.</string>
+    <string name="diag_battery_opt_action">Zezwól bez ograniczeń</string>
+    <string name="diag_battery_opt_exempt">Bez ograniczeń</string>
+</resources>

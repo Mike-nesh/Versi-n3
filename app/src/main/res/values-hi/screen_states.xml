@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">आपका संग्रह यहाँ शुरू होता है</string>
+    <string name="screen_no_matches">कोई मिलान नहीं</string>
+    <string name="screen_collection_hint">अपने इंस्टॉल किए गए गेम्स को एक स्थान पर पाने के लिए उन्हें जोड़ें।</string>
+    <string name="screen_search_hint">कोई दूसरा नाम आज़माएँ या गेम को मैन्युअल रूप से जोड़ें।</string>
+    <string name="screen_added_manually">आपके द्वारा जोड़ा गया</string>
+    <string name="screen_installed_game">इंस्टॉल किया हुआ गेम</string>
+    <string name="screen_battery_temp_short">बैटरी तापमान</string>
+    <string name="screen_free_ram">खाली RAM</string>
+    <string name="screen_no_reading">कोई रीडिंग नहीं</string>
+    <string name="screen_granted">स्वीकृत</string>
+    <string name="screen_not_granted">अस्वीकृत</string>
+    <string name="screen_attention_needed">आपके ध्यान की आवश्यकता है</string>
+    <string name="screen_review_permission">अनुमति की समीक्षा करें</string>
+    <string name="screen_open_settings">सेटिंग्स खोलें</string>
+    <string name="screen_requires_root">Root आवश्यक</string>
+    <string name="screen_requires_verified_shell_or_root">सत्यापित ADB Shell या Root आवश्यक</string>
+    <string name="screen_requires_game">चयनित गेम आवश्यक</string>
+    <string name="screen_top_left">ऊपर बाएँ</string>
+    <string name="screen_top_right">ऊपर दाएँ</string>
+    <string name="screen_bottom_left">नीचे बाएँ</string>
+    <string name="screen_bottom_right">नीचे दाएँ</string>
+    <string name="screen_vip_active">VIP सक्रिय</string>
+    <string name="screen_no_active_time">कोई सक्रिय समय नहीं</string>
+    <string name="screen_preparing_ad">विज्ञापन तैयार हो रहा है…</string>
+    <string name="screen_hide_options">विकल्प छिपाएँ</string>
+    <string name="screen_manage_preferences">प्राथमिकताएँ प्रबंधित करें</string>
+    <string name="screen_no_changes">कोई बदलाव नहीं</string>
+    <string name="screen_game_fps">गेम FPS</string>
+    <string name="screen_original_resolution">मूल रिज़ॉल्यूशन</string>
+    <string name="screen_selected">चयनित</string>
+    <string name="screen_use_profile">यह प्रोफ़ाइल उपयोग करें</string>
+    <string name="screen_floating_monitor">फ़्लोटिंग मॉनिटर</string>
+    <string name="screen_readings_while_playing">खेलते समय रीडिंग देखें।</string>
+    <string name="screen_permission_granted">अनुमति दी गई</string>
+    <string name="screen_overlay_permission_needed">ओवरले अनुमति आवश्यक</string>
+    <string name="screen_requires_vip">VIP आवश्यक</string>
+</resources>

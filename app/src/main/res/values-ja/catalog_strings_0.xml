@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_focus_0" formatted="false">集中</string>
+    <string name="catalog_profiles_1" formatted="false">プロファイル</string>
+    <string name="catalog_resolution_2" formatted="false">解像度</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS と滑らかさ</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">画面リフレッシュレート</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">GPU グラフィックス</string>
+    <string name="catalog_cpu_6" formatted="false">CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">メモリとアプリ</string>
+    <string name="catalog_network_and_latency_8" formatted="false">ネットワークと遅延</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">バッテリーと温度</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">操作と体験</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">ストレージと I/O</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">OEM メーカー</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">安全性と復元</string>
+    <string name="catalog_diagnostics_14" formatted="false">システム状態</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">ゲーム中のサイレントモード</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">優先またはアラームのフィルタリングおよび終了時復元を行うセッション AutomaticZenRule。</string>
+    <string name="catalog_priority_notifications_17" formatted="false">優先通知</string>
+    <string name="catalog_alarms_only_18" formatted="false">アラームのみ</string>
+    <string name="catalog_silence_selected_apps_19" formatted="false">選択したアプリを消音</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">明示的なパッケージ選択を伴う NotificationListenerService。</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">パッケージ別フィルタリングを備えた通知リスナーは未実装です。</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">ゲーム以外のアプリからの通知をブロック</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">除外ゲームリストを用いた NotificationListenerService。</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">このフィルターを備えたリスナーは未実装です。サイレントモードはアプリ別フィルタリングではありません。</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">バナーとヘッドアップ通知を抑制</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">スナップショットと読み戻しを行う Settings.Global heads_up_notifications_enabled。</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">健康的な休憩リマインダー</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">永続設定とセッションサービスタイマー（45 分）。</string>
+    <string name="catalog_pause_account_synchronization_29" formatted="false">アカウント同期を一時停止</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">スナップショットと復元を備えたユーザー別 ContentResolver マスター同期。</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">ユーザー別の読み戻しとロールバックを備えた特権アダプターがありません。</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">ゲーム中に Bluetooth を無効化</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable は実際の ON/OFF 状態を読み取り、遷移を待機し、以前の状態を復元します。</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">システム全体の変更です。消費電力、遅延、または安定性に影響する場合があります。以前の状態は保存され、終了時に復元されます。自動プロファイルからは除外されます。</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">ゲーム中に NFC を無効化</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">ROM がコマンドを提供している場合の cmd nfc status/disable-nfc/enable-nfc（スナップショットと読み戻し付き）。</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">ゲーム別自動プロファイル</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">セッション開始時に SessionCoordinator が適用する永続パッケージ別プロファイル。</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">ゲームプロファイルを設定</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">編集可能な競技・バランス・省電力・温度ベースの各プリセットを保存します。セッション開始まで特権設定は適用されません。</string>
+    <string name="catalog_competitive_41" formatted="false">競技</string>
+    <string name="catalog_balanced_42" formatted="false">バランス</string>
+    <string name="catalog_battery_saving_43" formatted="false">省電力</string>
+    <string name="catalog_temperature_44" formatted="false">温度制御</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">ゲームジャンル別にプロファイルを設定</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">ジャンル別に明示的な FPS・解像度・DND 値を保存します。向上を約束するものではなく、後から編集できます。</string>
+    <string name="catalog_shooter_47" formatted="false">シューター</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">バトルロイヤル</string>
+    <string name="catalog_racing_50" formatted="false">レーシング</string>
+    <string name="catalog_game_mode_51" formatted="false">ゲームモード</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes および cmd game mode。ゲームの対応に応じてパフォーマンスまたはバッテリーモード。</string>
+    <string name="catalog_performance_53" formatted="false">パフォーマンス</string>
+    <string name="catalog_battery_54" formatted="false">バッテリー</string>
+    <string name="catalog_game_state_55" formatted="false">ゲーム状態</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState にはゲーム本体内での実装連携が必要です。</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">ブースター側からは他ゲームのロード・メニュー・プレイ・リザルト状態を確実に宣言できません。</string>
+    <string name="catalog_game_resolution_58" formatted="false">ゲーム解像度</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor。100%、85%、または 75%。ゲームの再起動が必要です。</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">プロファイルゲーム介入</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">保存済みプロファイルのダウンスケーリングと FPS を 1 トランザクションで組み合わせます。他のモードは保持します。</string>
+    <string name="catalog_target_fps_65" formatted="false">目標 FPS</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">ゲームモード介入 fps: 30、45、60、90、または 120 FPS。保証ではなく要求上限です。</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">適応型 FPS リミッター</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">直近の SurfaceFlinger サンプル、3 回連続の同一判定、変更間の 30 秒休止を用いて上限を下げます。目標を上げることはありません。</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">初期上限: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">初期上限: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">初期上限: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">初期上限: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">初期上限: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">フレーム安定性制御</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">実測間隔が平均の 3 倍を超える停止を示した際に目標を下げます。カクつき解消を約束するものではありません。</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">SurfaceFlinger 指標</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">実際のゲームサーフェス時刻を取得し、フレーム時間・FPS・P95・P99 を算出します。</string>
+    <string name="catalog_refresh_rate_83" formatted="false">リフレッシュレート</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate および min_refresh_rate。ディスプレイが公開している値のみ使用します。</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">GPU パフォーマンスガバナー</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">検証済みの ID とガバナー対応を備えた GPU ノードでのみ devfreq governor=performance。</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: シンプル GPU アルゴリズム</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">事前読み取りを伴う KGSL ドライバー固有ノード。</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">この設定向けの検証済みドライバーアダプターはありません。</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: 電源レールをアクティブに維持</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">GPU ID 検証後にのみ KGSL force_rail_on=1。温度制限は変更しません。</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: GPU スリープポリシー</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 はスリープを防止します。サーマルスロットリングの無効化や性能向上の保証は行いません。</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: バス分割</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">スナップショットとドライバーノード読み戻しを伴う KGSL bus_split=1。</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: DVFS ポリシー</string>
+</resources>

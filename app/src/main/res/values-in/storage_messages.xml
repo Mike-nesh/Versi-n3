@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Tidak dapat menyimpan pencabutan.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Tidak dapat menyimpan preferensi.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Tidak dapat menyimpan pencabutan lokal.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Tidak dapat menyimpan preferensi lokal.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Tidak dapat menyimpan identitas hadiah.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Tidak dapat menyimpan status tertunda.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: baca dan tulis lokal. Efek yang diiklankan belum terverifikasi.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Status efektif sebelumnya tidak diperiksa oleh operasi ini</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Preferensi disimpan secara lokal. Fungsi yang diiklankan dan peningkatan permainan belum terkonfirmasi.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Tidak dapat memverifikasi preferensi lokal. Perubahan efektif belum terkonfirmasi.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Tidak dapat mengonfirmasi penulisan preferensi lokal.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">Preferensi tersimpan sesuai dengan nilai yang diminta</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Pembacaan ulang tidak cocok</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Berikan akses Jangan Ganggu di layar Izin.</string>
+</resources>

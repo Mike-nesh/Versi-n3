@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">بنية المعالج والرسوميات (CPU وGPU)</string>
+    <string name="topology_unknown">غير متحقق منه أو غير قابل للقراءة</string>
+    <string name="topology_present">موجود</string>
+    <string name="topology_absent">غير موجود</string>
+    <string name="topology_gpu_driver">تعريف GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">الأنوية الموجودة: %1$s. الأنوية المتصلة: %2$s</string>
+    <string name="topology_policy_note">تتشترك مجموعات CPUFreq في التحكم بالتردد. تصف القراءات UID التطبيق ولا تثبت صلاحية الكتابة.</string>
+    <string name="topology_policy">%1$s — أنوية %2$s</string>
+    <string name="topology_cpu_frequencies">تردد CPU ك.هرتز — الأدنى %1$s، الأقصى %2$s، الحالي %3$s</string>
+    <string name="topology_gpu_frequencies">تردد GPU هرتز — الأدنى %1$s، الأقصى %2$s، الحالي %3$s</string>
+    <string name="topology_available_khz">kHz المتاحة: %1$s</string>
+    <string name="topology_available_hz">Hz المتاحة: %1$s</string>
+    <string name="topology_governors">الحاكم: %1$s. الحكّام المتاحون: %2$s</string>
+    <string name="topology_gpu_unverified">عقد تردد GPU غير متحققة أو غير قابلة للقراءة.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

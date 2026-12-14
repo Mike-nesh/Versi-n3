@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">您的游戏收藏从这里开始</string>
+    <string name="screen_no_matches">无匹配结果</string>
+    <string name="screen_collection_hint">添加已安装的游戏以便在一个位置集中查找。</string>
+    <string name="screen_search_hint">尝试其他名称或手动添加该游戏。</string>
+    <string name="screen_added_manually">由您手动添加</string>
+    <string name="screen_installed_game">已安装的游戏</string>
+    <string name="screen_battery_temp_short">电池温度</string>
+    <string name="screen_free_ram">可用内存</string>
+    <string name="screen_no_reading">无读数</string>
+    <string name="screen_granted">已授予</string>
+    <string name="screen_not_granted">未授予</string>
+    <string name="screen_attention_needed">需要您的关注</string>
+    <string name="screen_review_permission">查看权限</string>
+    <string name="screen_open_settings">打开设置</string>
+    <string name="screen_requires_root">需要 Root</string>
+    <string name="screen_requires_verified_shell_or_root">需要已验证的 ADB Shell 或 Root</string>
+    <string name="screen_requires_game">需要选定游戏</string>
+    <string name="screen_top_left">左上角</string>
+    <string name="screen_top_right">右上角</string>
+    <string name="screen_bottom_left">左下角</string>
+    <string name="screen_bottom_right">右下角</string>
+    <string name="screen_vip_active">VIP 生效中</string>
+    <string name="screen_no_active_time">无可用时长</string>
+    <string name="screen_preparing_ad">正在准备广告…</string>
+    <string name="screen_hide_options">隐藏选项</string>
+    <string name="screen_manage_preferences">管理偏好设置</string>
+    <string name="screen_no_changes">无更改</string>
+    <string name="screen_game_fps">游戏 FPS</string>
+    <string name="screen_original_resolution">原始分辨率</string>
+    <string name="screen_selected">已选择</string>
+    <string name="screen_use_profile">使用此配置</string>
+    <string name="screen_floating_monitor">悬浮监测器</string>
+    <string name="screen_readings_while_playing">游玩时实时查看各项读数。</string>
+    <string name="screen_permission_granted">权限已授予</string>
+    <string name="screen_overlay_permission_needed">需要悬浮窗权限</string>
+    <string name="screen_requires_vip">需要 VIP</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">प्रोफ़ाइल लागू करें और खेलें</string>
+    <string name="ui_choose_game">कोई गेम चुनें</string>
+    <string name="ui_game_profile">गेम प्रोफ़ाइल</string>
+    <string name="ui_hide_manual_entry">मैन्युअल प्रविष्टि छिपाएँ</string>
+    <string name="ui_add_package">पैकेज नाम से जोड़ें</string>
+    <string name="ui_battery_mode">बैटरी बचत</string>
+    <string name="ui_performance_mode">प्रदर्शन</string>
+    <string name="ui_original_scale">मूल</string>
+    <string name="ui_hide_result">परिणाम छिपाएँ</string>
+    <string name="ui_show_result">परिणाम दिखाएँ</string>
+    <string name="ui_reminders_off">रिमाइंडर अक्षम हैं</string>
+    <string name="ui_saving_reminder">सहेजा जा रहा है…</string>
+    <string name="ui_save_reminder">रिमाइंडर सहेजें</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="one">हर %1$d मिनट में रिमाइंडर</item>
+        <item quantity="other">हर %1$d मिनट में रिमाइंडर</item>
+    </plurals>
+</resources>

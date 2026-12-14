@@ -1,0 +1,5 @@
+<resources>
+    <string name="deck_title">Sala de juego</string>
+    <string name="deck_pick">Elige un juego de tu biblioteca para preparar la partida.</string>
+    <string name="deck_ready">Ajusta tu sesión y lanza el juego.</string>
+</resources>

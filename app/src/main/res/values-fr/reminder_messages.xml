@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Jeu</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Aucun rappel demandé</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Choisissez entre 1 et 240 minutes, ou 0 pour désactiver les rappels.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Impossible d\'enregistrer les paramètres.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Rappels désactivés et minuteur annulé.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Intervalle enregistré. Autorisez les notifications et vérifiez les paramètres du canal pour recevoir les rappels.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Le minuteur s\'exécute toutes les %1$d minute pendant une session active. La réception de la notification n\'est pas vérifiée.</item>
+        <item quantity="many">Le minuteur s\'exécute toutes les %1$d minutes pendant une session active. La réception de la notification n\'est pas vérifiée.</item>
+        <item quantity="other">Le minuteur s\'exécute toutes les %1$d minutes pendant une session active. La réception de la notification n\'est pas vérifiée.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Intervalle enregistré pour la prochaine session suivie. Aucun minuteur de session n\'est actif actuellement.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Rappels de pause</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Rappels facultatifs pendant une session de jeu</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Il est temps de faire une pause</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Vous avez joué un nouvel intervalle sur %1$s. Pensez à faire une pause.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Notification demandée. Sa visibilité dépend des paramètres de notification Android et du mode Ne pas déranger.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Impossible de demander le rappel : %1$s</string>
+</resources>

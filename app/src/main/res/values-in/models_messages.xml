@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">Fokus kompetitif</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">Bisukan notifikasi pop-up sembari tetap mengizinkan kontak prioritas dan alarm.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Hanya alarm</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">Bisukan panggilan dan obrolan sembari tetap mengizinkan alarm sistem.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">Mode streamer</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">Bisukan notifikasi agar spanduk pribadi tidak muncul di siaran.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">Berikan akses Jangan Ganggu di layar Izin.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">Perlindungan gangguan aktif (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">Notifikasi saat ini diizinkan (%1$s).</string>
+    <string name="models_message_unavailable_53" formatted="false">Tidak tersedia</string>
+    <string name="models_message_unspecified_61" formatted="false">Tidak ditentukan</string>
+    <string name="models_message_private_dns_off_62" formatted="false">DNS pribadi mati.</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">DNS pribadi oportunistik (DoT otomatis).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">DNS pribadi aktif dengan nama host %1$s.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">Mode DNS pribadi tidak dikenal (tidak dapat dibaca).</string>
+    <string name="models_message_no_throttling_66" formatted="false">Tanpa throttling</string>
+    <string name="models_message_light_67" formatted="false">Ringan</string>
+    <string name="models_message_moderate_68" formatted="false">Sedang</string>
+    <string name="models_message_severe_69" formatted="false">Parah</string>
+    <string name="models_message_critical_70" formatted="false">Kritis</string>
+    <string name="models_message_emergency_71" formatted="false">Darurat</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">Segera mati otomatis</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Sensor membeku atau melaporkan nilai yang tidak mungkin. Pembacaan termal tidak dapat diandalkan.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">Sistem melaporkan status termal %1$s. Throttling sedang aktif.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Thermal headroom (%1$s) mendekati ambang throttling parah (1.00).</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">Sistem melaporkan throttling ringan.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Thermal headroom %1$s: perangkat hangat tanpa throttling yang dilaporkan.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">Thermal headroom memadai dan tidak ada throttling yang dilaporkan.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">Thermal headroom dan status termal tidak tersedia melalui API publik pada perangkat ini.</string>
+</resources>

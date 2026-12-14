@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Phát hiện backend mạng</string>
+    <string name="probe_none">Chưa cấu hình</string>
+    <string name="probe_observed">Đã ghi nhận</string>
+    <string name="probe_authorization">UID ADB Shell: %1$s. Đã kiểm tra Root: %2$s. UID Root: %3$s. Đường dẫn su: %4$s</string>
+    <string name="probe_network_scope">Quan sát chỉ đọc cho người dùng hiện tại và kênh đã chọn. Trợ giúp lệnh và phiên bản tệp nhị phân không chứng minh quyền ghi tường lửa. Android có thể ẩn VPN của người dùng khác.</string>
+    <string name="probe_vpn">VPN hiển thị: %1$s. UID chủ sở hữu: %2$s</string>
+    <string name="probe_lockdown">VPN luôn bật: %1$s. Khóa chặt: %2$s</string>
+    <string name="probe_dns">DNS riêng tư hoạt động: %1$s. Tên máy chủ: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Dữ liệu di động: %2$s</string>
+    <string name="probe_packages">Liệt kê gói: %1$s. Tổng số: %2$s. Gói hệ thống: %3$s</string>
+</resources>

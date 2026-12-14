@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Attivati</string>
+    <string name="phase3_restore_all_button">Ripristina tutto</string>
+    <string name="phase3_n2_title">Nascondi notifiche di altre app</string>
+    <string name="phase3_n5_title">Luminosità limitata durante il gioco</string>
+    <string name="phase3_n6_title">Mantieni GameBooster attivo</string>
+    <string name="phase3_n7_title">Disattiva feedback tattile e suoni al tocco</string>
+    <string name="phase3_reason_notification_listener">Richiede l\'accesso alle notifiche per filtrare le altre app.</string>
+    <string name="phase3_notification_irreversible_warning">Con il permesso di accesso alle notifiche, GameBooster può ignorare le nuove notifiche di altre app mentre una sessione di gioco è attiva. Le notifiche già rimosse non possono essere ripristinate. Disattivare l\'opzione blocca solo i filtraggi futuri. Continuare?</string>
+    <string name="phase3_reason_write_settings">Richiede il permesso Modifica impostazioni di sistema.</string>
+    <string name="phase3_reason_battery_opt">Richiede l\'esclusione dall\'ottimizzazione batteria.</string>
+</resources>

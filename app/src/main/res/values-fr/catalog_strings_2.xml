@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">Protéger l\'enregistrement et le streaming</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">Ajoute les enregistreurs connus à la liste d\'exclusion ; modifiable depuis la liste d\'applications autorisées.</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">Désactiver le retour haptique</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0 ; ne contrôle pas les vibrations internes du jeu.</string>
+    <string name="catalog_touch_boost_204" formatted="false">Accélération tactile</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">Contrôle constructeur de la réactivité tactile.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">Aucun adaptateur OEM vérifié ; multi_press_timeout n\'est pas une accélération tactile.</string>
+    <string name="catalog_touch_sampling_207" formatted="false">Échantillonnage tactile</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">Fréquence d\'échantillonnage du contrôleur tactile du fabricant.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">Aucun adaptateur OEM vérifié ; long_press_timeout ne modifie pas la fréquence d\'échantillonnage tactile.</string>
+    <string name="catalog_edge_gestures_210" formatted="false">Gestes sur les bords</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">Configuration constructeur de la zone de gestes.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">Aucun réglage global portable et validé n\'existe.</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">Capture d\'écran à trois doigts</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">Configuration du service de gestes du fabricant.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">Il manque un adaptateur spécifique à la version et au modèle.</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">Désactiver les sons de touche</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Settings.System sound_effects_enabled=0 avec instantané et relecture.</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM libère les blocs de stockage inutilisés.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">Non réversible par instantané de paramètres ; indisponible pendant une session.</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">Vider le cache de shaders</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">Supprime les fichiers de cache du pilote et du jeu.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">Aucune donnée n\'est supprimée sans copie restaurable et fichiers identifiés ; désactivé.</string>
+    <string name="catalog_aot_compilation_224" formatted="false">Compilation AOT</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">cmd package compile avec le filtre speed ou speed-profile.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">La restauration exacte des artefacts compilés est impossible ; exclu des sessions réversibles.</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO : tactile Game Turbo</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Configuration tactile du service Game Turbo.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">Il manque un adaptateur validé ; non remplacé par des délais d\'appui.</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI : haut taux de rafraîchissement</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">Politique de taux de rafraîchissement propre à One UI.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">Il manque un adaptateur spécifique à la version ; le taux standard se trouve dans Taux de rafraîchissement de l\'écran.</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo : performances</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">Profil de performances du service constructeur.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">Il manque un adaptateur vérifié pour ce modèle et ce firmware.</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola : Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Profil du service Game Time.</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">État de restauration de session et de démarrage</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">Lit le journal en attente ; restauration automatique en fin de session et nouvelle tentative à l\'ouverture ou au démarrage.</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">Vérifier le mode sécurisé réversible</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">Lit la politique obligatoire d\'instantané, de vérification et de restauration ; ne peut pas être désactivé.</string>
+    <string name="catalog_global_restoration_242" formatted="false">Restauration globale</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator termine la session et restaure les journaux en attente ; disponible sans VIP.</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">Vérifications de connexion</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager : transport actif, accès Internet et validation système.</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">Vérifications des autorisations</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">Accès d\'utilisation, politique de notifications et superposition ; lecture sans demander de privilèges.</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">Vérifications de compatibilité de jeu</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager vérifie l\'installation, l\'activité de lancement et la catégorie jeu.</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">Vérifications thermiques</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus ; ne déduit pas la température CPU à partir de la batterie.</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">Priorités nice et oom_score_adj</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">Lit le processus du jeu dans /proc ; vérifie starttime avant et après pour détecter toute réutilisation de PID.</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">Hors catalogue</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">Identifiant historique sans exécution directe.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">Sélectionnez la fonction unifiée correspondante dans le catalogue.</string>
+</resources>

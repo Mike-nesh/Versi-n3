@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_charging_38" formatted="false">En charge</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">Sur batterie</string>
+    <string name="diagnostics_message_full_40" formatted="false">Pleine</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">Pas en charge</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">Inconnu</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">Inconnu</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">Indisponible</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager n\'a signalé aucun mode d\'affichage.</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"Écran : %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(max. %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">Verrouillage du taux de rafraîchissement détecté : %1$s</string>
+</resources>

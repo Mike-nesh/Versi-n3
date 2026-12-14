@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">अगले थर्मल हेडरूम सैंपलिंग अंतराल की प्रतीक्षा की जा रही है।</string>
+    <string name="platform_adpf_title">इस ऐप के लिए ADPF</string>
+    <string name="platform_freezer_title">फ़्रीज़र पहचान</string>
+    <string name="platform_oem_title">OEM चार्जिंग और बाईपास पहचान</string>
+    <string name="platform_scope">चैनल %1$s पर देखी गई प्लेटफ़ॉर्म क्षमताएँ</string>
+    <string name="platform_game">GameBooster के लिए Game Mode: %1$s। अन्य पैकेजों के समर्थन के लिए प्रति-गेम जांच आवश्यक है।</string>
+    <string name="platform_adpf">ADPF पसंदीदा संकेत दर (ns): %1$s। यह API कॉल करने वाले ऐप को लक्षित करता है।</string>
+    <string name="platform_thermal">थर्मल हेडरूम: %1$s। थर्मल स्थिति: %2$s</string>
+    <string name="platform_dns_freezer">निजी DNS सेटिंग: %1$s। कैश्ड-ऐप फ़्रीज़र सेटिंग: %2$s</string>
+    <string name="platform_candidates">कर्नेल और OEM उम्मीदवार। पठनीय या लिखने योग्य नोड चार्जिंग बाईपास सत्यापित नहीं करते और न ही बदलाव को अधिकृत करते हैं।</string>
+    <string name="platform_node">%1$s — %2$s। पढ़ा गया मान: %3$s। रिपोर्ट की गई लेखन पहुंच: %4$s</string>
+    <string name="platform_root">Root कार्यान्वयन: %1$s। संस्करण प्रमाण: %2$s</string>
+    <string name="compat_gate_title">संगतता जांच</string>
+    <string name="compat_gate_unknown">प्रक्रिया या डिवाइस क्षमता सत्यापित नहीं की जा सकी।</string>
+    <string name="compat_gate_channel">चयनित चैनल अनुपलब्ध है या उसका UID बदल गया है। इसे फिर से अधिकृत करें।</string>
+    <string name="compat_gate_permission">लागू करने से पहले इस सुविधा के लिए आवश्यक अनुमति दें।</string>
+    <string name="compat_gate_selection">अनुरोधित मान इस डिवाइस द्वारा विज्ञापित नहीं है।</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Mostrar configurações avançadas</string>
+    <string name="gb2_hide_advanced">Ocultar configurações avançadas</string>
+    <string name="gb2_mode_explanation">O modo normal não requer canal privilegiado. ADB TLS e Root só funcionam quando autorizados de forma independente.</string>
+    <string name="gb2_permissions">Permissões opcionais</string>
+    <string name="gb2_assist_title">Controles de acessibilidade (opcional)</string>
+    <string name="gb2_assist_description">Botões flutuantes de Voltar, Início e Notificações para auxílio motor. Eles não melhoram o FPS.</string>
+    <string name="gb2_access_enabled">Serviço de acessibilidade ativado</string>
+    <string name="gb2_access_disabled">Serviço de acessibilidade desativado</string>
+    <string name="gb2_access_limitations">Estes controles exigem a sua permissão e podem ser ocultados a qualquer momento. Nenhum recurso de desempenho requer este acesso.</string>
+    <string name="gb2_access_review">Revisar permissão e consentimento</string>
+    <string name="gb2_access_open_settings">Configurar acessibilidade no Android</string>
+    <string name="gb2_assist_show_controls">Mostrar botões flutuantes</string>
+    <string name="gb2_access_revoke_consent">Retirar consentimento e ocultar botões</string>
+    <string name="gb2_access_disclosure_title">Consentimento de acessibilidade</string>
+    <string name="gb2_access_disclosure">O GameBooster solicita Acessibilidade apenas para exibir botões flutuantes de auxílio: Voltar, Início e Notificações. Tocar em um botão executa essa ação do Android. A Acessibilidade é sensível e pode permitir o acesso à tela, mas este serviço não lê o conteúdo de outros apps, não registra textos nem gestos e não compartilha dados por meio dele. Você pode recusar e continuar usando o GameBooster. Você pode ocultar os botões aqui e desativar a permissão nas Configurações do Android a qualquer momento.</string>
+    <string name="gb2_access_accept">Concordo; abrir configurações</string>
+    <string name="gb2_access_service_description">Controles flutuantes de auxílio opcionais: Voltar, Início e notificações.</string>
+    <string name="common_back">Voltar</string>
+    <string name="gb2_assist_home">Início</string>
+    <string name="gb2_assist_notifications">Alertas</string>
+    <string name="vpn_error_permission_required">A permissão de VPN é necessária. Conceda-a nas Configurações.</string>
+    <string name="vpn_error_other_vpn">Outra VPN está ativa. Desative-a antes de usar o Escudo.</string>
+    <string name="vpn_error_establish_failed">O Android recusou estabelecer o túnel do firewall.</string>
+    <string name="vpn_error_generic">Não foi possível iniciar o firewall.</string>
+</resources>

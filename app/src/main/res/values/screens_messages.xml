@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">Privacy options reviewed. To request ads again, choose Enable voluntary ads.</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">Could not save preferences: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">Voluntary ads enabled. Complete the privacy form when requesting the next ad.</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">Could not enable ads: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">Ads disabled and preference saved.</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">Ads disabled for this session. Could not save the preference: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Checking rewards and requesting an ad…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">Private DNS active</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Could not complete the request. Tap Refresh to check for a pending reward.</string>
+</resources>

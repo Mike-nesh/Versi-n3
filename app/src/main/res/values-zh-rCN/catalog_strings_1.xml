@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">基于所公布模式的 Mali 驱动频率策略。</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">缺少已验证的 Mali 驱动适配器。</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">GPU 最低频率</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">将 devfreq min_freq 设为公布的中间档位且不超过 max_freq；保留原调速器与温控保护。</string>
+    <string name="catalog_gpu_profile_104" formatted="false">GPU 配置方案</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">依据预设与驱动档位设置 msm-adreno-tz 温控调速器及低或中等最低频率。</string>
+    <string name="catalog_cpu_governor_106" formatted="false">CPU 调速器</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor：仅限内核支持列表中的 performance 或 schedutil。</string>
+    <string name="catalog_performance_108" formatted="false">Performance</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">将 CPU 最高频率限制在 85%</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">将 cpufreq scaling_max_freq 设为低于 85% 的可用档位；尊重最低频率。</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">游戏 CPU 与 I/O 优先级</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">对已验证身份的进程执行 renice 与 ionice；包含适中优先级调整。</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">缺少防 PID 复用保护的快照与回滚；检测 PID 并不会修改其优先级。</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">大核/超大核 CPU 亲和性</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">基于已验证 SoC 拓扑结构的 taskset 绑定。</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">缺少按线程亲和性快照/恢复及进程身份检查机制。</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">前台应用 uclamp 加速</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">若最大值允许，为 top-app cgroup 设置 cpu.uclamp.min=60%（附带快照与恢复）。仅影响前台应用组。</string>
+    <string name="catalog_cpu_profile_120" formatted="false">CPU 配置方案</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">依据实际频点为各集群原子化设置调速器、最低频与最高频方案（竞技、均衡或省电）。</string>
+    <string name="catalog_app_allowlist_122" formatted="false">应用白名单</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">从持久排除列表中添删软件包；核心系统应用保持受保护。</string>
+    <string name="catalog_add_124" formatted="false">添加</string>
+    <string name="catalog_remove_125" formatted="false">移除</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">休眠所选应用</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">在排除必要应用的同时控制所选软件包状态。</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">强行停止无法恢复先前的运行状态；不用作可逆休眠方案。</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">清理缓存进程</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory 请求进程释放缓存内存。</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">已释放的内存无法从快照恢复。</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">应用待机分组</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">针对当前 Android 用户执行带快照的 am get/set-standby-bucket working_set。</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">缓存应用冻结器 (Freezer)</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">依据 Android 版本的进程冻结器配置。</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">支持情况与实际生效未验证；创建配置键并不代表系统支持。</string>
+    <string name="catalog_background_process_limit_137" formatted="false">后台进程数量上限</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">带回读与恢复的 ActivityManager setProcessLimit。</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">带回滚能力的 ActivityManager 适配器尚未实现。</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">游戏防杀 (OOM 保护)</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">带进程身份及先前值校验的单进程 oom_score_adj 调节。</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">缺少防 PID 复用的回滚机制；永不自动触发。</string>
+    <string name="catalog_private_dns_143" formatted="false">私人 DNS</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier：Cloudflare、Google、Quad9 或机会性 DoT。</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">机会性 DoT</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">限制后台网络访问</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">带先前策略快照的单 UID NetworkPolicy。</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">缺少按 UID 的事务性恢复。</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">Wi-Fi 扫描节流</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">依据 Android 版本的 Wi-Fi 扫描频率控制。</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">关闭它并不能降低延迟 (Ping)；实际支持尚未验证。</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">后台蓝牙 BLE 扫描</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">全局系统 BLE 扫描策略。</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">服务支持和有效回滚尚未验证。</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">Wi-Fi 传输队列</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">针对实际网卡接口的驱动队列或 qdisc 配置。</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">不存在支持队列快照的驱动适配器。</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">Wi-Fi 省电模式</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">网卡接口省电状态的 nl80211 控制。</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">缺少网卡检测、驱动支持和回滚；不会使用 Settings 模拟。</string>
+    <string name="catalog_prioritize_game_traffic_164" formatted="false">游戏流量优先</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">网络接口上的按 UID 流量优先级策略。</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">按 UID 的 QoS 适配器尚未实现。</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">暂停自动更新</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">相关下载管理器或应用商店的配置。</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">不存在针对第三方应用商店的通用可逆控制。</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">清除路由与 DNS 缓存</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">使内核路由与域名解析器缓存失效。</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">先前内容无法恢复；已禁用。</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">低电量安全保护</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager 与会话守护：在电量 15% 及以下时阻止特权设置并自动恢复。</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">充电与温控自适应</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging 与 PowerManager.currentThermalStatus。</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">现有查询不会应用充电方案；缺少专门的自适应逻辑。</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">会话温控保护</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager 温控状态：在达到重度及以上级别时暂停设置并请求回滚。</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">可访问的温度传感器</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">从最多 24 个可访问的 sysfs 温区读取类型和温度；不假定能读取所有 OEM 传感器。</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">预防性温控方案</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">在中度温控状态降低 FPS；在重度状态恢复全部设置而不改变 OEM 保护。</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">限制充电电流</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" tools:ignore="Typos" formatted="false">POCO X6 23122PCD1G/garnet：微安单位的 constant_charge_current；最高限流 1.5 A 且不提高原值。</string>
+    <string name="catalog_bypass_charging_186" formatted="false">旁路充电</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">针对精确机型验证的直连供电 OEM 节点。</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">没有已验证机型与节点的白名单；input_suspend 不能证明支持旁路充电。</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">边充边玩模式</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">将 1.5 A 电流限制与均衡 CPU 方案结合；保留 OEM 保护及会话温控守护。</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">性能指标悬浮窗</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">可配置悬浮监测器：支持显示实测 FPS、电量、内存、电池温度及到 1.1.1.1:443 的 TCP 延迟/抖动。</string>
+    <string name="catalog_fps_193" formatted="false">FPS</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/抖动</string>
+    <string name="catalog_all_196" formatted="false">全部</string>
+    <string name="catalog_turn_off_197" formatted="false">关闭</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">悬浮窗配置</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">设置角落位置、字体大小及颜色；保存设置并在服务运行时确认生效。</string>
+</resources>

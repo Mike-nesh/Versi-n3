@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_message_generic_android_0" formatted="false">Android chung</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">Đã phát hiện kênh đặc quyền (%1$s). Mỗi cài đặt đều cần kiểm tra khả năng tương thích và kết quả.</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">Chế độ thường đang hoạt động. Hãy thiết lập và kết nối ADB Shell đã xác minh, hoặc ủy quyền Root rõ ràng, để dùng các nút điều khiển hệ thống.</string>
+    <string name="generic_message_enabled_through_1_s_3">Đã bật thông qua %1$s.</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">Có sẵn API công khai hoặc khả năng chẩn đoán.</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">Kết nối và xác minh ADB Shell, hoặc ủy quyền Root rõ ràng.</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">Tính năng này yêu cầu quyền Root đã xác minh.</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">Cấp quyền đặc biệt trong mục Quyền.</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android không cung cấp phương thức an toàn cho tính năng này.</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">Không có kết nối ADB Shell đã xác minh.</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">Root không khả dụng trên thiết bị này.</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">Không có phương thức nào được xác minh khả dụng trong chế độ hiện tại.</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">API hệ thống hoặc kênh đặc quyền đang hoạt động.</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">Kiểm tra kết nối ADB, ủy quyền và UID shell đã xác minh.</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Xác minh quyền Root.</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">Kiểm tra quyền đặc biệt.</string>
+    <string name="generic_message_not_applicable_17" formatted="false">Không áp dụng.</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">Kiểm tra ghép nối ADB, danh tính TLS và xác minh UID shell.</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">Kiểm tra tệp nhị phân su và uid=0.</string>
+    <string name="generic_message_verification_pending_20" formatted="false">Đang chờ xác minh.</string>
+</resources>

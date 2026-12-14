@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">रिज़ॉल्यूशन स्केल (%1$d%%) %2$d%% और %3$d%% के बीच होना चाहिए।</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">घनत्व (%1$d DPI) %2$d और %3$d DPI के बीच होना चाहिए।</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">लक्ष्य FPS (%1$d) %2$d और %3$d के बीच होना चाहिए।</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ZRAM आकार (%1$d MB) %2$d और %3$d MB के बीच होना चाहिए।</string>
+    <string name="validation_profile_backup_missing">क्षतिग्रस्त प्रोफ़ाइल फ़ाइल नहीं मिल सकी।</string>
+</resources>

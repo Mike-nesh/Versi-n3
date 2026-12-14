@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">หน้าหลัก</string>
+    <string name="neon_nav_games">เกม</string>
+    <string name="neon_nav_tools">เครื่องมือ</string>
+    <string name="neon_nav_rewards">รางวัล</string>
+    <string name="shell_title_settings">การตั้งค่า</string>
+    <string name="shell_title_adb">ADB ไร้สาย</string>
+    <string name="shell_title_monitoring">การตรวจสอบ</string>
+    <string name="shell_title_catalog">แค็ตตาล็อกขั้นสูง</string>
+    <string name="shell_title_permissions">สิทธิ์</string>
+    <string name="shell_title_diagnostics">สถานะระบบ</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">โหมดที่ใช้งานอยู่: %1$s</string>
+    <string name="shell_tools_subtitle">เครื่องมือทั้งหมดรวมไว้ในที่เดียว โหมด Root, ADB, VPN และ VIP จะเปิดใช้เฉพาะเมื่ออุปกรณ์และสิทธิ์อนุญาตเท่านั้น</string>
+    <string name="shell_tools_select">เลือกเครื่องมือ</string>
+    <string name="shell_tools_select_hint">เลือกรายการจากรายการเพื่อเปิดที่นี่</string>
+    <string name="shell_tool_adb_desc">จับคู่ผ่าน Wi-Fi และตรวจสอบอุโมงค์</string>
+    <string name="shell_tool_monitoring_desc">อุณหภูมิ RAM CPU และสถานะเซสชันแบบเรียลไทม์</string>
+    <string name="shell_tool_catalog_desc">ทุกคำสั่งที่ยืนยันแล้วพร้อมข้อกำหนด</string>
+    <string name="shell_tool_permissions_desc">ตรวจสอบและอนุญาตสิทธิ์ที่แอปต้องการ</string>
+    <string name="shell_tool_diagnostics_desc">รายงานความเข้ากันได้และค่าการวัดฮาร์ดแวร์</string>
+    <string name="neon_nav_network">เครือข่าย</string>
+    <string name="tool_status_adb_ready">ADB พร้อม</string>
+    <string name="tool_status_adb_idle">พร้อมใช้งาน</string>
+    <string name="tool_status_overlay_on">โอเวอร์เลย์เปิด</string>
+    <string name="tool_status_overlay_off">โอเวอร์เลย์ปิด</string>
+    <string name="tool_status_catalog_count">%1$d การทำงาน</string>
+    <string name="tool_status_system_ready">รายงานพร้อม</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d อนุญาต</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_probe_0">لم يتم العثور على الملف التنفيذي su في مسار PATH للنظام.</string>
+    <string name="root_probe_1">الملف su موجود، ولكن تم رفض الوصول أو انتهت مهلة الطلب.</string>
+    <string name="root_probe_2">صلاحية Root متاحة (UID 0).</string>
+    <string name="root_probe_3">أعاد الأمر معرف المستخدم الفعلي %1$d.</string>
+    <string name="root_probe_4">تحقق Root Shell من UID 0، لكن RootService Binder لم يتحقق من UID 0.</string>
+    <string name="root_engine_not_requested">لم يتم طلب Root.</string>
+    <string name="root_engine_verifying">جارٍ التحقق من تفويض Root وUID 0.</string>
+    <string name="root_engine_released">تم تحرير جلسة Root.</string>
+    <string name="root_engine_release_cancelled">تم إلغاء تحرير جلسة Root قبل تأكيده.</string>
+    <string name="root_engine_release_failed">تعذر تأكيد تحرير جلسة Root.</string>
+    <string name="root_engine_verification_cancelled">تم إلغاء التحقق من Root.</string>
+    <string name="root_engine_verification_failed">فشل التحقق من Root.</string>
+    <string name="root_engine_invalid_timeout">مهلة أمر Root خارج النطاق المسموح.</string>
+    <string name="root_engine_operation_not_allowed">العملية غير مدرجة في كتالوج Root المعتمد.</string>
+    <string name="integrity_0">أمر فارغ.</string>
+    <string name="integrity_1">يستهدف الأمر ملفات اللعبة ضمن %1$s.</string>
+    <string name="integrity_2">يحتوي الأمر على عملية محظورة %1$s.</string>
+    <string name="integrity_3">يبقي الأمر ملفات اللعبة وآليات الحقن دون مساس.</string>
+    <string name="integrity_4">حزمة مستهدفة فارغة.</string>
+    <string name="integrity_5">لا يمكن لـ GameBooster استهداف نفسه بعمليات مدمرة.</string>
+    <string name="integrity_6">حزمة مستهدفة صالحة.</string>
+    <string name="command_result_0">انتهت المهلة بعد %1$s مللي ثانية</string>
+    <string name="command_result_1">رمز الخروج %1$s: %2$s</string>
+    <string name="command_result_2">موافق</string>
+</resources>

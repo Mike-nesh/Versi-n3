@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">Autoriza el modo solicitado y vuelve a seleccionarlo.</string>
+    <string name="message_selected_mode_1_s_2">Modo seleccionado: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: diarios de sesión y snapshots</string>
+    <string name="message_select_an_installed_game_4">Selecciona un juego instalado.</string>
+    <string name="message_surfaceflinger_metrics_5">Métricas SurfaceFlinger</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Selecciona un juego instalado en la pestaña Juegos primero.</string>
+    <string name="message_could_not_complete_the_operation_14">No se pudo completar la operación.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">No se pudo actualizar la telemetría; se reintentará: %1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">Concede Acceso de uso en Permisos para detectar el fin del juego y restaurar los ajustes.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Elige entre 1 y 240 minutos.</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">No se pudo comprobar la recuperación. No se descartan registros.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">No se pudo completar la configuracion del recordatorio. Revisa su estado antes de asumir que cambio.</string>
+    <string name="message_could_not_save_the_monitor_position_29">No se pudo guardar la posición del monitor.</string>
+    <string name="message_unknown_action_35">Acción desconocida</string>
+    <string name="message_catalog_36">Catálogo</string>
+    <string name="message_not_executed_37">No se ejecutó.</string>
+    <string name="message_select_a_valid_value_for_this_function_38">Selecciona un valor válido de la función.</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">Confirma primero la advertencia del ajuste manual.</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">Selecciona Root explícitamente; no se cambiará de canal.</string>
+    <string name="message_select_shell_or_root_explicitly_41">Selecciona ADB Shell o Root explícitamente.</string>
+</resources>

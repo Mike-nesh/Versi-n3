@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_charging_38" formatted="false">충전 중</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">방전 중</string>
+    <string name="diagnostics_message_full_40" formatted="false">완충</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">충전 안 함</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">알 수 없음</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">알 수 없음</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">사용 불가</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager가 디스플레이 모드를 보고하지 않았습니다.</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"디스플레이: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(최대 %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">화면 재생률 고정 감지됨: %1$s</string>
+</resources>

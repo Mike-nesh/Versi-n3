@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">Đã xem lại tùy chọn quyền riêng tư. Để yêu cầu quảng cáo lại, hãy chọn Bật quảng cáo tự nguyện.</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">Không thể lưu tùy chọn: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">Đã bật quảng cáo tự nguyện. Hoàn tất biểu mẫu quyền riêng tư khi yêu cầu quảng cáo tiếp theo.</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">Không thể bật quảng cáo: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">Đã tắt quảng cáo và lưu tùy chọn.</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">Đã tắt quảng cáo cho phiên này. Không thể lưu tùy chọn: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Đang kiểm tra phần thưởng và yêu cầu quảng cáo…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS riêng tư đang hoạt động</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Không thể hoàn tất yêu cầu. Nhấn Làm mới để kiểm tra phần thưởng đang chờ.</string>
+</resources>

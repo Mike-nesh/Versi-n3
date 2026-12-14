@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Datenschutz &amp; Bedingungen</string>
+    <string name="legal_version_badge">Version %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100 % lokal auf dem Gerät · Keine Erhebung personenbezogener Daten</string>
+    <string name="legal_update_notice">App auf %1$s (%2$d) aktualisiert. Bitte bestätige die aktualisierte Datenschutzerklärung und Nutzungsbedingungen für diese Version.</string>
+    <string name="legal_tab_privacy">Datenschutzerklärung</string>
+    <string name="legal_tab_terms">Nutzungsbedingungen</string>
+
+    <string name="legal_privacy_section_1_title">1. Garantie: Keine Datenerhebung</string>
+    <string name="legal_privacy_section_1_body">GameBooster erhebt, überträgt, speichert auf Remote-Servern, verkauft oder teilt niemals deine persönlichen Daten, Kontakte, Nachrichten, deinen Standort, deinen Nutzungsverlauf oder Paketinhalte. Alles läuft ausschließlich auf deinem Gerät.</string>
+    <string name="legal_privacy_section_2_title">2. 100 % lokale Netzwerk-, ADB-, Root- &amp; Daemon-Verarbeitung</string>
+    <string name="legal_privacy_section_2_body">VPN-Firewall- und DNS-Regeln filtern den Datenverkehr ausschließlich über die lokale TUN-Schnittstelle von Android auf deinem Gerät. Kabelloses/klassisches ADB, Root-Steuerung und Master-Daemon (gb_masterd) verbleiben strikt in lokalen Loopback- oder Gerätesockets, die nur durch deine ausdrückliche Aktion gestartet werden.</string>
+    <string name="legal_privacy_section_3_title">3. Geräteberechtigungen &amp; Transparenz</string>
+    <string name="legal_privacy_section_3_body">Optionale Systemberechtigungen (Overlay, Nutzungszugriff, Bitte nicht stören, Bedienungshilfen zur Spielstart-Erkennung ohne Lesen von Bildschirminhalten oder Tastenanschlägen, Benachrichtigungen sowie Android 17 Lokales Netzwerk für lokale ADB-Suche) werden strikt auf dem Gerät verwendet, um aktivierte Funktionen bereitzustellen.</string>
+    <string name="legal_privacy_section_4_title">4. Versionsabgleich &amp; lokale Einstellungen</string>
+    <string name="legal_privacy_section_4_body">Diese Richtlinie synchronisiert sich automatisch mit der installierten App-Version %1$s (%2$d). Nur deine lokalen Einstellungen, Profile, Regeln und die Zustimmung für diese Version werden privat auf deinem Gerät gespeichert.</string>
+
+    <string name="legal_terms_section_1_title">1. Lokaler Funktionsumfang</string>
+    <string name="legal_terms_section_1_body">GameBooster bietet lokale Systemstatus-Prüfung, Spielsitzungs-Optimierung, Netzwerkfilterung, ADB-Shell-Brücke, Root-Steuerung und native Daemon-Statuswerte zur autorisierten Nutzung auf deinem eigenen Android-Gerät.</string>
+    <string name="legal_terms_section_2_title">2. Freiheit &amp; Verantwortung des Nutzers</string>
+    <string name="legal_terms_section_2_body">In der VPN-Firewall sind System-Apps und -Dienste freigeschaltet, sodass du frei entscheidest, welche Apps du zulässt, drosselst oder blockierst. Das Blockieren wesentlicher Android- oder Google-Play-Dienste kann die Systemkonnektivität vorübergehend unterbrechen, bis du die Regel änderst. Root- und ADB-Aktionen erfolgen nur auf deine ausdrückliche Anweisung.</string>
+    <string name="legal_terms_section_3_title">3. Umkehrbarkeit &amp; Updates</string>
+    <string name="legal_terms_section_3_body">Sitzungsoptimierungen umfassen eine lokale Snapshot-Wiederherstellung, sofern unterstützt. Jedes App-Update synchronisiert automatisch die aktive Version %1$s (%2$d) und speichert deine Bestätigung für diese Version.</string>
+
+    <string name="legal_accept_checkbox">Ich bestätige, dass ich die Datenschutzerklärung und Nutzungsbedingungen für Version %1$s (%2$d) gelesen und akzeptiert habe, und nehme zur Kenntnis, dass GameBooster lokal ohne Erhebung persönlicher Daten arbeitet.</string>
+    <string name="legal_accept_continue">Akzeptieren &amp; fortfahren</string>
+    <string name="legal_decline_exit">Ablehnen &amp; beenden</string>
+    <string name="legal_open_privacy_terms">Datenschutz &amp; Bedingungen</string>
+    <string name="legal_status_accepted_for">Akzeptiert für Version %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">Bestätigung für Version %1$s (%2$d) erforderlich</string>
+</resources>

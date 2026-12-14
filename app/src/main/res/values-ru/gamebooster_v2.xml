@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Показать расширенные настройки</string>
+    <string name="gb2_hide_advanced">Скрыть расширенные настройки</string>
+    <string name="gb2_mode_explanation">Обычный режим не требует привилегированного канала. ADB TLS и Root работают только при отдельной авторизации.</string>
+    <string name="gb2_permissions">Дополнительные разрешения</string>
+    <string name="gb2_assist_title">Специальные возможности (необязательно)</string>
+    <string name="gb2_assist_description">Плавающие кнопки Назад, Домой и Уведомления для помощи с управлением. Они не повышают FPS.</string>
+    <string name="gb2_access_enabled">Служба специальных возможностей включена</string>
+    <string name="gb2_access_disabled">Служба специальных возможностей отключена</string>
+    <string name="gb2_access_limitations">Эти кнопки требуют вашего разрешения и могут быть скрыты в любой момент. Ни одна функция производительности не требует этого доступа.</string>
+    <string name="gb2_access_review">Проверить разрешение и согласие</string>
+    <string name="gb2_access_open_settings">Настроить спец. возможности в Android</string>
+    <string name="gb2_assist_show_controls">Показать плавающие кнопки</string>
+    <string name="gb2_access_revoke_consent">Отозвать согласие и скрыть кнопки</string>
+    <string name="gb2_access_disclosure_title">Согласие на специальные возможности</string>
+    <string name="gb2_access_disclosure">GameBooster запрашивает Специальные возможности только для показа плавающих вспомогательных кнопок: Назад, Домой и Уведомления. Нажатие кнопки выполняет соответствующее действие Android. Специальные возможности дают расширенный доступ, но эта служба не читает содержимое других приложений, не записывает текст или жесты и не передаёт данные. Вы можете отказаться и продолжить пользоваться GameBooster, а также в любой момент скрыть кнопки здесь или отключить доступ в Настройках Android.</string>
+    <string name="gb2_access_accept">Согласен; открыть настройки</string>
+    <string name="gb2_access_service_description">Необязательные плавающие кнопки помощи: Назад, Домой и уведомления.</string>
+    <string name="common_back">Назад</string>
+    <string name="gb2_assist_home">Домой</string>
+    <string name="gb2_assist_notifications">Уведомления</string>
+    <string name="vpn_error_permission_required">Требуется разрешение VPN. Предоставьте его в Настройках.</string>
+    <string name="vpn_error_other_vpn">Активен другой VPN. Отключите его перед использованием Щита.</string>
+    <string name="vpn_error_establish_failed">Android отклонил создание туннеля брандмауэра.</string>
+    <string name="vpn_error_generic">Не удалось запустить брандмауэр.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">เวลาหมดเวลาไม่ถูกต้อง</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">โปรเซสหมดเวลาหลังจาก %1$s ms</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">ผลลัพธ์ไม่สมบูรณ์หรือเกินขีดจำกัดและไม่สามารถใช้งานได้</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">การอ่านข้อมูลภายในเครื่องถูกขัดจังหวะ</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">ไม่สามารถอ่านผลลัพธ์จากโปรเซสภายในเครื่อง</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">ไม่ได้ระบุเซิร์ฟเวอร์ NTP</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">การสอบถาม NTP ล้มเหลวสำหรับ %1$s</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">แหล่งที่มา NTP ไม่คาดคิด</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">เวลาประทับ NTP ว่างเปล่า</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">การตอบกลับ NTP ถูกตัดทอน</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">ความหน่วง NTP ไม่ถูกต้อง</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">เซิร์ฟเวอร์ NTP ยังไม่ได้ซิงโครไนซ์</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">โหมดหรือเวอร์ชัน NTP ไม่ถูกต้อง</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">ค่า Stratum ของ NTP ไม่ถูกต้อง</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">การตอบกลับ NTP เป็นของคำขออื่น</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">เวลาประทับ NTP ไม่สอดคล้องกัน</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">ความคลาดเคลื่อน NTP สูงเกินไป โปรดตรวจสอบนาฬิกาของอุปกรณ์</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">ไม่สามารถแทนที่ตัวจับเวลาที่ค้างอยู่ได้</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">ตั๋วว่างเปล่า</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">มีตั๋วนี้อยู่แล้ว</string>
+</resources>

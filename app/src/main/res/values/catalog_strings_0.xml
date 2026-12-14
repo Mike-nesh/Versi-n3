@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_focus_0" formatted="false">Focus</string>
+    <string name="catalog_profiles_1" formatted="false">Profiles</string>
+    <string name="catalog_resolution_2" formatted="false">Resolution</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS and smoothness</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">Display refresh rate</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">GPU graphics</string>
+    <string name="catalog_cpu_6" formatted="false">CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">Memory and apps</string>
+    <string name="catalog_network_and_latency_8" formatted="false">Network and latency</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">Battery and thermals</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">Controls and experience</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">Storage and I/O</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">OEM manufacturers</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">Safety and recovery</string>
+    <string name="catalog_diagnostics_14" formatted="false">System status</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">Do Not Disturb while gaming</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">Session AutomaticZenRule with priority or alarm filtering and restoration when finished.</string>
+    <string name="catalog_priority_notifications_17" formatted="false">Priority notifications</string>
+    <string name="catalog_alarms_only_18" formatted="false">Alarms only</string>
+    <string name="catalog_silence_selected_apps_19" formatted="false">Silence selected apps</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">NotificationListenerService with explicit package selection.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">A notification listener with per-package filtering is not implemented.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">Block notifications from non-game apps</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">NotificationListenerService with a list of excluded games.</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">A listener with this filter is not implemented; DND is not per-app filtering.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">Suppress banners and heads-up notifications</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">Settings.Global heads_up_notifications_enabled with snapshot and readback.</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">Healthy break reminder</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">Persistent preference and session service timer; 45 minutes.</string>
+    <string name="catalog_pause_account_synchronization_29" formatted="false">Pause account synchronization</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">Per-user ContentResolver master sync with snapshot and restoration.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">A privileged adapter with per-user readback and rollback is missing.</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">Disable Bluetooth while gaming</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable reads the actual ON/OFF state, waits for the transition, and restores the previous state.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">Global system change. It may affect power use, latency, or stability. The previous state is saved and restored when finished. Excluded from automatic profiles.</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">Disable NFC while gaming</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">cmd nfc status/disable-nfc/enable-nfc where the ROM provides these commands, with snapshot and readback.</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">Automatic per-game profiles</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">Persistent per-package profile applied by SessionCoordinator when a session starts.</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">Configure game profile</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">Saves editable competitive, balanced, battery-saving, or temperature-based presets; privileged settings are not applied until the session starts.</string>
+    <string name="catalog_competitive_41" formatted="false">Competitive</string>
+    <string name="catalog_balanced_42" formatted="false">Balanced</string>
+    <string name="catalog_battery_saving_43" formatted="false">Battery saving</string>
+    <string name="catalog_temperature_44" formatted="false">Temperature</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">Configure profile by game genre</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">Saves explicit FPS, resolution, and DND values by genre; does not promise improvements and allows later editing.</string>
+    <string name="catalog_shooter_47" formatted="false">SHOOTER</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">BATTLE ROYALE</string>
+    <string name="catalog_racing_50" formatted="false">RACING</string>
+    <string name="catalog_game_mode_51" formatted="false">Game Mode</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes and cmd game mode; performance or battery mode depending on game support.</string>
+    <string name="catalog_performance_53" formatted="false">Performance</string>
+    <string name="catalog_battery_54" formatted="false">Battery</string>
+    <string name="catalog_game_state_55" formatted="false">Game State</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState requires integration within the game itself.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">The booster cannot reliably declare loading, menu, gameplay, or results states for another game.</string>
+    <string name="catalog_game_resolution_58" formatted="false">Game resolution</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; 100%, 85%, or 75%; requires restarting the game.</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">Profile Game Intervention</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">Combines downscaling and FPS from the saved profile in one transaction; preserves other modes.</string>
+    <string name="catalog_target_fps_65" formatted="false">Target FPS</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">Game Mode intervention fps: 30, 45, 60, 90, or 120 FPS; a requested limit, not a guarantee.</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">Adaptive FPS limiter</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">Reduces the limit using recent SurfaceFlinger samples, three matching decisions, and a 30-second pause between changes; never raises the target.</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">Initial limit: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">Initial limit: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">Initial limit: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">Initial limit: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">Initial limit: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">Frame stability control</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">Reduces the target when measured intervals show pauses exceeding three times the mean; does not promise to eliminate jank.</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">SurfaceFlinger metrics</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">Captures actual game surface timestamps and calculates frame time, FPS, P95, and P99.</string>
+    <string name="catalog_refresh_rate_83" formatted="false">Refresh rate</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate and min_refresh_rate; only values advertised by the display.</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">GPU performance governor</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">devfreq governor=performance only on a GPU node with verified identity and governor support.</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: simple GPU algorithm</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">KGSL driver-specific node with a prior read.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">No verified driver adapter exists for this setting.</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: keep power rails active</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">KGSL force_rail_on=1 only after verifying GPU identity; does not modify thermal limits.</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: GPU nap policy</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 prevents sleep; does not disable thermal throttling or guarantee improvements.</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: bus split</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">KGSL bus_split=1 with snapshot and driver node readback.</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: DVFS policy</string>
+</resources>

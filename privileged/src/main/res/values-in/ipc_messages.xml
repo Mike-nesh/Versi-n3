@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Node tidak ada: %1$s</string>
+    <string name="ipc_diagnostic_1">Jalur node ditolak</string>
+    <string name="ipc_diagnostic_2">Node tidak dapat dibaca</string>
+    <string name="ipc_diagnostic_3">Node tidak dapat ditulis</string>
+    <string name="ipc_diagnostic_4">Direktori hilang</string>
+    <string name="ipc_diagnostic_5">Jalur direktori ditolak</string>
+    <string name="ipc_diagnostic_6">Daftar direktori melebihi batas</string>
+    <string name="ipc_diagnostic_7">Nilai tidak disediakan oleh driver</string>
+    <string name="ipc_diagnostic_8">Frekuensi yang diminta melampaui batas yang dikonfigurasi</string>
+    <string name="ipc_diagnostic_9">Opsi driver tidak dapat dibaca</string>
+    <string name="ipc_diagnostic_10">Keluaran proses melebihi batas.</string>
+    <string name="ipc_unauthorized">Pemanggil IPC tidak sah</string>
+    <string name="ipc_root_required">Memerlukan Root</string>
+    <string name="ipc_timeout">Batas waktu eksekusi habis</string>
+    <string name="ipc_failed">IPC gagal</string>
+    <string name="ipc_null_binding">Pengikatan layanan kosong</string>
+    <string name="ipc_service_died">Layanan berhenti</string>
+</resources>

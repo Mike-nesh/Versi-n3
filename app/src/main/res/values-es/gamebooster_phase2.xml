@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb3_vip_max_24h">Máximo acumulado: 24 horas VIP.</string>
+    <string name="gb3_vip_watch_2h">Ver anuncio y desbloquear 2 horas VIP</string>
+    <string name="gb3_vip_description">Un anuncio recompensado confirmado añade 2 horas VIP. Máximo: %1$d anuncios al día y 24 horas acumuladas. La recompensa depende de la confirmación del servidor.</string>
+    <string name="gb3_vip_active_message">VIP activo. Cada anuncio confirmado añade 2 horas, hasta un saldo de 24 horas.</string>
+    <string name="gb3_vip_inactive_message">Mira un anuncio voluntario para obtener 2 horas VIP tras confirmación del servidor.</string>
+    <string name="gb3_vip_expired_label">VIP vencido</string>
+    <string name="gb3_vip_expired_message">Tu tiempo VIP venció. No queda saldo activo.</string>
+    <string name="gb3_vip_cap_reached">No hay espacio para añadir 2 horas completas. El límite de saldo es 24 horas.</string>
+    <string name="gb3_vip_reward_confirmed">Recompensa confirmada: 2 horas VIP añadidas.</string>
+    <string name="gb3_vip_ad_closed_without_reward">El anuncio se cerró antes de obtener la recompensa. No se añadió tiempo VIP.</string>
+    <string name="gb3_focus_title">Sin interrupciones</string>
+    <string name="gb3_focus_subtitle">Activa No molestar durante la partida; requiere autorización de Android.</string>
+    <string name="gb3_shield_title">Game Shield automático (VIP)</string>
+    <string name="gb3_shield_subtitle">Al iniciar un juego, bloquea la red de las apps elegidas en Escudo. Debes autorizar la VPN antes.</string>
+    <string name="gb3_focus_not_allowed">Sin interrupciones: concede acceso a No molestar desde Permisos.</string>
+    <string name="gb3_shield_unavailable">Game Shield: abre Escudo, elige apps y autoriza la VPN primero.</string>
+    <string name="gb3_shield_requested">Game Shield: se solicitó el bloqueo automático de las apps seleccionadas.</string>
+    <string name="gb3_focus_applied">Sin interrupciones: No molestar activado y comprobado.</string>
+    <string name="gb3_session_auto_note">Las mejoras temporales se restauran cuando finaliza la sesión detectada. Si algo falla, usa Restaurar todo.</string>
+</resources>

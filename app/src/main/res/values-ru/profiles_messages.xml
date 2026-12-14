@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">Профиль по умолчанию</string>
+    <string name="profiles_not_ready">Профили пока недоступны.</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">Не удалось прочитать профили. Исходные данные сохранены.</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">Не удалось сохранить профиль.</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">Недопустимое имя пакета.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">Отображаемое имя не может быть пустым.</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">Выберите целевой FPS от 30 до 240 или оставьте поле пустым.</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">Недопустимая частота обновления экрана.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">Не удалось сохранить профиль. Предыдущая версия сохранена.</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">Хранилище профилей не нуждается в восстановлении.</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">Восстановить записанные настройки</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">Записан частичный снимок</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">Нет снимка состояния</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">Восстановление неполное. Часть настроек ещё в ожидании.</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">Все записанные настройки восстановлены</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Не удалось собрать диагностику устройства.</string>
+</resources>

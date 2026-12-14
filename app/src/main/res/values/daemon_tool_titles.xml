@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tool_cpu_cgroup" translatable="false">CPU · cgroup of a PID</string>
+    <string name="daemon_tool_zram_check" translatable="false">zram · check size / algorithm</string>
+    <string name="daemon_tool_input_axis" translatable="false">Input · axis dead zone</string>
+    <string name="daemon_tool_input_open" translatable="false">Input · open gamepad</string>
+    <string name="daemon_tool_input_next" translatable="false">Input · read next event</string>
+    <string name="daemon_tool_input_once" translatable="false">Input · read one event</string>
+    <string name="daemon_tool_input_close" translatable="false">Input · close</string>
+    <string name="daemon_tool_input_uinput" translatable="false">Input · create virtual touch</string>
+    <string name="daemon_tool_input_touch" translatable="false">Input · send virtual touch</string>
+    <string name="daemon_tool_net_qos" translatable="false">Network · QoS class</string>
+    <string name="daemon_tool_audio_gain" translatable="false">Audio · footstep gain (calculation only, applies nothing)</string>
+    <string name="daemon_tool_audio_rate" translatable="false">Audio · stream sample rate</string>
+    <string name="daemon_tool_audio_filter" translatable="false">Audio · footstep filter (calculation only, applies nothing)</string>
+    <string name="daemon_tool_tel_layer" translatable="false">Frames · layer FPS</string>
+    <string name="daemon_tool_tel_present" translatable="false">Frames · record present</string>
+    <string name="daemon_tool_tel_forget" translatable="false">Frames · forget layer</string>
+    <string name="daemon_tool_adaptive_temps" translatable="false">Adaptive · next temperature</string>
+    <string name="daemon_tool_isolation_probe" translatable="false">Isolation · namespaces</string>
+    <string name="daemon_tool_kernel_node" translatable="false">Kernel · node status</string>
+    <string name="daemon_tool_zram_apply" translatable="false">zram · write size / algorithm</string>
+    <string name="daemon_tool_audio_set" translatable="false">Audio · set sample rate (0 = release)</string>
+    <string name="daemon_tool_bpf_attach" translatable="false">Network · attach eBPF priority</string>
+    <string name="daemon_tool_bpf_detach" translatable="false">Network · detach eBPF</string>
+    <string name="daemon_tool_bypass" translatable="false">Power · charge bypass (1 on, 0 off)</string>
+    <string name="daemon_tool_input_filter_on" translatable="false">Input · apply dead zone to gamepad</string>
+    <string name="daemon_tool_input_filter_off" translatable="false">Input · stop dead zone filter</string>
+    <string name="daemon_tool_input_filter_status" translatable="false">Input · dead zone filter status</string>
+    <string name="daemon_tool_net_qos_apply" translatable="false">Network · apply QoS class to game</string>
+    <string name="daemon_tool_net_qos_off" translatable="false">Network · remove QoS marking</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Включённые</string>
+    <string name="phase3_restore_all_button">Восстановить всё</string>
+    <string name="phase3_n2_title">Скрывать уведомления других приложений</string>
+    <string name="phase3_n5_title">Ограниченная яркость во время игры</string>
+    <string name="phase3_n6_title">Поддерживать активность GameBooster</string>
+    <string name="phase3_n7_title">Без вибрации и звуков нажатия</string>
+    <string name="phase3_reason_notification_listener">Требуется доступ к уведомлениям для фильтрации других приложений.</string>
+    <string name="phase3_notification_irreversible_warning">Имея разрешение на доступ к уведомлениям, GameBooster сможет отклонять новые уведомления других приложений во время активной игровой сессии. Ранее отклонённые уведомления невозможно вернуть. Выключение опции прекращает только будущую фильтрацию. Продолжить?</string>
+    <string name="phase3_reason_write_settings">Требуется разрешение на изменение системных настроек.</string>
+    <string name="phase3_reason_battery_opt">Требуется исключение из оптимизации заряда батареи.</string>
+</resources>

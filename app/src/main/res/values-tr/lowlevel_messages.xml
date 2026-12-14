@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">Geçersiz zaman aşımı</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">İşlem %1$s ms sonra zaman aşımına uğradı</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">Çıktı eksik veya sınırı aşıyor ve kullanılamaz.</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">Yerel okuma kesildi</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">Yerel işlem çıktısı okunamadı</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">NTP sunucusu belirtilmedi.</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">%1$s için NTP sorgusu başarısız oldu.</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">Beklenmeyen NTP kaynağı</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">Boş NTP zaman damgası</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">Kesilmiş NTP yanıtı</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">Geçersiz NTP gecikmesi</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">NTP sunucusu senkronize değil</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">Geçersiz NTP modu veya sürümü</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">Geçersiz NTP katmanı</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">NTP yanıtı başka bir isteğe ait</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">Tutarsız NTP zaman damgaları</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">Aşırı NTP sapması. Cihaz saatini kontrol edin.</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">Bekleyen bir zamanlayıcı değiştirilemez</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">Boş bilet</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">Bilet zaten mevcut</string>
+</resources>

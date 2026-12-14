@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">ALAT DAEMON</string>
+    <string name="daemon_tools_title">Perintah dengan data</string>
+    <string name="daemon_tools_subtitle">Kirim perintah dengan data ke daemon native dan baca balasannya: gamepad, sentuhan virtual, audio, jaringan, laju bingkai, dan lainnya. Perintah kontrol memerlukan daemon Root.</string>
+    <string name="daemon_tools_send">KIRIM</string>
+    <string name="daemon_tools_sending">MENGIRIM…</string>
+    <string name="daemon_tools_invalid">Periksa kolom: tanpa ; atau = dan seluruh perintah harus muat dalam 256 byte.</string>
+    <string name="daemon_tools_rejected">Daemon menolak perintah: %1$s</string>
+    <string name="daemon_tools_error">Tidak dapat terhubung ke daemon (%1$s)</string>
+</resources>

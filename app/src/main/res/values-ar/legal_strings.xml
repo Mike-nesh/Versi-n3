@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">سياسة الخصوصية والشروط</string>
+    <string name="legal_version_badge">الإصدار %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% على الجهاز · لا يتم جمع أي بيانات شخصية</string>
+    <string name="legal_update_notice">تم تحديث التطبيق إلى %1$s (%2$d). يرجى تأكيد سياسة الخصوصية والشروط المحدثة لهذا الإصدار.</string>
+    <string name="legal_tab_privacy">سياسة الخصوصية</string>
+    <string name="legal_tab_terms">شروط الخدمة</string>
+
+    <string name="legal_privacy_section_1_title">1. ضمان عدم جمع أي بيانات</string>
+    <string name="legal_privacy_section_1_body">لا يقوم GameBooster بجمع أو رفع أو تخزين على خوادم بعيدة أو بيع أو مشاركة معلوماتك الشخصية أو جهات الاتصال أو الرسائل أو الموقع أو سجل الاستخدام أو محتوى حزم الشبكة. يعمل كل شيء حصريًا على جهازك.</string>
+    <string name="legal_privacy_section_2_title">2. معالجة محلية 100% للشبكة وADB وRoot وDaemon</string>
+    <string name="legal_privacy_section_2_body">تعمل قواعد جدار الحماية VPN وDNS على تصفية حركة المرور فقط عبر واجهة TUN المحلية لنظام Android على جهازك. وتبقى اتصالات ADB اللاسلكية/الكلاسيكية وعناصر تحكم Root وDaemon المحلي (gb_masterd) حصريًا داخل مقابس الجهاز المحلية التي تبدأ فقط بإجراءاتك الصريحة.</string>
+    <string name="legal_privacy_section_3_title">3. أذونات الجهاز والشفافية</string>
+    <string name="legal_privacy_section_3_body">تُستخدم أذونات النظام الاختيارية (العرض فوق التطبيقات، الوصول للاستخدام، عدم الإزعاج، إمكانية الوصول لاكتشاف تشغيل الألعاب دون قراءة نص الشاشة أو ضغطات المفاتيح، الإشعارات، والشبكة المحلية لـ Android 17 لاكتشاف ADB المحلي) محليًا فقط لتوفير عناصر التحكم التي تفعلها.</string>
+    <string name="legal_privacy_section_4_title">4. مزامنة الإصدار والتفضيلات المحلية</string>
+    <string name="legal_privacy_section_4_body">تتزامن هذه السياسة تلقائيًا مع إصدار التطبيق المثبت %1$s (%2$d). يتم تخزين تفضيلات التطبيق المحلية وملفات التعريف والقواعد وسجل الموافقة لهذا الإصدار بشكل خاص على جهازك فقط.</string>
+
+    <string name="legal_terms_section_1_title">1. نطاق الأداة المحلية</string>
+    <string name="legal_terms_section_1_body">يوفر GameBooster فحصًا محليًا لحالة الجهاز وضبط جلسات الألعاب وتصفية الشبكة وجسر ADB Shell وعناصر تحكم Root وحالة Daemon للاستخدام المصرح به على جهاز Android الخاص بك.</string>
+    <string name="legal_terms_section_2_title">2. حرية المستخدم ومسؤوليته</string>
+    <string name="legal_terms_section_2_body">في جدار الحماية VPN، يتم فتح تطبيقات وخدمات النظام لتقرر بحرية أي التطبيقات تريد السماح لها أو تقييد سرعتها أو حظرها. قد يؤدي حظر خدمات نظام Android الأساسية أو خدمات Google Play إلى إيقاف الاتصال مؤقتًا حتى تعدل القاعدة. وتُطبق عمليات Root وADB بتوجيه صريح منك فقط.</string>
+    <string name="legal_terms_section_3_title">3. القابلية للاسترجاع والتحديثات</string>
+    <string name="legal_terms_section_3_body">تتضمن تحسينات الجلسة استعادة لقطة محلية حيثما كان ذلك مدعومًا. يقوم كل تحديث للتطبيق تلقائيًا بمزامنة رقم الإصدار النشط %1$s (%2$d) وتسجيل موافقتك لهذا الإصدار.</string>
+
+    <string name="legal_accept_checkbox">أؤكد أنني قرأت وأوافق على سياسة الخصوصية وشروط الخدمة للإصدار %1$s (%2$d)، وأقر بأن GameBooster يعمل محليًا دون جمع بياناتي الشخصية.</string>
+    <string name="legal_accept_continue">قبول ومتابعة</string>
+    <string name="legal_decline_exit">رفض وخروج</string>
+    <string name="legal_open_privacy_terms">سياسة الخصوصية والشروط</string>
+    <string name="legal_status_accepted_for">تم القبول للإصدار %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">التأكيد مطلوب للإصدار %1$s (%2$d)</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">โทโปโลยี CPU และ GPU</string>
+    <string name="topology_unknown">ยังไม่ยืนยันหรืออ่านไม่ได้</string>
+    <string name="topology_present">มีอยู่</string>
+    <string name="topology_absent">ไม่มี</string>
+    <string name="topology_gpu_driver">ไดรเวอร์ GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">CPU ที่มีอยู่: %1$s CPU ที่ออนไลน์: %2$s</string>
+    <string name="topology_policy_note">กลุ่ม CPUFreq ใช้การควบคุมความถี่ร่วมกัน ค่าที่อ่านอธิบายตาม UID ของแอปและไม่ได้ยืนยันสิทธิ์เขียน</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — ต่ำสุด %1$s, สูงสุด %2$s, ปัจจุบัน %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — ต่ำสุด %1$s, สูงสุด %2$s, ปัจจุบัน %3$s</string>
+    <string name="topology_available_khz">ความถี่ kHz ที่ใช้ได้: %1$s</string>
+    <string name="topology_available_hz">ความถี่ Hz ที่ใช้ได้: %1$s</string>
+    <string name="topology_governors">Governor: %1$s Governor ที่ใช้ได้: %2$s</string>
+    <string name="topology_gpu_unverified">โหนดความถี่ GPU ยังไม่ได้ยืนยันหรืออ่านไม่ได้</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

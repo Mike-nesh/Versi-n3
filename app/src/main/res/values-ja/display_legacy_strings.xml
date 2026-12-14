@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">リフレッシュレート固定は検出されませんでした。</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">バッテリーセーバーが有効です。ディスプレイは %1$s Hz で動作しており、最大 %2$s Hz に対応しています。</string>
+    <string name="display_lock_battery_active">バッテリーセーバーが有効です。このモードでは一部のメーカーがリフレッシュレートを制限します。</string>
+    <string name="display_lock_thermal">システムのサーマル状態は %1$s（中程度以上）です。端末を冷却するため、Android またはメーカーがリフレッシュレートを下げる場合があります。</string>
+    <string name="display_lock_peak">Settings.System.%1$s は %2$s Hz で、ディスプレイの最大値 (%3$s Hz) 未満です。</string>
+    <string name="display_lock_minimum">Settings.System.%1$s は %2$s Hz で、対応する最低リフレッシュレート (%3$s Hz) より高くなっています。</string>
+    <string name="display_lock_oem">%1$s の設定 %2$s = %3$s が見つかりました。意味はメーカーに依存します。現在のレートは %4$s Hz、最大は %5$s Hz です。</string>
+    <string name="display_lock_variable">ディスプレイが可変リフレッシュレートに対応している可能性があるため、正常な動作の場合があります。</string>
+    <string name="display_lock_adaptive">コンテンツに高いフレームレートが不要な場合、これは正常な動作です。</string>
+    <string name="display_lock_below">現在のレート (%1$s Hz) は対応最大値 (%2$s Hz) を下回っています。%3$s</string>
+</resources>

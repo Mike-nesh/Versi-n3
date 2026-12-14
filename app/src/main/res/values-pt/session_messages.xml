@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="session_message_no_reversible_method_is_enabled_for_this_operation_0" formatted="false">Nenhum método reversível está ativado para esta operação.</string>
+    <string name="session_message_confirm_the_manual_setting_warning_1" formatted="false">Confirme o aviso do ajuste manual.</string>
+    <string name="session_message_select_a_valid_package_2" formatted="false">Selecione um pacote válido.</string>
+    <string name="session_message_select_an_installed_game_to_apply_this_operation_3" formatted="false">Selecione um jogo instalado para aplicar esta operação.</string>
+    <string name="session_message_restore_the_previous_session_before_switching_games_4" formatted="false">Restaure a sessão anterior antes de trocar de jogo.</string>
+    <string name="session_message_the_session_stopped_due_to_temperature_or_battery_level_5" formatted="false">A sessão foi interrompida devido à temperatura ou ao nível da bateria. Verifique o estado do dispositivo antes de continuar.</string>
+    <string name="session_message_select_or_authorize_shell_or_root_normal_mode_9" formatted="false">Conecte e verifique o ADB Shell ou autorize o Root explicitamente; o modo Normal não modifica esses ajustes.</string>
+    <string name="session_message_privileged_settings_are_not_applied_with_high_temperatu_10" formatted="false">Ajustes privilegiados não são aplicados com temperatura elevada, bateria em 15% ou menos, ou leitura indisponível.</string>
+    <string name="session_message_setting_1_s_11">Ajuste #%1$s</string>
+    <string name="session_message_root_channel_12" formatted="false">Canal Root</string>
+    <string name="session_message_root_unavailable_13" formatted="false">Root indisponível.</string>
+    <string name="session_message_setting_1_s_14">Ajuste #%1$s</string>
+    <string name="session_message_select_direct_root_to_adjust_the_kernel_17" formatted="false">Selecione Root direto para ajustar o kernel.</string>
+    <string name="session_message_setting_1_s_18">Ajuste #%1$s</string>
+    <string name="session_message_setting_1_s_19">Ajuste #%1$s</string>
+    <string name="session_message_application_or_recovery_incomplete_1_s_the_record_is_re_20">Aplicação ou recuperação incompleta: %1$s. O registro foi mantido.</string>
+    <string name="session_message_setting_1_s_21">Ajuste #%1$s</string>
+    <string name="session_message_validation_or_application_22" formatted="false">Validação ou aplicação</string>
+    <string name="session_message_the_setting_was_not_completed_23" formatted="false">O ajuste não foi concluído.</string>
+    <string name="session_message_setting_1_s_24">Ajuste #%1$s</string>
+    <string name="session_message_application_timed_out_check_pending_recovery_before_try_25" formatted="false">A aplicação atingiu o tempo limite. Verifique a recuperação pendente antes de tentar novamente.</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">Perfil automático ativado ao iniciar a partir de Jogos.</string>
+    <string name="session_message_automatic_profile_disabled_27" formatted="false">Perfil automático desativado.</string>
+    <string name="session_message_no_profile_is_saved_for_this_game_28" formatted="false">Não há nenhum perfil salvo para este jogo.</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">O limite uclamp não permite 60%.</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">A operação #%1$s não está ativada neste dispositivo.</string>
+    <string name="session_message_restore_settings_31" formatted="false">Restaurar ajustes</string>
+    <string name="session_message_restore_settings_32" formatted="false">Restaurar ajustes</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33">Recuperação pendente; não foi possível obter ou concluir a etapa de restauração: %1$s</string>
+    <string name="session_message_restore_the_previous_intervention_before_starting_the_c_34" formatted="false">Restaure a intervenção anterior antes de iniciar o controlador.</string>
+    <string name="session_message_conservative_control_only_lowers_the_limit_with_recent_35" formatted="false">" Controle conservador: reduz o limite apenas com leituras recentes ou temperatura moderada; não garante eliminar engasgos."</string>
+    <string name="session_message_adaptive_control_stopped_36" formatted="false">Controle adaptativo interrompido</string>
+    <string name="session_message_external_change_or_failed_read_no_overwrite_performed_37" formatted="false">Alteração externa ou falha de leitura; nenhuma sobrescrita realizada.</string>
+    <string name="session_message_adaptive_control_recovery_pending_38" formatted="false">Controle adaptativo: recuperação pendente</string>
+    <string name="session_message_adaptive_limit_1_s_2_s_fps_39">Limite adaptativo: %1$s → %2$s FPS</string>
+    <string name="session_message_no_readable_cpu_policies_41" formatted="false">Sem políticas de CPU legíveis.</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">O cluster não informa %1$s.</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">Frequência máxima da CPU ilegível.</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">Sem níveis de frequência de CPU verificáveis.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">Não é possível identificar a inicialização para recuperar ajustes Root.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">Nenhuma política de CPU compatível encontrada.</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">O kernel não informa o governor \'%1$s\' nos clusters de CPU.</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s Governor \'%2$s\' aplicado a %3$s/%4$s clusters compatíveis.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">Não é possível identificar a inicialização para recuperar ajustes Root.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">Nenhuma política de CPU compatível encontrada.</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">O kernel não expõe níveis de frequência compatíveis para um limite de 85%.</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s Limite de 85%% aplicado a %2$s/%3$s clusters para mitigar a redução térmica.</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">Não foi possível verificar a identidade do nó Adreno.</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">Sem frequências de GPU informadas.</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">Sem frequência máxima de GPU legível.</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">O governor térmico da Adreno está indisponível.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">Não é possível identificar a inicialização para recuperar ajustes Root.</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">Nenhum nó devfreq de GPU compatível detectado; o controlador original foi mantido.</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">A tela não informa %1$s Hz.</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s Taxa de atualização solicitada: %2$s Hz; o Android pode reduzi-la. Hz não é FPS.</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">O Android não permitiu consultar os modos do jogo.</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">Este jogo não informa o modo solicitado (%1$s) em sua configuração.</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">O limite de FPS solicitado não é compatível com este perfil ou tela.</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">Não foi possível ler a configuração de game_overlay do jogo.</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"Configuração salva e verificada. A intervenção efetiva depende do jogo e do fabricante; reinicie o jogo. "</string>
+    <string name="session_message_system_response_1_s_73">Resposta do sistema: %1$s</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">O sistema aplicou a sobreposição.</string>
+    <string name="session_message_could_not_identify_the_android_user_no_changes_are_appl_76" formatted="false">Não foi possível identificar o usuário do Android; nenhuma alteração será aplicada a outro perfil.</string>
+    <string name="session_message_the_current_adapter_is_identified_only_for_poco_x6_2312_77" formatted="false">O adaptador de corrente é identificado apenas para POCO X6 23122PCD1G/garnet; nós OEM não são presumidos.</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">Conecte o carregador para limitar a corrente.</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">Sem corrente de carga legível em microampères.</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">A leitura das zonas térmicas não é permitida.</string>
+    <string name="session_message_1_s_2_s_c_84">%1$s: %2$s °C</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">Não há sensores legíveis com unidades válidas.</string>
+    <string name="session_message_accessible_zones_up_to_24_not_guaranteed_to_include_all_86" formatted="false">Zonas acessíveis (até 24; não garante incluir todas as zonas OEM):\n</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">Abra o jogo para ler seu processo.</string>
+    <string name="session_message_the_process_changed_or_is_unreadable_92" formatted="false">O processo mudou ou está ilegível.</string>
+    <string name="session_message_pid_1_s_nice_2_s_oom_score_adj_3_s_starttime_4_s_read_o_93">PID=%1$s; nice=%2$s; oom_score_adj=%3$s; starttime=%4$s. Somente leitura.</string>
+    <string name="session_message_diagnostics_1_s_94">Diagnóstico #%1$s</string>
+    <string name="session_message_privileged_reading_without_writes_95" formatted="false">Leitura privilegiada sem gravações</string>
+    <string name="session_message_read_persistent_journal_and_readback_97" formatted="false">Leitura, registro persistente e verificação posterior</string>
+    <string name="session_message_see_recorded_recovery_for_the_changes_made_98" formatted="false">Consulte a recuperação registrada para ver as alterações feitas</string>
+    <string name="session_message_no_confirmed_change_99" formatted="false">Sem alteração confirmada</string>
+    <string name="session_message_setting_1_s_6">Ajuste #%1$s</string>
+    <string name="session_message_vip_validation_7" formatted="false">Validação VIP</string>
+    <string name="session_message_active_vip_is_required_to_apply_privileged_settings_8" formatted="false">VIP ativo é obrigatório para aplicar ajustes privilegiados.</string>
+    <string name="session_adb_kernel_requires_root" formatted="false">O túnel ADB (uid=2000) não pode aplicar ajustes de kernel; selecione Root direto.</string>
+    <string name="session_adb_shell_not_verified" formatted="false">O ADB Shell não está verificado.</string>
+    <string name="session_op_soc_no_big_prime" formatted="false">O SoC não possui núcleos big/prime assimétricos</string>
+    <string name="session_op_prev_mask_unreadable" formatted="false">Máscara de CPU anterior ilegível</string>
+    <string name="session_op_app_uid_unavailable" formatted="false">UID do app &gt;= 10000 indisponível</string>
+    <string name="session_op_android_10_wifi_low_latency" formatted="false">Android 10+ necessário para baixa latência Wi-Fi</string>
+    <string name="session_op_android_10_required" formatted="false">Android 10+ necessário</string>
+    <string name="session_op_gesture_nav_inactive" formatted="false">Navegação por gestos inativa (botões em uso)</string>
+    <string name="session_op_play_store_unavailable" formatted="false">Google Play Store indisponível</string>
+    <string name="session_adb_tls_title" formatted="false">ADB sem fio TLS</string>
+    <string name="session_adb_tls_bridge_not_connected" formatted="false">A ponte TLS uid=2000 não está conectada ou autorizada.</string>
+    <string name="session_op_wifi_disabled_or_unsupported" formatted="false">Wi-Fi desativado ou incompatível</string>
+    <string name="session_op_user_app_not_installed" formatted="false">App de usuário não instalado</string>
+    <string name="session_op_requires_xiaomi" formatted="false">Requer dispositivo Xiaomi/Redmi/POCO</string>
+    <string name="session_op_requires_samsung" formatted="false">Requer dispositivo Samsung One UI</string>
+    <string name="session_op_display_no_high_hz" formatted="false">Tela sem modo &gt;60 Hz</string>
+    <string name="session_op_requires_oplus" formatted="false">Requer dispositivo Realme, OnePlus ou OPPO</string>
+    <string name="session_op_requires_motorola" formatted="false">Requer dispositivo Motorola</string>
+    <string name="session_message_restore_needs_root">Restauração pendente: este ajuste precisa do canal Root, que não está disponível. Conceda acesso root e desative-o novamente.</string>
+    <string name="session_message_restore_needs_shell">Restauração pendente: este ajuste precisa do canal Shell (ADB), que não está conectado. Conecte-o e desative-o novamente.</string>
+</resources>

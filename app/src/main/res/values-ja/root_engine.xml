@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root エンジン</string>
+    <string name="root_engine_description">Root および型付き RootService 操作による汎用 Root アクセス。Root はユーザーが検証を選択した場合のみ要求されます。</string>
+    <string name="root_engine_disconnected">ROOT 未接続</string>
+    <string name="root_engine_connecting">ROOT 接続中</string>
+    <string name="root_engine_verified">ROOT 検証済み · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT 利用不可</string>
+    <string name="root_engine_authorization_required">ROOT 認可が必要</string>
+    <string name="root_engine_wrong_uid">ROOT 拒否 · UID 0 未確認</string>
+    <string name="root_engine_service_unavailable">ROOT サービス利用不可</string>
+    <string name="root_engine_error">ROOT エラー</string>
+    <string name="root_engine_request">ROOT 認可を要求</string>
+    <string name="root_engine_verify">ROOT を検証</string>
+    <string name="root_engine_release">ROOT セッションを解放</string>
+    <string name="root_engine_uid">実効 UID</string>
+    <string name="root_engine_provider">プロバイダー</string>
+    <string name="root_engine_provider_unknown">認可済み su プロバイダー（未特定）</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">検証済み機能</string>
+    <string name="root_engine_capability_uid">UID 0 検証済み</string>
+    <string name="root_engine_capability_shell">Root シェル診断</string>
+    <string name="root_engine_capability_service">型付き RootService Binder</string>
+    <string name="root_engine_capability_selinux">SELinux 状態読み取り可能</string>
+</resources>

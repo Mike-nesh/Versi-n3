@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">未偵測到螢幕更新率鎖定。</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">省電模式已開啟。螢幕目前以 %1$s Hz 運作，最高支援 %2$s Hz。</string>
+    <string name="display_lock_battery_active">省電模式已開啟。部分製造商會在此模式下限制螢幕更新率。</string>
+    <string name="display_lock_thermal">系統溫控狀態為 %1$s（中度或更高）。Android 或製造商可能會降低更新率以協助裝置降溫。</string>
+    <string name="display_lock_peak">Settings.System.%1$s 為 %2$s Hz，低於螢幕最大值（%3$s Hz）。</string>
+    <string name="display_lock_minimum">Settings.System.%1$s 為 %2$s Hz，高於支援的最低更新率（%3$s Hz）。</string>
+    <string name="display_lock_oem">偵測到 %1$s 設定 %2$s = %3$s。其意義取決於製造商。目前更新率為 %4$s Hz，最大值為 %5$s Hz。</string>
+    <string name="display_lock_variable">螢幕可能支援可變更新率，因此這可能是正常行為。</string>
+    <string name="display_lock_adaptive">當內容不需要更高的影格速率時，這可能是正常現象。</string>
+    <string name="display_lock_below">目前更新率（%1$s Hz）低於支援的最大值（%2$s Hz）。%3$s</string>
+</resources>

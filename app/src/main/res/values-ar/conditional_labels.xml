@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">تطبيق الملف واللعب</string>
+    <string name="ui_choose_game">اختر لعبة</string>
+    <string name="ui_game_profile">ملف تعريف اللعبة</string>
+    <string name="ui_hide_manual_entry">إخفاء الإدخال اليدوي</string>
+    <string name="ui_add_package">إضافة باسم الحزمة</string>
+    <string name="ui_battery_mode">توفير البطارية</string>
+    <string name="ui_performance_mode">الأداء</string>
+    <string name="ui_original_scale">الأصلية</string>
+    <string name="ui_hide_result">إخفاء النتيجة</string>
+    <string name="ui_show_result">عرض النتيجة</string>
+    <string name="ui_reminders_off">التذكيرات متوقفة</string>
+    <string name="ui_saving_reminder">جارٍ الحفظ…</string>
+    <string name="ui_save_reminder">حفظ التذكير</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="zero">تذكير كل %1$d دقيقة</item>
+        <item quantity="one">تذكير كل %1$d دقيقة</item>
+        <item quantity="two">تذكير كل دقيقتين (%1$d)</item>
+        <item quantity="few">تذكير كل %1$d دقائق</item>
+        <item quantity="many">تذكير كل %1$d دقيقة</item>
+        <item quantity="other">تذكير كل %1$d دقيقة</item>
+    </plurals>
+</resources>

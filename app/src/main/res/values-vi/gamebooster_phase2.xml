@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP cộng dồn tối đa: 24 giờ.</string>
+    <string name="gb3_vip_watch_2h">Xem quảng cáo để mở khóa 2 giờ VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Một quảng cáo có thưởng được xác nhận cộng 2 giờ VIP. Giới hạn: %1$d quảng cáo mỗi ngày và cộng dồn tối đa 24 giờ. Máy chủ phải xác nhận phần thưởng.</string>
+    <string name="gb3_vip_active_message">VIP đang hoạt động. Mỗi quảng cáo được xác nhận cộng thêm 2 giờ, tối đa 24 giờ số dư.</string>
+    <string name="gb3_vip_inactive_message">Xem quảng cáo tự nguyện để mở khóa 2 giờ VIP sau khi máy chủ xác nhận.</string>
+    <string name="gb3_vip_expired_label">VIP đã hết hạn</string>
+    <string name="gb3_vip_expired_message">Thời gian VIP đã hết. Không còn số dư hiệu lực.</string>
+    <string name="gb3_vip_cap_reached">Không đủ chỗ trống cho trọn 2 giờ thưởng. Giới hạn số dư: 24 giờ.</string>
+    <string name="gb3_vip_reward_confirmed">Phần thưởng đã xác nhận: đã cộng 2 giờ VIP.</string>
+    <string name="gb3_vip_ad_closed_without_reward">Quảng cáo đã đóng trước khi nhận thưởng. Không có thời gian VIP nào được cộng.</string>
+    <string name="gb3_focus_title">Không làm phiền</string>
+    <string name="gb3_focus_subtitle">Bật Không làm phiền khi chơi game; yêu cầu quyền của Android.</string>
+    <string name="gb3_shield_title">Game Shield tự động (VIP)</string>
+    <string name="gb3_shield_subtitle">Khi bắt đầu trò chơi, chặn quyền truy cập mạng của các ứng dụng được chọn trong Shield. Hãy ủy quyền VPN trước.</string>
+    <string name="gb3_focus_not_allowed">Không làm phiền: cấp quyền truy cập Không làm phiền trong mục Quyền.</string>
+    <string name="gb3_shield_unavailable">Game Shield: mở Shield, chọn ứng dụng và ủy quyền VPN trước.</string>
+    <string name="gb3_shield_requested">Game Shield: đã yêu cầu chặn tự động cho các ứng dụng đã chọn.</string>
+    <string name="gb3_focus_applied">Không làm phiền: đã bật và xác minh Không làm phiền.</string>
+    <string name="gb3_session_auto_note">Các thay đổi tạm thời của phiên sẽ được khôi phục khi phát hiện phiên trò chơi kết thúc. Nếu cần, hãy dùng Khôi phục tất cả.</string>
+</resources>

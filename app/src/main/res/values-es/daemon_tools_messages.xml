@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">HERRAMIENTAS DEL DAEMON</string>
+    <string name="daemon_tools_title">Órdenes con datos</string>
+    <string name="daemon_tools_subtitle">Envía órdenes con datos al daemon nativo y lee su respuesta: gamepad, toque virtual, audio, red, FPS y más. Las órdenes de control exigen el daemon con Root.</string>
+    <string name="daemon_tools_send">ENVIAR</string>
+    <string name="daemon_tools_sending">ENVIANDO…</string>
+    <string name="daemon_tools_invalid">Revisa los campos: no pueden llevar ; ni = y la orden completa cabe en 256 bytes.</string>
+    <string name="daemon_tools_rejected">El daemon rechazó la orden: %1$s</string>
+    <string name="daemon_tools_error">No se pudo hablar con el daemon (%1$s)</string>
+</resources>

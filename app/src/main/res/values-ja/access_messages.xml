@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">サイレントモードは利用できません。</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">権限画面でサイレントモードへのアクセスを許可してください。</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: 集中モード（アラームのみ）</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: ゲームセッション</string>
+    <string name="access_message_gaming_session_16" formatted="false">ゲームセッション</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">セッション用のサイレントモードルールが有効化・検証されました。セッション終了時に元に戻ります。</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">サイレントモードのルールを検証できませんでした。復元は保留中です。</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">復元待ちのセッションルールはありません。</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager は利用できません。</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">保留中のルールを削除するにはサイレントモードへのアクセスを許可してください。</string>
+    <string name="access_message_session_ended_22" formatted="false">セッション終了</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">セッションルールを削除しました。他のルールは保持されました。</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">サイレントモードの復元が保留中です。</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">ゲームがインストールされていないか、開くことができません。</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">別のセッションを開始する前に、保留中の設定を復元してください。</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android によりセッションサービスの開始が許可されませんでした。</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">復元保留中: %1$s。記録は保持されました。</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">処理の完了と設定の復元を待っています…</string>
+    <string name="access_message_recovery_pending_1_s_39">復元保留中。%1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">停止保留中。待機または復元中にタイムアウトしました。記録は保持されました。再試行してください。</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">復元保留中: %1$s。記録は保持されました。</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">サイレントモードまたは一時VPNの復元がまだ保留中です。</string>
+</resources>

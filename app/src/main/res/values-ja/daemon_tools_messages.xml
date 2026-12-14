@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">デーモンツール</string>
+    <string name="daemon_tools_title">データ付きコマンド</string>
+    <string name="daemon_tools_subtitle">ネイティブデーモンにデータ付きコマンドを送信して応答を確認します（ゲームパッド、仮想タッチ、音声、ネットワーク、フレームレートなど）。制御コマンドにはRootデーモンが必要です。</string>
+    <string name="daemon_tools_send">送信</string>
+    <string name="daemon_tools_sending">送信中…</string>
+    <string name="daemon_tools_invalid">入力欄を確認してください。; や = は使えず、コマンド全体が256バイト以内である必要があります。</string>
+    <string name="daemon_tools_rejected">デーモンがコマンドを拒否しました: %1$s</string>
+    <string name="daemon_tools_error">デーモンに接続できません (%1$s)</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">Araç ara</string>
+    <string name="ui_take_break">Mola ver</string>
+    <string name="ui_break_minutes">Dakika cinsinden aralık</string>
+    <string name="ui_break_range">1 ile 240 arası. Hatırlatıcıyı açmak için Kaydet düğmesine dokunun.</string>
+    <string name="ui_break_policy">Hatırlatıcılar oturum sırasında çalışır ve Rahatsız Etmeyin ile Android tercihlerine uyar.</string>
+    <string name="ui_search_game">Oyun ara</string>
+    <string name="ui_refresh_library">Kitaplığı yenile</string>
+    <string name="ui_remove_from_collection">Koleksiyonumdan kaldır</string>
+    <string name="ui_add_game">Oyun ekle</string>
+    <string name="ui_choose_installed_app">Yüklü bir uygulama seçin.</string>
+    <string name="ui_search_app">Uygulama ara</string>
+    <string name="ui_package_name">Paket adı</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Koleksiyonuma ekle</string>
+    <string name="ui_permissions_revocable">Android ayarlarından her izni inceleyebilir veya geri alabilirsiniz.</string>
+    <string name="ui_recover_profiles">Profilleri kurtar</string>
+    <string name="ui_recover_profiles_explanation">Bozuk dosyanın bir kopyası tutulacak ve boş bir profil listesi oluşturulacaktır. Sistem ayarları değişmez.</string>
+    <string name="ui_backup_and_reset">Kopya kaydet ve sıfırla</string>
+    <string name="ui_profile_autosave">Aşağıdaki seçenekler değiştirildiğinde otomatik olarak kaydedilir. Kaydetmek henüz sistem ayarlarını uygulamaz.</string>
+    <string name="ui_competitive_profile_request" formatted="false">120 Hz, %85 ölçek, Cloudflare DNS ve Rahatsız Etmeyin ister. Destek, panele ve oyuna bağlıdır.</string>
+    <string name="ui_low_load_profile_request">Grafik ve termal yükü azaltmak için 60 Hz ve daha düşük çözünürlük ister.</string>
+    <string name="ui_frames_resolution">Kare zamanlaması ve çözünürlük</string>
+    <string name="ui_requested_game_mode">İstenen oyun modu</string>
+    <string name="ui_preferred_refresh_hz">Tercih edilen yenileme hızı (Hz)</string>
+    <string name="ui_unchanged">Değiştirilmedi</string>
+    <string name="ui_requested_fps_limit">İstenen FPS sınırı</string>
+    <string name="ui_no_extra_limit">Ek sınır yok</string>
+    <string name="ui_game_resolution">Oyun çözünürlüğü</string>
+    <string name="ui_resolution_tradeoff">Daha düşük çözünürlük keskinliği ve grafik yükünü değiştirir. Etkisini ölçümle kontrol edin; oyun bu tercihi yok sayabilir.</string>
+    <string name="ui_network_focus">Ağ ve odak</string>
+    <string name="ui_profile_private_dns">Profil özel DNS ayarı</string>
+    <string name="ui_dnd_session">Oturum sırasında Rahatsız Etmeyin</string>
+    <string name="ui_dnd_permission_explanation">Rahatsız Etmeyin erişimi gerektirir. Android tarafından izin verilen öncelikli kesintilere uyar.</string>
+    <string name="ui_overlay_position">İzleyici konumu</string>
+    <string name="ui_consent_form_explanation">Uygun olduğunda onay seçenekleri Google formu üzerinden yönetilir.</string>
+    <string name="ui_available_time">Kullanılabilir süreniz</string>
+    <string name="ui_reward_history_explanation">Onaylanan ödülleri ve doğrulama bekleyen denemeleri içerir.</string>
+    <string name="ui_more_game_options">Oyununuz için daha fazla seçenek</string>
+    <string name="ui_device_options_explanation">Cihazınız desteklediğinde ekran ayarları, grafik tercihleri ve CPU/GPU kontrolleri.</string>
+    <string name="ui_vip_not_permission">Bilet Root yetkisi vermez veya kablosuz hata ayıklamayı açmaz. Bunları ayrıca yetkilendirin.</string>
+    <string name="ui_reward_confirmation">Ödüller nasıl tanımlanır</string>
+    <string name="ui_reward_pending_explanation">Onay gecikirse başka bir reklam izlemeden önce bakiyenizi yenileyin.</string>
+    <string name="ui_ads_privacy">Reklam gizliliği</string>
+    <string name="ui_reward_ads_opt_in">Ödüllü reklamlar yalnızca siz istediğinizde gösterilir.</string>
+    <string name="ui_consent_not_automatic">Bunu etkinleştirmek sizin adınıza onay vermez. SDK seçimlerinizi yeniden kontrol edecektir.</string>
+    <string name="ui_app_package_example">Uygulama paketi, örneğin com.example.app</string>
+</resources>

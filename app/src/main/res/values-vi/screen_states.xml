@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">Bộ sưu tập của bạn bắt đầu tại đây</string>
+    <string name="screen_no_matches">Không có kết quả phù hợp</string>
+    <string name="screen_collection_hint">Thêm các trò chơi đã cài đặt để tìm nhanh tại một nơi.</string>
+    <string name="screen_search_hint">Thử tên khác hoặc thêm trò chơi thủ công.</string>
+    <string name="screen_added_manually">Do bạn thêm</string>
+    <string name="screen_installed_game">Trò chơi đã cài đặt</string>
+    <string name="screen_battery_temp_short">Nhiệt pin</string>
+    <string name="screen_free_ram">RAM trống</string>
+    <string name="screen_no_reading">Không có số đọc</string>
+    <string name="screen_granted">Đã cấp</string>
+    <string name="screen_not_granted">Chưa cấp</string>
+    <string name="screen_attention_needed">Cần bạn chú ý</string>
+    <string name="screen_review_permission">Xem lại quyền</string>
+    <string name="screen_open_settings">Mở cài đặt</string>
+    <string name="screen_requires_root">Cần Root</string>
+    <string name="screen_requires_verified_shell_or_root">Cần ADB Shell đã xác minh hoặc Root</string>
+    <string name="screen_requires_game">Cần chọn một trò chơi</string>
+    <string name="screen_top_left">Trên bên trái</string>
+    <string name="screen_top_right">Trên bên phải</string>
+    <string name="screen_bottom_left">Dưới bên trái</string>
+    <string name="screen_bottom_right">Dưới bên phải</string>
+    <string name="screen_vip_active">VIP đang hoạt động</string>
+    <string name="screen_no_active_time">Không có thời gian hiệu lực</string>
+    <string name="screen_preparing_ad">Đang chuẩn bị quảng cáo…</string>
+    <string name="screen_hide_options">Ẩn tùy chọn</string>
+    <string name="screen_manage_preferences">Quản lý tùy chọn</string>
+    <string name="screen_no_changes">Không thay đổi</string>
+    <string name="screen_game_fps">FPS trò chơi</string>
+    <string name="screen_original_resolution">Độ phân giải gốc</string>
+    <string name="screen_selected">Đã chọn</string>
+    <string name="screen_use_profile">Dùng hồ sơ này</string>
+    <string name="screen_floating_monitor">Trình giám sát nổi</string>
+    <string name="screen_readings_while_playing">Xem thông số trong khi chơi.</string>
+    <string name="screen_permission_granted">Đã cấp quyền</string>
+    <string name="screen_overlay_permission_needed">Cần quyền hiển thị lớp phủ</string>
+    <string name="screen_requires_vip">Cần VIP</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">節點不存在：%1$s</string>
+    <string name="ipc_diagnostic_1">節點路徑遭拒</string>
+    <string name="ipc_diagnostic_2">節點無法讀取</string>
+    <string name="ipc_diagnostic_3">節點無法寫入</string>
+    <string name="ipc_diagnostic_4">目錄遺失</string>
+    <string name="ipc_diagnostic_5">目錄路徑遭拒</string>
+    <string name="ipc_diagnostic_6">目錄清單超出限制</string>
+    <string name="ipc_diagnostic_7">驅動程式未提供此數值</string>
+    <string name="ipc_diagnostic_8">請求的頻率超出設定限制</string>
+    <string name="ipc_diagnostic_9">驅動程式選項無法讀取</string>
+    <string name="ipc_diagnostic_10">處理程序輸出超出限制。</string>
+    <string name="ipc_unauthorized">未經授權的 IPC 呼叫端</string>
+    <string name="ipc_root_required">需要 Root</string>
+    <string name="ipc_timeout">執行逾時</string>
+    <string name="ipc_failed">IPC 失敗</string>
+    <string name="ipc_null_binding">空服務繫結</string>
+    <string name="ipc_service_died">服務已終止</string>
+</resources>

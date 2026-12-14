@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="actions_message_app_allowlist_0" formatted="false">รายการแอปที่อนุญาต</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit ตามด้วยการอ่านตรวจสอบซ้ำ</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">เลือกและบันทึกโปรไฟล์เกมก่อน</string>
+    <string name="actions_message_configure_profile_3" formatted="false">กำหนดค่าโปรไฟล์</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">บันทึกพรีเซ็ตแล้ว จะมีผลเมื่อเซสชันเริ่มด้วยโหมดที่เลือก</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nบันทึกการกำหนดค่าแล้ว ยังไม่ได้ใช้การตั้งค่าที่มีสิทธิ์พิเศษ พรีเซ็ตอุณหภูมิใช้ค่าที่อ่านได้ในปัจจุบัน</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">ปกป้องแอปบันทึกหน้าจอ/เสียงที่รู้จัก</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">รายการยกเว้นถาวร การบันทึกจะดำเนินต่อไป</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">บันทึกการกู้คืนที่ค้างอยู่: %1$s บริการจะกู้คืนการตั้งค่าเมื่อเซสชันสิ้นสุดและลองใหม่ตอนเปิดแอป การบังคับหยุดแอปอาจทำให้การกู้คืนล่าช้า</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">กลไกป้องกันที่จำเป็นกำลังทำงาน การเขียนค่าที่เปิดใช้จะใช้สแนปช็อต การอ่านตรวจสอบซ้ำ และการกู้คืน การป้องกันนี้ใช้กับทุกโหมด</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">เปิดหน้าตั้งค่าแล้ว คุณสามารถเปลี่ยนโหมดเครื่องบินได้ด้วยตนเอง GameBooster ไม่ได้เปลี่ยนแปลงและจะไม่กู้คืนให้อัตโนมัติ</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"สถานะความร้อนของ Android: %1$s "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">ประเมินการป้องกันเซสชันแล้ว ตรวจสอบรายงานการกู้คืน</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">เป็นการอ่านค่าครั้งเดียว ไม่ได้วัดอุณหภูมิ CPU หรือยืนยันว่าดีขึ้น</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">ไม่สามารถอ่านเครือข่ายที่ใช้งานอยู่</string>
+    <string name="actions_message_mobile_15" formatted="false">มือถือ</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"การเชื่อมต่อ=%1$s; อินเทอร์เน็ต=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">ตรวจสอบแล้ว=%1$s ค่านี้ไม่ได้วัด Ping</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">การเข้าถึงการใช้งาน=%1$s; ห้ามรบกวน=%2$s; ซ้อนทับ=%3$s ไม่ได้ร้องขอสิทธิ์เพิ่มเติมหรือ Root</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"ติดตั้งแล้ว=true; เปิดใช้งานได้=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">หมวดหมู่เกม=%1$s หมวดหมู่นี้ไม่ได้รับประกันการรองรับ Game Mode</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">การวินิจฉัยที่ไม่รู้จัก</string>
+    <string name="actions_message_catalog_query_22" formatted="false">การสอบถามแค็ตตาล็อก</string>
+    <string name="actions_message_public_android_api_23" formatted="false">API สาธารณะของ Android</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">ไม่สามารถยืนยันการเปลี่ยนแปลงการกำหนดค่าได้</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">หยุดโอเวอร์เลย์</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop และการยืนยันบริการ</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">สิทธิ์แสดงทับแอปอื่น</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">โปรดอนุญาตสิทธิ์แล้วลองปรับใช้อีกครั้ง</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">ไม่สามารถบันทึกการกำหนดค่าโอเวอร์เลย์ได้</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">กำหนดค่าโอเวอร์เลย์</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">การกำหนดลักษณะและการยืนยัน OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS จะแสดงเฉพาะเมื่อมีข้อมูลที่วัดได้จริง ค่าเครือข่ายวัดการเชื่อมต่อ TCP ไปยัง 1.1.1.1:443 ไม่ใช่เซิร์ฟเวอร์เกม</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">ไม่สามารถอ่านสถานะ DNS ส่วนตัวทั้งหมดได้ ระบบคงการตั้งค่าไว้เหมือนเดิม</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">ไม่สามารถอ่าน Settings.Global.%1$s</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">อ่านจาก Settings.Global</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">โหมด \'unknown\' ไม่ใช่เป้าหมายที่ถูกต้อง</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">ป้อนชื่อโดเมนแบบเต็มสำหรับ DNS ส่วนตัว เช่น dns.example.com</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">ไม่สามารถกู้คืนชื่อโฮสต์ก่อนหน้าได้อย่างปลอดภัย</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">ต้องมีสิทธิ์ Root ที่ยืนยันแล้วเพื่อแก้ไข Settings.Global</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">ต้องมีสิทธิ์ Root ที่ยืนยันแล้วเพื่อกู้คืน Settings.Global</string>
+</resources>

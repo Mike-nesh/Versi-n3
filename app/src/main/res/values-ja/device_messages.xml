@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s では 1 つのリフレッシュレートのみ利用可能です。可変リフレッシュレートは未確認です。</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"ディスプレイモードは %3$s で %1$s Hz〜%2$s Hz です。これらのモードは "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO と整合しますが、パブリック Android API ではパネル種別を確定できません。</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s で複数の固定レート (%1$s) を利用できます。これは LTPO 対応を証明するものではありません。</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() には Android 11 (API 30) 以降が必要です。</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager は利用できません。</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">システムがサーマルヘッドルームの読み取りを拒否しました。</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">端末が無効なサーマルヘッドルーム値を返しました。</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"有効な収録を検出しました (チャネル: %1$s)。"</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">中断を防ぐため、キャプチャプロセスは保護されます。</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">アクティブなマイクや内部音声キャプチャは検出されませんでした。</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">有効な APK 署名証明書が見つかりませんでした。</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">パッケージ ID 不一致 (pkg=%1$s, versionCode=%2$s)。</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">複数の未認可 APK 署名者が検出されました。</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">このバージョンには有効な公式 SHA-256 フィンガープリントが設定されていません。検証は利用できません。</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK の SHA-256 署名が設定済みの公式署名と異なります。</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">APK ID と SHA-256 証明書を検証しました (%1$s…)。</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK 署名の検証に失敗しました: %1$s。</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Google Play からインストール (%1$s)。</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Amazon Appstore からインストール (%1$s)。</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"手動インストールを検出しました (%1$s)。"</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">正規 APK 署名が有効な場合にアクセスが許可されます。</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">接続が未検証です。Wi-Fi、モバイルデータ、またはログインポータルを確認してください。</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"広告を読み込めませんでした。広告在庫、接続状況、VPN、またはフィルタリングなどが原因の可能性があります。"</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">広告ブロッカーは未確認です。無料モードと以前に確認済みの VIP アクセスは引き続き利用できます。</string>
+</resources>

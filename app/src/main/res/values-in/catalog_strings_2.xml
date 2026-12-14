@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">Lindungi perekaman dan siaran</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">Menambahkan perekam dikenal ke daftar pengecualian; dapat diedit dari daftar aplikasi diizinkan.</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">Nonaktifkan umpan balik haptik</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; tidak mengontrol getaran di dalam game.</string>
+    <string name="catalog_touch_boost_204" formatted="false">Boost sentuhan</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">Kontrol respons sentuhan khusus OEM.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">Tidak ada adaptor OEM terverifikasi; multi_press_timeout bukan boost sentuhan.</string>
+    <string name="catalog_touch_sampling_207" formatted="false">Sampling sentuhan</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">Frekuensi sampling pengontrol sentuh OEM.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">Tidak ada adaptor OEM terverifikasi; long_press_timeout tidak mengubah frekuensi sampling sentuhan.</string>
+    <string name="catalog_edge_gestures_210" formatted="false">Gestur tepi</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">Konfigurasi area gestur OEM.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">Tidak ada pengaturan global portabel yang tervalidasi.</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">Tangkapan layar tiga jari</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">Konfigurasi layanan gestur OEM.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">Adaptor khusus versi dan model tidak tersedia.</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">Nonaktifkan suara sentuhan</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Settings.System sound_effects_enabled=0 dengan snapshot dan pembacaan ulang.</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM membuang blok penyimpanan kosong.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">Tidak dapat dipulihkan melalui snapshot pengaturan; tidak tersedia selama sesi.</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">Bersihkan cache shader</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">Menghapus berkas cache driver dan game.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">Data tidak dihapus tanpa salinan yang dapat dipulihkan dan berkas teridentifikasi; dinonaktifkan.</string>
+    <string name="catalog_aot_compilation_224" formatted="false">Kompilasi AOT</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">cmd package compile menggunakan filter speed atau speed-profile.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">Pemulihan tepat atas artefak terkompilasi tidak tersedia; dikecualikan dari sesi yang dapat dipulihkan.</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: sentuhan Game Turbo</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Konfigurasi sentuhan layanan Game Turbo.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">Adaptor tervalidasi tidak ada; tidak digantikan dengan pengaturan durasi tekan.</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: laju penyegaran tinggi</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">Kebijakan laju penyegaran khusus One UI.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">Adaptor khusus versi tidak ada; laju standar ada di bawah Laju penyegaran layar.</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: performa</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">Profil performa layanan OEM.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">Adaptor terverifikasi untuk model dan firmware tidak tersedia.</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Profil layanan Game Time.</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">Status pemulihan sesi dan boot</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">Membaca jurnal tertunda; pemulihan otomatis saat sesi berakhir dan coba lagi saat startup/boot.</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">Periksa mode aman yang dapat dipulihkan</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">Membaca kebijakan snapshot wajib, verifikasi, dan pemulihan; tidak dapat dinonaktifkan.</string>
+    <string name="catalog_global_restoration_242" formatted="false">Pemulihan global</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator mengakhiri sesi dan memulihkan jurnal tertunda; tersedia tanpa VIP.</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">Pemeriksaan koneksi</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: transpor aktif, kapabilitas internet, dan validasi sistem.</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">Pemeriksaan izin</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">Akses Penggunaan, Kebijakan Notifikasi, dan overlay; membaca tanpa meminta hak istimewa.</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">Pemeriksaan kompatibilitas game</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager memeriksa pemasangan, ketersediaan peluncuran, dan kategori game.</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">Pemeriksaan suhu</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; tidak menyimpulkan suhu CPU dari baterai.</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">Prioritas nice dan oom_score_adj</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">Membaca proses game di /proc; memeriksa starttime sebelum dan sesudah untuk mendeteksi penggunaan ulang PID.</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">Di luar katalog</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">Pengenal historis tanpa eksekusi langsung.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">Pilih fungsi terpadu yang sesuai di dalam katalog.</string>
+</resources>

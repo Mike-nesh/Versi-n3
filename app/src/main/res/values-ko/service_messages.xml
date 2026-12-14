@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_message_gaming_session_0" formatted="false">게임 세션</string>
+    <string name="service_message_preparing_session_1" formatted="false">세션 준비 중</string>
+    <string name="service_message_active_session_3" formatted="false">활성 세션</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">게임 표시 상태가 불확실함</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">게임이 표시되고 있는지 확인하지 못했습니다</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · 세션 활성</string>
+    <string name="service_message_end_and_restore_7" formatted="false">종료 및 복원</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android가 모니터 서비스 시작을 허용하지 않았습니다.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android가 플로팅 모니터 시작을 허용하지 않았습니다.</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">모니터 설정을 변경하지 못했습니다.</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">모니터 중지를 요청하지 못했습니다.</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">다른 앱 위에 모니터를 표시할 권한을 허용하세요.</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android 창 서비스를 사용할 수 없습니다.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android가 플로팅 모니터 표시를 허용하지 않았습니다.</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">모니터 위치를 업데이트하지 못했습니다.</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">플로팅 모니터 권한이 철회되었습니다.</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">모니터를 업데이트하지 못했습니다. 다시 활성화하세요. %1$s</string>
+</resources>

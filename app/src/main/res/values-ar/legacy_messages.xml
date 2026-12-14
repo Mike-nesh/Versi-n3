@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager غير متاح.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">الحالة السابقة لعدم الإزعاج غير معروفة. لا يمكن ضمان الاستعادة.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager غير متاح.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">الحالة السابقة غير معروفة. لم يُطبّق أي تغيير.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">تعذر تغيير مرشح المقاطعات.</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">السماح بكل الإشعارات</string>
+    <string name="legacy_message_priority_only_22" formatted="false">الأولوية فقط</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">المنبّهات فقط</string>
+    <string name="legacy_message_total_silence_24" formatted="false">صمت تام</string>
+    <string name="legacy_message_unknown_25" formatted="false">غير معروف</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">المضيف فارغ.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">تعذر تحليل اسم المضيف %1$s.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP غير متاح. لم يستجب منفذ TCP %1$s أيضاً.</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">فشل اتصال TCP بالوجهة %1$s:%2$s.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[عادي #20] وضع اللعبة الواحدة (تثبيت الشاشة المساعَد)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState وحظر المشتّتات</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">تم حفظ تفضيل اللعبة. لم يثبّت هذا الإجراء الشاشة.</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[عادي #21] فحص مستوى البطارية</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">تم تمرير مستوى بطارية غير صالح.</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">مستوى البطارية غير متاح. لا يمكن لهذه القراءة تأكيد التحسين أو السماح به.</string>
+    <string name="legacy_message_current_battery_1_s_67">البطارية الحالية: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">البطارية حرجة (%1$s%%). هذا الفحص وحده لا يمنع العمليات المكثفة.</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">البطارية: %1$s%%. لا تؤكد هذه القراءة وجود حماية ولا تسمح بالتحسين.</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[عادي #22] فحص الشحن والحالة الحرارية</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">الشحن=%1$s، الحالة الحرارية=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[عادي #26] إعداد تذكير الاستراحة (%1$s د)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">إعداد دائم ومؤقت مرتبطان بخدمة الجلسة</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">الإعداد السابق غير مشمول في هذا التقرير</string>
+</resources>

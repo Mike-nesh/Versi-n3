@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">BLOCK 模式不支持系统应用、共享 UID 或未验证身份的应用。其他模式仅保留为配置项。</string>
+    <string name="vpn_clear_all_blocks">清除所有已保存的 BLOCK 规则（包括隐藏应用）</string>
+    <string name="vpn_clear_all_confirm_title">要移除所有 BLOCK 规则吗？</string>
+    <string name="vpn_clear_all_confirm_body">将移除所有已保存的 BLOCK 规则，包括 Android 不再列出的应用。当前运行的 BLOCK VPN 将停止。其他策略仍会保留。</string>
+    <string name="vpn_clear_all_confirm_action">移除拦截规则</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">共享 UID (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">在 %1$d 个应用包间共享 UID；Android 会一起路由具有相同 UID 的进程。</string>
+</resources>

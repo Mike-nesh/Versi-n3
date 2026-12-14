@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daemon_tools_badge">데몬 도구</string>
+    <string name="daemon_tools_title">데이터가 있는 명령</string>
+    <string name="daemon_tools_subtitle">네이티브 데몬에 데이터가 있는 명령을 보내고 응답을 확인합니다(게임패드, 가상 터치, 오디오, 네트워크, 프레임 속도 등). 제어 명령은 Root 데몬이 필요합니다.</string>
+    <string name="daemon_tools_send">보내기</string>
+    <string name="daemon_tools_sending">보내는 중…</string>
+    <string name="daemon_tools_invalid">입력란을 확인하세요. ; 또는 =는 사용할 수 없고 전체 명령은 256바이트 이하여야 합니다.</string>
+    <string name="daemon_tools_rejected">데몬이 명령을 거부했습니다: %1$s</string>
+    <string name="daemon_tools_error">데몬에 연결할 수 없습니다 (%1$s)</string>
+</resources>

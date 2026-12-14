@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">Áp dụng hồ sơ và chơi</string>
+    <string name="ui_choose_game">Chọn trò chơi</string>
+    <string name="ui_game_profile">Hồ sơ trò chơi</string>
+    <string name="ui_hide_manual_entry">Ẩn mục nhập thủ công</string>
+    <string name="ui_add_package">Thêm theo tên gói</string>
+    <string name="ui_battery_mode">Tiết kiệm pin</string>
+    <string name="ui_performance_mode">Hiệu năng</string>
+    <string name="ui_original_scale">Gốc</string>
+    <string name="ui_hide_result">Ẩn kết quả</string>
+    <string name="ui_show_result">Hiện kết quả</string>
+    <string name="ui_reminders_off">Đã tắt lời nhắc</string>
+    <string name="ui_saving_reminder">Đang lưu…</string>
+    <string name="ui_save_reminder">Lưu lời nhắc</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">Nhắc nhở mỗi %1$d phút</item>
+    </plurals>
+</resources>

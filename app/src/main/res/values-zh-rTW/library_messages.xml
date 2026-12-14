@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">找不到該套件名稱對應的已安裝且可啟動應用程式。</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">遊戲 / 應用程式 \'%1$s\' 已手動新增至您的媒體庫。</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">應用程式 \'%1$s\' 已從手動清單移除。</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">請在「權限」中授予使用情況存取權限，以啟動可復原的工作階段。</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">遊戲已不再安裝或無法開啟。</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">遊戲已開啟。請在首頁檢視已確認的設定。</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">無法開啟遊戲；已嘗試還原工作階段。</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">工作階段已結束。若仍有待復原的設定，請在首頁檢查復原狀態。</string>
+    <string name="library_message_scanning_game_library_8">正在掃描遊戲媒體庫…</string>
+    <string name="library_message_categorized_as_game_9">已歸類為遊戲</string>
+    <string name="library_message_added_manually_10">手動新增</string>
+    <string name="library_message_hidden_app_11">隱藏的應用程式</string>
+    <string name="library_message_hidden_package_12">隱藏的套件</string>
+    <plurals name="library_games_ready">
+        <item quantity="other">媒體庫中有 %1$d 款遊戲已就緒。</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">設定檔已重設。已保留復原複本：%1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">無法復原該檔案。</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">競技偏好設定已儲存；啟動 %1$s 時將套用系統設定。</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">省電偏好設定已儲存；啟動 %1$s 時將套用系統設定。</string>
+    <string name="library_message_profile_1_s_selected_22">已選取設定檔 \'%1$s\'。</string>
+    <string name="library_message_profile_reset_to_default_values_23">設定檔已重設為預設值。</string>
+</resources>

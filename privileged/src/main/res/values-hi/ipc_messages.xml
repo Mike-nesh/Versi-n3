@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">नोड अनुपस्थित: %1$s</string>
+    <string name="ipc_diagnostic_1">नोड पथ अस्वीकृत</string>
+    <string name="ipc_diagnostic_2">नोड पढ़ने योग्य नहीं है</string>
+    <string name="ipc_diagnostic_3">नोड लिखने योग्य नहीं है</string>
+    <string name="ipc_diagnostic_4">निर्देशिका अनुपस्थित है</string>
+    <string name="ipc_diagnostic_5">निर्देशिका पथ अस्वीकृत</string>
+    <string name="ipc_diagnostic_6">निर्देशिका सूची सीमा से अधिक है</string>
+    <string name="ipc_diagnostic_7">ड्राइवर द्वारा मान घोषित नहीं है</string>
+    <string name="ipc_diagnostic_8">अनुरोधित आवृत्ति निर्धारित सीमा से अधिक है</string>
+    <string name="ipc_diagnostic_9">ड्राइवर विकल्प पढ़ने योग्य नहीं हैं</string>
+    <string name="ipc_diagnostic_10">प्रक्रिया आउटपुट सीमा से अधिक हो गया।</string>
+    <string name="ipc_unauthorized">अनधिकृत IPC कॉलर</string>
+    <string name="ipc_root_required">Root आवश्यक है</string>
+    <string name="ipc_timeout">निष्पादन समय समाप्त</string>
+    <string name="ipc_failed">IPC विफल रहा</string>
+    <string name="ipc_null_binding">शून्य सेवा बाइंडिंग</string>
+    <string name="ipc_service_died">सेवा बंद हो गई</string>
+</resources>

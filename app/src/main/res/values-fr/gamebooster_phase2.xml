@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Cumul VIP maximal : 24 heures.</string>
+    <string name="gb3_vip_watch_2h">Regarder une publicité et débloquer 2 heures VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Une publicité avec récompense confirmée ajoute 2 heures VIP. Limite : %1$d publicités par jour et 24 heures cumulées. Le serveur doit confirmer la récompense.</string>
+    <string name="gb3_vip_active_message">VIP actif. Chaque publicité confirmée ajoute 2 heures, jusqu\'à un solde de 24 heures.</string>
+    <string name="gb3_vip_inactive_message">Regardez une publicité volontaire pour débloquer 2 heures VIP après confirmation du serveur.</string>
+    <string name="gb3_vip_expired_label">VIP expiré</string>
+    <string name="gb3_vip_expired_message">Le temps VIP a expiré. Il ne reste aucun solde actif.</string>
+    <string name="gb3_vip_cap_reached">Espace insuffisant pour une récompense complète de 2 heures. Limite de solde : 24 heures.</string>
+    <string name="gb3_vip_reward_confirmed">Récompense confirmée : 2 heures VIP ajoutées.</string>
+    <string name="gb3_vip_ad_closed_without_reward">La publicité a été fermée avant l\'obtention de la récompense. Aucun temps VIP n\'a été ajouté.</string>
+    <string name="gb3_focus_title">Sans interruptions</string>
+    <string name="gb3_focus_subtitle">Active Ne pas déranger pendant le jeu ; nécessite l\'autorisation Android.</string>
+    <string name="gb3_shield_title">Bouclier de jeu automatique (VIP)</string>
+    <string name="gb3_shield_subtitle">Au lancement d\'un jeu, bloque l\'accès réseau des applications choisies dans le Bouclier. Autorisez d\'abord le VPN.</string>
+    <string name="gb3_focus_not_allowed">Sans interruptions : accordez l\'accès Ne pas déranger dans Autorisations.</string>
+    <string name="gb3_shield_unavailable">Bouclier de jeu : ouvrez le Bouclier, choisissez des applications et autorisez d\'abord le VPN.</string>
+    <string name="gb3_shield_requested">Bouclier de jeu : blocage automatique demandé pour les applications sélectionnées.</string>
+    <string name="gb3_focus_applied">Sans interruptions : mode Ne pas déranger activé et vérifié.</string>
+    <string name="gb3_session_auto_note">Les modifications temporaires sont restaurées dès que la fin de la session de jeu est détectée. Si nécessaire, utilisez Tout restaurer.</string>
+</resources>

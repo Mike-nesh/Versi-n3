@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="metric_degrees">%1$.1f °C</string>
+    <string name="metric_mb">%1$s MB</string>
+    <string name="metric_decimal">%1$.1f</string>
+    <string name="metric_missing">--</string>
+    <string name="metric_missing_degrees">-- °C</string>
+    <string name="metric_missing_mb">-- MB</string>
+    <string name="overlay_fps">FPS %1$s</string>
+    <string name="overlay_battery">배터리 %1$s%%</string>
+    <string name="overlay_ram">RAM %1$s%%</string>
+    <string name="overlay_temperature">배터리 온도 %1$s °C</string>
+    <string name="overlay_tcp">TCP 1.1.1.1:443 %1$s ms</string>
+    <string name="overlay_jitter">TCP 지터 %1$s ms</string>
+    <string name="recovery_advanced_failed">권한 복구 유지됨: %1$s</string>
+    <string name="recovery_dnd_pending">방해 금지 대기 중: %1$s</string>
+</resources>

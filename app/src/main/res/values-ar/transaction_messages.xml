@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">إعداد متقاعد؛ يُسمح فقط باستعادة لقطة الحالة السابقة</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">مفتاح تاريخي مسموح به للاستعادة فقط</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">السجل تالف؛ لن تتم كتابة الإعدادات: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">استعد الإعداد السابق أولاً.</string>
+    <string name="transaction_message_could_not_read_1_s_4">تعذرت القراءة: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">لا يمكن استعادة الحالة السابقة: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">الإعداد مطابق بالفعل؛ لم يُجرَ أي تعديل.</string>
+    <string name="transaction_message_external_change_1_s_7">تغيير خارجي: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">لم يتم تأكيد الكتابة: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">قراءة التحقق مختلفة: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">تمت قراءة الإعداد والتحقق منه. هذا لا يثبت تحسن FPS.</string>
+    <string name="transaction_message_recovery_pending_1_s_11">الاستعادة معلّقة: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">تطبيق غير مكتمل: %1$s. %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">الحالة غير مؤكدة؛ التراجع معلّق</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">سجل استعادة تالف؛ تم الاحتفاظ به للتشخيص: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">سجل غير قابل للقراءة؛ تم الاحتفاظ به: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">سجل تالف؛ الاستعادة معلّقة: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">سجل ANGLE غير مكتمل؛ يلزم استعادة يدوية.</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">تغيير خارجي أو فشل قراءة في ANGLE.</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">فشلت كتابة ANGLE.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE معلّق: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">إقلاع غير معروف: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">لا توجد قراءة: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: تم الحفاظ على التغيير الخارجي.</string>
+    <string name="transaction_message_recovery_pending_1_s_24">الاستعادة معلّقة: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">إعداد من إقلاع آخر؛ تم الحفاظ على الإقلاع الحالي.</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: معلّق (%2$s).</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">تم التحقق من الاستعادة.</string>
+</resources>

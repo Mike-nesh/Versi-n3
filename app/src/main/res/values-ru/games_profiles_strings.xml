@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Никогда не оптимизировать</string>
+    <string name="games_never_optimize_hint">Запускает эту игру как есть, без изменения системных настроек.</string>
+    <string name="games_profile">Профиль игры</string>
+    <string name="games_launched_plain">Игра запущена без оптимизации, так как включён параметр «Никогда не оптимизировать».</string>
+    <string name="games_never_optimize_failed">Не удалось сохранить выбор «Никогда не оптимизировать».</string>
+    <string name="games_open_game">Открыть игру</string>
+    <string name="games_open_failed">Не удалось открыть %1$s. Возможно, приложение удалено или у него нет значка запуска.</string>
+    <string name="games_in_foreground">На переднем плане</string>
+    <string name="games_delete_profile">Удалить профиль</string>
+    <string name="games_delete_profile_title">Удалить этот профиль?</string>
+    <string name="games_delete_profile_message">Сохранённые настройки %1$s будут удалены, а игра вернётся к значениям по умолчанию. Профиль будет создан заново при следующем открытии игры. Выбор «Никогда не оптимизировать» не изменится.</string>
+    <string name="games_delete_profile_confirm">Удалить</string>
+    <string name="games_delete_profile_busy">У %1$s есть активный или завершающийся сеанс. Завершите сеанс, прежде чем удалять профиль.</string>
+    <string name="games_profile_deleted">Профиль %1$s удалён.</string>
+    <string name="games_delete_profile_failed">Не удалось удалить профиль %1$s.</string>
+    <string name="home_optimize_never">Для этой игры включено «Никогда не оптимизировать». Отключите в разделе Игры, чтобы оптимизировать её.</string>
+    <string name="profiles_default_title">Профиль по умолчанию</string>
+    <string name="profiles_default_notice">Игра не выбрана. Эти значения служат шаблоном для новых игр.</string>
+    <string name="profiles_change_game">Выбрать другую игру</string>
+    <string name="profiles_enable_shell">Подключите ADB, чтобы включить этот параметр.</string>
+    <string name="profiles_enable_root">Для этого параметра требуется Root-доступ на этом телефоне.</string>
+    <string name="profiles_enable_unverified">Не удалось проверить этот параметр на данном телефоне.</string>
+    <string name="profiles_enable_none">Этот параметр недоступен на данном телефоне.</string>
+    <string name="profiles_network_title">Сеть и брандмауэр</string>
+    <string name="profiles_network_hint">Блокировка сети для конкретной игры настраивается на экране Брандмауэр / VPN и не входит в профиль игры.</string>
+</resources>

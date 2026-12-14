@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Oyun</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Hatırlatıcı istenmedi</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">1 ile 240 dakika arası seçin veya hatırlatıcıları kapatmak için 0 girin.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Ayarlar kaydedilemedi.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Hatırlatıcılar devre dışı bırakıldı ve zamanlayıcı iptal edildi.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Aralık kaydedildi. Hatırlatıcıları almak için bildirimlere izin verin ve kanal ayarlarını kontrol edin.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Zamanlayıcı etkin bir oturum sırasında her %1$d dakikada bir çalışır. Bildirim teslimi doğrulanmadı.</item>
+        <item quantity="other">Zamanlayıcı etkin bir oturum sırasında her %1$d dakikada bir çalışır. Bildirim teslimi doğrulanmadı.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Bir sonraki izlenen oturum için aralık kaydedildi. Şu anda etkin bir oturum zamanlayıcısı yok.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Mola hatırlatıcıları</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Oyun oturumu sırasında isteğe bağlı hatırlatıcılar</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Mola verme zamanı</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">%1$s oyununda bir aralık daha oynadınız. Kısa bir mola vermeyi düşünebilirsiniz.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Bildirim istendi. Görünürlük Android bildirim ayarlarına ve Rahatsız Etmeyin moduna bağlıdır.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Hatırlatıcı istenemedi: %1$s</string>
+</resources>

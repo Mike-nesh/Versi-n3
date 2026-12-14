@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">컬렉션이 여기에서 시작됩니다</string>
+    <string name="screen_no_matches">일치 항목 없음</string>
+    <string name="screen_collection_hint">설치된 게임을 추가해 한곳에서 찾아보세요.</string>
+    <string name="screen_search_hint">다른 이름을 입력하거나 게임을 수동으로 추가하세요.</string>
+    <string name="screen_added_manually">직접 추가함</string>
+    <string name="screen_installed_game">설치된 게임</string>
+    <string name="screen_battery_temp_short">배터리 온도</string>
+    <string name="screen_free_ram">여유 RAM</string>
+    <string name="screen_no_reading">측정값 없음</string>
+    <string name="screen_granted">허용됨</string>
+    <string name="screen_not_granted">허용되지 않음</string>
+    <string name="screen_attention_needed">확인이 필요합니다</string>
+    <string name="screen_review_permission">권한 검토</string>
+    <string name="screen_open_settings">설정 열기</string>
+    <string name="screen_requires_root">Root 필요</string>
+    <string name="screen_requires_verified_shell_or_root">검증된 ADB 셸 또는 Root 필요</string>
+    <string name="screen_requires_game">선택된 게임 필요</string>
+    <string name="screen_top_left">왼쪽 상단</string>
+    <string name="screen_top_right">오른쪽 상단</string>
+    <string name="screen_bottom_left">왼쪽 하단</string>
+    <string name="screen_bottom_right">오른쪽 하단</string>
+    <string name="screen_vip_active">VIP 활성</string>
+    <string name="screen_no_active_time">활성 시간 없음</string>
+    <string name="screen_preparing_ad">광고 준비 중…</string>
+    <string name="screen_hide_options">옵션 숨기기</string>
+    <string name="screen_manage_preferences">환경설정 관리</string>
+    <string name="screen_no_changes">변경 없음</string>
+    <string name="screen_game_fps">게임 FPS</string>
+    <string name="screen_original_resolution">원본 해상도</string>
+    <string name="screen_selected">선택됨</string>
+    <string name="screen_use_profile">이 프로필 사용</string>
+    <string name="screen_floating_monitor">플로팅 모니터</string>
+    <string name="screen_readings_while_playing">플레이하는 동안 측정값을 확인합니다.</string>
+    <string name="screen_permission_granted">권한 허용됨</string>
+    <string name="screen_overlay_permission_needed">오버레이 권한 필요</string>
+    <string name="screen_requires_vip">VIP 필요</string>
+</resources>

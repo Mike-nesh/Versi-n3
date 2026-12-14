@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">游戏大厅</string>
+    <string name="deck_pick">从您的游戏库中选择一款游戏以准备会话。</string>
+    <string name="deck_ready">调整会话设置，然后启动游戏。</string>
+</resources>

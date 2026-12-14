@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">İzleme ve tercihler</string>
+    <string name="workspace_monitoring">İzleme</string>
+    <string name="workspace_monitoring_hint">Mevcut oturumunuz için ölçümler, katmanlar ve sistem durumu.</string>
+    <string name="workspace_restore_scope">Bu işlem oturumu sonlandırır ve kayıtlı tüm ayarları geri yükler. Tek tek geri yükleme henüz kullanılamıyor. Geri yüklenemeyen değişiklikler bekliyor olarak kalır.</string>
+    <string name="workspace_run">Çalıştır</string>
+    <string name="vpn_eyebrow">Ağ kontrolü</string>
+    <string name="vpn_title">Uygulama internet güvenlik duvarı</string>
+    <string name="vpn_subtitle">Seçtiğiniz uygulamalara kural uygulamak için Android yerleşik yerel VPN güvenlik duvarını kullanın. Uzak bir VPN sunucusuna bağlanmaz veya genel IP adresinizi değiştirmez. Aynı anda yalnızca bir VPN etkin olabilir.</string>
+    <string name="vpn_local_disclosure_title">Yerel VPN izni ne işe yarar</string>
+    <string name="vpn_local_disclosure_body">Gamebooster, kurallarınızın kapsadığı uygulamalardan gelen paketleri denetlemek ve yerel engelleme ya da trafik ilkelerini uygulamak için Android VPN iznini kullanır. Bu özellik uzak bir VPN sunucusuna bağlanmaz veya genel IP adresinizi değiştirmez. VPN kuralları, kullanıcının girdiği DNS engelleme kuralları ve sayaçlar bu cihazda kalır; Gamebooster tarama geçmişinizi veya paket içeriklerinizi sunucularına göndermez. İsteğe bağlı reklamlar uygulama içinde Gamebooster tarafından istenir; bu güvenlik duvarı diğer uygulamaların trafiğine reklam eklemez veya yönlendirme yapmaz. Buradan iptal edebilir veya daha sonra güvenlik duvarını uygulamadan ya da Android bildiriminden durdurabilirsiniz.</string>
+    <string name="vpn_local_disclosure_continue">Android iznine devam et</string>
+    <string name="vpn_active_badge">Güvenlik duvarı etkin</string>
+    <string name="vpn_inactive_badge">Güvenlik duvarı devre dışı</string>
+    <string name="vpn_notification_body">Engellenen uygulamalar: %1$d</string>
+    <string name="vpn_turn_off">VPN bağlantısını kapat</string>
+    <string name="vpn_search_apps">Uygulama ara</string>
+    <string name="vpn_user_apps_tab">Kullanıcı uygulamaları (%1$d)</string>
+    <string name="vpn_system_apps_tab">Sistem uygulamaları (%1$d)</string>
+    <string name="vpn_block_all_visible">Görünür uygulamaları engelle</string>
+    <string name="vpn_allow_all_visible">Görünür uygulamalara izin ver</string>
+    <string name="vpn_select_apps_first">VPN başlatmadan önce engellenecek en az bir uygulama seçin.</string>
+    <string name="switch_state_on">AÇIK</string>
+    <string name="switch_state_off">KAPALI</string>
+</resources>

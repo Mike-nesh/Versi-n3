@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Nó ausente: %1$s</string>
+    <string name="ipc_diagnostic_1">Caminho do nó rejeitado</string>
+    <string name="ipc_diagnostic_2">Nó ilegível</string>
+    <string name="ipc_diagnostic_3">Nó sem permissão de escrita</string>
+    <string name="ipc_diagnostic_4">Diretório ausente</string>
+    <string name="ipc_diagnostic_5">Caminho do diretório rejeitado</string>
+    <string name="ipc_diagnostic_6">A listagem do diretório excede o limite</string>
+    <string name="ipc_diagnostic_7">Valor não exposto pelo driver</string>
+    <string name="ipc_diagnostic_8">A frequência solicitada ultrapassa o limite configurado</string>
+    <string name="ipc_diagnostic_9">Opções do driver ilegíveis</string>
+    <string name="ipc_diagnostic_10">A saída do processo excedeu o limite.</string>
+    <string name="ipc_unauthorized">Chamador IPC não autorizado</string>
+    <string name="ipc_root_required">Requer Root</string>
+    <string name="ipc_timeout">Tempo limite de execução</string>
+    <string name="ipc_failed">Falha no IPC</string>
+    <string name="ipc_null_binding">Vínculo de serviço nulo</string>
+    <string name="ipc_service_died">Serviço encerrado</string>
+</resources>

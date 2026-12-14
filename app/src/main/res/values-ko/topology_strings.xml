@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="topology_title">CPU 및 GPU 토폴로지</string>
+    <string name="topology_unknown">미검증 또는 읽기 불가</string>
+    <string name="topology_present">존재함</string>
+    <string name="topology_absent">없음</string>
+    <string name="topology_gpu_driver">GPU 드라이버 (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">존재 CPU: %1$s. 온라인 CPU: %2$s</string>
+    <string name="topology_policy_note">CPUFreq 그룹은 주파수 제어를 공유합니다. 측정값은 앱 UID 기준이며 쓰기 권한을 입증하지는 않습니다.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — 최소 %1$s, 최대 %2$s, 현재 %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — 최소 %1$s, 최대 %2$s, 현재 %3$s</string>
+    <string name="topology_available_khz">사용 가능 kHz: %1$s</string>
+    <string name="topology_available_hz">사용 가능 Hz: %1$s</string>
+    <string name="topology_governors">거버너: %1$s. 사용 가능한 거버너: %2$s</string>
+    <string name="topology_gpu_unverified">GPU 주파수 노드가 미검증 상태이거나 읽을 수 없습니다.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+</resources>

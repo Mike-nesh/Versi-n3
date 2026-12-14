@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">システムアプリ、共有 UID、または未検証のアプリ ID には BLOCK を利用できません。他のモードは設定のみ保持されます。</string>
+    <string name="vpn_clear_all_blocks">保存済みのすべての BLOCK ルールを消去（非表示アプリ含む）</string>
+    <string name="vpn_clear_all_confirm_title">すべての BLOCK ルールを削除しますか？</string>
+    <string name="vpn_clear_all_confirm_body">Android に表示されなくなったアプリを含め、保存済みのすべての BLOCK ルールが削除されます。実行中の BLOCK VPN は停止します。他のポリシーは保存されたまま残ります。</string>
+    <string name="vpn_clear_all_confirm_action">ブロックを削除</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">共有 UID (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">%1$d 個のパッケージ間で UID を共有します。Android は同じ UID のプロセスをまとめてルーティングします。</string>
+</resources>

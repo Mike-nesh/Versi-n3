@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s에서 하나의 화면 재생률만 사용할 수 있습니다. 가변 재생률은 확인되지 않았습니다.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"디스플레이 모드는 %3$s에서 %1$s Hz~%2$s Hz 범위입니다. 이러한 모드는 "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO와 부합하지만 공개 Android API로는 패널 유형을 확인할 수 없습니다.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s에서 여러 고정 재생률(%1$s)을 사용할 수 있습니다. 이것이 LTPO 지원을 입증하지는 않습니다.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom()에는 Android 11(API 30) 이상이 필요합니다.</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager를 사용할 수 없습니다.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">시스템이 Thermal Headroom 읽기를 거부했습니다.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">기기가 잘못된 Thermal Headroom 값을 반환했습니다.</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"활성 녹음이 감지되었습니다 (채널: %1$s). "</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">중단을 방지하기 위해 캡처 프로세스가 보호됩니다.</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">활성 마이크 또는 내부 오디오 캡처가 감지되지 않았습니다.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">유효한 APK 서명 인증서를 찾을 수 없습니다.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">패키지 신원 불일치 (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">여러 승인되지 않은 APK 서명자가 감지되었습니다.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">이 버전에는 유효한 공식 SHA-256 지문이 구성되지 않았습니다. 검증을 사용할 수 없습니다.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK SHA-256 서명이 구성된 공식 서명과 다릅니다.</string>
+    <string name="device_message_apk_identity_and_sha_256_certificate_verified_1_s_64">APK 신원 및 SHA-256 인증서 검증됨 (%1$s…).</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK 서명 검증 실패: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Google Play에서 설치됨 (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Amazon Appstore에서 설치됨 (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"수동 설치 감지됨 (%1$s). "</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">원본 APK 서명이 유효할 때 접근이 허용됩니다.</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">연결이 검증되지 않았습니다. Wi-Fi, 모바일 데이터 또는 로그인 포털을 확인하세요.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"광고를 불러올 수 없습니다. 광고 재고, 연결 상태, VPN 또는 필터링 등이 원인일 수 있습니다. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">광고 차단기가 확인되지 않았습니다. 무료 모드와 기존에 확인된 VIP 접근은 계속 사용할 수 있습니다.</string>
+</resources>

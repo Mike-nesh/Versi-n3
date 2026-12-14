@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">請授權所要求的模式後再重新選取。</string>
+    <string name="message_selected_mode_1_s_2">已選取模式：%1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish：工作階段日誌與快照</string>
+    <string name="message_select_an_installed_game_4">請選取一款已安裝的遊戲。</string>
+    <string name="message_surfaceflinger_metrics_5">SurfaceFlinger 指標</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">請先在「遊戲」分頁選取一款已安裝的遊戲。</string>
+    <string name="message_could_not_complete_the_operation_14">無法完成此操作。</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">無法更新遙測資料；將會重試：%1$s</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">請在「權限」中授予使用情況存取權限，以便偵測遊戲何時結束並還原設定。</string>
+    <string name="message_choose_between_1_and_240_minutes_21">請選擇 1 至 240 分鐘之間。</string>
+    <string name="message_could_not_check_recovery_no_records_are_discarded_24">無法檢查復原狀態。未捨棄任何記錄。</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">無法完成提醒設定。假定其已變更前請先檢查狀態。</string>
+    <string name="message_could_not_save_the_monitor_position_29">無法儲存監視器位置。</string>
+    <string name="message_unknown_action_35">未知動作</string>
+    <string name="message_catalog_36">目錄</string>
+    <string name="message_not_executed_37">未執行。</string>
+    <string name="message_select_a_valid_value_for_this_function_38">請為此功能選取一個有效數值。</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">請先確認手動設定警告。</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40">請明確選取 Root；通道不會自動切換。</string>
+    <string name="message_select_shell_or_root_explicitly_41">請選取已驗證的 ADB Shell 或已明確授權的 Root。</string>
+</resources>

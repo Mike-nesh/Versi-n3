@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Keine Begrenzung der Bildwiederholrate erkannt.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Energiesparmodus ist aktiv. Das Display läuft mit %1$s Hz und unterstützt bis zu %2$s Hz.</string>
+    <string name="display_lock_battery_active">Energiesparmodus ist aktiv. Einige Hersteller begrenzen die Bildwiederholrate in diesem Modus.</string>
+    <string name="display_lock_thermal">Der Thermostatus des Systems ist %1$s (mäßig oder höher). Android oder der Hersteller kann die Bildwiederholrate senken, um das Gerät abzukühlen.</string>
+    <string name="display_lock_peak">Settings.System.%1$s beträgt %2$s Hz und liegt unter dem Display-Maximum (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s beträgt %2$s Hz und liegt über der niedrigsten unterstützten Rate (%3$s Hz).</string>
+    <string name="display_lock_oem">%1$s-Einstellung %2$s = %3$s gefunden. Ihre Bedeutung hängt vom Hersteller ab. Aktuell: %4$s Hz, Maximum: %5$s Hz.</string>
+    <string name="display_lock_variable">Das Display unterstützt möglicherweise variable Bildwiederholraten; dies kann normal sein.</string>
+    <string name="display_lock_adaptive">Dies kann normal sein, wenn der Inhalt keine höhere Bildrate benötigt.</string>
+    <string name="display_lock_below">Die aktuelle Rate (%1$s Hz) liegt unter dem unterstützten Maximum (%2$s Hz). %3$s</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">ค้นหาเครื่องมือ</string>
+    <string name="ui_take_break">พักสายตาสักครู่</string>
+    <string name="ui_break_minutes">ระยะเวลาเป็นนาที</string>
+    <string name="ui_break_range">ระหว่าง 1 ถึง 240 แตะ บันทึก เพื่อเปิดการเตือน</string>
+    <string name="ui_break_policy">การเตือนจะทำงานระหว่างเซสชันและเคารพโหมดห้ามรบกวนและการตั้งค่า Android</string>
+    <string name="ui_search_game">ค้นหาเกม</string>
+    <string name="ui_refresh_library">รีเฟรชคลังเกม</string>
+    <string name="ui_remove_from_collection">ลบออกจากคอลเลกชัน</string>
+    <string name="ui_add_game">เพิ่มเกม</string>
+    <string name="ui_choose_installed_app">เลือกแอปที่ติดตั้งไว้</string>
+    <string name="ui_search_app">ค้นหาแอป</string>
+    <string name="ui_package_name">ชื่อแพ็กเกจ</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">เพิ่มในคอลเลกชันของฉัน</string>
+    <string name="ui_permissions_revocable">คุณสามารถตรวจสอบหรือเพิกถอนแต่ละสิทธิ์ได้ในการตั้งค่า Android</string>
+    <string name="ui_recover_profiles">กู้คืนโปรไฟล์</string>
+    <string name="ui_recover_profiles_explanation">สำเนาของไฟล์ที่เสียหายจะถูกเก็บไว้และสร้างรายการโปรไฟล์ว่างใหม่ การตั้งค่าระบบจะไม่เปลี่ยนแปลง</string>
+    <string name="ui_backup_and_reset">บันทึกสำเนาและรีเซ็ต</string>
+    <string name="ui_profile_autosave">ตัวเลือกด้านล่างจะถูกบันทึกอัตโนมัติเมื่อเปลี่ยนแปลง การบันทึกยังไม่ได้ปรับใช้กับระบบทันที</string>
+    <string name="ui_competitive_profile_request" formatted="false">ร้องขอ 120 Hz, สเกล 85%, Cloudflare DNS และโหมดห้ามรบกวน การรองรับขึ้นอยู่กับหน้าจอและเกม</string>
+    <string name="ui_low_load_profile_request">ร้องขอ 60 Hz และความละเอียดต่ำลงเพื่อลดภาระกราฟิกและความร้อน</string>
+    <string name="ui_frames_resolution">จังหวะเฟรมและความละเอียด</string>
+    <string name="ui_requested_game_mode">โหมดเกมที่ร้องขอ</string>
+    <string name="ui_preferred_refresh_hz">อัตรารีเฟรชที่ต้องการ (Hz)</string>
+    <string name="ui_unchanged">ไม่เปลี่ยนแปลง</string>
+    <string name="ui_requested_fps_limit">ขีดจำกัด FPS ที่ร้องขอ</string>
+    <string name="ui_no_extra_limit">ไม่เพิ่มขีดจำกัด</string>
+    <string name="ui_game_resolution">ความละเอียดของเกม</string>
+    <string name="ui_resolution_tradeoff">ความละเอียดที่ลดลงจะเปลี่ยนความคมชัดและภาระกราฟิก ตรวจสอบผลด้วยการวัดค่า เกมอาจเพิกเฉยต่อค่านี้</string>
+    <string name="ui_network_focus">เครือข่ายและโฟกัส</string>
+    <string name="ui_profile_private_dns">DNS ส่วนตัวของโปรไฟล์</string>
+    <string name="ui_dnd_session">ห้ามรบกวนระหว่างเซสชัน</string>
+    <string name="ui_dnd_permission_explanation">ต้องใช้สิทธิ์เข้าถึงโหมดห้ามรบกวน และเคารพการแจ้งเตือนสำคัญที่ Android อนุญาต</string>
+    <string name="ui_overlay_position">ตำแหน่งตัวตรวจสอบ</string>
+    <string name="ui_consent_form_explanation">ตัวเลือกความยินยอมได้รับการจัดการผ่านแบบฟอร์มของ Google เมื่อเกี่ยวข้อง</string>
+    <string name="ui_available_time">เวลาที่ใช้งานได้ของคุณ</string>
+    <string name="ui_reward_history_explanation">รวมรางวัลที่ยืนยันแล้วและรายการที่รอตรวจสอบ</string>
+    <string name="ui_more_game_options">ตัวเลือกเพิ่มเติมสำหรับเกมของคุณ</string>
+    <string name="ui_device_options_explanation">การตั้งค่าหน้าจอ ตัวเลือกกราฟิก และการควบคุม CPU/GPU เมื่ออุปกรณ์รองรับ</string>
+    <string name="ui_vip_not_permission">บัตรผ่านไม่ให้สิทธิ์ Root หรือเปิดใช้การดีบักไร้สาย โปรดอนุญาตแยกต่างหาก</string>
+    <string name="ui_reward_confirmation">วิธีรับเครดิตรางวัล</string>
+    <string name="ui_reward_pending_explanation">หากการยืนยันล่าช้า ให้รีเฟรชยอดเวลาก่อนดูโฆษณาอื่น</string>
+    <string name="ui_ads_privacy">ความเป็นส่วนตัวของโฆษณา</string>
+    <string name="ui_reward_ads_opt_in">โฆษณามีรางวัลจะแสดงเมื่อคุณร้องขอเท่านั้น</string>
+    <string name="ui_consent_not_automatic">การเปิดใช้งานนี้ไม่ได้ให้ความยินยอมแทนคุณ SDK จะตรวจสอบตัวเลือกของคุณอีกครั้ง</string>
+    <string name="ui_app_package_example">แพ็กเกจแอป เช่น com.example.app</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+
+    <issue id="IconLauncherShape" severity="warning" />
+
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+
+    <issue id="GradleDependency">
+        <ignore regexp=".*com[.]squareup[.]okhttp3:okhttp(-tls)? than 4[.]12[.]0.*" />
+    </issue>
+
+    <issue id="NewerVersionAvailable">
+        <ignore regexp=".*com[.]squareup[.]okhttp3:okhttp(-tls)? than 4[.]12[.]0.*" />
+    </issue>
+</lint>

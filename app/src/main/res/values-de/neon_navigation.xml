@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Start</string>
+    <string name="neon_nav_games">Spiele</string>
+    <string name="neon_nav_tools">Werkzeuge</string>
+    <string name="neon_nav_rewards">Belohnungen</string>
+    <string name="shell_title_settings">Einstellungen</string>
+    <string name="shell_title_adb">Kabelloses ADB</string>
+    <string name="shell_title_monitoring">Überwachung</string>
+    <string name="shell_title_catalog">Erweiterter Katalog</string>
+    <string name="shell_title_permissions">Berechtigungen</string>
+    <string name="shell_title_diagnostics">Systemstatus</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Aktiver Modus: %1$s</string>
+    <string name="shell_tools_subtitle">Alle Werkzeuge an einem Ort. Die Modi Root, ADB, VPN und VIP schalten sich nur ein, wenn Gerät und Berechtigungen es zulassen.</string>
+    <string name="shell_tools_select">Werkzeug auswählen</string>
+    <string name="shell_tools_select_hint">Wähle eines aus der Liste, um es hier zu öffnen.</string>
+    <string name="shell_tool_adb_desc">Per WLAN koppeln und den Tunnel prüfen.</string>
+    <string name="shell_tool_monitoring_desc">Live-Temperatur, RAM, CPU und Sitzungsstatus.</string>
+    <string name="shell_tool_catalog_desc">Alle geprüften Vorgänge samt Voraussetzungen.</string>
+    <string name="shell_tool_permissions_desc">Prüfe und erteile, was die App benötigt.</string>
+    <string name="shell_tool_diagnostics_desc">Kompatibilitätsbericht und Gerätemesswerte.</string>
+    <string name="neon_nav_network">Netzwerk</string>
+    <string name="tool_status_adb_ready">ADB aktiv</string>
+    <string name="tool_status_adb_idle">Bereit</string>
+    <string name="tool_status_overlay_on">Overlay aktiv</string>
+    <string name="tool_status_overlay_off">Overlay aus</string>
+    <string name="tool_status_catalog_count">%1$d Aktionen</string>
+    <string name="tool_status_system_ready">Bericht bereit</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d erteilt</string>
+</resources>

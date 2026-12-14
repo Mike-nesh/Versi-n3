@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">सेवानिवृत्त सेटिंग; केवल पिछले स्नैपशॉट की रिकवरी की अनुमति है</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">ऐतिहासिक कुंजी केवल रिकवरी के लिए अनुमत है</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">दूषित जर्नल; सेटिंग्स नहीं लिखी जाएँगी: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">पहले पिछली सेटिंग बहाल करें।</string>
+    <string name="transaction_message_could_not_read_1_s_4">पढ़ा नहीं जा सका: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">पिछली स्थिति बहाल नहीं की जा सकती: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">सेटिंग पहले से मेल खाती है; कोई बदलाव नहीं किया गया।</string>
+    <string name="transaction_message_external_change_1_s_7">बाहरी बदलाव: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">लेखन की पुष्टि नहीं हुई: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">रीडबैक भिन्न है: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">कॉन्फ़िगरेशन पढ़ा और सत्यापित किया गया। इससे बेहतर FPS सिद्ध नहीं होता।</string>
+    <string name="transaction_message_recovery_pending_1_s_11">रिकवरी लंबित: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">लागू करना अधूरा: %1$s। %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">स्थिति अपुष्ट; रोलबैक लंबित</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">दूषित रिकवरी रिकॉर्ड; डायग्नोस्टिक्स के लिए सुरक्षित रखा गया: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">अपठनीय रिकॉर्ड; सुरक्षित रखा गया: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">दूषित रिकॉर्ड; रिकवरी लंबित: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">अधूरा ANGLE रिकॉर्ड; मैन्युअल रिकवरी आवश्यक है।</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE में बाहरी बदलाव या रीड विफल।</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE लेखन विफल।</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE लंबित: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">अज्ञात बूट: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">कोई रीडिंग नहीं: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: बाहरी बदलाव सुरक्षित रखा गया है।</string>
+    <string name="transaction_message_recovery_pending_1_s_24">रिकवरी लंबित: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">किसी अन्य बूट की सेटिंग; वर्तमान बूट सुरक्षित रखा गया है।</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: लंबित (%2$s)।</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">बहाली सत्यापित हुई।</string>
+</resources>

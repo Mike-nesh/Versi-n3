@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">Délai d\'expiration invalide</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">Délai du processus dépassé après %1$s ms</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">La sortie est incomplète ou dépasse la limite et ne peut pas être utilisée.</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">Lecture locale interrompue</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">Impossible de lire la sortie du processus local</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">Aucun serveur NTP spécifié.</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">Échec de la requête NTP pour %1$s.</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">Source NTP inattendue</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">Horodatage NTP vide</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">Réponse NTP tronquée</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">Latence NTP invalide</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">Le serveur NTP n\'est pas synchronisé</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">Mode ou version NTP invalide</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">Strate NTP invalide</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">La réponse NTP correspond à une autre requête</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">Horodatages NTP incohérents</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">Décalage NTP excessif. Vérifiez l\'horloge de l\'appareil.</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">Un minuteur en attente ne peut pas être remplacé</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">Jeton vide</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">Ce jeton existe déjà</string>
+</resources>

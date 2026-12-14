@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">モニタリングと設定</string>
+    <string name="workspace_monitoring">モニタリング</string>
+    <string name="workspace_monitoring_hint">現在のセッションの計測値、オーバーレイ、システム状態。</string>
+    <string name="workspace_restore_scope">セッションを終了し、記録されたすべての設定を復元します。個別復元はまだ利用できません。復元できない変更は保留として残ります。</string>
+    <string name="workspace_run">実行</string>
+    <string name="vpn_eyebrow">ネットワーク制御</string>
+    <string name="vpn_title">アプリインターネットファイアウォール</string>
+    <string name="vpn_subtitle">Android のローカル VPN ファイアウォールを使用して選択したアプリにルールを適用します。リモート VPN サーバーには接続せず、パブリック IP も変更しません。同時に有効にできる VPN は 1 つだけです。</string>
+    <string name="vpn_local_disclosure_title">ローカル VPN 権限の用途</string>
+    <string name="vpn_local_disclosure_body">Gamebooster は Android の VPN 権限を使用して、ルール対象のアプリのパケットを検査し、ローカルブロックやトラフィックポリシーを適用します。この機能はリモート VPN サーバーに接続したりパブリック IP を変更したりしません。VPN ルール、ユーザーが入力した DNS ブロックルール、およびカウンターはこの端末内に留まり、Gamebooster が閲覧履歴やパケット内容をサーバーへ送信することはありません。任意の広告はアプリ内で Gamebooster が要求するものであり、このファイアウォールが他アプリの通信に広告を挿入したりリダイレクトしたりすることはありません。ここでキャンセルするか、後でアプリや Android 通知からファイアウォールを停止できます。</string>
+    <string name="vpn_local_disclosure_continue">Android 権限へ進む</string>
+    <string name="vpn_active_badge">ファイアウォール有効</string>
+    <string name="vpn_inactive_badge">ファイアウォール無効</string>
+    <string name="vpn_notification_body">ブロック中のアプリ: %1$d</string>
+    <string name="vpn_turn_off">VPN をオフにする</string>
+    <string name="vpn_search_apps">アプリを検索</string>
+    <string name="vpn_user_apps_tab">ユーザーアプリ (%1$d)</string>
+    <string name="vpn_system_apps_tab">システムアプリ (%1$d)</string>
+    <string name="vpn_block_all_visible">表示中のアプリをブロック</string>
+    <string name="vpn_allow_all_visible">表示中のアプリを許可</string>
+    <string name="vpn_select_apps_first">VPN を有効にする前に、ブロックするアプリを少なくとも 1 つ選択してください。</string>
+    <string name="switch_state_on">ON</string>
+    <string name="switch_state_off">OFF</string>
+</resources>

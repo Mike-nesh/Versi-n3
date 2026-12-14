@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="validation_resolution_scale">يجب أن يكون مقياس الدقة (%1$d%%) بين %2$d%% و%3$d%%.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">يجب أن تكون الكثافة (%1$d DPI) بين %2$d و%3$d DPI.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">يجب أن يكون FPS المستهدف (%1$d) بين %2$d و%3$d.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">يجب أن يكون حجم ZRAM (%1$d MB) بين %2$d و%3$d MB.</string>
+    <string name="validation_profile_backup_missing">تعذر العثور على ملف التعريفات التالف.</string>
+</resources>

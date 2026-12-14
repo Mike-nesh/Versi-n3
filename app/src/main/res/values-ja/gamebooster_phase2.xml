@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP 最大累積時間: 24 時間。</string>
+    <string name="gb3_vip_watch_2h">広告を視聴して 2 時間の VIP を解除</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">確認済みのリワード広告 1 回ごとに VIP が 2 時間追加されます。上限: 1 日 %1$d 回、累積 24 時間。報酬はサーバーでの確認が必要です。</string>
+    <string name="gb3_vip_active_message">VIP 有効。確認済みの広告ごとに 2 時間追加され、最大 24 時間まで累積します。</string>
+    <string name="gb3_vip_inactive_message">任意の広告を視聴し、サーバーで確認されると 2 時間の VIP が解除されます。</string>
+    <string name="gb3_vip_expired_label">VIP 期限切れ</string>
+    <string name="gb3_vip_expired_message">VIP の有効期限が切れました。有効な残高はありません。</string>
+    <string name="gb3_vip_cap_reached">2 時間分の報酬を追加する空き容量がありません。上限: 24 時間。</string>
+    <string name="gb3_vip_reward_confirmed">報酬確認済み: 2 時間の VIP が追加されました。</string>
+    <string name="gb3_vip_ad_closed_without_reward">報酬獲得前に広告が閉じられました。VIP 時間は追加されませんでした。</string>
+    <string name="gb3_focus_title">割り込みなし</string>
+    <string name="gb3_focus_subtitle">ゲーム中にサイレントモードを有効にします。Android の権限が必要です。</string>
+    <string name="gb3_shield_title">自動ゲームシールド (VIP)</string>
+    <string name="gb3_shield_subtitle">ゲーム開始時に Shield で選択したアプリのネットワークアクセスをブロックします。先に VPN を認可してください。</string>
+    <string name="gb3_focus_not_allowed">割り込みなし: 権限でサイレントモードへのアクセスを許可してください。</string>
+    <string name="gb3_shield_unavailable">ゲームシールド: 先に Shield を開いてアプリを選び、VPN を認可してください。</string>
+    <string name="gb3_shield_requested">ゲームシールド: 選択したアプリの自動ブロックを要求しました。</string>
+    <string name="gb3_focus_applied">割り込みなし: サイレントモードが有効化・検証されました。</string>
+    <string name="gb3_session_auto_note">ゲームセッションの終了が検出されると、一時的なセッション変更は復元されます。必要に応じて「すべて復元」を使用してください。</string>
+</resources>

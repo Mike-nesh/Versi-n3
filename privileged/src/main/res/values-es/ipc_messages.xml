@@ -1,0 +1,19 @@
+<resources>
+    <string name="ipc_diagnostic_0">Nodo ausente: %1$s</string>
+    <string name="ipc_diagnostic_1">Ruta de nodo rechazada</string>
+    <string name="ipc_diagnostic_2">No se puede leer el nodo</string>
+    <string name="ipc_diagnostic_3">No se puede escribir en el nodo</string>
+    <string name="ipc_diagnostic_4">Directorio ausente</string>
+    <string name="ipc_diagnostic_5">Ruta de directorio rechazada</string>
+    <string name="ipc_diagnostic_6">El listado del directorio supera el límite</string>
+    <string name="ipc_diagnostic_7">El controlador no anuncia este valor</string>
+    <string name="ipc_diagnostic_8">La frecuencia solicitada sobrepasa el límite configurado</string>
+    <string name="ipc_diagnostic_9">No se pueden leer las opciones del controlador</string>
+    <string name="ipc_diagnostic_10">El proceso excedió el límite de salida.</string>
+    <string name="ipc_unauthorized">El llamante IPC no está autorizado</string>
+    <string name="ipc_root_required">Requiere Root</string>
+    <string name="ipc_timeout">La ejecución agotó el tiempo de espera</string>
+    <string name="ipc_failed">Falló la comunicación con el servicio</string>
+    <string name="ipc_null_binding">No se pudo establecer la conexión con el servicio</string>
+    <string name="ipc_service_died">El servicio se detuvo</string>
+</resources>

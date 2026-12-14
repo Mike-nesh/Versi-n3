@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Максимум накопленного VIP: 24 часа.</string>
+    <string name="gb3_vip_watch_2h">Посмотреть рекламу и открыть 2 часа VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Одна подтверждённая реклама с вознаграждением добавляет 2 часа VIP. Лимит: %1$d реклам в день и 24 часа в запасе. Награду должен подтвердить сервер.</string>
+    <string name="gb3_vip_active_message">VIP активен. Каждая подтверждённая реклама добавляет 2 часа, максимум до 24 часов баланса.</string>
+    <string name="gb3_vip_inactive_message">Посмотрите добровольную рекламу, чтобы получить 2 часа VIP после подтверждения сервером.</string>
+    <string name="gb3_vip_expired_label">VIP истёк</string>
+    <string name="gb3_vip_expired_message">Время VIP истекло. Активного баланса больше нет.</string>
+    <string name="gb3_vip_cap_reached">Недостаточно места для полной награды в 2 часа. Лимит баланса: 24 часа.</string>
+    <string name="gb3_vip_reward_confirmed">Награда подтверждена: добавлено 2 часа VIP.</string>
+    <string name="gb3_vip_ad_closed_without_reward">Реклама была закрыта до получения награды. Время VIP не добавлено.</string>
+    <string name="gb3_focus_title">Без прерываний</string>
+    <string name="gb3_focus_subtitle">Включает «Не беспокоить» во время игры; требуется разрешение Android.</string>
+    <string name="gb3_shield_title">Автоматический игровой щит (VIP)</string>
+    <string name="gb3_shield_subtitle">При запуске игры блокирует доступ к сети выбранным в Щите приложениям. Сначала разрешите VPN.</string>
+    <string name="gb3_focus_not_allowed">Без прерываний: предоставьте доступ к «Не беспокоить» в Разрешениях.</string>
+    <string name="gb3_shield_unavailable">Игровой щит: сначала откройте Щит, выберите приложения и разрешите VPN.</string>
+    <string name="gb3_shield_requested">Игровой щит: запрошена автоматическая блокировка для выбранных приложений.</string>
+    <string name="gb3_focus_applied">Без прерываний: режим «Не беспокоить» включён и проверен.</string>
+    <string name="gb3_session_auto_note">Временные изменения сессии восстанавливаются после обнаружения окончания игры. При необходимости используйте «Восстановить всё».</string>
+</resources>

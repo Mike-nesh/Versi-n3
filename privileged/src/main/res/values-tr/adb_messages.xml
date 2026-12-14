@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">Doğrulanmış ADB eşleştirmesi bulunamadı. Önce bu cihazı bir eşleştirme koduyla eşleştirin.</string>
+    <string name="adb_blocker_enrollment_window_expired">İlk TLS yetkilendirme penceresinin süresi doldu. Yeni bir eşleştirme kodu oluşturun, tekrar eşleştirin ve iki dakika içinde bağlanın.</string>
+    <string name="adb_pairing_requires_android_11">ADB TLS eşleştirmesi için Android 11 veya üzeri gerekir.</string>
+    <string name="adb_pairing_rejected">Android, ADB eşleştirme girişimini reddetti.</string>
+    <string name="adb_pairing_error_port_closed">Eşleştirme bağlantı noktası kapalı. Yeni bir eşleştirme kodu açın ve bağlantı noktasını doğrulayın.</string>
+    <string name="adb_pairing_error_timeout">Android zamanında yanıt vermedi. Eşleştirme kodu penceresini açık tutun.</string>
+    <string name="adb_pairing_error_tls_handshake">ADB TLS el sıkışması başarısız oldu (mutlaka kod kaynaklı değil). Yeni bir eşleştirme kodu oluşturun.</string>
+    <string name="adb_pairing_error_eof">Android eşleştirme oturumunu kapattı. Yeni bir kod ve bağlantı noktası oluşturun.</string>
+    <string name="adb_pairing_error_code_mismatch">Eşleştirme kodu uyuşmadı veya süresi doldu.</string>
+    <string name="adb_pairing_error_exchange_failed">Güvenli ADB anahtar değişimi başarısız oldu (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">Tekrar eşleştirmeyi denemeden önce iki saniye bekleyin.</string>
+    <string name="adb_pairing_error_identity_prep">Güvenli TLS kimliği hazırlanamadı.</string>
+    <string name="adb_pairing_error_generic">Güvenli ADB eşleştirmesi tamamlanamadı (%1$s).</string>
+    <string name="adb_connect_requires_android_11">ADB TLS için Android 11 veya üzeri gerekir.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">ADB kanalı yanıt verdi ancak shell UID 2000 doğrulanamadı.</string>
+    <string name="adb_connect_error_port_closed">Bağlantı noktası kapalı veya değişmiş. Kablosuz ADB ayarlarında IP adresini ve bağlantı noktasını kontrol edin.</string>
+    <string name="adb_connect_error_timeout">ADB sunucusu zamanında yanıt vermedi. Kablosuz ADB durumunu kontrol edin.</string>
+    <string name="adb_connect_error_server_identity_changed">Cihazın ADB sertifikası değişti. Güvenlik için Gamebooster\'ı yeni bir kodla tekrar eşleştirin.</string>
+    <string name="adb_connect_error_tls_rejected">Android TLS bağlantısını reddetti. Bu cihazın hâlâ eşleştirilmiş olduğunu doğrulayın.</string>
+    <string name="adb_connect_error_security">ADB sunucu sertifikası yetkisiz veya değişmiş. Güvenmeden önce tekrar eşleştirin.</string>
+    <string name="adb_connect_error_generic">Güvenli ADB bağlantısı kurulamadı. Bağlantı noktasını ve kablosuz ADB durumunu onaylayın.</string>
+    <string name="adb_legacy_only_android_7_10">Klasik RSA ADB yalnızca Android 7–10 sürümlerinde kullanılabilir.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">Klasik ADB yanıt verdi ancak shell UID 2000 doğrulanamadı.</string>
+    <string name="adb_legacy_error_port_unavailable">TCP/IP 5555 bağlantı noktası kullanılamıyor.</string>
+    <string name="adb_legacy_error_timeout">Klasik ADB zamanında yanıt vermedi.</string>
+    <string name="adb_legacy_error_rsa_denied">Android, Gamebooster RSA kimliğini yetkilendirmedi.</string>
+    <string name="adb_legacy_error_generic">Klasik ADB bağlantısı doğrulanamadı: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">ADB sunucusu artık shell UID 2000 kimliğini doğrulamıyor.</string>
+    <string name="adb_recheck_identity_changed">ADB sunucu kimliği değişti. Tekrar eşleştirin.</string>
+    <string name="adb_recheck_channel_lost">ADB kanalı kesildi. Doğrulanmış bağlantı yeniden deneniyor.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">最適化しない</string>
+    <string name="games_never_optimize_hint">システム設定を変更せず、このゲームをそのまま開きます。</string>
+    <string name="games_profile">ゲームプロファイル</string>
+    <string name="games_launched_plain">「最適化しない」がオンのため、最適化なしでゲームを開きました。</string>
+    <string name="games_never_optimize_failed">「最適化しない」の設定を保存できませんでした。</string>
+    <string name="games_open_game">ゲームを開く</string>
+    <string name="games_open_failed">%1$s を開けませんでした。アンインストールされたか、起動用のアイコンがない可能性があります。</string>
+    <string name="games_in_foreground">フォアグラウンド</string>
+    <string name="games_delete_profile">プロファイルを削除</string>
+    <string name="games_delete_profile_title">このプロファイルを削除しますか？</string>
+    <string name="games_delete_profile_message">%1$s の保存済み設定を削除し、ゲームは初期値に戻ります。次にゲームを開くときにプロファイルが再作成されます。「最適化しない」の設定は変わりません。</string>
+    <string name="games_delete_profile_confirm">削除</string>
+    <string name="games_delete_profile_busy">%1$s のセッションが実行中または終了処理中です。プロファイルを削除する前にセッションを終了してください。</string>
+    <string name="games_profile_deleted">%1$s のプロファイルを削除しました。</string>
+    <string name="games_delete_profile_failed">%1$s のプロファイルを削除できませんでした。</string>
+    <string name="home_optimize_never">このゲームは「最適化しない」に設定されています。最適化するには「ゲーム」タブでオフにしてください。</string>
+    <string name="profiles_default_title">デフォルトプロファイル</string>
+    <string name="profiles_default_notice">ゲームが選択されていません。これらの値は新しいゲームのテンプレートです。</string>
+    <string name="profiles_change_game">別のゲームを選ぶ</string>
+    <string name="profiles_enable_shell">このオプションを有効にするには ADB を接続してください。</string>
+    <string name="profiles_enable_root">このオプションにはこの端末の Root アクセスが必要です。</string>
+    <string name="profiles_enable_unverified">この端末ではこのオプションを検証できませんでした。</string>
+    <string name="profiles_enable_none">このオプションはこの端末では利用できません。</string>
+    <string name="profiles_network_title">ネットワークとファイアウォール</string>
+    <string name="profiles_network_hint">ゲームごとのネットワーク遮断は「ファイアウォール / VPN」画面で管理されます。ゲームプロファイルの一部ではありません。</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">개인정보 처리방침 및 약관</string>
+    <string name="legal_version_badge">버전 %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% 온디바이스 · 개인정보 수집 없음</string>
+    <string name="legal_update_notice">앱이 %1$s (%2$d)(으)로 업데이트되었습니다. 이 버전에 대한 업데이트된 개인정보 처리방침 및 약관을 확인해 주세요.</string>
+    <string name="legal_tab_privacy">개인정보 처리방침</string>
+    <string name="legal_tab_terms">이용약관</string>
+
+    <string name="legal_privacy_section_1_title">1. 데이터 무수집 보장</string>
+    <string name="legal_privacy_section_1_body">GameBooster는 개인정보, 연락처, 메시지, 위치, 사용 기록 또는 네트워크 패킷 내용을 수집, 업로드, 원격 서버 저장, 판매 또는 공유하지 않습니다. 모든 기능은 기기 내에서만 실행됩니다.</string>
+    <string name="legal_privacy_section_2_title">2. 100% 로컬 네트워크, ADB, Root 및 Daemon 처리</string>
+    <string name="legal_privacy_section_2_body">VPN 방화벽과 DNS 도메인 규칙은 기기 내 Android 로컬 TUN 인터페이스를 통해서만 트래픽을 필터링합니다. 무선/기존 ADB, Root 제어 및 마스터 데몬(gb_masterd) IPC는 사용자의 명시적 작업으로만 시작되는 로컬 소켓 내에서 엄격히 동작합니다.</string>
+    <string name="legal_privacy_section_3_title">3. 기기 권한 및 투명성</string>
+    <string name="legal_privacy_section_3_body">선택적 시스템 권한(오버레이, 사용 정보 접근, 방해 금지, 화면 텍스트나 키 입력을 읽지 않는 게임 실행 감지용 접근성, 알림, 로컬 ADB 검색용 Android 17 로컬 네트워크)은 활성화한 기능을 제공하기 위해 기기 내에서만 사용됩니다.</string>
+    <string name="legal_privacy_section_4_title">4. 버전 동기화 및 로컬 기본 설정</string>
+    <string name="legal_privacy_section_4_body">이 정책은 설치된 앱 버전 %1$s (%2$d)와 자동으로 동기화됩니다. 로컬 앱 환경설정, 프로필, 규칙 및 해당 버전의 동의 기록만 기기에 비공개로 저장됩니다.</string>
+
+    <string name="legal_terms_section_1_title">1. 로컬 유틸리티 범위</string>
+    <string name="legal_terms_section_1_body">GameBooster는 본인 소유 Android 기기에서의 적법한 사용을 위해 로컬 시스템 상태, 게임 세션 조정, 네트워크 필터링, ADB Shell 브리지, Root 제어 및 네이티브 데몬 상태를 제공합니다.</string>
+    <string name="legal_terms_section_2_title">2. 사용자 자유 및 책임</string>
+    <string name="legal_terms_section_2_body">VPN 방화벽에서는 시스템 앱과 서비스가 잠금 해제되어 허용, 속도 제한 또는 차단 여부를 자유롭게 결정할 수 있습니다. 필수 Android OS 또는 Google Play 서비스를 차단하면 규칙을 수정할 때까지 연결이 일시 중지될 수 있습니다. Root 및 ADB 작업은 사용자의 명시적 지시에 의해서만 적용됩니다.</string>
+    <string name="legal_terms_section_3_title">3. 복구 가능성 및 업데이트</string>
+    <string name="legal_terms_section_3_body">세션 최적화에는 지원되는 경우 로컬 스냅샷 복구가 포함됩니다. 앱이 업데이트될 때마다 활성 버전 번호 %1$s (%2$d)가 자동 동기화되며 해당 버전의 확인 기록을 추적합니다.</string>
+
+    <string name="legal_accept_checkbox">버전 %1$s (%2$d)의 개인정보 처리방침 및 이용약관을 읽고 동의하며, GameBooster가 내 개인 데이터를 수집하지 않고 로컬에서 작동함을 확인합니다.</string>
+    <string name="legal_accept_continue">동의 및 계속</string>
+    <string name="legal_decline_exit">거부 및 종료</string>
+    <string name="legal_open_privacy_terms">개인정보 처리방침 및 약관</string>
+    <string name="legal_status_accepted_for">버전 %1$s (%2$d)에 대해 동의함</string>
+    <string name="legal_status_pending_for">버전 %1$s (%2$d) 확인 필요</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_message_generic_android_0" formatted="false">Android ทั่วไป</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">ตรวจพบช่องทางสิทธิ์พิเศษ (%1$s) การตั้งค่าแต่ละรายการต้องตรวจสอบความเข้ากันได้และผลลัพธ์</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">โหมดปกติกำลังทำงาน ให้ตั้งค่าและเชื่อมต่อ ADB Shell ที่ยืนยันแล้ว หรืออนุญาต Root โดยตรง เพื่อใช้ตัวควบคุมระดับระบบ</string>
+    <string name="generic_message_enabled_through_1_s_3">เปิดใช้ผ่าน %1$s</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">มี API สาธารณะหรือความสามารถในการวินิจฉัยพร้อมใช้งาน</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">เชื่อมต่อและยืนยัน ADB Shell หรืออนุญาตสิทธิ์ Root โดยตรง</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">ฟีเจอร์นี้ต้องใช้สิทธิ์ Root ที่ยืนยันแล้ว</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">อนุญาตสิทธิ์พิเศษในหน้าสิทธิ์</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android ไม่มีวิธีที่ปลอดภัยสำหรับฟีเจอร์นี้</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">ไม่มีการเชื่อมต่อ ADB Shell ที่ยืนยันแล้ว</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">ไม่พบ Root บนอุปกรณ์นี้</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">ไม่มีวิธีที่ยืนยันแล้วซึ่งใช้ได้ในโหมดปัจจุบัน</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">API ระบบหรือช่องทางสิทธิ์พิเศษที่ใช้งานอยู่</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ตรวจสอบการเชื่อมต่อ ADB การอนุญาต และ shell UID ที่ยืนยันแล้ว</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">ยืนยันสิทธิ์ Root</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">ตรวจสอบสิทธิ์พิเศษ</string>
+    <string name="generic_message_not_applicable_17" formatted="false">ไม่สามารถใช้ได้</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ตรวจสอบการจับคู่ ADB ข้อมูลยืนยันตัวตน TLS และการตรวจสอบ shell UID</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">ตรวจสอบไบนารี su และ uid=0</string>
+    <string name="generic_message_verification_pending_20" formatted="false">กำลังรอยืนยัน</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">Warte auf das nächste Messintervall der thermischen Reserve.</string>
+    <string name="platform_adpf_title">ADPF für diese App</string>
+    <string name="platform_freezer_title">Freezer-Erkennung</string>
+    <string name="platform_oem_title">Hersteller-Lade- und Bypass-Erkennung</string>
+    <string name="platform_scope">Auf Kanal %1$s beobachtete Plattformfunktionen</string>
+    <string name="platform_game">Spielmodus für GameBooster: %1$s. Unterstützung für andere Pakete erfordert eine Prüfung pro Spiel.</string>
+    <string name="platform_adpf">Bevorzugte ADPF-Hinweisrate (ns): %1$s. Diese API gilt für die aufrufende App.</string>
+    <string name="platform_thermal">Thermische Reserve: %1$s. Thermostatus: %2$s</string>
+    <string name="platform_dns_freezer">Einstellung Privates DNS: %1$s. Freezer für zwischengespeicherte Apps: %2$s</string>
+    <string name="platform_candidates">Kernel- und Herstellerkandidaten. Les- oder schreibbare Knoten bestätigen kein Bypass-Laden und erlauben keine Änderung.</string>
+    <string name="platform_node">%1$s — %2$s. Gelesener Wert: %3$s. Gemeldeter Schreibzugriff: %4$s</string>
+    <string name="platform_root">Root-Implementierung: %1$s. Versionsnachweis: %2$s</string>
+    <string name="compat_gate_title">Kompatibilitätsprüfung</string>
+    <string name="compat_gate_unknown">Der Vorgang oder die Gerätefunktion konnte nicht verifiziert werden.</string>
+    <string name="compat_gate_channel">Der gewählte Kanal ist nicht verfügbar oder seine UID hat sich geändert. Autorisiere ihn erneut.</string>
+    <string name="compat_gate_permission">Erteile die für diese Funktion erforderliche Berechtigung, bevor du sie anwendest.</string>
+    <string name="compat_gate_selection">Der angeforderte Wert wird von diesem Gerät nicht angeboten.</string>
+</resources>

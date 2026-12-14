@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Gizlilik Politikası ve Koşullar</string>
+    <string name="legal_version_badge">Sürüm %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">%100 Cihaz Üzerinde · Kişisel Veri Toplanmaz</string>
+    <string name="legal_update_notice">Uygulama %1$s (%2$d) sürümüne güncellendi. Lütfen bu sürüm için güncellenmiş Gizlilik Politikası ve Koşulları onaylayın.</string>
+    <string name="legal_tab_privacy">Gizlilik Politikası</string>
+    <string name="legal_tab_terms">Hizmet Koşulları</string>
+
+    <string name="legal_privacy_section_1_title">1. Sıfır Veri Toplama Garantisi</string>
+    <string name="legal_privacy_section_1_body">GameBooster kişisel bilgilerinizi, kişilerinizi, mesajlarınızı, konumunuzu, kullanım geçmişinizi veya ağ paketi içeriklerinizi toplamaz, yüklemez, uzak sunucularda saklamaz, satmaz veya paylaşmaz. Her şey yalnızca cihazınızda çalışır.</string>
+    <string name="legal_privacy_section_2_title">2. %100 Yerel Ağ, ADB, Root ve Daemon İşleme</string>
+    <string name="legal_privacy_section_2_body">VPN güvenlik duvarı ve DNS kuralları trafiği yalnızca cihazınızdaki yerel Android TUN arayüzü üzerinden filtreler. Kablosuz/klasik ADB, Root kontrolleri ve Ana Daemon (gb_masterd) IPC yalnızca açık işlemlerinizle başlatılan yerel soketler içinde kalır.</string>
+    <string name="legal_privacy_section_3_title">3. Cihaz İzinleri ve Şeffaflık</string>
+    <string name="legal_privacy_section_3_body">İsteğe bağlı sistem izinleri (Üstte gösterim, Kullanım erişimi, Rahatsız Etme, ekran metni veya tuş vuruşu okumadan oyun algılama erişilebilirliği, Bildirimler ve yerel ADB keşfi için Android 17 Yerel Ağ) yalnızca etkinleştirdiğiniz kontroller için cihaz içinde kullanılır.</string>
+    <string name="legal_privacy_section_4_title">4. Sürüm Senkronizasyonu ve Yerel Tercihler</string>
+    <string name="legal_privacy_section_4_body">Bu politika yüklü uygulama sürümü %1$s (%2$d) ile otomatik eşitlenir. Yalnızca yerel tercihleriniz, profilleriniz, kurallarınız ve bu sürüm için onay kaydınız cihazınızda gizli olarak saklanır.</string>
+
+    <string name="legal_terms_section_1_title">1. Yerel Yardımcı Program Kapsamı</string>
+    <string name="legal_terms_section_1_body">GameBooster kendi Android cihazınızda yetkili kullanım için yerel sistem durumu, oyun oturumu optimizasyonu, ağ filtreleme, ADB Shell köprüsü, Root kontrolleri ve yerel daemon durumu sağlar.</string>
+    <string name="legal_terms_section_2_title">2. Kullanıcı Özgürlüğü ve Sorumluluğu</string>
+    <string name="legal_terms_section_2_body">VPN güvenlik duvarında sistem uygulamaları ve hizmetleri açıktır; hangilerine izin vereceğinize, hangilerini kısıtlayacağınıza veya engelleyeceğinize özgürce karar verirsiniz. Temel Android veya Google Play hizmetlerini engellemek kuralı değiştirene kadar bağlantıyı geçici olarak duraklatabilir. Root ve ADB işlemleri yalnızca açık talimatınızla uygulanır.</string>
+    <string name="legal_terms_section_3_title">3. Geri Alınabilirlik ve Güncellemeler</string>
+    <string name="legal_terms_section_3_body">Oturum optimizasyonları desteklendiğinde yerel anlık görüntü geri yüklemesi içerir. Her uygulama güncellemesi etkin sürüm numarasını %1$s (%2$d) otomatik eşitler ve bu sürüm için onayınızı kaydeder.</string>
+
+    <string name="legal_accept_checkbox">%1$s (%2$d) sürümü için Gizlilik Politikasını ve Hizmet Koşullarını okuduğumu ve kabul ettiğimi onaylıyor, GameBooster\'ın kişisel verilerimi toplamadan yerel olarak çalıştığını kabul ediyorum.</string>
+    <string name="legal_accept_continue">Kabul Et ve Devam Et</string>
+    <string name="legal_decline_exit">Reddet ve Çık</string>
+    <string name="legal_open_privacy_terms">Gizlilik Politikası ve Koşullar</string>
+    <string name="legal_status_accepted_for">%1$s (%2$d) sürümü için kabul edildi</string>
+    <string name="legal_status_pending_for">%1$s (%2$d) sürümü için onay gerekli</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Jogo</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Nenhum lembrete solicitado</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Escolha de 1 a 240 minutos, ou 0 para desativar os lembretes.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Não foi possível salvar as configurações.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Lembretes desativados e temporizador cancelado.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Intervalo salvo. Permita as notificações e verifique as configurações do canal para receber os lembretes.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">O temporizador é executado a cada %1$d minuto durante uma sessão ativa. A entrega das notificações não foi verificada.</item>
+        <item quantity="many">O temporizador é executado a cada %1$d minutos durante uma sessão ativa. A entrega das notificações não foi verificada.</item>
+        <item quantity="other">O temporizador é executado a cada %1$d minutos durante uma sessão ativa. A entrega das notificações não foi verificada.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Intervalo salvo para a próxima sessão monitorada. Nenhum temporizador de sessão está ativo no momento.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Lembretes de pausa</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Lembretes opcionais durante uma sessão de jogo</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Hora de fazer uma pausa</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Você jogou mais um intervalo em %1$s. Considere fazer uma pausa.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Notificação solicitada. A visibilidade depende das configurações de notificação do Android e do Não Perturbe.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Não foi possível solicitar o lembrete: %1$s</string>
+</resources>

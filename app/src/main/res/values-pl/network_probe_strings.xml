@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">Wykrywanie zaplecza sieciowego</string>
+    <string name="probe_none">Nie skonfigurowano</string>
+    <string name="probe_observed">Zaobserwowano</string>
+    <string name="probe_authorization">UID ADB Shell: %1$s. Sprawdzono Root: %2$s. UID Root: %3$s. Ścieżka su: %4$s</string>
+    <string name="probe_network_scope">Obserwacje tylko do odczytu dla bieżącego użytkownika i wybranego kanału. Pomoc poleceń i wersje plików binarnych nie potwierdzają uprawnień zapisu zapory. Android może ukrywać sieci VPN innych użytkowników.</string>
+    <string name="probe_vpn">Widoczny VPN: %1$s. UID właściciela: %2$s</string>
+    <string name="probe_lockdown">VPN zawsze włączony: %1$s. Blokada: %2$s</string>
+    <string name="probe_dns">Aktywny prywatny DNS: %1$s. Nazwa hosta: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Dane komórkowe: %2$s</string>
+    <string name="probe_packages">Wyliczanie pakietów: %1$s. Łącznie: %2$s. Pakiety systemowe: %3$s</string>
+</resources>

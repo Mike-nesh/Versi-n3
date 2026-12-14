@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">Mesin Root GameBooster</string>
+    <string name="root_engine_description">Akses Root generik melalui Root dan operasi RootService bertipe. Root hanya diminta saat Anda memilih untuk memverifikasinya.</string>
+    <string name="root_engine_disconnected">ROOT TERPUTUS</string>
+    <string name="root_engine_connecting">MENGHUBUNGKAN ROOT</string>
+    <string name="root_engine_verified">ROOT TERVERIFIKASI · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT TIDAK TERSEDIA</string>
+    <string name="root_engine_authorization_required">OTORISASI ROOT DIPERLUKAN</string>
+    <string name="root_engine_wrong_uid">ROOT DITOLAK · UID 0 TIDAK TERKONFIRMASI</string>
+    <string name="root_engine_service_unavailable">LAYANAN ROOT TIDAK TERSEDIA</string>
+    <string name="root_engine_error">KESALAHAN ROOT</string>
+    <string name="root_engine_request">MINTA OTORISASI ROOT</string>
+    <string name="root_engine_verify">VERIFIKASI ROOT</string>
+    <string name="root_engine_release">LEPASKAN SESI ROOT</string>
+    <string name="root_engine_uid">UID Efektif</string>
+    <string name="root_engine_provider">Penyedia</string>
+    <string name="root_engine_provider_unknown">Penyedia su terotorisasi (tidak dikenal)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">Kemampuan terverifikasi</string>
+    <string name="root_engine_capability_uid">UID 0 terverifikasi</string>
+    <string name="root_engine_capability_shell">Diagnostik Shell Root</string>
+    <string name="root_engine_capability_service">Binder RootService bertipe</string>
+    <string name="root_engine_capability_selinux">Status SELinux dapat dibaca</string>
+</resources>

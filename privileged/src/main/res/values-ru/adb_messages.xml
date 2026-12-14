@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">Подтверждённое сопряжение ADB не найдено. Сначала выполните сопряжение устройства с помощью кода.</string>
+    <string name="adb_blocker_enrollment_window_expired">Начальное окно авторизации TLS истекло. Создайте новый код сопряжения, повторите сопряжение и подключитесь в течение двух минут.</string>
+    <string name="adb_pairing_requires_android_11">Для сопряжения ADB TLS требуется Android 11 или новее.</string>
+    <string name="adb_pairing_rejected">Android отклонил попытку сопряжения ADB.</string>
+    <string name="adb_pairing_error_port_closed">Порт сопряжения закрыт. Откройте новый код сопряжения и проверьте порт.</string>
+    <string name="adb_pairing_error_timeout">Android не ответил вовремя. Не закрывайте окно с кодом сопряжения.</string>
+    <string name="adb_pairing_error_tls_handshake">Сбой рукопожатия ADB TLS (не обязательно из-за кода). Создайте новый код сопряжения.</string>
+    <string name="adb_pairing_error_eof">Android закрыл сессию сопряжения. Создайте новый код и порт.</string>
+    <string name="adb_pairing_error_code_mismatch">Код сопряжения не совпадает или устарел.</string>
+    <string name="adb_pairing_error_exchange_failed">Сбой безопасного обмена ключами ADB (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">Подождите две секунды перед повторной попыткой сопряжения.</string>
+    <string name="adb_pairing_error_identity_prep">Не удалось подготовить безопасный идентификатор TLS.</string>
+    <string name="adb_pairing_error_generic">Безопасное сопряжение ADB не завершено (%1$s).</string>
+    <string name="adb_connect_requires_android_11">Для ADB TLS требуется Android 11 или новее.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">Канал ADB ответил, но shell UID 2000 не подтверждён.</string>
+    <string name="adb_connect_error_port_closed">Порт подключения закрыт или изменился. Проверьте IP-адрес и порт в беспроводном ADB.</string>
+    <string name="adb_connect_error_timeout">Сервер ADB не ответил вовремя. Проверьте статус беспроводного ADB.</string>
+    <string name="adb_connect_error_server_identity_changed">Сертификат ADB устройства изменился. В целях безопасности повторно выполните сопряжение Gamebooster с новым кодом.</string>
+    <string name="adb_connect_error_tls_rejected">Android отклонил TLS-соединение. Убедитесь, что устройство всё ещё сопряжено.</string>
+    <string name="adb_connect_error_security">Сертификат сервера ADB не авторизован или изменился. Выполните сопряжение заново перед подтверждением доверия.</string>
+    <string name="adb_connect_error_generic">Не удалось подключиться к защищённому ADB. Проверьте порт и статус беспроводного ADB.</string>
+    <string name="adb_legacy_only_android_7_10">Классический RSA ADB доступен только на Android 7–10.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">Классический ADB ответил, но shell UID 2000 не подтверждён.</string>
+    <string name="adb_legacy_error_port_unavailable">Порт TCP/IP 5555 недоступен.</string>
+    <string name="adb_legacy_error_timeout">Классический ADB не ответил вовремя.</string>
+    <string name="adb_legacy_error_rsa_denied">Android не авторизовал идентификатор RSA приложения Gamebooster.</string>
+    <string name="adb_legacy_error_generic">Не удалось проверить классическое подключение ADB: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">Сервер ADB перестал подтверждать shell UID 2000.</string>
+    <string name="adb_recheck_identity_changed">Идентификатор сервера ADB изменился. Повторите сопряжение.</string>
+    <string name="adb_recheck_channel_lost">Канал ADB потерян. Повторная попытка проверенного подключения.</string>
+</resources>

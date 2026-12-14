@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">Hybrides TCP/UDP-VPN</string>
+    <string name="vpn_hybrid_launch_ready">Der lokale Hybrid-Transport hat die konfigurierten Prüfungen bestanden. Starte ihn erst nach Android-VPN-Freigabe; ein Moduswechsel erfordert das Stoppen des vorherigen Tunnels.</string>
+    <string name="vpn_hybrid_launch_local_scope">Nur lokal auf dem Gerät: Der Verkehr gewählter Apps wird hier verarbeitet, erlaubter Verkehr nutzt dein aktuelles Netzwerk. Es gibt keinen externen VPN-Server, keinen verschlüsselten Ferntunnel und keine Änderung der öffentlichen IP. Dies ist eine Firewall- und Verkehrskontrolle, kein Anonymisierungs-VPN.</string>
+    <string name="vpn_hybrid_launch_action">Geprüften lokalen Hybridmodus starten</string>
+    <string name="vpn_hybrid_stop_action">Hybrid-VPN stoppen</string>
+    <string name="vpn_hybrid_active_badge">Hybrid-VPN aktiv</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Überwacht: %1$d · Blockiert: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">Richte mindestens eine App-Regel (ALLOW, THROTTLE oder BLOCK) ein, bevor du das Hybrid-VPN startest.</string>
+    <string name="vpn_hybrid_prereq_stop_other">Stoppe den aktiven VPN-Tunnel oder beende die Spielsitzung, bevor du in den Hybridmodus wechselst.</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">Aktive Verbindungen: %1$d TCP · %2$d UDP · %3$d gedrosselte UIDs</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d Cache-Treffer · %2$d blockierte Domains</string>
+    <string name="vpn_hybrid_stats_shaping">Kontingentierter Socket-Verkehr: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">Hybrid-VPN aktiv: Beende die Hybrid-Sitzung, um App-Regeln zu bearbeiten.</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">Unter Android 7–9 schränken einige ROMs das Auslesen von /proc/net pro UID beim Mischen von Erlauben und Blockieren ein.</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d blockiert · %2$d begrenzt · %3$d erlaubt</string>
+    <string name="vpn_hybrid_certified_badge">Zertifiziert</string>
+    <string name="vpn_hybrid_not_certified_notice">Laufzeitprüfung in diesem Netzwerk fehlgeschlagen. Drosselung fällt sicher auf Blockieren oder Zulassen zurück.</string>
+</resources>

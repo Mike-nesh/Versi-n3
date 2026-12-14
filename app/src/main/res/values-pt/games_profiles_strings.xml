@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Nunca otimizar</string>
+    <string name="games_never_optimize_hint">Abre este jogo como está, sem alterar as configurações do sistema.</string>
+    <string name="games_profile">Perfil do jogo</string>
+    <string name="games_launched_plain">Jogo aberto sem otimização porque Nunca otimizar está ativado.</string>
+    <string name="games_never_optimize_failed">Não foi possível salvar a opção Nunca otimizar.</string>
+    <string name="games_open_game">Abrir jogo</string>
+    <string name="games_open_failed">Não foi possível abrir %1$s. Ele pode ter sido desinstalado ou não ter um ícone de inicialização.</string>
+    <string name="games_in_foreground">Em primeiro plano</string>
+    <string name="games_delete_profile">Excluir perfil</string>
+    <string name="games_delete_profile_title">Excluir este perfil?</string>
+    <string name="games_delete_profile_message">As configurações salvas de %1$s serão excluídas e o jogo voltará aos valores padrão. O perfil será criado de novo na próxima vez que você abrir o jogo. A opção «Nunca otimizar» não muda.</string>
+    <string name="games_delete_profile_confirm">Excluir</string>
+    <string name="games_delete_profile_busy">%1$s tem uma sessão ativa ou em encerramento. Encerre a sessão antes de excluir o perfil.</string>
+    <string name="games_profile_deleted">Perfil de %1$s excluído.</string>
+    <string name="games_delete_profile_failed">Não foi possível excluir o perfil de %1$s.</string>
+    <string name="home_optimize_never">Este jogo está definido como Nunca otimizar. Desative isso em Jogos para otimizá-lo.</string>
+    <string name="profiles_default_title">Perfil padrão</string>
+    <string name="profiles_default_notice">Nenhum jogo selecionado. Estes valores são o modelo para novos jogos.</string>
+    <string name="profiles_change_game">Escolher outro jogo</string>
+    <string name="profiles_enable_shell">Conecte o ADB para ativar esta opção.</string>
+    <string name="profiles_enable_root">Esta opção requer acesso Root neste telefone.</string>
+    <string name="profiles_enable_unverified">Não foi possível verificar esta opção neste telefone.</string>
+    <string name="profiles_enable_none">Esta opção não está disponível neste telefone.</string>
+    <string name="profiles_network_title">Rede e firewall</string>
+    <string name="profiles_network_hint">O bloqueio de acesso à rede por jogo é gerenciado na tela Firewall / VPN. Não faz parte do perfil do jogo.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">No se pudo guardar la revocación.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">No se pudo guardar la preferencia.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">No se pudo guardar la revocación local.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">No se pudo guardar la preferencia local.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">No se pudo guardar la identidad de recompensas.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">No se pudo guardar el estado pendiente.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: lectura y escritura local; el efecto anunciado no está verificado.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Estado efectivo anterior no comprobado por esta operación</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Preferencia guardada en memoria local. La función anunciada no esta confirmada ni se acredita una mejora del juego.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">No se pudo comprobar la preferencia local. No se confirma ningún cambio efectivo.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">No se pudo confirmar la escritura en las preferencias locales.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">Preferencia legible con el valor solicitado</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Lectura no coincidente</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Concede el permiso \'Acceso a No molestar\' en la pantalla de Permisos.</string>
+</resources>

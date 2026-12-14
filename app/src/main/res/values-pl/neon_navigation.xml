@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Start</string>
+    <string name="neon_nav_games">Gry</string>
+    <string name="neon_nav_tools">Narzędzia</string>
+    <string name="neon_nav_rewards">Nagrody</string>
+    <string name="shell_title_settings">Ustawienia</string>
+    <string name="shell_title_adb">Bezprzewodowy ADB</string>
+    <string name="shell_title_monitoring">Monitorowanie</string>
+    <string name="shell_title_catalog">Katalog zaawansowany</string>
+    <string name="shell_title_permissions">Uprawnienia</string>
+    <string name="shell_title_diagnostics">Stan systemu</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Aktywny tryb: %1$s</string>
+    <string name="shell_tools_subtitle">Wszystkie narzędzia w jednym miejscu. Tryby Root, ADB, VPN i VIP włączają się tylko wtedy, gdy urządzenie i uprawnienia na to pozwalają.</string>
+    <string name="shell_tools_select">Wybierz narzędzie</string>
+    <string name="shell_tools_select_hint">Wybierz pozycję z listy, aby otworzyć ją tutaj.</string>
+    <string name="shell_tool_adb_desc">Paruj przez Wi-Fi i sprawdzaj stan tunelu.</string>
+    <string name="shell_tool_monitoring_desc">Temperatura, RAM, CPU i stan sesji na żywo.</string>
+    <string name="shell_tool_catalog_desc">Wszystkie zweryfikowane operacje wraz z wymaganiami.</string>
+    <string name="shell_tool_permissions_desc">Sprawdź i przyznaj uprawnienia potrzebne aplikacji.</string>
+    <string name="shell_tool_diagnostics_desc">Raport zgodności i pomiary sprzętowe.</string>
+    <string name="neon_nav_network">Sieć</string>
+    <string name="tool_status_adb_ready">ADB aktywne</string>
+    <string name="tool_status_adb_idle">Gotowy</string>
+    <string name="tool_status_overlay_on">Nakładka aktywna</string>
+    <string name="tool_status_overlay_off">Nakładka wył.</string>
+    <string name="tool_status_catalog_count">%1$d działań</string>
+    <string name="tool_status_system_ready">Raport gotowy</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d przyznane</string>
+</resources>

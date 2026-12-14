@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="probe_title">การตรวจจับแบ็กเอนด์เครือข่าย</string>
+    <string name="probe_none">ยังไม่ได้กำหนดค่า</string>
+    <string name="probe_observed">ตรวจพบแล้ว</string>
+    <string name="probe_authorization">ADB Shell UID: %1$s ตรวจสอบ Root แล้ว: %2$s Root UID: %3$s เส้นทาง su: %4$s</string>
+    <string name="probe_network_scope">การสังเกตแบบอ่านอย่างเดียวสำหรับผู้ใช้ปัจจุบันและช่องทางที่เลือก วิธีใช้คำสั่งและเวอร์ชันไบนารีไม่ได้ยืนยันสิทธิ์เขียนไฟร์วอลล์ Android อาจซ่อน VPN ของผู้ใช้อื่น</string>
+    <string name="probe_vpn">VPN ที่มองเห็นได้: %1$s UID เจ้าของ: %2$s</string>
+    <string name="probe_lockdown">VPN ตลอดเวลา: %1$s โหมดล็อกดาวน์: %2$s</string>
+    <string name="probe_dns">DNS ส่วนตัวที่ใช้งานอยู่: %1$s ชื่อโฮสต์: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s อินเทอร์เน็ตมือถือ: %2$s</string>
+    <string name="probe_packages">การระบุรายชื่อแพ็กเกจ: %1$s ทั้งหมด: %2$s แพ็กเกจระบบ: %3$s</string>
+</resources>

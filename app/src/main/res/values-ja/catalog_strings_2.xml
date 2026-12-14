@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">録画と配信を保護</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">既知の録画アプリを除外リストに追加します。アプリ許可リストから編集できます。</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">触覚フィードバックを無効化</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0。ゲーム内の振動は制御しません。</string>
+    <string name="catalog_touch_boost_204" formatted="false">タッチブースト</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">OEM 固有のタッチ応答制御。</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">検証済み OEM アダプターがありません。multi_press_timeout はタッチブーストではありません。</string>
+    <string name="catalog_touch_sampling_207" formatted="false">タッチサンプリング</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM タッチコントローラーのサンプリング周波数。</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">検証済み OEM アダプターがありません。long_press_timeout はタッチサンプリング周波数を変更しません。</string>
+    <string name="catalog_edge_gestures_210" formatted="false">エッジジェスチャー</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">OEM ジェスチャー領域設定。</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">検証済みの汎用グローバル設定はありません。</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">3 本指スクリーンショット</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">OEM ジェスチャーサービス設定。</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">バージョン・モデル固有のアダプターがありません。</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">タッチ音を無効化</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">スナップショットと読み戻しを伴う Settings.System sound_effects_enabled=0。</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM で空きストレージブロックを破棄します。</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">設定スナップショットで復元できないため、セッション中は利用できません。</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">シェーダーキャッシュを消去</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">ドライバーとゲームのキャッシュファイルを削除します。</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">復元可能なコピーと特定済みファイルなしにデータは削除されません。無効化されています。</string>
+    <string name="catalog_aot_compilation_224" formatted="false">AOT コンパイル</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed または speed-profile フィルターを用いた cmd package compile。</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">コンパイル済み成果物の厳密なロールバックは利用できないため、可逆セッションから除外されます。</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: Game Turbo タッチ</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo サービスタッチ設定。</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">検証済みアダプターがありません。押下時間設定では代替されません。</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: 高リフレッシュレート</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">One UI 固有のリフレッシュレートポリシー。</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">バージョン固有のアダプターがありません。標準レートは「画面リフレッシュレート」にあります。</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: パフォーマンス</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">OEM サービスパフォーマンスプロファイル。</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">モデルとファームウェア向けに検証されたアダプターがありません。</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Game Time サービスプロファイル。</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">セッションと起動時復元の状態</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">保留中のジャーナルを読み取ります。セッション終了時の自動復元と起動・ブート時の再試行。</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">可逆セーフモードを確認</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">必須のスナップショット、検証、ロールバックポリシーを読み取ります。無効化できません。</string>
+    <string name="catalog_global_restoration_242" formatted="false">全体復元</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator がセッションを終了し保留中のジャーナルを復元します。VIP なしで利用できます。</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">接続チェック</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: 有効なトランスポート、インターネット機能、システム検証。</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">権限チェック</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">使用状況へのアクセス、通知ポリシー、オーバーレイ。特権を要求せずに読み取ります。</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">ゲーム互換性チェック</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager がインストール状態、起動可否、ゲームカテゴリを確認します。</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">温度チェック</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus。バッテリー温度から CPU 温度を推測しません。</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">nice および oom_score_adj 優先度</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc 内のゲームプロセスを読み取り、前後で starttime を確認して PID 再利用を検出します。</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">カタログ外</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">直接実行を伴わない過去の識別子。</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">カタログ内で対応する統合機能を選択してください。</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Gra</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Nie zażądano przypomnienia</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Wybierz od 1 do 240 minut lub 0, aby wyłączyć przypomnienia.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Nie udało się zapisać ustawień.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Przypomnienia wyłączone, a czasomierz anulowany.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Zapisano interwał. Zezwól na powiadomienia i sprawdź ustawienia kanału, aby otrzymywać przypomnienia.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Czasomierz działa co %1$d minutę podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+        <item quantity="few">Czasomierz działa co %1$d minuty podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+        <item quantity="many">Czasomierz działa co %1$d minut podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+        <item quantity="other">Czasomierz działa co %1$d min podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Interwał zapisano dla następnej monitorowanej sesji. Żaden czasomierz sesji nie jest teraz aktywny.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Przypomnienia o przerwach</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Opcjonalne przypomnienia w trakcie sesji gry</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Czas na przerwę</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Upłynął kolejny przedział czasu gry w %1$s. Rozważ zrobienie przerwy.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Zażądano powiadomienia. Widoczność zależy od ustawień powiadomień Androida i trybu Nie przeszkadzać.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Nie udało się zażądać przypomnienia: %1$s</string>
+</resources>

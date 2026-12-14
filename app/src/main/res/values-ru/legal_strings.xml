@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legal_privacy_terms_title">Конфиденциальность и условия</string>
+    <string name="legal_version_badge">Версия %1$s (%2$d)</string>
+    <string name="legal_zero_data_badge" formatted="false">100% на устройстве · Без сбора личных данных</string>
+    <string name="legal_update_notice">Приложение обновлено до %1$s (%2$d). Пожалуйста, подтвердите обновлённую Политику конфиденциальности и Условия для этой версии.</string>
+    <string name="legal_tab_privacy">Конфиденциальность</string>
+    <string name="legal_tab_terms">Условия использования</string>
+
+    <string name="legal_privacy_section_1_title">1. Гарантия отсутствия сбора данных</string>
+    <string name="legal_privacy_section_1_body">GameBooster не собирает, не отправляет, не хранит на удалённых серверах, не продаёт и не передаёт ваши личные данные, контакты, сообщения, геолокацию, историю использования или содержимое сетевых пакетов. Всё работает исключительно на вашем устройстве.</string>
+    <string name="legal_privacy_section_2_title">2. 100% локальная обработка сети, ADB, Root и Daemon</string>
+    <string name="legal_privacy_section_2_body">VPN-брандмауэр и правила DNS фильтруют трафик только через локальный интерфейс TUN Android на вашем устройстве. Беспроводной/классический ADB, управление Root и IPC главного демона (gb_masterd) работают строго через локальные сокеты и запускаются только вашими явными действиями.</string>
+    <string name="legal_privacy_section_3_title">3. Разрешения устройства и прозрачность</string>
+    <string name="legal_privacy_section_3_body">Необязательные системные разрешения (Поверх окон, Доступ к статистике использования, Не беспокоить, Спец. возможности для определения запуска игр без чтения текста или нажатий клавиш, Уведомления и Локальная сеть Android 17 для обнаружения ADB) используются строго локально для включённых вами функций.</string>
+    <string name="legal_privacy_section_4_title">4. Синхронизация версии и локальные настройки</string>
+    <string name="legal_privacy_section_4_body">Эта политика автоматически синхронизируется с установленной версией %1$s (%2$d). На устройстве конфиденциально сохраняются только ваши локальные настройки, профили, правила и подтверждение для этой версии.</string>
+
+    <string name="legal_terms_section_1_title">1. Область локальной утилиты</string>
+    <string name="legal_terms_section_1_body">GameBooster предоставляет локальное состояние системы, настройку игровых сессий, фильтрацию сети, мост ADB Shell, управление Root и состояние нативного демона для авторизованного использования на вашем устройстве Android.</string>
+    <string name="legal_terms_section_2_title">2. Свобода и ответственность пользователя</string>
+    <string name="legal_terms_section_2_body">В VPN-брандмауэре системные приложения и службы разблокированы, чтобы вы сами решали, что разрешить, ограничить или заблокировать. Блокировка важных служб Android или Google Play может временно приостановить соединение до изменения правила. Операции Root и ADB применяются только по вашему прямому указанию.</string>
+    <string name="legal_terms_section_3_title">3. Обратимость и обновления</string>
+    <string name="legal_terms_section_3_body">Оптимизация сессии включает локальный откат по снимку там, где это поддерживается. Каждое обновление приложения автоматически синхронизирует активный номер версии %1$s (%2$d) и фиксирует ваше подтверждение для этой версии.</string>
+
+    <string name="legal_accept_checkbox">Я подтверждаю, что прочитал и принимаю Политику конфиденциальности и Условия использования для версии %1$s (%2$d), и признаю, что GameBooster работает локально без сбора моих личных данных.</string>
+    <string name="legal_accept_continue">Принять и продолжить</string>
+    <string name="legal_decline_exit">Отклонить и выйти</string>
+    <string name="legal_open_privacy_terms">Конфиденциальность и условия</string>
+    <string name="legal_status_accepted_for">Принято для версии %1$s (%2$d)</string>
+    <string name="legal_status_pending_for">Требуется подтверждение для версии %1$s (%2$d)</string>
+</resources>

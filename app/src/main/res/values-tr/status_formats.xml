@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preset_unknown">Bilinmeyen ön ayar</string>
+    <string name="outcome_not_executed">Çalıştırılmadı</string>
+    <string name="outcome_applied">Uygulandı</string>
+    <string name="outcome_partial">Kısmen uygulandı</string>
+    <string name="outcome_failed">Başarısız</string>
+</resources>

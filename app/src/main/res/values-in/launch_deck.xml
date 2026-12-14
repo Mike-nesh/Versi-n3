@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">Lobi game</string>
+    <string name="deck_pick">Pilih game dari pustaka Anda untuk menyiapkan sesi.</string>
+    <string name="deck_ready">Sesuaikan pengaturan sesi Anda, lalu jalankan game.</string>
+</resources>

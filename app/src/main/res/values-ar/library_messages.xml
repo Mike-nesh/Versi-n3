@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">لم يتم العثور على تطبيق مثبّت وقابل للتشغيل لهذه الحزمة.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">تمت إضافة اللعبة / التطبيق \'%1$s\' يدوياً إلى مكتبتك.</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">تمت إزالة التطبيق \'%1$s\' من القائمة اليدوية.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">امنح إذن الوصول إلى الاستخدام في الأذونات لبدء جلسة قابلة للاستعادة.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">لم تعد اللعبة مثبّتة أو لا يمكن فتحها.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">تم فتح اللعبة. راجع الإعدادات المؤكدة في الصفحة الرئيسية.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">تعذر فتح اللعبة؛ تمت محاولة استعادة الجلسة.</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">انتهت الجلسة. تحقق من الاستعادة في الصفحة الرئيسية إذا بقيت إعدادات معلّقة.</string>
+    <string name="library_message_scanning_game_library_8">جارٍ فحص مكتبة الألعاب…</string>
+    <string name="library_message_categorized_as_game_9">مصنّف كلعبة</string>
+    <string name="library_message_added_manually_10">أُضيف يدوياً</string>
+    <string name="library_message_hidden_app_11">تطبيق مخفي</string>
+    <string name="library_message_hidden_package_12">حزمة مخفية</string>
+    <plurals name="library_games_ready">
+        <item quantity="zero">%1$d لعبة جاهزة في المكتبة.</item>
+        <item quantity="one">لعبة واحدة (%1$d) جاهزة في المكتبة.</item>
+        <item quantity="two">لعبتان (%1$d) جاهزتان في المكتبة.</item>
+        <item quantity="few">%1$d ألعاب جاهزة في المكتبة.</item>
+        <item quantity="many">%1$d لعبة جاهزة في المكتبة.</item>
+        <item quantity="other">%1$d لعبة جاهزة في المكتبة.</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">تمت إعادة تعيين ملفات التعريف. احتُفظ بنسخة استعادة: %1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">تعذرت استعادة الملف.</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">تم حفظ التفضيلات التنافسية؛ ستُطبّق إعدادات النظام عند تشغيل %1$s.</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">تم حفظ تفضيلات توفير البطارية؛ ستُطبّق إعدادات النظام عند تشغيل %1$s.</string>
+    <string name="library_message_profile_1_s_selected_22">تم اختيار الملف الشخصي \'%1$s\'.</string>
+    <string name="library_message_profile_reset_to_default_values_23">تمت إعادة تعيين الملف الشخصي إلى القيم الافتراضية.</string>
+</resources>

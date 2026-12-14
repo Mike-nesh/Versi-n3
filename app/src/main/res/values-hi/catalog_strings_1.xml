@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">विज्ञापित मोड के आधार पर Mali ड्राइवर आवृत्ति नीति।</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">सत्यापित Mali ड्राइवर अडैप्टर अनुपस्थित है।</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">न्यूनतम GPU आवृत्ति</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">devfreq min_freq विज्ञापित मध्य चरण पर, max_freq से अधिक हुए बिना; गवर्नर और थर्मल सुरक्षा बनाए रखता है।</string>
+    <string name="catalog_gpu_profile_104" formatted="false">GPU प्रोफ़ाइल</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">प्रीसेट और ड्राइवर चरणों के आधार पर msm-adreno-tz थर्मल गवर्नर और कम या मध्यम न्यूनतम आवृत्ति।</string>
+    <string name="catalog_cpu_governor_106" formatted="false">CPU गवर्नर</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: performance या schedutil, केवल यदि कर्नेल द्वारा विज्ञापित हो।</string>
+    <string name="catalog_performance_108" formatted="false">प्रदर्शन</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">अधिकतम CPU आवृत्ति को 85% तक सीमित करें</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">85% से नीचे उपलब्ध चरण पर cpufreq scaling_max_freq; न्यूनतम का सम्मान करता है।</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">गेम CPU और I/O प्राथमिकता</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">सत्यापित पहचान वाली प्रक्रियाओं पर renice और ionice; मध्यम प्राथमिकता शामिल।</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">PID पुनरुपयोग से सुरक्षित स्नैपशॉट और रोलबैक अनुपस्थित हैं; PID पहचानने से उसकी प्राथमिकता नहीं बदलती।</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">Big/prime CPU एफिनिटी</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">सत्यापित SoC टोपोलॉजी के आधार पर taskset।</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">प्रति-थ्रेड एफिनिटी स्नैपशॉट/बहाली और प्रक्रिया पहचान जांच अनुपस्थित हैं।</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">टॉप-ऐप uclamp बूस्ट</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">यदि max अनुमति दे तो top-app cgroup के लिए cpu.uclamp.min=60%, स्नैपशॉट और बहाली के साथ। अग्रभूमि समूह को प्रभावित करता है।</string>
+    <string name="catalog_cpu_profile_120" formatted="false">CPU प्रोफ़ाइल</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">प्रत्येक क्लस्टर के लिए परमाणु गवर्नर, न्यूनतम आवृत्ति और अधिकतम आवृत्ति योजना; वास्तविक आवृत्ति चरणों के आधार पर प्रतिस्पर्धी, संतुलित या बैटरी बचत।</string>
+    <string name="catalog_app_allowlist_122" formatted="false">अनुमत ऐप्स की सूची</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">स्थायी अपवर्जन सूची से कोई पैकेज जोड़ें या हटाएँ; आवश्यक ऐप्स सुरक्षित रहते हैं।</string>
+    <string name="catalog_add_124" formatted="false">जोड़ें</string>
+    <string name="catalog_remove_125" formatted="false">हटाएँ</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">चयनित ऐप्स को हाइबरनेट करें</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">आवश्यक ऐप्स को छोड़कर चयनित पैकेज स्थितियों को नियंत्रित करें।</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">फ़ोर्स-स्टॉप पिछले निष्पादन को बहाल नहीं कर सकता; इसे प्रतिवर्ती हाइबरनेशन के रूप में उपयोग नहीं किया जाता।</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">कैश्ड प्रक्रियाएँ ट्रिम करें</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory प्रक्रिया से मेमोरी मुक्त करने को कहता है।</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">मुक्त की गई मेमोरी को स्नैपशॉट से बहाल नहीं किया जा सकता।</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">ऐप स्टैंडबाय बकेट</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">स्नैपशॉट के साथ वर्तमान Android उपयोगकर्ता के लिए am get/set-standby-bucket working_set।</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">कैश्ड ऐप्स फ़्रीज़र</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Android संस्करण के आधार पर प्रक्रिया फ़्रीज़र कॉन्फ़िगरेशन।</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">समर्थन और वास्तविक सक्रियण असत्यापित हैं; कुंजी बनाने से समर्थन सिद्ध नहीं होता।</string>
+    <string name="catalog_background_process_limit_137" formatted="false">पृष्ठभूमि प्रक्रिया सीमा</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">रीडबैक और बहाली के साथ ActivityManager setProcessLimit।</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">रोलबैक वाला ActivityManager अडैप्टर कार्यान्वित नहीं है।</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">गेम OOM सुरक्षा</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">पहचान और पिछले मान की जांच के साथ प्रति-प्रक्रिया oom_score_adj।</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">PID पुनरुपयोग से सुरक्षित रोलबैक अनुपस्थित है; कभी स्वचालित नहीं होता।</string>
+    <string name="catalog_private_dns_143" formatted="false">निजी DNS</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare, Google, Quad9, या अवसरवादी DoT।</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">अवसरवादी DoT</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">पृष्ठभूमि नेटवर्क पहुंच प्रतिबंधित करें</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">पिछली नीति के स्नैपशॉट के साथ प्रति-UID NetworkPolicy।</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">प्रति-UID ट्रांज़ैक्शनल रिकवरी अनुपस्थित है।</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">Wi-Fi स्कैन थ्रॉटलिंग</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Android के आधार पर Wi-Fi स्कैनिंग आवृत्ति नियंत्रण।</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">इसे अक्षम करने से पिंग कम नहीं होता; वास्तविक समर्थन सत्यापित नहीं हुआ है।</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">पृष्ठभूमि BLE स्कैनिंग</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">वैश्विक सिस्टम BLE स्कैनिंग नीति।</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">सेवा समर्थन और प्रभावी रोलबैक असत्यापित हैं।</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">Wi-Fi कतार</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">वास्तविक नेटवर्क इंटरफ़ेस के लिए ड्राइवर कतार या qdisc कॉन्फ़िगरेशन।</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">कतार स्नैपशॉट समर्थन वाला कोई ड्राइवर अडैप्टर मौजूद नहीं है।</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">Wi-Fi पावर बचत</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">इंटरफ़ेस पावर बचत का nl80211 नियंत्रण।</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">इंटरफ़ेस पहचान, ड्राइवर समर्थन और रोलबैक अनुपस्थित हैं; Settings से अनुकरण नहीं किया जाता।</string>
+    <string name="catalog_prioritize_game_traffic_164" formatted="false">गेम ट्रैफ़िक को प्राथमिकता दें</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">नेटवर्क इंटरफ़ेस पर प्रति-UID ट्रैफ़िक नीति।</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">प्रति-UID QoS अडैप्टर कार्यान्वित नहीं है।</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">स्वचालित अपडेट रोकें</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">संबंधित डाउनलोड प्रबंधक या ऐप स्टोर का कॉन्फ़िगरेशन।</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">तृतीय-पक्ष स्टोर के लिए कोई सार्वभौमिक प्रतिवर्ती नियंत्रण मौजूद नहीं है।</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">रूट और DNS कैश साफ़ करें</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">कर्नेल और रिज़ॉल्वर कैश को अमान्य करता है।</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">पिछली सामग्री बहाल नहीं की जा सकती; अक्षम।</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">गंभीर बैटरी सुरक्षा</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager और सत्र रक्षक: विशेषाधिकार प्राप्त सेटिंग्स रोकता है और 15% या कम पर बहाल करता है।</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">चार्जिंग और थर्मल अनुकूलन</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging और PowerManager.currentThermalStatus।</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">मौजूदा क्वेरी चार्जिंग प्रोफ़ाइल लागू नहीं करती; विशिष्ट अनुकूलन अनुपस्थित है।</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">सत्र थर्मल सुरक्षा</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager थर्मल स्थिति: सेटिंग्स रोकता है और गंभीर या उससे ऊपर की स्थिति पर रोलबैक का अनुरोध करता है।</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">सुलभ थर्मल सेंसर</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">अधिकतम 24 सुलभ sysfs ज़ोन से प्रकार और तापमान पढ़ता है; हर OEM सेंसर तक पहुंच मानकर नहीं चलता।</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">निवारक थर्मल प्रोफ़ाइल</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">मध्यम थर्मल स्थिति पर FPS कम करता है; OEM सुरक्षा बदले बिना गंभीर स्थिति पर सब कुछ बहाल करता है।</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">चार्जिंग करंट सीमित करें</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" tools:ignore="Typos" formatted="false">POCO X6 23122PCD1G/garnet: माइक्रोएम्प में constant_charge_current; पिछले मान को बढ़ाए बिना अधिकतम 1.5 A तक सीमित करता है।</string>
+    <string name="catalog_bypass_charging_186" formatted="false">बाईपास चार्जिंग</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">सटीक मॉडल के लिए सत्यापित डायरेक्ट-पावर OEM नोड।</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">सत्यापित मॉडल और नोड की कोई अनुमत सूची मौजूद नहीं है; input_suspend बाईपास चार्जिंग सिद्ध नहीं करता।</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">गेमिंग के दौरान चार्जिंग प्रोफ़ाइल</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">1.5 A करंट सीमा को संतुलित CPU प्रोफ़ाइल के साथ जोड़ता है; OEM सुरक्षा और सत्र थर्मल रक्षक बनाए रखता है।</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">मीट्रिक ओवरले</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">कॉन्फ़िगर करने योग्य फ़्लोटिंग मॉनिटर: उपलब्ध मापा FPS, बैटरी, RAM, बैटरी तापमान, और 1.1.1.1:443 पर TCP विलंबता/जिटर।</string>
+    <string name="catalog_fps_193" formatted="false">FPS</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/jitter</string>
+    <string name="catalog_all_196" formatted="false">सभी</string>
+    <string name="catalog_turn_off_197" formatted="false">बंद करें</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">ओवरले कॉन्फ़िगरेशन</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">कोना, टेक्स्ट आकार और रंग कॉन्फ़िगर करता है; सेटिंग्स सहेजता है और सक्रिय होने पर सेवा की पुष्टि करता है।</string>
+</resources>

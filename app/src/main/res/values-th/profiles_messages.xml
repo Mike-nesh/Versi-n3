@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_default_name">โปรไฟล์เริ่มต้น</string>
+    <string name="profiles_not_ready">โปรไฟล์ยังไม่พร้อมใช้งาน</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">ไม่สามารถอ่านโปรไฟล์ ข้อมูลเดิมถูกเก็บรักษาไว้แล้ว</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">ไม่สามารถบันทึกโปรไฟล์</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">ชื่อแพ็กเกจไม่ถูกต้อง</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">ชื่อที่แสดงต้องไม่ว่างเปล่า</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">เลือก FPS เป้าหมายระหว่าง 30 ถึง 240 หรือปล่อยว่างไว้</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">อัตรารีเฟรชหน้าจอไม่ถูกต้อง</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">ไม่สามารถบันทึกโปรไฟล์ ระบบเก็บเวอร์ชันก่อนหน้าไว้แล้ว</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">ที่เก็บโปรไฟล์ไม่จำเป็นต้องกู้คืน</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">กู้คืนการตั้งค่าที่บันทึกไว้</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">บันทึกสแนปช็อตบางส่วนแล้ว</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">ไม่มีสแนปช็อต</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">การกู้คืนไม่สมบูรณ์ การตั้งค่าบางรายการยังค้างอยู่</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">กู้คืนการตั้งค่าที่บันทึกไว้ทั้งหมดแล้ว</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">ไม่สามารถรวบรวมข้อมูลวินิจฉัยอุปกรณ์ได้</string>
+</resources>

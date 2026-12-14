@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">廃止された設定です。以前のスナップショットの復元のみ許可されます</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">過去のキーは復元にのみ許可されています</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">破損したジャーナルです。設定は書き込まれません: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">先に以前の設定を復元してください。</string>
+    <string name="transaction_message_could_not_read_1_s_4">読み取れませんでした: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">以前の状態を復元できません: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">設定はすでに一致しているため、変更は行われませんでした。</string>
+    <string name="transaction_message_external_change_1_s_7">外部変更: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">書き込み未確認: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">読み戻し不一致: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">設定を読み取り検証しました。これによって FPS 向上が証明されるわけではありません。</string>
+    <string name="transaction_message_recovery_pending_1_s_11">復元保留中: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">適用不完全: %1$s。%2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">状態未確認。ロールバック保留中</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">破損した復元記録。診断用に保持されました: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">読み取れない記録。保持されました: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">破損した記録。復元保留中: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">不完全な ANGLE 記録。手動復元が必要です。</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE での外部変更または読み取り失敗。</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE 書き込みに失敗しました。</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE 保留中: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">不明な起動セッション: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">読み取り値なし: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: 外部変更は保持されます。</string>
+    <string name="transaction_message_recovery_pending_1_s_24">復元保留中: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">別の起動セッションからの設定です。現在の起動設定が保持されます。</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: 保留中 (%2$s)。</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">復元が検証されました。</string>
+</resources>

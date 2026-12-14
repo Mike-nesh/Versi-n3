@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="boost_choose_game_and_mode">اختر لعبة ووضع الوصول.</string>
+    <string name="state_other">أخرى</string>
+    <string name="state_active_value">نشط=%1$s</string>
+</resources>

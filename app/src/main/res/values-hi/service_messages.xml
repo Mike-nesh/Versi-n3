@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_message_gaming_session_0" formatted="false">गेमिंग सत्र</string>
+    <string name="service_message_preparing_session_1" formatted="false">सत्र तैयार किया जा रहा है</string>
+    <string name="service_message_active_session_3" formatted="false">सक्रिय सत्र</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">गेम की दृश्यता अनिश्चित है</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">पुष्टि नहीं हो सकी कि गेम दिखाई दे रहा है</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · सत्र सक्रिय</string>
+    <string name="service_message_end_and_restore_7" formatted="false">समाप्त करें और बहाल करें</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android ने मॉनिटर सेवा शुरू करने की अनुमति नहीं दी।</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android ने फ़्लोटिंग मॉनिटर शुरू करने की अनुमति नहीं दी।</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">मॉनिटर सेटिंग्स बदली नहीं जा सकीं।</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">मॉनिटर रोकने का अनुरोध नहीं किया जा सका।</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">अन्य ऐप्स के ऊपर मॉनिटर प्रदर्शित करने की अनुमति दें।</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android विंडो सेवा उपलब्ध नहीं है।</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android ने फ़्लोटिंग मॉनिटर को दिखाई देने की अनुमति नहीं दी।</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">मॉनिटर की स्थिति अपडेट नहीं हो सकी।</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">फ़्लोटिंग मॉनिटर की अनुमति वापस ले ली गई थी।</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">मॉनिटर अपडेट नहीं हो सका। इसे फिर से सक्षम करें। %1$s</string>
+</resources>

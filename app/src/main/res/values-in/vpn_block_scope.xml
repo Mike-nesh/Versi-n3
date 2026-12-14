@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">BLOCK tidak tersedia untuk aplikasi sistem, UID bersama, atau identitas aplikasi yang belum terverifikasi. Mode lain tetap hanya sebagai konfigurasi.</string>
+    <string name="vpn_clear_all_blocks">Hapus semua aturan BLOCK tersimpan (termasuk aplikasi tersembunyi)</string>
+    <string name="vpn_clear_all_confirm_title">Hapus semua aturan BLOCK?</string>
+    <string name="vpn_clear_all_confirm_body">Semua aturan BLOCK yang tersimpan akan dihapus, termasuk aplikasi yang tidak lagi tercantum Android. VPN BLOCK yang aktif akan berhenti. Kebijakan lain tetap tersimpan.</string>
+    <string name="vpn_clear_all_confirm_action">Hapus blokir</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">UID Bersama (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Berbagi UID di %1$d paket; Android merutekan proses dengan UID yang sama secara bersamaan.</string>
+</resources>

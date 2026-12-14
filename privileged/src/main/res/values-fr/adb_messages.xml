@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">Aucun appairage ADB validé trouvé. Appairez d\'abord cet appareil avec un code.</string>
+    <string name="adb_blocker_enrollment_window_expired">La fenêtre d\'autorisation TLS initiale a expiré. Générez un nouveau code, réappairez et connectez-vous sous deux minutes.</string>
+    <string name="adb_pairing_requires_android_11">L\'appairage ADB TLS nécessite Android 11 ou plus récent.</string>
+    <string name="adb_pairing_rejected">Android a rejeté la tentative d\'appairage ADB.</string>
+    <string name="adb_pairing_error_port_closed">Le port d\'appairage est fermé. Affichez un nouveau code et vérifiez le port.</string>
+    <string name="adb_pairing_error_timeout">Android n\'a pas répondu à temps. Gardez la fenêtre du code ouverte.</string>
+    <string name="adb_pairing_error_tls_handshake">La négociation ADB TLS a échoué, pas forcément le code. Générez un nouveau code.</string>
+    <string name="adb_pairing_error_eof">Android a fermé la session d\'appairage. Générez un nouveau code et un nouveau port.</string>
+    <string name="adb_pairing_error_code_mismatch">Le code d\'appairage ne correspond pas ou a expiré.</string>
+    <string name="adb_pairing_error_exchange_failed">L\'échange sécurisé de clés ADB a échoué (%1$s).</string>
+    <string name="adb_pairing_error_rate_limited">Attendez deux secondes avant de réessayer l\'appairage.</string>
+    <string name="adb_pairing_error_identity_prep">Impossible de préparer l\'identité TLS sécurisée.</string>
+    <string name="adb_pairing_error_generic">L\'appairage ADB sécurisé ne s\'est pas terminé (%1$s).</string>
+    <string name="adb_connect_requires_android_11">ADB TLS nécessite Android 11 ou plus récent.</string>
+    <string name="adb_connect_shell_uid_unconfirmed">Le canal ADB a répondu, mais l\'UID shell 2000 n\'a pas été confirmé.</string>
+    <string name="adb_connect_error_port_closed">Le port de connexion est fermé ou a changé. Vérifiez l\'adresse IP et le port dans les paramètres ADB sans fil.</string>
+    <string name="adb_connect_error_timeout">Le serveur ADB n\'a pas répondu à temps. Vérifiez les paramètres ADB sans fil.</string>
+    <string name="adb_connect_error_server_identity_changed">Le certificat ADB de l\'appareil a changé. Par sécurité, réappairez Gamebooster avec un nouveau code.</string>
+    <string name="adb_connect_error_tls_rejected">Android a rejeté la liaison TLS. Vérifiez que cet appareil est toujours appairé.</string>
+    <string name="adb_connect_error_security">Le certificat du serveur ADB n\'est pas autorisé ou a changé. Réappairez avant de lui faire confiance.</string>
+    <string name="adb_connect_error_generic">Impossible de se connecter à ADB sécurisé. Confirmez le port et l\'état ADB sans fil.</string>
+    <string name="adb_legacy_only_android_7_10">L\'ADB RSA classique est uniquement disponible sur Android 7 à 10.</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">L\'ADB classique a répondu, mais l\'UID shell 2000 n\'a pas été confirmé.</string>
+    <string name="adb_legacy_error_port_unavailable">Le port TCP/IP 5555 est indisponible.</string>
+    <string name="adb_legacy_error_timeout">L\'ADB classique n\'a pas répondu à temps.</string>
+    <string name="adb_legacy_error_rsa_denied">Android n\'a pas autorisé l\'identité RSA de Gamebooster.</string>
+    <string name="adb_legacy_error_generic">Impossible de valider la connexion ADB classique : %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">Le serveur ADB a cessé de confirmer l\'UID shell 2000.</string>
+    <string name="adb_recheck_identity_changed">L\'identité du serveur ADB a changé. Réappairez.</string>
+    <string name="adb_recheck_channel_lost">Le canal ADB a été perdu. Nouvelle tentative de connexion vérifiée.</string>
+</resources>

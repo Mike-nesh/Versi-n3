@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager ไม่พร้อมใช้งาน</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">ไม่ทราบสถานะโหมดห้ามรบกวนก่อนหน้า ไม่สามารถรับประกันการกู้คืนได้</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager ไม่พร้อมใช้งาน</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">ไม่ทราบสถานะก่อนหน้า ไม่มีการเปลี่ยนแปลงใดๆ</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">ไม่สามารถเปลี่ยนตัวกรองการรบกวนได้</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">อนุญาตการแจ้งเตือนทั้งหมด</string>
+    <string name="legacy_message_priority_only_22" formatted="false">เฉพาะรายการสำคัญ</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">เฉพาะเสียงปลุก</string>
+    <string name="legacy_message_total_silence_24" formatted="false">เงียบทั้งหมด</string>
+    <string name="legacy_message_unknown_25" formatted="false">ไม่ทราบ</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">โฮสต์ว่างเปล่า</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">ไม่สามารถแปลงชื่อโฮสต์ %1$s</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP ไม่พร้อมใช้งาน พอร์ต TCP %1$s ก็ไม่ตอบสนองเช่นกัน</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">การเชื่อมต่อ TCP ไปยัง %1$s:%2$s ล้มเหลว</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[ปกติ #20] โหมดเกมเดียว (ช่วยปักหมุดหน้าจอ)</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState และการบล็อกสิ่งรบกวน</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">บันทึกการตั้งค่าเกมแล้ว การดำเนินการนี้ไม่ได้ปักหมุดหน้าจอ</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[ปกติ #21] ตรวจสอบระดับแบตเตอรี่</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">ระดับแบตเตอรี่ที่ให้มาไม่ถูกต้อง</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">ระดับแบตเตอรี่ไม่พร้อมใช้งาน ค่านี้ไม่สามารถยืนยันหรืออนุญาตการบูสต์ได้</string>
+    <string name="legacy_message_current_battery_1_s_67">แบตเตอรี่ปัจจุบัน: %1$s%%</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">แบตเตอรี่วิกฤต (%1$s%%) การตรวจสอบนี้เพียงอย่างเดียวไม่ได้บล็อกงานหนัก</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">แบตเตอรี่: %1$s%% ค่านี้ไม่สามารถยืนยันการป้องกันหรืออนุญาตการบูสต์ได้</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[ปกติ #22] ตรวจสอบสถานะการชาร์จและความร้อน</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">กำลังชาร์จ=%1$s, สถานะความร้อน=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[ปกติ #26] กำหนดค่าเตือนให้พัก (%1$s นาที)</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">การตั้งค่าถาวรและตัวจับเวลาที่ผูกกับบริการเซสชัน</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">การตั้งค่าก่อนหน้าไม่รวมอยู่ในรายงานนี้</string>
+</resources>

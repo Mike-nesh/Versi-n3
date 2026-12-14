@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">해당 패키지에 설치된 실행 가능한 앱을 찾지 못했습니다.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">게임 / 앱 \'%1$s\'을(를) 라이브러리에 수동으로 추가했습니다.</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">앱 \'%1$s\'을(를) 수동 목록에서 제거했습니다.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">복구 가능한 세션을 시작하려면 권한 화면에서 사용 정보 접근을 허용하세요.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">게임이 더 이상 설치되어 있지 않거나 열 수 없습니다.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">게임이 열렸습니다. 홈에서 확인된 설정을 검토하세요.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">게임을 열지 못해 세션 복원을 시도했습니다.</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">세션이 종료되었습니다. 대기 중인 설정이 있으면 홈에서 복구를 확인하세요.</string>
+    <string name="library_message_scanning_game_library_8">게임 라이브러리 스캔 중…</string>
+    <string name="library_message_categorized_as_game_9">게임으로 분류됨</string>
+    <string name="library_message_added_manually_10">수동 추가됨</string>
+    <string name="library_message_hidden_app_11">숨겨진 앱</string>
+    <string name="library_message_hidden_package_12">숨겨진 패키지</string>
+    <plurals name="library_games_ready">
+        <item quantity="other">라이브러리에 게임 %1$d개가 준비되었습니다.</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">프로필이 초기화되었습니다. 복구 사본을 보관했습니다: %1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">파일을 복구하지 못했습니다.</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">경쟁 설정을 저장했습니다. %1$s 시작 시 시스템 설정이 적용됩니다.</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">배터리 절약 설정을 저장했습니다. %1$s 시작 시 시스템 설정이 적용됩니다.</string>
+    <string name="library_message_profile_1_s_selected_22">프로필 \'%1$s\'이(가) 선택되었습니다.</string>
+    <string name="library_message_profile_reset_to_default_values_23">프로필을 기본값으로 초기화했습니다.</string>
+</resources>

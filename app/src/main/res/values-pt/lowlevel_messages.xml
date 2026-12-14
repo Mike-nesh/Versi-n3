@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">Tempo limite inválido</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">O processo excedeu o tempo limite após %1$s ms</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">A saída está incompleta ou excede o limite e não pode ser usada.</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">Leitura local interrompida</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">Não foi possível ler a saída do processo local</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">Nenhum servidor NTP especificado.</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">A consulta NTP falhou para %1$s.</string>
+    <string name="lowlevel_message_unexpected_ntp_source_16" formatted="false">Origem NTP inesperada</string>
+    <string name="lowlevel_message_empty_ntp_timestamp_20" formatted="false">Carimbo de data e hora NTP vazio</string>
+    <string name="lowlevel_message_truncated_ntp_response_21" formatted="false">Resposta NTP truncada</string>
+    <string name="lowlevel_message_invalid_ntp_latency_22" formatted="false">Latência NTP inválida</string>
+    <string name="lowlevel_message_ntp_server_is_unsynchronized_23" formatted="false">O servidor NTP não está sincronizado</string>
+    <string name="lowlevel_message_invalid_ntp_mode_or_version_24" formatted="false">Modo ou versão NTP inválidos</string>
+    <string name="lowlevel_message_invalid_ntp_stratum_25" formatted="false">Estrato NTP inválido</string>
+    <string name="lowlevel_message_ntp_response_belongs_to_another_request_26" formatted="false">A resposta NTP pertence a outra solicitação</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">Carimbos de data e hora NTP inconsistentes</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">Deslocamento NTP excessivo. Verifique o relógio do dispositivo.</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">Um temporizador pendente não pode ser substituído</string>
+    <string name="lowlevel_message_empty_ticket_30" formatted="false">Ticket vazio</string>
+    <string name="lowlevel_message_ticket_already_exists_31" formatted="false">O ticket já existe</string>
+</resources>

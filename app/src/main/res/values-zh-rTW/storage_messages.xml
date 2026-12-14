@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">無法儲存撤銷狀態。</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">無法儲存偏好設定。</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">無法儲存本地撤銷狀態。</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">無法儲存本地偏好設定。</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">無法儲存獎勵身分。</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">無法儲存待處理狀態。</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences：本地讀寫。宣稱的效果未經驗證。</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">此操作未檢查先前的實際狀態</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">偏好設定已儲存於本地。宣稱的功能與遊戲體驗改善尚未獲得確認。</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">無法驗證本地偏好設定。實際生效變更尚未確認。</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">無法確認本地偏好設定寫入操作。</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">已儲存的偏好設定符合請求數值</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">回讀不相符</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">請在「權限」畫面中授予勿擾存取權限。</string>
+</resources>

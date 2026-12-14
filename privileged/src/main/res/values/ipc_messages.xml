@@ -1,0 +1,19 @@
+<resources>
+    <string name="ipc_diagnostic_0">Node absent: %1$s</string>
+    <string name="ipc_diagnostic_1">Node path rejected</string>
+    <string name="ipc_diagnostic_2">Node unreadable</string>
+    <string name="ipc_diagnostic_3">Node is not writable</string>
+    <string name="ipc_diagnostic_4">Directory missing</string>
+    <string name="ipc_diagnostic_5">Directory path rejected</string>
+    <string name="ipc_diagnostic_6">Directory listing exceeds the limit</string>
+    <string name="ipc_diagnostic_7">Value not advertised by driver</string>
+    <string name="ipc_diagnostic_8">Requested frequency crosses the configured limit</string>
+    <string name="ipc_diagnostic_9">Driver options unreadable</string>
+    <string name="ipc_diagnostic_10">Process output exceeded the limit.</string>
+    <string name="ipc_unauthorized">Unauthorized IPC caller</string>
+    <string name="ipc_root_required">Requires Root</string>
+    <string name="ipc_timeout">Execution timeout</string>
+    <string name="ipc_failed">IPC failed</string>
+    <string name="ipc_null_binding">Null service binding</string>
+    <string name="ipc_service_died">Service died</string>
+</resources>

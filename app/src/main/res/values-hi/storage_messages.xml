@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">वापसी सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">प्राथमिकता सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">स्थानीय वापसी सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">स्थानीय प्राथमिकता सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">इनाम पहचान सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">लंबित स्थिति सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: स्थानीय पठन और लेखन। विज्ञापित प्रभाव असत्यापित है।</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">इस प्रक्रिया द्वारा पिछली प्रभावी स्थिति की जांच नहीं की गई थी</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">प्राथमिकता स्थानीय रूप से सहेजी गई। विज्ञापित फ़ंक्शन और गेमप्ले सुधार अपुष्ट हैं।</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">स्थानीय प्राथमिकता सत्यापित नहीं हो सकी। प्रभावी बदलाव अपुष्ट है।</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">स्थानीय प्राथमिकता लेखन की पुष्टि नहीं हो सकी।</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">सहेजी गई प्राथमिकता अनुरोधित मान से मेल खाती है</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">रीडबैक बेमेल</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">अनुमतियाँ स्क्रीन पर Do Not Disturb पहुंच दें।</string>
+</resources>

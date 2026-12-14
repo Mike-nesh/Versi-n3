@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="generic_message_generic_android_0" formatted="false">일반 Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">권한 채널 감지됨 (%1$s). 각 설정은 호환성 및 결과 확인이 필요합니다.</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">일반 모드가 활성 상태입니다. 시스템 제어를 사용하려면 검증된 ADB 셸을 설정·연결하거나 Root를 명시적으로 승인하세요.</string>
+    <string name="generic_message_enabled_through_1_s_3">%1$s을(를) 통해 활성화됨.</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">공개 API 또는 진단 기능을 사용할 수 있습니다.</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">ADB 셸을 연결하고 검증하거나 Root를 명시적으로 승인하세요.</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">이 기능은 검증된 Root 접근 권한이 필요합니다.</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">권한 화면에서 특수 권한을 허용하세요.</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android가 이 기능에 대한 안전한 방식을 제공하지 않습니다.</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">사용 가능한 검증된 ADB 셸 연결이 없습니다.</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">이 기기에서는 Root를 사용할 수 없습니다.</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">현재 모드에서 사용 가능한 검증된 방식이 없습니다.</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">시스템 API 또는 활성 권한 채널.</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ADB 연결, 승인 상태 및 검증된 셸 UID를 확인하세요.</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Root 접근을 검증하세요.</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">특수 권한을 확인하세요.</string>
+    <string name="generic_message_not_applicable_17" formatted="false">해당 없음.</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB 페어링, TLS 신원 및 셸 UID 검증을 확인하세요.</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">su 바이너리와 uid=0을 확인하세요.</string>
+    <string name="generic_message_verification_pending_20" formatted="false">검증 대기 중.</string>
+</resources>

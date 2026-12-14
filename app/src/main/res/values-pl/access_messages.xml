@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Tryb Nie przeszkadzać jest niedostępny.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">Przyznaj dostęp do trybu Nie przeszkadzać w Uprawnieniach.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: skupienie (tylko alarmy)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: sesja gry</string>
+    <string name="access_message_gaming_session_16" formatted="false">Sesja gry</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Reguła trybu Nie przeszkadzać dla sesji została włączona i zweryfikowana. Zostanie przywrócona po zakończeniu sesji.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Nie udało się zweryfikować reguły Nie przeszkadzać. Oczekuje na przywrócenie.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Brak reguły sesji oczekującej na przywrócenie.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager jest niedostępny.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Przyznaj dostęp do trybu Nie przeszkadzać, aby usunąć oczekującą regułę.</string>
+    <string name="access_message_session_ended_22" formatted="false">Sesja zakończona</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Reguła sesji usunięta. Pozostałe reguły zostały zachowane.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Oczekuje na przywrócenie trybu Nie przeszkadzać.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Gra nie jest zainstalowana lub nie można jej otworzyć.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Przywróć oczekujące ustawienia przed rozpoczęciem kolejnej sesji.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android nie zezwolił na uruchomienie usługi sesji.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Oczekuje na przywrócenie: %1$s. Wpis został zachowany.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">Oczekiwanie na operację i przywracanie ustawień…</string>
+    <string name="access_message_recovery_pending_1_s_39">Oczekuje na przywrócenie. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Zatrzymywanie w toku. Upłynął limit czasu oczekiwania lub przywracania. Wpisy zostały zachowane. Spróbuj ponownie.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Oczekuje na przywrócenie: %1$s. Wpisy zostały zachowane.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">Przywracanie trybu Nie przeszkadzać lub tymczasowego VPN jest nadal w toku.</string>
+</resources>

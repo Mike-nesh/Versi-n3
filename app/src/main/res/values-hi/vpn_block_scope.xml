@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">सिस्टम ऐप्स, साझा UID या असत्यापित ऐप पहचान के लिए BLOCK उपलब्ध नहीं है। अन्य मोड केवल कॉन्फ़िगरेशन के लिए रहते हैं।</string>
+    <string name="vpn_clear_all_blocks">सहेजे गए सभी BLOCK नियम साफ़ करें (छिपे ऐप्स सहित)</string>
+    <string name="vpn_clear_all_confirm_title">सभी BLOCK नियम हटाएँ?</string>
+    <string name="vpn_clear_all_confirm_body">सहेजे गए सभी BLOCK नियम हटा दिए जाएँगे, जिनमें वे ऐप्स भी शामिल हैं जिन्हें Android अब सूचीबद्ध नहीं करता। सक्रिय BLOCK VPN बंद हो जाएगा। अन्य नीतियाँ सहेजी रहेंगी।</string>
+    <string name="vpn_clear_all_confirm_action">ब्लॉक हटाएँ</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">साझा UID (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">%1$d पैकेजों में एक UID साझा करता है; Android समान UID वाली प्रक्रियाओं को एक साथ रूट करता है।</string>
+</resources>

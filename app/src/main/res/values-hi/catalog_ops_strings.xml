@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_title_silence_selected_apps" formatted="false">चयनित ऐप्स म्यूट करें</string>
+    <string name="cat_title_pause_account_sync" formatted="false">खाता सिंक रोकें</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">गेम ट्रैफ़िक को प्राथमिकता दें</string>
+    <string name="catalog_mute_5m_257" formatted="false">5 मिनट</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 मिनट</string>
+    <string name="catalog_mute_30m_259" formatted="false">30 मिनट</string>
+    <string name="catalog_mute_60m_260" formatted="false">60 मिनट</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">अधिकतम 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">अधिकतम 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">स्तर 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">स्तर 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">स्तर 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">एक-बार की क्रिया: साफ़ किए गए कैश या रखरखाव बदलाव स्नैपशॉट से वापस नहीं होंगे।</string>
+    <string name="catalog_reset_269" formatted="false">डिफ़ॉल्ट रीसेट</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">ANGLE ड्राइवर</string>
+    <string name="catalog_native_gl_272" formatted="false">नेटिव GL ड्राइवर</string>
+    <string name="catalog_system_default_opt_273" formatted="false">सिस्टम डिफ़ॉल्ट</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">RAM प्राथमिकता (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">संतुलित (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">ZRAM सक्रिय (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_288" formatted="false">टाइमर्ड डू नॉट डिस्टर्ब</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">30, 60 या 120 मिनट का सत्र नियम जो बाहर निकलने पर रीसेट होता है।</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">सत्र के बाद 5 मिनट का विराम</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">बाहर निकलने के बाद 5 मिनट तक सूचनाएं शांत रखने का विकल्प सहेजता है।</string>
+    <string name="catalog_query_game_manager_292" formatted="false">GameManager जांचें (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">बिना बदलाव किए Android 12+ GameManager मोड की जानकारी पढ़ता है।</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">ऐप इमर्सिव मोड</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">WindowInsetsController से ऐप के अंदर सिस्टम बार छिपाने का विकल्प।</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">निष्क्रिय बैकग्राउंड ऐप्स साफ करें</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">अलाउलिस्ट और सक्रिय गेम को छोड़कर बैकग्राउंड प्रोसेस बंद करता है।</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">सक्रिय सत्र सुरक्षा</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">बैकग्राउंड में बंद होने से रोकने के लिए बैटरी छूट की जांच करता है।</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">सत्र इतिहास और मेट्रिक्स</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">सिस्टम में बदलाव किए बिना सहेजे गए सत्र रिकॉर्ड दिखाता है।</string>
+    <string name="catalog_before_after_delta_302" formatted="false">बूस्ट से पहले/बाद का अंतर</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">वर्तमान स्थिति की तुलना सहेजे गए स्नैपशॉट आधार से करता है।</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">आनुपातिक DPI स्केलिंग</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">वास्तविक भौतिक घनत्व से wm density (90%/85%/रीसेट) लागू करता है।</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">सिस्टम इमर्सिव मोड (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Android 7–10 पर policy_control उपयोग करता है (Android 11+ में हटाया गया)।</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">75% स्केल + 90 FPS सीमा</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">game_overlay को 0.75 स्केल और 90 FPS पर सेट करता है।</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">प्रति-ऐप ANGLE ग्राफिक्स ड्राइवर</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">चयनित गेम के लिए angle_gl_driver_selection अपडेट करता है।</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">सिस्टम एनीमेशन स्केल 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">विंडो, ट्रांज़िशन और एनीमेटर स्केल को 0.5x पर सेट करता है।</string>
+    <string name="catalog_global_animations_off_314" formatted="false">सिस्टम एनीमेशन बंद करें (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">तीनों वैश्विक एनीमेशन स्केल को 0.0x पर सेट करता है।</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">गेम कोड/शेडर कैश साफ़ करें</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">ADB या Root के माध्यम से चयनित पैकेज का code_cache हटाता है।</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">मैन्युअल ब्राइटनेस सीमा</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">अनुकूली चमक बंद कर स्तर को 50%, 75% या 100% तक सीमित करता है।</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">स्क्रीन टाइमआउट बढ़ाएं (10 मिनट)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">खेल के दौरान screen_off_timeout को 600,000 ms पर सेट करता है।</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">सक्रिय गेम को Doze से छूट</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">गेम को अस्थायी रूप से deviceidle whitelist में जोड़ता है।</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">बैकग्राउंड ऐप को लो स्टैंडबाय दें</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">चयनित गैर-गेम बैकग्राउंड पैकेज को Rare (40) बकेट में सेट करता है।</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">CPU न्यूनतम आवृत्ति 60% तक बढ़ाएं</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">डेमन/9-स्टेप रोलबैक द्वारा scaling_min_freq पर 60% स्तर लागू करता है।</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">Top-app uclamp न्यूनतम 60%</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">uclamp.max की अनुमति होने पर cpu.uclamp.min को 60.00 सेट करता है।</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">ZRAM LZ4 कम्प्रेशन</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">zram0/comp_algorithm जांचता है और कर्नेल अनुमति पर lz4 लागू करता है।</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">vm.swappiness समायोजित करें</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">रोलबैक के साथ /proc/sys/vm/swappiness सेट करता है।</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">vfs_cache_pressure को 50 करें</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">फ़ाइल कैश बनाए रखने के लिए vfs_cache_pressure को 50 करता है।</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">VM डर्टी अनुपात (15 / 5) सेट करें</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">dirty_ratio 15 और dirty_background_ratio 5 सेट करता है।</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">साफ़ पेज कैश खाली करें</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">रूट डेमन द्वारा /proc/sys/vm/drop_caches में 1 लिखता है।</string>
+    <string name="catalog_io_scheduler_340" formatted="false">स्टोरेज I/O शेड्यूलर</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">बैकअप के साथ समर्थित ब्लॉक क्यू शेड्यूलर लागू करता है।</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">स्टोरेज रीड-अहेड KB</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">रोलबैक के साथ queue/read_ahead_kb को 256, 512 या 1024 KB करता है।</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">I/O कतार गहराई बढ़ाएं (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">भौतिक स्टोरेज पर queue/nr_requests को 256 सेट करता है।</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">डिस्क iostats ओवरहेड घटाएं</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">भौतिक ब्लॉक डिवाइस पर queue/iostats को 0 करता है।</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">TCP कंजेशन नियंत्रण</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">BBR या CUBIC को /proc/sys/net/ipv4/tcp_congestion_control पर लागू करता है।</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">TCP लो-लेटेंसी मोड</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">कर्नेल में उपलब्ध होने पर tcp_low_latency को 1 करता है।</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">TCP फास्ट ओपन सक्षम करें</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">बैकअप के साथ tcp_fastopen में क्लाइंट+सर्वर फास्ट ओपन सक्रिय करता है।</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">सटीक TCP टाइमस्टैंप</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">सटीक RTT मापन के लिए tcp_timestamps को 1 सेट करता है।</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">TCP SACK और DSACK सक्षम करें</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">पैकेट लॉस रिकवरी के लिए tcp_sack=1 और tcp_dsack=1 सेट करता है।</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">TCP बफ़रब्लॉट घटाएं (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">tcp_notsent_lowat को 16384 बाइट्स पर सेट करता है।</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">कर्नेल printk लॉग कम करें</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">/proc/sys/kernel/printk को \'3 4 1 3\' पर सेट करता है।</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">कर्नेल पैनिक रीबूट (5 सेकंड)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">/proc/sys/kernel/panic को 5 सेकंड पर सेट करता है।</string>
+    <string name="catalog_airplane_settings_364" formatted="false">एयरप्लेन मोड सेटिंग्स खोलें</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">रेडियो को मैन्युअल रूप से नियंत्रित करने के लिए एयरप्लेन सेटिंग्स खोलता है।</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Root गेम रेंडर स्केल</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">100%, 85% या 75% रेंडर स्केल लागू करता है।</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">भारी बैकग्राउंड ऐप्स फ्रीज़ करें</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">AppOps या CgroupFreezerDaemon से पृष्ठभूमि ऐप्स को रोकता है।</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Root गेमिंग नेटवर्क प्रोफ़ाइल</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">गेम UID के लिए Fast Open, कम लेटेंसी और DSCP QoS लागू करता है।</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">अक्षम: Android इस सिस्टम API को प्रतिबंधित या हटा चुका है।</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">सुरक्षा कारण से अवरुद्ध: थर्मल और कर्नेल स्थिरता बनाए रखने के लिए अक्षम।</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">पहले से सक्रिय या एकीकृत फ़ंक्शन (#16, #76, #153) में शामिल।</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">कॉल फ़िल्टरिंग</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">स्ट्रीमर पॉपअप छिपाना</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">ऐप आंतरिक एनीमेशन</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">हार्डवेयर GPU रेंडरिंग</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">कैश्ड प्रोसेस सीमा (सामान्य)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">GameState रिपोर्टिंग (Android 13)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">OLED डार्क मोड</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">कॉम्पैक्ट HUD मोड</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">बूस्ट के बाद कैश सफाई</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">नेटवर्क स्कोरिंग बंद करें</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">पैकेज Vulkan लेयर</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">2D GPU त्वरण बलपूर्वक लागू</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">HW ओवरले बंद करें</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">गेम अनुकूली बैटरी</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">लो-लेटेंसी ब्लूटूथ ऑडियो</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">SurfaceFlinger समय मापन</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: Joyose थ्रॉटलिंग</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: Powerkeeper प्रोफ़ाइल</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: GOS शमन</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">प्राइम / बिग CPU कोर सक्रिय रखें</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">दक्षता कोर बचत मोड</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">ZRAM का आकार बदलें (4 GB)</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">RAM मेमोरी कॉम्पैक्शन</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">LMK minfree थ्रेशोल्ड बदलें</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">थर्मल ट्रिप पॉइंट बदलें</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">SurfaceFlinger GPU बैकप्रेशर</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">SurfaceFlinger लैच अनसिग्नल्ड</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">SurfaceFlinger VSync ऑफ़सेट</string>
+</resources>

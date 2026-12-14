@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">ゲームロビー</string>
+    <string name="deck_pick">ライブラリからゲームを選んでセッションを準備します。</string>
+    <string name="deck_ready">セッション設定を調整してからゲームを起動してください。</string>
+</resources>

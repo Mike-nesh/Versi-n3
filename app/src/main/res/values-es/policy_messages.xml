@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">Hay una sesión de juego activa. Nunca se muestran anuncios ni se interrumpe una partida.</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">No se pudo verificar la hora del servicio de recompensas. Conéctate a Internet e inténtalo de nuevo.</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">Debes esperar %1$ss antes de solicitar otro anuncio recompensado (mínimo 30s entre anuncios).</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">Has alcanzado la cuota diaria de %1$s recompensas o intentos pendientes.</string>
+    <string name="policy_message_unknown_recovery_version_8" formatted="false">Versión de recuperación desconocida</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">Claves duplicadas</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">Estado de recuperación no permitido</string>
+    <string name="policy_message_unexpected_journal_data_11" formatted="false">Datos extra en el diario</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">No se sobrescribe un diario corrupto</string>
+    <string name="policy_message_recovery_journal_write_could_not_be_verified_16" formatted="false">No se confirmó la escritura del registro de recuperación</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">Callback de recuperacion finalizado; requiere verificar el ajuste: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">Fallo del callback de recuperacion: %1$s. Requiere revision manual.</string>
+</resources>

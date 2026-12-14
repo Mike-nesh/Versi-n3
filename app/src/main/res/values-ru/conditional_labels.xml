@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_apply_and_play">Применить профиль и играть</string>
+    <string name="ui_choose_game">Выбрать игру</string>
+    <string name="ui_game_profile">Профиль игры</string>
+    <string name="ui_hide_manual_entry">Скрыть ручной ввод</string>
+    <string name="ui_add_package">Добавить по имени пакета</string>
+    <string name="ui_battery_mode">Экономия заряда</string>
+    <string name="ui_performance_mode">Производительность</string>
+    <string name="ui_original_scale">Оригинал</string>
+    <string name="ui_hide_result">Скрыть результат</string>
+    <string name="ui_show_result">Показать результат</string>
+    <string name="ui_reminders_off">Напоминания отключены</string>
+    <string name="ui_saving_reminder">Сохранение…</string>
+    <string name="ui_save_reminder">Сохранить напоминание</string>
+    <string name="ui_scale_percent">%1$d%%</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="one">Напоминание каждую %1$d минуту</item>
+        <item quantity="few">Напоминание каждые %1$d минуты</item>
+        <item quantity="many">Напоминание каждые %1$d минут</item>
+        <item quantity="other">Напоминание каждые %1$d минут</item>
+    </plurals>
+</resources>

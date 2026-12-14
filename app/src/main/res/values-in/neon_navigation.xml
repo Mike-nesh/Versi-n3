@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Beranda</string>
+    <string name="neon_nav_games">Game</string>
+    <string name="neon_nav_tools">Alat</string>
+    <string name="neon_nav_rewards">Hadiah</string>
+    <string name="shell_title_settings">Pengaturan</string>
+    <string name="shell_title_adb">ADB Nirkabel</string>
+    <string name="shell_title_monitoring">Pemantauan</string>
+    <string name="shell_title_catalog">Katalog lanjutan</string>
+    <string name="shell_title_permissions">Izin</string>
+    <string name="shell_title_diagnostics">Status sistem</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Mode aktif: %1$s</string>
+    <string name="shell_tools_subtitle">Semua alat di satu tempat. Mode Root, ADB, VPN, dan VIP hanya aktif bila perangkat dan izinnya mengizinkan.</string>
+    <string name="shell_tools_select">Pilih alat</string>
+    <string name="shell_tools_select_hint">Pilih satu dari daftar untuk membukanya di sini.</string>
+    <string name="shell_tool_adb_desc">Sandingkan melalui Wi-Fi dan periksa terowongan.</string>
+    <string name="shell_tool_monitoring_desc">Suhu, RAM, CPU, dan status sesi secara langsung.</string>
+    <string name="shell_tool_catalog_desc">Setiap operasi terverifikasi beserta persyaratannya.</string>
+    <string name="shell_tool_permissions_desc">Periksa dan berikan izin yang dibutuhkan aplikasi.</string>
+    <string name="shell_tool_diagnostics_desc">Laporan kompatibilitas dan pengukuran perangkat.</string>
+    <string name="neon_nav_network">Jaringan</string>
+    <string name="tool_status_adb_ready">ADB aktif</string>
+    <string name="tool_status_adb_idle">Siaga</string>
+    <string name="tool_status_overlay_on">Overlay aktif</string>
+    <string name="tool_status_overlay_off">Overlay mati</string>
+    <string name="tool_status_catalog_count">%1$d tindakan</string>
+    <string name="tool_status_system_ready">Laporan siap</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d diizinkan</string>
+</resources>

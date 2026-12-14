@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">ไม่พบการจับคู่ ADB ที่ยืนยันแล้ว โปรดจับคู่อุปกรณ์นี้ด้วยรหัสจับคู่ก่อน</string>
+    <string name="adb_blocker_enrollment_window_expired">ช่วงเวลาอนุญาต TLS เริ่มต้นหมดอายุแล้ว สร้างรหัสจับคู่ใหม่ จับคู่อีกครั้ง และเชื่อมต่อภายในสองนาที</string>
+    <string name="adb_pairing_requires_android_11">การจับคู่ ADB TLS ต้องใช้ Android 11 ขึ้นไป</string>
+    <string name="adb_pairing_rejected">Android ปฏิเสธความพยายามจับคู่ ADB</string>
+    <string name="adb_pairing_error_port_closed">พอร์ตจับคู่ปิดอยู่ เปิดรหัสจับคู่ใหม่และตรวจสอบพอร์ต</string>
+    <string name="adb_pairing_error_timeout">Android ไม่ตอบสนองภายในเวลาที่กำหนด โปรดเปิดหน้าต่างรหัสจับคู่ค้างไว้</string>
+    <string name="adb_pairing_error_tls_handshake">การแฮนด์เชค ADB TLS ล้มเหลว ซึ่งอาจไม่ได้เกิดจากรหัส สร้างรหัสจับคู่ใหม่</string>
+    <string name="adb_pairing_error_eof">Android ปิดเซสชันการจับคู่แล้ว สร้างรหัสและพอร์ตใหม่</string>
+    <string name="adb_pairing_error_code_mismatch">รหัสจับคู่ไม่ตรงกันหรือหมดอายุแล้ว</string>
+    <string name="adb_pairing_error_exchange_failed">การแลกเปลี่ยนคีย์ ADB อย่างปลอดภัยล้มเหลว (%1$s)</string>
+    <string name="adb_pairing_error_rate_limited">รอสองวินาทีก่อนลองจับคู่อีกครั้ง</string>
+    <string name="adb_pairing_error_identity_prep">ไม่สามารถเตรียมข้อมูลประจำตัว TLS ที่ปลอดภัยได้</string>
+    <string name="adb_pairing_error_generic">การจับคู่ ADB อย่างปลอดภัยไม่เสร็จสมบูรณ์ (%1$s)</string>
+    <string name="adb_connect_requires_android_11">ADB TLS ต้องใช้ Android 11 ขึ้นไป</string>
+    <string name="adb_connect_shell_uid_unconfirmed">ช่องทาง ADB ตอบกลับแล้ว แต่ยังไม่ได้ยืนยัน shell UID 2000</string>
+    <string name="adb_connect_error_port_closed">พอร์ตเชื่อมต่อปิดอยู่หรือเปลี่ยนแปลง ตรวจสอบที่อยู่ IP และพอร์ตใน ADB ไร้สาย</string>
+    <string name="adb_connect_error_timeout">เซิร์ฟเวอร์ ADB ไม่ตอบสนองภายในเวลาที่กำหนด ตรวจสอบ ADB ไร้สาย</string>
+    <string name="adb_connect_error_server_identity_changed">ใบรับรอง ADB ของอุปกรณ์เปลี่ยนไป เพื่อความปลอดภัย โปรดจับคู่ Gamebooster อีกครั้งด้วยรหัสใหม่</string>
+    <string name="adb_connect_error_tls_rejected">Android ปฏิเสธการเชื่อมต่อ TLS ตรวจสอบว่าอุปกรณ์นี้ยังจับคู่อยู่หรือไม่</string>
+    <string name="adb_connect_error_security">ใบรับรองเซิร์ฟเวอร์ ADB ไม่ได้รับอนุญาตหรือเปลี่ยนไป จับคู่อีกครั้งก่อนเชื่อถือ</string>
+    <string name="adb_connect_error_generic">ไม่สามารถเชื่อมต่อกับ ADB ที่ปลอดภัย ยืนยันพอร์ตและสถานะ ADB ไร้สาย</string>
+    <string name="adb_legacy_only_android_7_10">RSA ADB แบบดั้งเดิมใช้ได้เฉพาะ Android 7–10 เท่านั้น</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">ADB แบบดั้งเดิมตอบกลับแล้ว แต่ยังไม่ได้ยืนยัน shell UID 2000</string>
+    <string name="adb_legacy_error_port_unavailable">พอร์ต TCP/IP 5555 ไม่พร้อมใช้งาน</string>
+    <string name="adb_legacy_error_timeout">ADB แบบดั้งเดิมไม่ตอบสนองภายในเวลาที่กำหนด</string>
+    <string name="adb_legacy_error_rsa_denied">Android ไม่อนุญาตข้อมูลประจำตัว RSA ของ Gamebooster</string>
+    <string name="adb_legacy_error_generic">ไม่สามารถตรวจสอบการเชื่อมต่อ ADB แบบดั้งเดิมได้: %1$s</string>
+    <string name="adb_recheck_shell_uid_lost">เซิร์ฟเวอร์ ADB หยุดยืนยัน shell UID 2000 แล้ว</string>
+    <string name="adb_recheck_identity_changed">ข้อมูลประจำตัวเซิร์ฟเวอร์ ADB เปลี่ยนไป โปรดจับคู่อีกครั้ง</string>
+    <string name="adb_recheck_channel_lost">ช่องทาง ADB ขาดหาย กำลังลองเชื่อมต่อที่ยืนยันแล้วอีกครั้ง</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_search_tool">Cari alat</string>
+    <string name="ui_take_break">Beristirahatlah</string>
+    <string name="ui_break_minutes">Interval dalam menit</string>
+    <string name="ui_break_range">Antara 1 dan 240. Ketuk Simpan untuk mengaktifkan pengingat.</string>
+    <string name="ui_break_policy">Pengingat berjalan selama sesi dan menghormati Jangan Ganggu serta preferensi Android.</string>
+    <string name="ui_search_game">Cari game</string>
+    <string name="ui_refresh_library">Segarkan pustaka</string>
+    <string name="ui_remove_from_collection">Hapus dari koleksi saya</string>
+    <string name="ui_add_game">Tambahkan game</string>
+    <string name="ui_choose_installed_app">Pilih aplikasi terpasang.</string>
+    <string name="ui_search_app">Cari aplikasi</string>
+    <string name="ui_package_name">Nama paket</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Tambahkan ke koleksi saya</string>
+    <string name="ui_permissions_revocable">Anda dapat meninjau atau mencabut setiap izin di pengaturan Android.</string>
+    <string name="ui_recover_profiles">Pulihkan profil</string>
+    <string name="ui_recover_profiles_explanation">Salinan berkas yang rusak akan disimpan dan daftar profil kosong akan dibuat. Pengaturan sistem tidak akan berubah.</string>
+    <string name="ui_backup_and_reset">Simpan salinan dan atur ulang</string>
+    <string name="ui_profile_autosave">Opsi di bawah disimpan otomatis saat diubah. Menyimpan belum menerapkan pengaturan sistem.</string>
+    <string name="ui_competitive_profile_request" formatted="false">Meminta 120 Hz, skala 85%, Cloudflare DNS, dan Jangan Ganggu. Dukungan bergantung pada panel dan game.</string>
+    <string name="ui_low_load_profile_request">Meminta 60 Hz dan resolusi lebih rendah untuk mengurangi beban grafis dan termal.</string>
+    <string name="ui_frames_resolution">Pewaktuan frame dan resolusi</string>
+    <string name="ui_requested_game_mode">Mode game yang diminta</string>
+    <string name="ui_preferred_refresh_hz">Laju penyegaran pilihan (Hz)</string>
+    <string name="ui_unchanged">Tidak diubah</string>
+    <string name="ui_requested_fps_limit">Batas FPS yang diminta</string>
+    <string name="ui_no_extra_limit">Tanpa batas tambahan</string>
+    <string name="ui_game_resolution">Resolusi game</string>
+    <string name="ui_resolution_tradeoff">Resolusi lebih rendah mengubah ketajaman dan beban grafis. Periksa efeknya dengan pengukuran; game dapat mengabaikan preferensi ini.</string>
+    <string name="ui_network_focus">Jaringan dan fokus</string>
+    <string name="ui_profile_private_dns">DNS pribadi profil</string>
+    <string name="ui_dnd_session">Jangan Ganggu selama sesi</string>
+    <string name="ui_dnd_permission_explanation">Memerlukan akses Jangan Ganggu. Menghormati gangguan prioritas yang diizinkan oleh Android.</string>
+    <string name="ui_overlay_position">Posisi pemantau</string>
+    <string name="ui_consent_form_explanation">Opsi persetujuan dikelola melalui formulir Google bila berlaku.</string>
+    <string name="ui_available_time">Waktu tersedia Anda</string>
+    <string name="ui_reward_history_explanation">Mencakup hadiah terkonfirmasi dan percobaan yang menunggu verifikasi.</string>
+    <string name="ui_more_game_options">Opsi lainnya untuk game Anda</string>
+    <string name="ui_device_options_explanation">Pengaturan tampilan, preferensi grafis, dan kontrol CPU/GPU bila didukung oleh perangkat Anda.</string>
+    <string name="ui_vip_not_permission">Pas tidak memberikan hak akses Root atau mengaktifkan debugging nirkabel. Otorisasi keduanya secara terpisah.</string>
+    <string name="ui_reward_confirmation">Cara hadiah dikreditkan</string>
+    <string name="ui_reward_pending_explanation">Jika konfirmasi tertunda, segarkan saldo Anda sebelum menonton iklan lain.</string>
+    <string name="ui_ads_privacy">Privasi iklan</string>
+    <string name="ui_reward_ads_opt_in">Iklan berhadiah ditampilkan saat Anda memintanya.</string>
+    <string name="ui_consent_not_automatic">Mengaktifkan ini tidak memberi persetujuan atas nama Anda. SDK akan memeriksa ulang pilihan Anda.</string>
+    <string name="ui_app_package_example">Paket aplikasi, misalnya com.example.app</string>
+</resources>

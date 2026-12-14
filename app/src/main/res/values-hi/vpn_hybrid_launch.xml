@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">हाइब्रिड TCP/UDP VPN</string>
+    <string name="vpn_hybrid_launch_ready">स्थानीय हाइब्रिड ट्रांसपोर्ट ने कॉन्फ़िगर किए गए सत्यापन गेट पास कर लिए हैं। Android VPN सहमति के बाद ही इसे शुरू करें; मोड बदलने के लिए पिछली टनल को रोकना आवश्यक है।</string>
+    <string name="vpn_hybrid_launch_local_scope">केवल स्थानीय डिवाइस: चयनित ऐप का ट्रैफ़िक यहीं संसाधित होता है और अनुमत ट्रैफ़िक आपके वर्तमान नेटवर्क का उपयोग करता है। कोई दूरस्थ VPN सर्वर, एन्क्रिप्टेड दूरस्थ टनल या सार्वजनिक IP बदलाव नहीं है। यह फ़ायरवॉल/ट्रैफ़िक-नियंत्रण सुविधा है, गुमनामी वाला VPN नहीं।</string>
+    <string name="vpn_hybrid_launch_action">सत्यापित स्थानीय हाइब्रिड मोड शुरू करें</string>
+    <string name="vpn_hybrid_stop_action">हाइब्रिड VPN रोकें</string>
+    <string name="vpn_hybrid_active_badge">हाइब्रिड VPN सक्रिय</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">निगरानी में: %1$d · अवरुद्ध: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">हाइब्रिड VPN शुरू करने से पहले कम से कम एक ऐप नियम (ALLOW, THROTTLE, या BLOCK) कॉन्फ़िगर करें।</string>
+    <string name="vpn_hybrid_prereq_stop_other">हाइब्रिड मोड पर स्विच करने से पहले सक्रिय VPN टनल रोकें या गेम सत्र समाप्त करें।</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">लाइव कनेक्शन: %1$d TCP · %2$d UDP · %3$d सीमित UIDs</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d कैश हिट · %2$d अवरुद्ध डोमेन</string>
+    <string name="vpn_hybrid_stats_shaping">कोटा-नियंत्रित सॉकेट ट्रैफ़िक: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">हाइब्रिड VPN सक्रिय है: प्रति-ऐप नियम संपादित करने के लिए हाइब्रिड सत्र रोकें।</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">Android 7–9 पर कुछ ROM अनुमति और ब्लॉक नियम मिलाते समय प्रति-UID /proc/net पठन सीमित करते हैं।</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">%1$d अवरुद्ध · %2$d सीमित · %3$d अनुमत</string>
+    <string name="vpn_hybrid_certified_badge">प्रमाणित</string>
+    <string name="vpn_hybrid_not_certified_notice">इस नेटवर्क पर रनटाइम सत्यापन विफल रहा। थ्रॉटल नियम सुरक्षित रूप से ब्लॉक या अनुमति पर वापस लौटते हैं।</string>
+</resources>

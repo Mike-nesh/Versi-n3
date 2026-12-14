@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neon_nav_home">Início</string>
+    <string name="neon_nav_games">Jogos</string>
+    <string name="neon_nav_tools">Ferramentas</string>
+    <string name="neon_nav_rewards">Recompensas</string>
+    <string name="shell_title_settings">Configurações</string>
+    <string name="shell_title_adb">ADB sem fio</string>
+    <string name="shell_title_monitoring">Monitoramento</string>
+    <string name="shell_title_catalog">Catálogo avançado</string>
+    <string name="shell_title_permissions">Permissões</string>
+    <string name="shell_title_diagnostics">Status do sistema</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Modo ativo: %1$s</string>
+    <string name="shell_tools_subtitle">Todas as ferramentas em um só lugar. Os modos Root, ADB, VPN e VIP só são ativados quando o dispositivo e suas permissões permitem.</string>
+    <string name="shell_tools_select">Selecione uma ferramenta</string>
+    <string name="shell_tools_select_hint">Escolha uma opção na lista para abri-la aqui.</string>
+    <string name="shell_tool_adb_desc">Pareie por Wi-Fi e verifique o túnel.</string>
+    <string name="shell_tool_monitoring_desc">Temperatura, RAM, CPU e estado da sessão em tempo real.</string>
+    <string name="shell_tool_catalog_desc">Todas as operações verificadas e seus requisitos.</string>
+    <string name="shell_tool_permissions_desc">Verifique e conceda o que o app precisa.</string>
+    <string name="shell_tool_diagnostics_desc">Relatório de compatibilidade e medições do dispositivo.</string>
+    <string name="neon_nav_network">Rede</string>
+    <string name="tool_status_adb_ready">ADB ativo</string>
+    <string name="tool_status_adb_idle">Em espera</string>
+    <string name="tool_status_overlay_on">Overlay ativo</string>
+    <string name="tool_status_overlay_off">Overlay inativo</string>
+    <string name="tool_status_catalog_count">%1$d ações</string>
+    <string name="tool_status_system_ready">Relatório pronto</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d concedidas</string>
+</resources>

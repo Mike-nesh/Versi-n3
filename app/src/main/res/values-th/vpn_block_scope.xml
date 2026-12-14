@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_block_scope_not_supported">BLOCK ไม่พร้อมใช้งานสำหรับแอประบบ, shared UID หรือตัวตนแอปที่ยังไม่ยืนยัน โหมดอื่นยังคงเป็นเพียงการกำหนดค่า</string>
+    <string name="vpn_clear_all_blocks">ล้างกฎ BLOCK ที่บันทึกไว้ทั้งหมด (รวมถึงแอปที่ซ่อนอยู่)</string>
+    <string name="vpn_clear_all_confirm_title">ลบกฎ BLOCK ทั้งหมดหรือไม่?</string>
+    <string name="vpn_clear_all_confirm_body">กฎ BLOCK ที่บันทึกไว้ทั้งหมดจะถูกลบ รวมถึงแอปที่ Android ไม่ได้แสดงแล้ว VPN แบบ BLOCK ที่ทำงานอยู่จะหยุดลง นโยบายอื่นจะยังคงบันทึกไว้ตามเดิม</string>
+    <string name="vpn_clear_all_confirm_action">ลบการบล็อก</string>
+    <string name="vpn_shared_uid_badge" tools:ignore="PluralsCandidate">UID ร่วม (%1$d)</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">ใช้ UID ร่วมกันใน %1$d แพ็กเกจ; Android จะกำหนดเส้นทางโปรเซสที่มี UID เดียวกันพร้อมกัน</string>
+</resources>

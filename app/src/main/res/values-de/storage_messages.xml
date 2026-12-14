@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Widerruf konnte nicht gespeichert werden.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Einstellung konnte nicht gespeichert werden.</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Lokaler Widerruf konnte nicht gespeichert werden.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Lokale Einstellung konnte nicht gespeichert werden.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Belohnungsidentität konnte nicht gespeichert werden.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Ausstehender Status konnte nicht gespeichert werden.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: lokales Lesen und Schreiben. Die beworbene Wirkung ist ungeprüft.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Der vorherige wirksame Zustand wurde von diesem Vorgang nicht geprüft</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Einstellung lokal gespeichert. Die angegebene Funktion und Spielverbesserung sind nicht bestätigt.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Lokale Einstellung konnte nicht geprüft werden. Eine tatsächliche Änderung ist nicht bestätigt.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Schreiben der lokalen Einstellung konnte nicht bestätigt werden.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">Die gespeicherte Einstellung entspricht dem angeforderten Wert</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Abweichung beim Rücklesen</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Erteile Zugriff auf „Bitte nicht stören“ auf dem Bildschirm Berechtigungen.</string>
+</resources>

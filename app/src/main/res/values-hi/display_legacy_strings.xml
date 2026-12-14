@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">कोई रीफ़्रेश दर लॉक नहीं मिला।</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">बैटरी बचत सक्रिय है। डिस्प्ले %1$s Hz पर चल रहा है और %2$s Hz तक का समर्थन करता है।</string>
+    <string name="display_lock_battery_active">बैटरी बचत सक्रिय है। कुछ निर्माता इस मोड में रीफ़्रेश दर सीमित रखते हैं।</string>
+    <string name="display_lock_thermal">सिस्टम थर्मल स्थिति %1$s (मध्यम या अधिक) है। डिवाइस को ठंडा रखने के लिए Android या निर्माता रीफ़्रेश दर घटा सकते हैं।</string>
+    <string name="display_lock_peak">Settings.System.%1$s का मान %2$s Hz है, जो डिस्प्ले के अधिकतम (%3$s Hz) से कम है।</string>
+    <string name="display_lock_minimum">Settings.System.%1$s का मान %2$s Hz है, जो समर्थित न्यूनतम रीफ़्रेश दर (%3$s Hz) से अधिक है।</string>
+    <string name="display_lock_oem">%1$s सेटिंग %2$s = %3$s मिली। इसका अर्थ निर्माता पर निर्भर करता है। वर्तमान दर %4$s Hz है और अधिकतम %5$s Hz है।</string>
+    <string name="display_lock_variable">डिस्प्ले परिवर्तनीय रीफ़्रेश दर का समर्थन कर सकता है, इसलिए यह सामान्य हो सकता है।</string>
+    <string name="display_lock_adaptive">जब सामग्री को अधिक फ़्रेम दर की आवश्यकता न हो तो यह सामान्य हो सकता है।</string>
+    <string name="display_lock_below">वर्तमान दर (%1$s Hz) समर्थित अधिकतम (%2$s Hz) से कम है। %3$s</string>
+</resources>

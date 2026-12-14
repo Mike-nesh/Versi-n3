@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">Sonraki termal boşluk örnekleme aralığı bekleniyor.</string>
+    <string name="platform_adpf_title">Bu uygulama için ADPF</string>
+    <string name="platform_freezer_title">Freezer algılama</string>
+    <string name="platform_oem_title">OEM şarj ve baypas algılama</string>
+    <string name="platform_scope">%1$s kanalında gözlemlenen platform yetenekleri</string>
+    <string name="platform_game">GameBooster için Oyun Modu: %1$s. Diğer paketler için oyun bazlı kontrol gerekir.</string>
+    <string name="platform_adpf">ADPF tercih edilen ipucu hızı (ns): %1$s. Bu API çağıran uygulamayı hedefler.</string>
+    <string name="platform_thermal">Termal boşluk: %1$s. Termal durum: %2$s</string>
+    <string name="platform_dns_freezer">Özel DNS ayarı: %1$s. Önbellek uygulama dondurucu ayarı: %2$s</string>
+    <string name="platform_candidates">Çekirdek ve OEM adayları. Okunabilir veya yazılabilir düğümler şarj baypasını doğrulamaz ya da değişikliği yetkilendirmez.</string>
+    <string name="platform_node">%1$s — %2$s. Okunan değer: %3$s. Bildirilen yazma erişimi: %4$s</string>
+    <string name="platform_root">Root uygulaması: %1$s. Sürüm kanıtı: %2$s</string>
+    <string name="compat_gate_title">Uyumluluk kontrolü</string>
+    <string name="compat_gate_unknown">İşlem veya cihaz yeteneği doğrulanamadı.</string>
+    <string name="compat_gate_channel">Seçili kanal kullanılamıyor veya UID değeri değişti. Yeniden yetkilendirin.</string>
+    <string name="compat_gate_permission">Uygulamadan önce bu özelliğin gerektirdiği izni verin.</string>
+    <string name="compat_gate_selection">İstenen değer bu cihaz tarafından bildirilmiyor.</string>
+</resources>

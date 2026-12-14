@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_engine_title">GameBooster Root Engine</string>
+    <string name="root_engine_description">Ogólny dostęp Root przez Root i typowane operacje RootService. Uprawnienia Root są żądane wyłącznie wtedy, gdy zdecydujesz się je zweryfikować.</string>
+    <string name="root_engine_disconnected">ROOT ROZŁĄCZONY</string>
+    <string name="root_engine_connecting">ŁĄCZENIE Z ROOTEM</string>
+    <string name="root_engine_verified">ROOT ZWERYFIKOWANY · UID 0</string>
+    <string name="root_engine_provider_missing">ROOT NIEDOSTĘPNY</string>
+    <string name="root_engine_authorization_required">WYMAGANA AUTORYZACJA ROOT</string>
+    <string name="root_engine_wrong_uid">ROOT ODRZUCONY · NIE POTWIERDZONO UID 0</string>
+    <string name="root_engine_service_unavailable">USŁUGA ROOT NIEDOSTĘPNA</string>
+    <string name="root_engine_error">BŁĄD ROOT</string>
+    <string name="root_engine_request">POPROŚ O AUTORYZACJĘ ROOT</string>
+    <string name="root_engine_verify">ZWERYFIKUJ ROOT</string>
+    <string name="root_engine_release">ZWOLNIJ SESJĘ ROOT</string>
+    <string name="root_engine_uid">Efektywny UID</string>
+    <string name="root_engine_provider">Dostawca</string>
+    <string name="root_engine_provider_unknown">Autoryzowany dostawca su (niezidentyfikowany)</string>
+    <string name="root_engine_selinux">SELinux</string>
+    <string name="root_engine_capabilities">Zweryfikowane możliwości</string>
+    <string name="root_engine_capability_uid">Zweryfikowano UID 0</string>
+    <string name="root_engine_capability_shell">Diagnostyka Root Shell</string>
+    <string name="root_engine_capability_service">Typowany RootService Binder</string>
+    <string name="root_engine_capability_selinux">Możliwość odczytu stanu SELinux</string>
+</resources>

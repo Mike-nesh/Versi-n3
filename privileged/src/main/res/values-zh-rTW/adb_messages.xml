@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="adb_blocker_no_validated_pairing">找不到已驗證的 ADB 配對。請先使用配對碼配對此裝置。</string>
+    <string name="adb_blocker_enrollment_window_expired">初始 TLS 授權視窗已逾期。請產生新的配對碼，重新配對並在兩分鐘內連線。</string>
+    <string name="adb_pairing_requires_android_11">ADB TLS 配對需要 Android 11 或更新版本。</string>
+    <string name="adb_pairing_rejected">Android 拒絕了 ADB 配對嘗試。</string>
+    <string name="adb_pairing_error_port_closed">配對連接埠已關閉。請開啟新的配對碼並檢查連接埠。</string>
+    <string name="adb_pairing_error_timeout">Android 未及時回應。請保持配對碼對話方塊開啟。</string>
+    <string name="adb_pairing_error_tls_handshake">ADB TLS 交握失敗，未必是配對碼錯誤。請產生新的配對碼。</string>
+    <string name="adb_pairing_error_eof">Android 已關閉配對工作階段。請重新產生配對碼與連接埠。</string>
+    <string name="adb_pairing_error_code_mismatch">配對碼不符或已逾期。</string>
+    <string name="adb_pairing_error_exchange_failed">安全 ADB 金鑰交換失敗 (%1$s)。</string>
+    <string name="adb_pairing_error_rate_limited">請等待兩秒後再嘗試重新配對。</string>
+    <string name="adb_pairing_error_identity_prep">無法準備安全 TLS 身分。</string>
+    <string name="adb_pairing_error_generic">安全 ADB 配對未完成 (%1$s)。</string>
+    <string name="adb_connect_requires_android_11">ADB TLS 需要 Android 11 或更新版本。</string>
+    <string name="adb_connect_shell_uid_unconfirmed">ADB 通道已回應，但未確認 shell UID 2000。</string>
+    <string name="adb_connect_error_port_closed">連線連接埠已關閉或變更。請在無線 ADB 中檢查 IP 位址與連接埠。</string>
+    <string name="adb_connect_error_timeout">ADB 伺服器未及時回應。請檢查無線 ADB 狀態。</string>
+    <string name="adb_connect_error_server_identity_changed">裝置的 ADB 憑證已變更。為了安全，請使用新配對碼重新配對 Gamebooster。</string>
+    <string name="adb_connect_error_tls_rejected">Android 拒絕了 TLS 連線。請確認此裝置仍處於配對狀態。</string>
+    <string name="adb_connect_error_security">ADB 伺服器憑證未獲授權或已變更。信任前請先重新配對。</string>
+    <string name="adb_connect_error_generic">無法連線至安全 ADB。請確認連接埠與無線 ADB 狀態。</string>
+    <string name="adb_legacy_only_android_7_10">傳統 RSA ADB 僅適用於 Android 7–10。</string>
+    <string name="adb_legacy_shell_uid_unconfirmed">傳統 ADB 已回應，但未確認 shell UID 2000。</string>
+    <string name="adb_legacy_error_port_unavailable">TCP/IP 連接埠 5555 無法使用。</string>
+    <string name="adb_legacy_error_timeout">傳統 ADB 未及時回應。</string>
+    <string name="adb_legacy_error_rsa_denied">Android 未授權 Gamebooster RSA 身分。</string>
+    <string name="adb_legacy_error_generic">無法驗證傳統 ADB 連線：%1$s</string>
+    <string name="adb_recheck_shell_uid_lost">ADB 伺服器已停止確認 shell UID 2000。</string>
+    <string name="adb_recheck_identity_changed">ADB 伺服器身分已變更。請重新配對。</string>
+    <string name="adb_recheck_channel_lost">ADB 通道已中斷。正在重試已驗證的連線。</string>
+</resources>

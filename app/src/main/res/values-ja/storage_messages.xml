@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">取り消しを保存できませんでした。</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">設定を保存できませんでした。</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">ローカルの取り消しを保存できませんでした。</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">ローカル設定を保存できませんでした。</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">報酬 ID を保存できませんでした。</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">保留状態を保存できませんでした。</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: ローカル読み書き。うたわれている効果は未検証です。</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">この操作では以前の実効状態を確認していません</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">設定をローカルに保存しました。記載されている機能およびゲームプレイ向上は未確認です。</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">ローカル設定を検証できませんでした。実効的な変更は未確認です。</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">ローカル設定の書き込みを確認できませんでした。</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">保存された設定が要求された値と一致しています</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">読み戻し不一致</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">権限画面でサイレントモードへのアクセスを許可してください。</string>
+</resources>

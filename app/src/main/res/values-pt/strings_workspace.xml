@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">Monitoramento e preferências</string>
+    <string name="workspace_monitoring">Monitoramento</string>
+    <string name="workspace_monitoring_hint">Medições, overlays e status do sistema da sua sessão atual.</string>
+    <string name="workspace_restore_scope">Isso encerra a sessão e restaura todas as configurações registradas. A restauração individual ainda não está disponível. As alterações que não puderem ser restauradas permanecem pendentes.</string>
+    <string name="workspace_run">Executar</string>
+    <string name="vpn_eyebrow">Controle de rede</string>
+    <string name="vpn_title">Firewall de internet por app</string>
+    <string name="vpn_subtitle">Use o firewall VPN local do Android para aplicar regras aos apps que você selecionar. Ele não se conecta a um servidor VPN remoto nem altera o seu IP público. Apenas uma VPN pode estar ativa por vez.</string>
+    <string name="vpn_local_disclosure_title">O que a permissão de VPN local faz</string>
+    <string name="vpn_local_disclosure_body">O Gamebooster usa a permissão de VPN do Android para inspecionar os pacotes dos apps cobertos pelas suas regras e aplicar bloqueios locais ou políticas de tráfego. Este recurso não se conecta a um servidor VPN remoto nem altera o seu IP público. As regras de VPN, as regras de bloqueio de DNS inseridas por você e os contadores permanecem neste dispositivo; o Gamebooster não envia seu histórico de navegação nem o conteúdo dos pacotes para os seus servidores. Os anúncios opcionais são solicitados pelo Gamebooster dentro do app; este firewall não insere anúncios nem redireciona o tráfego de outros apps. Você pode cancelar aqui ou parar o firewall mais tarde pelo app ou pela notificação do Android.</string>
+    <string name="vpn_local_disclosure_continue">Continuar para a permissão do Android</string>
+    <string name="vpn_active_badge">Firewall ativo</string>
+    <string name="vpn_inactive_badge">Firewall inativo</string>
+    <string name="vpn_notification_body">Apps bloqueados: %1$d</string>
+    <string name="vpn_turn_off">Desativar VPN</string>
+    <string name="vpn_search_apps">Pesquisar apps</string>
+    <string name="vpn_user_apps_tab">Apps do usuário (%1$d)</string>
+    <string name="vpn_system_apps_tab">Apps do sistema (%1$d)</string>
+    <string name="vpn_block_all_visible">Bloquear apps visíveis</string>
+    <string name="vpn_allow_all_visible">Permitir apps visíveis</string>
+    <string name="vpn_select_apps_first">Selecione pelo menos um app para bloquear antes de ativar a VPN.</string>
+    <string name="switch_state_on">LIGADO</string>
+    <string name="switch_state_off">DESLIGADO</string>
+</resources>

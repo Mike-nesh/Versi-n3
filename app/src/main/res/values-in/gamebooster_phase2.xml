@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Maksimum VIP terakumulasi: 24 jam.</string>
+    <string name="gb3_vip_watch_2h">Tonton iklan dan buka 2 jam VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Satu iklan berhadiah yang terkonfirmasi menambah 2 jam VIP. Batas: %1$d iklan per hari dan 24 jam terakumulasi. Server harus mengonfirmasi hadiah.</string>
+    <string name="gb3_vip_active_message">VIP aktif. Setiap iklan terkonfirmasi menambah 2 jam, hingga saldo maksimum 24 jam.</string>
+    <string name="gb3_vip_inactive_message">Tonton iklan sukarela untuk membuka 2 jam VIP setelah server mengonfirmasinya.</string>
+    <string name="gb3_vip_expired_label">VIP kedaluwarsa</string>
+    <string name="gb3_vip_expired_message">Waktu VIP telah habis. Tidak ada saldo aktif yang tersisa.</string>
+    <string name="gb3_vip_cap_reached">Ruang tidak cukup untuk hadiah 2 jam penuh. Batas saldo: 24 jam.</string>
+    <string name="gb3_vip_reward_confirmed">Hadiah dikonfirmasi: 2 jam VIP ditambahkan.</string>
+    <string name="gb3_vip_ad_closed_without_reward">Iklan ditutup sebelum hadiah diperoleh. Tidak ada waktu VIP yang ditambahkan.</string>
+    <string name="gb3_focus_title">Tanpa gangguan</string>
+    <string name="gb3_focus_subtitle">Aktifkan Jangan Ganggu selama bermain; memerlukan izin Android.</string>
+    <string name="gb3_shield_title">Game Shield Otomatis (VIP)</string>
+    <string name="gb3_shield_subtitle">Saat memulai game, blokir akses jaringan untuk aplikasi yang dipilih di Shield. Berikan izin VPN terlebih dahulu.</string>
+    <string name="gb3_focus_not_allowed">Tanpa gangguan: berikan akses Jangan Ganggu di Izin.</string>
+    <string name="gb3_shield_unavailable">Game Shield: buka Shield, pilih aplikasi, dan izinkan VPN terlebih dahulu.</string>
+    <string name="gb3_shield_requested">Game Shield: pemblokiran otomatis diminta untuk aplikasi terpilih.</string>
+    <string name="gb3_focus_applied">Tanpa gangguan: Jangan Ganggu diaktifkan dan diverifikasi.</string>
+    <string name="gb3_session_auto_note">Perubahan sesi sementara dipulihkan saat sesi game terdeteksi selesai. Jika perlu, gunakan Pulihkan semua.</string>
+</resources>

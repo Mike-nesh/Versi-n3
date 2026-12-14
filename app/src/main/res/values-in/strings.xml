@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">Tampilkan di atas aplikasi lain</string>
+    <string name="permission_overlay_description">Hanya diperlukan untuk overlay pemantau mengambang. Tidak pernah diaktifkan tanpa tindakan Anda.</string>
+    <string name="permission_usage_access_title">Akses penggunaan</string>
+    <string name="permission_usage_access_description">Hanya diperlukan untuk mendeteksi game yang sedang berada di latar depan.</string>
+    <string name="permission_dnd_title">Akses Jangan Ganggu</string>
+    <string name="permission_dnd_description">Hanya diperlukan jika Anda memilih mengaktifkan Jangan Ganggu selama sesi.</string>
+    <string name="overlay_notification_title">Pemantau mengambang aktif</string>
+    <string name="overlay_notification_text">Pemantau sesi aktif. Metrik bergantung pada izin dan sumber yang tersedia.</string>
+    <string name="overlay_notification_stop">Hentikan</string>
+    <string name="overlay_notification_channel_name">Pemantau mengambang</string>
+    <string name="overlay_notification_channel_description">Notifikasi pemantau performa persisten.</string>
+    <string name="controls_activate">Aktifkan</string>
+    <string name="controls_failed">Gagal</string>
+    <string name="controls_requirement">Persyaratan</string>
+    <string name="controls_working">Memproses…</string>
+    <string name="controls_unlock_vip_ad">Buka VIP dengan menonton iklan</string>
+    <string name="screen_watch_ad_hour">Tonton iklan (+ waktu VIP)</string>
+    <string name="permission_battery_opt_title">Baterai tanpa batas / tetap aktif</string>
+    <string name="permission_battery_opt_description">Mencegah MIUI/HyperOS, OneUI, ColorOS, atau EMUI menutup firewall VPN lokal atau sesi ADB nirkabel saat bermain.</string>
+    <string name="diag_oem_keepalive_hint">Pengelola baterai agresif (MIUI/HyperOS, OneUI, ColorOS, EMUI) dapat menghentikan firewall VPN lokal atau sesi ADB saat bermain. Kecualikan Game Booster dari optimasi baterai.</string>
+    <string name="diag_battery_opt_action">Izinkan tanpa batas</string>
+    <string name="diag_battery_opt_exempt">Tanpa batas</string>
+</resources>

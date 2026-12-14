@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Hiện cài đặt nâng cao</string>
+    <string name="gb2_hide_advanced">Ẩn cài đặt nâng cao</string>
+    <string name="gb2_mode_explanation">Chế độ thường không cần kênh đặc quyền. ADB TLS và Root chỉ hoạt động khi được ủy quyền độc lập.</string>
+    <string name="gb2_permissions">Quyền tùy chọn</string>
+    <string name="gb2_assist_title">Điều khiển trợ năng (tùy chọn)</string>
+    <string name="gb2_assist_description">Các nút nổi Quay lại, Màn hình chính và Thông báo để hỗ trợ thao tác. Không làm tăng FPS.</string>
+    <string name="gb2_access_enabled">Đã bật dịch vụ trợ năng</string>
+    <string name="gb2_access_disabled">Đã tắt dịch vụ trợ năng</string>
+    <string name="gb2_access_limitations">Các nút điều khiển này cần sự cho phép của bạn và có thể ẩn bất cứ lúc nào. Không có tính năng hiệu năng nào yêu cầu quyền này.</string>
+    <string name="gb2_access_review">Xem lại quyền và sự đồng ý</string>
+    <string name="gb2_access_open_settings">Cấu hình trợ năng trong Android</string>
+    <string name="gb2_assist_show_controls">Hiện nút nổi</string>
+    <string name="gb2_access_revoke_consent">Rút lại đồng ý và ẩn nút</string>
+    <string name="gb2_access_disclosure_title">Đồng ý sử dụng Trợ năng</string>
+    <string name="gb2_access_disclosure">GameBooster chỉ yêu cầu quyền Trợ năng để hiển thị các nút hỗ trợ nổi: Quay lại, Màn hình chính và Thông báo. Nhấn vào nút sẽ thực hiện thao tác Android tương ứng. Trợ năng là quyền nhạy cảm và có thể cho phép đọc màn hình, nhưng dịch vụ này không đọc nội dung ứng dụng khác, không ghi lại văn bản hay cử chỉ, và không chia sẻ dữ liệu qua dịch vụ này. Bạn có thể từ chối và tiếp tục dùng GameBooster. Bạn có thể ẩn nút tại đây và tắt quyền trong Cài đặt Android bất cứ lúc nào.</string>
+    <string name="gb2_access_accept">Tôi đồng ý; mở cài đặt</string>
+    <string name="gb2_access_service_description">Nút điều khiển hỗ trợ nổi tùy chọn: Quay lại, Màn hình chính và Thông báo.</string>
+    <string name="common_back">Quay lại</string>
+    <string name="gb2_assist_home">Trang chủ</string>
+    <string name="gb2_assist_notifications">Thông báo</string>
+    <string name="vpn_error_permission_required">Cần quyền VPN. Hãy cấp quyền từ Cài đặt.</string>
+    <string name="vpn_error_other_vpn">Một VPN khác đang hoạt động. Hãy tắt VPN đó trước khi dùng Shield.</string>
+    <string name="vpn_error_establish_failed">Android đã từ chối thiết lập đường hầm tường lửa.</string>
+    <string name="vpn_error_generic">Không thể khởi động tường lửa.</string>
+</resources>

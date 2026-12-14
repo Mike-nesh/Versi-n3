@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_collection_empty">Koleksi Anda dimulai di sini</string>
+    <string name="screen_no_matches">Tidak ada hasil cocok</string>
+    <string name="screen_collection_hint">Tambahkan game terpasang Anda untuk menemukannya di satu tempat.</string>
+    <string name="screen_search_hint">Coba nama lain atau tambahkan game secara manual.</string>
+    <string name="screen_added_manually">Ditambahkan oleh Anda</string>
+    <string name="screen_installed_game">Game terpasang</string>
+    <string name="screen_battery_temp_short">Suhu baterai</string>
+    <string name="screen_free_ram">RAM bebas</string>
+    <string name="screen_no_reading">Tidak ada pembacaan</string>
+    <string name="screen_granted">Diberikan</string>
+    <string name="screen_not_granted">Tidak diberikan</string>
+    <string name="screen_attention_needed">Perlu perhatian Anda</string>
+    <string name="screen_review_permission">Tinjau izin</string>
+    <string name="screen_open_settings">Buka pengaturan</string>
+    <string name="screen_requires_root">Memerlukan Root</string>
+    <string name="screen_requires_verified_shell_or_root">Memerlukan ADB Shell terverifikasi atau Root</string>
+    <string name="screen_requires_game">Memerlukan game terpilih</string>
+    <string name="screen_top_left">Kiri atas</string>
+    <string name="screen_top_right">Kanan atas</string>
+    <string name="screen_bottom_left">Kiri bawah</string>
+    <string name="screen_bottom_right">Kanan bawah</string>
+    <string name="screen_vip_active">VIP aktif</string>
+    <string name="screen_no_active_time">Tidak ada waktu aktif</string>
+    <string name="screen_preparing_ad">Menyiapkan iklan…</string>
+    <string name="screen_hide_options">Sembunyikan opsi</string>
+    <string name="screen_manage_preferences">Kelola preferensi</string>
+    <string name="screen_no_changes">Tanpa perubahan</string>
+    <string name="screen_game_fps">FPS game</string>
+    <string name="screen_original_resolution">Resolusi asli</string>
+    <string name="screen_selected">Dipilih</string>
+    <string name="screen_use_profile">Gunakan profil ini</string>
+    <string name="screen_floating_monitor">Pemantau mengambang</string>
+    <string name="screen_readings_while_playing">Lihat pembacaan saat Anda bermain.</string>
+    <string name="screen_permission_granted">Izin diberikan</string>
+    <string name="screen_overlay_permission_needed">Memerlukan izin overlay</string>
+    <string name="screen_requires_vip">Memerlukan VIP</string>
+</resources>

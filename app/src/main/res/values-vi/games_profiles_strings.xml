@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="games_never_optimize">Không bao giờ tối ưu hóa</string>
+    <string name="games_never_optimize_hint">Mở trò chơi này nguyên trạng, không thay đổi cài đặt hệ thống.</string>
+    <string name="games_profile">Hồ sơ trò chơi</string>
+    <string name="games_launched_plain">Trò chơi đã mở không tối ưu hóa vì đang bật Không bao giờ tối ưu hóa.</string>
+    <string name="games_never_optimize_failed">Không thể lưu tùy chọn Không bao giờ tối ưu hóa.</string>
+    <string name="games_open_game">Mở trò chơi</string>
+    <string name="games_open_failed">Không thể mở %1$s. Ứng dụng có thể đã bị gỡ cài đặt hoặc không có trình khởi chạy.</string>
+    <string name="games_in_foreground">Ở nền trước</string>
+    <string name="games_delete_profile">Xóa hồ sơ</string>
+    <string name="games_delete_profile_title">Xóa hồ sơ này?</string>
+    <string name="games_delete_profile_message">Các cài đặt đã lưu của %1$s sẽ bị xóa và trò chơi quay về giá trị mặc định. Hồ sơ sẽ được tạo lại vào lần tiếp theo bạn mở trò chơi. Lựa chọn «Không bao giờ tối ưu hóa» không thay đổi.</string>
+    <string name="games_delete_profile_confirm">Xóa</string>
+    <string name="games_delete_profile_busy">%1$s đang có phiên hoạt động hoặc đang kết thúc. Hãy kết thúc phiên trước khi xóa hồ sơ.</string>
+    <string name="games_profile_deleted">Đã xóa hồ sơ của %1$s.</string>
+    <string name="games_delete_profile_failed">Không thể xóa hồ sơ của %1$s.</string>
+    <string name="home_optimize_never">Trò chơi này đang đặt là Không bao giờ tối ưu hóa. Hãy tắt trong mục Trò chơi để tối ưu hóa.</string>
+    <string name="profiles_default_title">Hồ sơ mặc định</string>
+    <string name="profiles_default_notice">Chưa chọn trò chơi nào. Các giá trị này là mẫu cho trò chơi mới.</string>
+    <string name="profiles_change_game">Chọn trò chơi khác</string>
+    <string name="profiles_enable_shell">Kết nối ADB để bật tùy chọn này.</string>
+    <string name="profiles_enable_root">Tùy chọn này cần quyền Root trên điện thoại này.</string>
+    <string name="profiles_enable_unverified">Không thể xác minh tùy chọn này trên điện thoại này.</string>
+    <string name="profiles_enable_none">Tùy chọn này không khả dụng trên điện thoại này.</string>
+    <string name="profiles_network_title">Mạng và tường lửa</string>
+    <string name="profiles_network_hint">Chặn truy cập mạng theo từng trò chơi được quản lý trong màn hình Tường lửa / VPN, không nằm trong hồ sơ trò chơi.</string>
+</resources>

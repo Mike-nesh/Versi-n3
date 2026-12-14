@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_overlay_title">अन्य ऐप्स के ऊपर प्रदर्शित करें</string>
+    <string name="permission_overlay_description">केवल फ़्लोटिंग निगरानी ओवरले के लिए आवश्यक। आपकी कार्रवाई के बिना कभी सक्षम नहीं होता।</string>
+    <string name="permission_usage_access_title">उपयोग पहुंच</string>
+    <string name="permission_usage_access_description">केवल यह पता लगाने के लिए आवश्यक कि अग्रभूमि में कौन-सा गेम है।</string>
+    <string name="permission_dnd_title">Do Not Disturb पहुंच</string>
+    <string name="permission_dnd_description">केवल तभी आवश्यक जब आप सत्र के दौरान Do Not Disturb सक्षम करना चुनें।</string>
+    <string name="overlay_notification_title">फ़्लोटिंग मॉनिटर सक्रिय</string>
+    <string name="overlay_notification_text">सत्र मॉनिटर सक्रिय। मीट्रिक उपलब्ध अनुमतियों और स्रोतों पर निर्भर करते हैं।</string>
+    <string name="overlay_notification_stop">रोकें</string>
+    <string name="overlay_notification_channel_name">फ़्लोटिंग मॉनिटर</string>
+    <string name="overlay_notification_channel_description">स्थायी प्रदर्शन मॉनिटर सूचना।</string>
+    <string name="controls_activate">सक्रिय करें</string>
+    <string name="controls_failed">विफल</string>
+    <string name="controls_requirement">आवश्यकता</string>
+    <string name="controls_working">कार्य प्रगति पर…</string>
+    <string name="controls_unlock_vip_ad">विज्ञापन देखकर VIP अनलॉक करें</string>
+    <string name="screen_watch_ad_hour">विज्ञापन देखें (+ VIP समय)</string>
+    <string name="permission_battery_opt_title">असीमित बैटरी / सक्रिय रखें</string>
+    <string name="permission_battery_opt_description">गेमप्ले के दौरान MIUI/HyperOS, OneUI, ColorOS या EMUI को स्थानीय VPN फ़ायरवॉल या वायरलेस ADB सत्र बंद करने से रोकता है।</string>
+    <string name="diag_oem_keepalive_hint">सख्त बैटरी प्रबंधक (MIUI/HyperOS, OneUI, ColorOS, EMUI) गेम के बीच स्थानीय VPN फ़ायरवॉल या ADB सत्र बंद कर सकते हैं। Game Booster को बैटरी ऑप्टिमाइज़ेशन से छूट दें।</string>
+    <string name="diag_battery_opt_action">असीमित बैटरी की अनुमति दें</string>
+    <string name="diag_battery_opt_exempt">असीमित</string>
+</resources>

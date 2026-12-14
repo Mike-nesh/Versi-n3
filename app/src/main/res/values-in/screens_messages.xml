@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screens_message_privacy_options_reviewed_to_request_ads_again_choose_en_11" formatted="false">Opsi privasi telah ditinjau. Untuk meminta iklan lagi, pilih Aktifkan iklan sukarela.</string>
+    <string name="screens_message_could_not_save_preferences_1_s_12">Tidak dapat menyimpan preferensi: %1$s</string>
+    <string name="screens_message_voluntary_ads_enabled_complete_the_privacy_form_when_re_13" formatted="false">Iklan sukarela diaktifkan. Lengkapi formulir privasi saat meminta iklan berikutnya.</string>
+    <string name="screens_message_could_not_enable_ads_1_s_14">Tidak dapat mengaktifkan iklan: %1$s</string>
+    <string name="screens_message_ads_disabled_and_preference_saved_15" formatted="false">Iklan dinonaktifkan dan preferensi disimpan.</string>
+    <string name="screens_message_ads_disabled_for_this_session_could_not_save_the_prefer_16">Iklan dinonaktifkan untuk sesi ini. Tidak dapat menyimpan preferensi: %1$s</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Memeriksa hadiah dan meminta iklan…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS pribadi aktif</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Tidak dapat menyelesaikan permintaan. Ketuk Segarkan untuk memeriksa hadiah yang tertunda.</string>
+</resources>

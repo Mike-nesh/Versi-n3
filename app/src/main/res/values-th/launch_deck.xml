@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">ล็อบบี้เกม</string>
+    <string name="deck_pick">เลือกเกมจากคลังของคุณเพื่อเตรียมตั้งค่าเซสชัน</string>
+    <string name="deck_ready">ปรับแต่งการตั้งค่าเซสชัน แล้วเปิดเกมของคุณ</string>
+</resources>

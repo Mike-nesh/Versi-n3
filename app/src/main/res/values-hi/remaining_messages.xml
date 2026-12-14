@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">बूस्टर निष्क्रिय। कोई सक्रिय सत्र नहीं।</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">गेम सत्र शुरू हुआ।</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">गेम सत्र समाप्त हुआ।</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [गंभीर गर्मी]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [गंभीर मेमोरी]"</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">अटके सेंसर का मूल्यांकन करने के लिए बहुत कम नमूने (%1$s)। कम से कम %2$s आवश्यक हैं।</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">बैटरी तापमान (%1$s °C) संभावित भौतिक सीमा से बाहर है।</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">थर्मल हेडरूम (%1$s) संभावित सीमा से बाहर है।</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"सेंसर %1$s, %2$s s तक स्थिर रहा जबकि %3$s बदला। "</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">संभावित अटका सेंसर या अवरुद्ध रीडिंग।</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"सेंसर %1$s, %2$s s तक स्थिर रहा, "</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">लेकिन अन्य स्रोत सहमत हैं। रीडिंग स्थिर हो सकती है।</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"थर्मल हेडरूम (%1$s) सीमा के करीब है, लेकिन आधिकारिक थर्मल स्थिति "</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">%1$s (कोई नहीं या हल्की) है। सिस्टम सभी थ्रॉटलिंग रिपोर्ट नहीं कर सकता।</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s। ऐप UID लेखन पहुंच: CPU=%2$s, ZRAM=%3$s। "</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">प्रत्येक प्रक्रिया के अनुसार OEM प्रतिबंध और Root अनुमतियाँ जांची जाती हैं।</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s। "</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">विशेषाधिकार प्राप्त लेखन अनुमतियाँ असत्यापित हैं। स्थानीय जांच केवल ऐप UID का वर्णन करती है।</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">असमर्थित या सेवानिवृत्त कमांड: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">कोई विशेषाधिकार प्राप्त चैनल चयनित या पंजीकृत नहीं है।</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">मूल Root चैनल आवश्यक है।</string>
+    <string name="remaining_message_could_not_read_1_s_51">%1$s पढ़ा नहीं जा सका</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">स्नैपशॉट दर्ज नहीं किया गया है</string>
+    <string name="remaining_message_could_not_write_1_s_53">%1$s लिखा नहीं जा सका</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">। Android ने चयनित चैनल की अनुमति अस्वीकार कर दी। ऐप उसी चैनल पर बना रहता है।</string>
+    <string name="remaining_message_normal_operation_1_s_60">सामान्य प्रक्रिया #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">सामान्य मोड</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">इस प्रक्रिया के लिए कोई निष्पादक उपलब्ध नहीं है।</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">गेम पृष्ठभूमि में है</string>
+    <string name="remaining_message_session_ended_64" formatted="false">सत्र समाप्त हुआ</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">Play Integrity प्रोजेक्ट संख्या अनुपस्थित है।</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity ने उत्तर नहीं दिया।</string>
+    <string name="surface_monitor_root_denied" formatted="false">SurfaceFlinger का Root पठन अस्वीकृत किया गया।</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell कनेक्ट नहीं है।</string>
+    <string name="surface_monitor_adb_denied">SurfaceFlinger का ADB पठन अस्वीकृत: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">चयनित चैनल SurfaceFlinger को माप नहीं सकता।</string>
+</resources>

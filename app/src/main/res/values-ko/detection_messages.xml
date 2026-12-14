@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">이 설정을 적용하려면 직접 Root 권한을 선택하세요.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">이 명령은 허용된 카탈로그 범위를 벗어납니다.</string>
+    <string name="detection_message_current_profile_14" formatted="false">현재 프로필</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">현재 프로필에만 접근할 수 있습니다. 직장 프로필, 듀얼 앱, 비공개 공간 및 다른 사용자는 시스템 또는 엔터프라이즈 관리 권한이 필요합니다.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager를 사용할 수 없습니다.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">활동을 읽을 수 없습니다.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">시스템이 사용 이벤트를 반환하지 않았습니다.</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">포그라운드 앱을 확인하지 못했습니다. 이벤트가 누락되었거나 여러 활동 또는 인스턴스를 구분할 수 없습니다.</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager를 사용할 수 없습니다.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">활성 네트워크가 없거나 VPN 충돌이 발생했습니다.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">NetworkCapabilities를 읽을 수 없습니다.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">기본 네트워크에서 VPN이 감지되지 않았습니다.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"기본 네트워크에서 VPN이 활성화되어 있습니다. "</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"타사 VPN이 개인 DNS, 핑 및 지연 시간에 영향을 줄 수 있습니다. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">네트워크 변경 여부는 사용자가 결정합니다.</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">게임 서피스를 찾지 못했습니다.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">타임스탬프 없음</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">불완전한 버퍼</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ADB uid=2000 터널이 연결되지 않았습니다. ADB를 페어링하고 준비 상태를 기다리세요.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ADB 터널이 유형화된 실행을 지원하지 않습니다. 다시 연결하세요.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ADB 터널이 지정된 시간 내에 응답하지 않았습니다.</string>
+    <string name="detection_adb_tunnel_unavailable">ADB 터널을 사용할 수 없음: %1$s: %2$s</string>
+    <string name="detection_adb_tunnel_no_detail" formatted="false">세부 정보 없음</string>
+    <string name="detection_auth_root_verified" formatted="false">최근 UID 0으로 Root가 확인되었습니다. 작업마다 권한이 다시 검증됩니다.</string>
+    <string name="detection_auth_shell_legacy_ready">기존 RSA ADB 및 유형화된 터널 활성; 포트 %1$d에서 shell UID 2000. 외부 TCP/IP 활성화됨.</string>
+    <string name="detection_auth_shell_tls_ready">포트 %1$d에서 shell UID 2000으로 ADB TLS 및 유형화된 터널 활성. 실행 시 재확인됩니다.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root가 승인되지 않았거나 사용할 수 없습니다. 안전한 일반 모드.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS 또는 유형화된 터널이 작동하지 않습니다. 안전한 일반 모드.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">기존 ADB 또는 유형화된 터널이 작동하지 않습니다. 안전한 일반 모드.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">확인된 권한 채널이 없습니다. 일반 모드(특수 권한 없음).</string>
+    <string name="detection_auth_normal_selected" formatted="false">일반 모드가 선택되었습니다.</string>
+    <string name="detection_auth_unverified" formatted="false">확인된 권한 채널이 없습니다.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">선택한 채널을 사용할 수 없습니다. ADB Shell을 확인하거나 Root를 선택하세요.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS가 연결되지 않았습니다.</string>
+</resources>

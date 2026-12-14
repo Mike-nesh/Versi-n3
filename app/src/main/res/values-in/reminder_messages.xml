@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_message_game_0" formatted="false">Game</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Tidak ada pengingat yang diminta</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Pilih 1 hingga 240 menit, atau 0 untuk mematikan pengingat.</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Tidak dapat menyimpan pengaturan.</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Pengingat dinonaktifkan dan timer dibatalkan.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Interval disimpan. Izinkan notifikasi dan periksa pengaturan saluran untuk menerima pengingat.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">Timer berjalan setiap %1$d menit selama sesi aktif. Pengiriman notifikasi belum terverifikasi.</item>
+    </plurals>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Interval disimpan untuk sesi terpantau berikutnya. Saat ini tidak ada timer sesi yang aktif.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Pengingat istirahat</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Pengingat opsional selama sesi bermain game</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Waktunya istirahat</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Anda telah bermain satu interval lagi di %1$s. Pertimbangkan untuk beristirahat.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Notifikasi diminta. Visibilitas bergantung pada pengaturan notifikasi Android dan Jangan Ganggu.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Tidak dapat meminta pengingat: %1$s</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workspace_preferences">निगरानी और प्राथमिकताएँ</string>
+    <string name="workspace_monitoring">निगरानी</string>
+    <string name="workspace_monitoring_hint">आपके वर्तमान सत्र के माप, ओवरले और सिस्टम स्थिति।</string>
+    <string name="workspace_restore_scope">यह सत्र समाप्त करता है और सभी दर्ज सेटिंग्स बहाल करता है। व्यक्तिगत बहाली अभी उपलब्ध नहीं है। जो बदलाव बहाल नहीं हो सकते वे लंबित रहते हैं।</string>
+    <string name="workspace_run">चलाएँ</string>
+    <string name="vpn_eyebrow">नेटवर्क नियंत्रण</string>
+    <string name="vpn_title">ऐप इंटरनेट फ़ायरवॉल</string>
+    <string name="vpn_subtitle">चुने गए ऐप्स पर नियम लागू करने के लिए Android के स्थानीय VPN फ़ायरवॉल का उपयोग करें। यह किसी दूरस्थ VPN सर्वर से कनेक्ट नहीं होता और न ही आपका सार्वजनिक IP बदलता है। एक समय में केवल एक VPN सक्रिय हो सकता है।</string>
+    <string name="vpn_local_disclosure_title">स्थानीय VPN अनुमति क्या करती है</string>
+    <string name="vpn_local_disclosure_body">Gamebooster आपके नियमों के अंतर्गत आने वाले ऐप्स के पैकेट जांचने और स्थानीय अवरोधन या ट्रैफ़िक नीतियाँ लागू करने के लिए Android की VPN अनुमति का उपयोग करता है। यह सुविधा किसी दूरस्थ VPN सर्वर से कनेक्ट नहीं होती और न ही आपका सार्वजनिक IP बदलती है। VPN नियम, उपयोगकर्ता द्वारा दर्ज DNS ब्लॉक नियम और काउंटर इसी डिवाइस पर रहते हैं; Gamebooster आपका ब्राउज़िंग इतिहास या पैकेट सामग्री अपने सर्वर पर नहीं भेजता। वैकल्पिक विज्ञापन ऐप के भीतर Gamebooster द्वारा अनुरोधित किए जाते हैं; यह फ़ायरवॉल अन्य ऐप्स के ट्रैफ़िक में विज्ञापन नहीं डालता और न ही उन्हें रीडायरेक्ट करता है। आप यहाँ रद्द कर सकते हैं या बाद में ऐप या उसकी Android सूचना से फ़ायरवॉल बंद कर सकते हैं।</string>
+    <string name="vpn_local_disclosure_continue">Android अनुमति पर जारी रखें</string>
+    <string name="vpn_active_badge">फ़ायरवॉल सक्रिय</string>
+    <string name="vpn_inactive_badge">फ़ायरवॉल निष्क्रिय</string>
+    <string name="vpn_notification_body">अवरुद्ध ऐप्स: %1$d</string>
+    <string name="vpn_turn_off">VPN बंद करें</string>
+    <string name="vpn_search_apps">ऐप्स खोजें</string>
+    <string name="vpn_user_apps_tab">उपयोगकर्ता ऐप्स (%1$d)</string>
+    <string name="vpn_system_apps_tab">सिस्टम ऐप्स (%1$d)</string>
+    <string name="vpn_block_all_visible">दृश्यमान ऐप्स ब्लॉक करें</string>
+    <string name="vpn_allow_all_visible">दृश्यमान ऐप्स अनुमति दें</string>
+    <string name="vpn_select_apps_first">VPN सक्रिय करने से पहले ब्लॉक करने के लिए कम से कम एक ऐप चुनें।</string>
+    <string name="switch_state_on">चालू</string>
+    <string name="switch_state_off">बंद</string>
+</resources>

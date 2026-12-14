@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Nie wykryto blokady częstotliwości odświeżania.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Oszczędzanie baterii jest aktywne. Ekran działa z częstotliwością %1$s Hz i obsługuje do %2$s Hz.</string>
+    <string name="display_lock_battery_active">Oszczędzanie baterii jest aktywne. Niektórzy producenci ograniczają odświeżanie w tym trybie.</string>
+    <string name="display_lock_thermal">Stan termiczny systemu to %1$s (umiarkowany lub wyższy). Android lub producent może obniżyć odświeżanie, aby schłodzić urządzenie.</string>
+    <string name="display_lock_peak">Settings.System.%1$s wynosi %2$s Hz, poniżej maksimum ekranu (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s wynosi %2$s Hz, powyżej najniższej obsługiwanej częstotliwości odświeżania (%3$s Hz).</string>
+    <string name="display_lock_oem">Znaleziono ustawienie %1$s %2$s = %3$s. Jego znaczenie zależy od producenta. Bieżąca wartość to %4$s Hz, a maksymalna %5$s Hz.</string>
+    <string name="display_lock_variable">Ekran może obsługiwać zmienną częstotliwość odświeżania, więc może to być normalne zachowanie.</string>
+    <string name="display_lock_adaptive">Może to być normalne, gdy treść nie wymaga wyższej liczby klatek na sekundę.</string>
+    <string name="display_lock_below">Bieżąca częstotliwość (%1$s Hz) jest niższa niż obsługiwane maksimum (%2$s Hz). %3$s</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="models_message_competitive_focus_29" formatted="false">竞技专注</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">静音弹出通知，同时允许重要联系人和闹钟响铃。</string>
+    <string name="models_message_alarms_only_31" formatted="false">仅限闹钟</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">静音来电和聊天通知，仅允许系统闹钟。</string>
+    <string name="models_message_streamer_mode_33" formatted="false">主播模式</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">静音通知以防隐私横幅出现在直播画面中。</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">请在“权限”页授予勿扰访问权限。</string>
+    <string name="models_message_interruption_protection_active_1_s_36">防打扰保护已激活 (%1$s)。</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">当前允许通知 (%1$s)。</string>
+    <string name="models_message_unavailable_53" formatted="false">不可用</string>
+    <string name="models_message_unspecified_61" formatted="false">未指定</string>
+    <string name="models_message_private_dns_off_62" formatted="false">私人 DNS 已关闭。</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">机会性私人 DNS（自动 DoT）。</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">私人 DNS 已激活，主机名为 %1$s。</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">私人 DNS 模式未知（无法读取）。</string>
+    <string name="models_message_no_throttling_66" formatted="false">无温控降频</string>
+    <string name="models_message_light_67" formatted="false">轻度</string>
+    <string name="models_message_moderate_68" formatted="false">中度</string>
+    <string name="models_message_severe_69" formatted="false">重度</string>
+    <string name="models_message_critical_70" formatted="false">严重</string>
+    <string name="models_message_emergency_71" formatted="false">紧急</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">即将关机</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">传感器卡死或报告异常数值。温控读数不可靠。</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">系统报告温控状态为 %1$s。降频机制正在生效。</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">温控余量 (%1$s) 接近重度降频阈值 (1.00)。</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">系统报告轻度温控降频。</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">温控余量 %1$s：设备已发热，但系统尚未报告降频。</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">温控余量充足，未报告任何降频。</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">此设备上无法通过公开 API 获取温控余量和温控状态。</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phase3_filter_activated">Aktywowano</string>
+    <string name="phase3_restore_all_button">Przywróć wszystko</string>
+    <string name="phase3_n2_title">Ukryj powiadomienia z innych aplikacji</string>
+    <string name="phase3_n5_title">Ograniczona jasność podczas gry</string>
+    <string name="phase3_n6_title">Utrzymuj aktywność GameBooster</string>
+    <string name="phase3_n7_title">Bez wibracji i dźwięków dotyku</string>
+    <string name="phase3_reason_notification_listener">Wymaga dostępu do powiadomień, aby filtrować inne aplikacje.</string>
+    <string name="phase3_notification_irreversible_warning">Posiadając dostęp do powiadomień, GameBooster może zamykać nowe powiadomienia innych aplikacji podczas aktywnej sesji gry. Wcześniej odrzuconych powiadomień nie można przywrócić. Wyłączenie tej opcji zatrzymuje tylko przyszłe odrzucenia. Kontynuować?</string>
+    <string name="phase3_reason_write_settings">Wymaga uprawnienia Modyfikowanie ustawień systemowych.</string>
+    <string name="phase3_reason_battery_opt">Wymaga wyłączenia optymalizacji baterii.</string>
+</resources>

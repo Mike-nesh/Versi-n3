@@ -1,0 +1,12 @@
+<resources>
+    <string name="probe_title">Detección de capacidades de red</string>
+    <string name="probe_none">Ninguna configurada</string>
+    <string name="probe_observed">Observado</string>
+    <string name="probe_authorization">UID de ADB Shell: %1$s. Root comprobado: %2$s. UID de Root: %3$s. Ruta de su: %4$s</string>
+    <string name="probe_network_scope">Observaciones de solo lectura del usuario y canal seleccionados. La ayuda y versión de un comando no acreditan permiso para modificar el firewall. Android puede ocultar las VPN de otros usuarios.</string>
+    <string name="probe_vpn">VPN visible: %1$s. UID del propietario: %2$s</string>
+    <string name="probe_lockdown">VPN siempre activa: %1$s. Bloqueo sin VPN: %2$s</string>
+    <string name="probe_dns">DNS privado activo: %1$s. Hostname: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Datos móviles: %2$s</string>
+    <string name="probe_packages">Enumeración de paquetes: %1$s. Total: %2$s. Paquetes del sistema: %3$s</string>
+</resources>

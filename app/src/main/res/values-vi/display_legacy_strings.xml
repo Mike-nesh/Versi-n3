@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Không phát hiện khóa tần số quét.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Chế độ tiết kiệm pin đang bật. Màn hình đang chạy ở %1$s Hz và hỗ trợ tối đa %2$s Hz.</string>
+    <string name="display_lock_battery_active">Chế độ tiết kiệm pin đang bật. Một số nhà sản xuất giới hạn tần số quét trong chế độ này.</string>
+    <string name="display_lock_thermal">Trạng thái nhiệt hệ thống là %1$s (trung bình trở lên). Android hoặc nhà sản xuất có thể giảm tần số quét để làm mát thiết bị.</string>
+    <string name="display_lock_peak">Settings.System.%1$s là %2$s Hz, thấp hơn mức tối đa của màn hình (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s là %2$s Hz, cao hơn mức tần số quét thấp nhất được hỗ trợ (%3$s Hz).</string>
+    <string name="display_lock_oem">Tìm thấy cài đặt %1$s %2$s = %3$s. Ý nghĩa phụ thuộc vào nhà sản xuất. Tần số hiện tại là %4$s Hz và tối đa là %5$s Hz.</string>
+    <string name="display_lock_variable">Màn hình có thể hỗ trợ tần số quét biến thiên, nên đây có thể là trạng thái bình thường.</string>
+    <string name="display_lock_adaptive">Điều này có thể bình thường khi nội dung không yêu cầu tốc độ khung hình cao hơn.</string>
+    <string name="display_lock_below">Tần số hiện tại (%1$s Hz) thấp hơn mức tối đa được hỗ trợ (%2$s Hz). %3$s</string>
+</resources>

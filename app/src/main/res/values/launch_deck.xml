@@ -1,0 +1,5 @@
+<resources>
+    <string name="deck_title">Game lobby</string>
+    <string name="deck_pick">Choose a game from your library to set up your session.</string>
+    <string name="deck_ready">Adjust your session settings, then launch your game.</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0">Tidak ditemukan aplikasi terpasang yang dapat dijalankan untuk paket tersebut.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">Game / Aplikasi \'%1$s\' ditambahkan secara manual ke pustaka Anda.</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">Aplikasi \'%1$s\' dihapus dari daftar manual.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3">Berikan Akses Penggunaan di Izin untuk memulai sesi yang dapat dipulihkan.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4">Game tidak lagi terpasang atau tidak dapat dibuka.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5">Game dibuka. Tinjau pengaturan terkonfirmasi di Beranda.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6">Tidak dapat membuka game; pemulihan sesi telah dicoba.</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7">Sesi berakhir. Periksa pemulihan di Beranda jika masih ada pengaturan tertunda.</string>
+    <string name="library_message_scanning_game_library_8">Memindai pustaka game…</string>
+    <string name="library_message_categorized_as_game_9">DIKATEGORIKAN SEBAGAI GAME</string>
+    <string name="library_message_added_manually_10">DITAMBAHKAN MANUAL</string>
+    <string name="library_message_hidden_app_11">APLIKASI TERSEMBUNYI</string>
+    <string name="library_message_hidden_package_12">PAKET TERSEMBUNYI</string>
+    <plurals name="library_games_ready">
+        <item quantity="other">%1$d game siap di pustaka.</item>
+    </plurals>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">Profil diatur ulang. Salinan pemulihan disimpan: %1$s</string>
+    <string name="library_message_could_not_recover_the_file_15">Tidak dapat memulihkan berkas.</string>
+    <string name="library_message_competitive_preferences_saved_system_settings_will_be_a_17">Preferensi kompetitif disimpan; pengaturan sistem akan diterapkan saat memulai %1$s.</string>
+    <string name="library_message_battery_saving_preferences_saved_system_settings_will_b_19">Preferensi hemat baterai disimpan; pengaturan sistem akan diterapkan saat memulai %1$s.</string>
+    <string name="library_message_profile_1_s_selected_22">Profil \'%1$s\' dipilih.</string>
+    <string name="library_message_profile_reset_to_default_values_23">Profil diatur ulang ke nilai default.</string>
+</resources>

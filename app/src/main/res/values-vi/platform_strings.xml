@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">Đang chờ khoảng lấy mẫu dự phòng nhiệt tiếp theo.</string>
+    <string name="platform_adpf_title">ADPF cho ứng dụng này</string>
+    <string name="platform_freezer_title">Phát hiện trình đóng băng</string>
+    <string name="platform_oem_title">Phát hiện sạc và sạc nhánh OEM</string>
+    <string name="platform_scope">Khả năng nền tảng quan sát được trên kênh %1$s</string>
+    <string name="platform_game">Game Mode cho GameBooster: %1$s. Hỗ trợ cho gói khác cần kiểm tra theo từng trò chơi.</string>
+    <string name="platform_adpf">Tốc độ gợi ý ưu tiên ADPF (ns): %1$s. API này nhắm vào ứng dụng đang gọi.</string>
+    <string name="platform_thermal">Dự phòng nhiệt: %1$s. Trạng thái nhiệt: %2$s</string>
+    <string name="platform_dns_freezer">Cài đặt DNS riêng tư: %1$s. Cài đặt đóng băng ứng dụng lưu trữ đệm: %2$s</string>
+    <string name="platform_candidates">Các nút nhân và OEM ứng viên. Nút đọc được hoặc ghi được không chứng minh hỗ trợ sạc nhánh hay ủy quyền thay đổi.</string>
+    <string name="platform_node">%1$s — %2$s. Giá trị đọc: %3$s. Quyền ghi được báo cáo: %4$s</string>
+    <string name="platform_root">Trình triển khai Root: %1$s. Bằng chứng phiên bản: %2$s</string>
+    <string name="compat_gate_title">Kiểm tra tương thích</string>
+    <string name="compat_gate_unknown">Không thể xác minh thao tác hoặc khả năng của thiết bị.</string>
+    <string name="compat_gate_channel">Kênh đã chọn không khả dụng hoặc UID đã thay đổi. Hãy ủy quyền lại.</string>
+    <string name="compat_gate_permission">Cấp quyền bắt buộc cho tính năng này trước khi áp dụng.</string>
+    <string name="compat_gate_selection">Giá trị được yêu cầu không được thiết bị này công bố hỗ trợ.</string>
+</resources>

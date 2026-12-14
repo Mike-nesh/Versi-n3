@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">無法使用勿擾模式。</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">請在「權限」畫面中授予勿擾存取權限。</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster：專注模式（僅限鬧鐘）</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster：遊戲工作階段</string>
+    <string name="access_message_gaming_session_16" formatted="false">遊戲工作階段</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">工作階段勿擾規則已啟用並驗證完成。工作階段結束後將自動還原。</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">無法驗證勿擾規則。復原作業正在等待處理。</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">沒有等待復原的工作階段規則。</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager 無法使用。</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">請授予勿擾存取權限以移除待處理規則。</string>
+    <string name="access_message_session_ended_22" formatted="false">工作階段已結束</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">已移除工作階段規則，其他規則均已保留。</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">勿擾模式復原待處理。</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">此遊戲未安裝或無法開啟。</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">開啟下一個工作階段前，請先還原待處理的設定。</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android 未允許啟動工作階段服務。</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">復原待處理：%1$s。記錄已保留。</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">正在等待作業完成並還原設定…</string>
+    <string name="access_message_recovery_pending_1_s_39">復原待處理。%1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">停止作業待處理。等待或還原期間已逾時。記錄已保留，請再試一次。</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">復原待處理：%1$s。相關記錄已保留。</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">零打擾或暫時 VPN 的還原仍在擱置中。</string>
+</resources>

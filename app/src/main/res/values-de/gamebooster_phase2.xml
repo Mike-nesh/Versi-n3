@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Maximal ansammelbares VIP: 24 Stunden.</string>
+    <string name="gb3_vip_watch_2h">Werbung ansehen und 2 Stunden VIP freischalten</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Eine bestätigte Belohnungswerbung fügt 2 Stunden VIP hinzu. Limit: %1$d Werbungen pro Tag und 24 Stunden Guthaben. Der Server muss die Belohnung bestätigen.</string>
+    <string name="gb3_vip_active_message">VIP aktiv. Jede bestätigte Werbung fügt 2 Stunden hinzu, bis maximal 24 Stunden Guthaben.</string>
+    <string name="gb3_vip_inactive_message">Sieh dir freiwillig eine Werbung an, um nach Serverbestätigung 2 Stunden VIP freizuschalten.</string>
+    <string name="gb3_vip_expired_label">VIP abgelaufen</string>
+    <string name="gb3_vip_expired_message">Die VIP-Zeit ist abgelaufen. Kein aktives Guthaben vorhanden.</string>
+    <string name="gb3_vip_cap_reached">Nicht genug Platz für volle 2 Stunden Belohnung. Maximales Guthaben: 24 Stunden.</string>
+    <string name="gb3_vip_reward_confirmed">Belohnung bestätigt: 2 Stunden VIP gutgeschrieben.</string>
+    <string name="gb3_vip_ad_closed_without_reward">Die Werbung wurde vor Erhalt der Belohnung geschlossen. Es wurde keine VIP-Zeit hinzugefügt.</string>
+    <string name="gb3_focus_title">Keine Unterbrechungen</string>
+    <string name="gb3_focus_subtitle">Aktiviert „Bitte nicht stören“ während des Spiels; erfordert die Android-Berechtigung.</string>
+    <string name="gb3_shield_title">Automatischer Spielschutz (VIP)</string>
+    <string name="gb3_shield_subtitle">Blockiert beim Spielstart den Netzwerkzugriff der im Schutz ausgewählten Apps. Autorisiere zuerst das VPN.</string>
+    <string name="gb3_focus_not_allowed">Keine Unterbrechungen: Erteile unter Berechtigungen den Zugriff auf „Bitte nicht stören“.</string>
+    <string name="gb3_shield_unavailable">Spielschutz: Öffne zuerst den Schutz, wähle Apps aus und autorisiere das VPN.</string>
+    <string name="gb3_shield_requested">Spielschutz: Automatische Sperre für ausgewählte Apps angefordert.</string>
+    <string name="gb3_focus_applied">Keine Unterbrechungen: „Bitte nicht stören“ aktiviert und geprüft.</string>
+    <string name="gb3_session_auto_note">Temporäre Sitzungsänderungen werden zurückgesetzt, sobald das Ende der Spielsitzung erkannt wird. Nutze bei Bedarf „Alles wiederherstellen“.</string>
+</resources>

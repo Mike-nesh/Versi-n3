@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">Kullanımdan kaldırılan ayar; yalnızca önceki anlık görüntünün kurtarılmasına izin verilir</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">Geçmiş anahtar yalnızca kurtarma için izin verilir</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">Bozuk günlük; ayarlar yazılmayacak: %1$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">Önceki ayarı önce geri yükleyin.</string>
+    <string name="transaction_message_could_not_read_1_s_4">Okunamadı: %1$s</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">Önceki durum kurtarılamıyor: %1$s</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">Ayar zaten eşleşiyor; hiçbir değişiklik yapılmadı.</string>
+    <string name="transaction_message_external_change_1_s_7">Dış değişiklik: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">Yazma onaylanmadı: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">Geri okuma farklı: %1$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">Yapılandırma okundu ve doğrulandı. Bu durum FPS artışını kanıtlamaz.</string>
+    <string name="transaction_message_recovery_pending_1_s_11">Kurtarma bekliyor: %1$s</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">Uygulama tamamlanmadı: %1$s. %2$s</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">Durum doğrulanmadı; geri alma bekliyor</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">Bozuk kurtarma kaydı; tanılama için korundu: %1$s</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">Okunamayan kayıt; korundu: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">Bozuk kayıt; kurtarma bekliyor: %1$s</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">Eksik ANGLE kaydı; elle kurtarma gerekiyor.</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE içinde dış değişiklik veya başarısız okuma.</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE yazımı başarısız oldu.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE bekliyor: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">Bilinmeyen önyükleme: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">Okuma yok: %1$s</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: dış değişiklik korunuyor.</string>
+    <string name="transaction_message_recovery_pending_1_s_24">Kurtarma bekliyor: %1$s</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">Başka bir önyüklemeye ait ayar; geçerli önyükleme korunuyor.</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: bekliyor (%2$s).</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">Geri yükleme doğrulandı.</string>
+</resources>

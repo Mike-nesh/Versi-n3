@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="deck_title">Salon de jeu</string>
+    <string name="deck_pick">Choisissez un jeu dans votre bibliothèque pour préparer votre session.</string>
+    <string name="deck_ready">Ajustez les paramètres de session, puis lancez votre jeu.</string>
+</resources>

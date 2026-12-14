@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="preset_unknown">Prasetel tidak dikenal</string>
+    <string name="outcome_not_executed">Tidak dijalankan</string>
+    <string name="outcome_applied">Diterapkan</string>
+    <string name="outcome_partial">Diterapkan sebagian</string>
+    <string name="outcome_failed">Gagal</string>
+</resources>

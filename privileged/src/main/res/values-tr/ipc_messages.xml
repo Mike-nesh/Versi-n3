@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ipc_diagnostic_0">Düğüm yok: %1$s</string>
+    <string name="ipc_diagnostic_1">Düğüm yolu reddedildi</string>
+    <string name="ipc_diagnostic_2">Düğüm okunamıyor</string>
+    <string name="ipc_diagnostic_3">Düğüme yazılamıyor</string>
+    <string name="ipc_diagnostic_4">Dizin eksik</string>
+    <string name="ipc_diagnostic_5">Dizin yolu reddedildi</string>
+    <string name="ipc_diagnostic_6">Dizin listesi sınırı aşıyor</string>
+    <string name="ipc_diagnostic_7">Değer sürücü tarafından sunulmuyor</string>
+    <string name="ipc_diagnostic_8">İstenen frekans yapılandırılan sınırı aşıyor</string>
+    <string name="ipc_diagnostic_9">Sürücü seçenekleri okunamıyor</string>
+    <string name="ipc_diagnostic_10">İşlem çıktısı sınırı aştı.</string>
+    <string name="ipc_unauthorized">Yetkisiz IPC çağrısı</string>
+    <string name="ipc_root_required">Root gerektirir</string>
+    <string name="ipc_timeout">Yürütme zaman aşımı</string>
+    <string name="ipc_failed">IPC başarısız oldu</string>
+    <string name="ipc_null_binding">Boş hizmet bağlaması</string>
+    <string name="ipc_service_died">Hizmet sonlandı</string>
+</resources>

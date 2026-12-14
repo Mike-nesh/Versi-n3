@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_message_gaming_session_0" formatted="false">Session de jeu</string>
+    <string name="service_message_preparing_session_1" formatted="false">Préparation de la session</string>
+    <string name="service_message_active_session_3" formatted="false">Session active</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">La visibilité du jeu est incertaine</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">Impossible de confirmer que le jeu est visible</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · session active</string>
+    <string name="service_message_end_and_restore_7" formatted="false">Terminer et restaurer</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android n\'a pas autorisé le démarrage du service de surveillance.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android n\'a pas autorisé le démarrage du moniteur flottant.</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">Impossible de modifier les paramètres du moniteur.</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">Impossible de demander l\'arrêt du moniteur.</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">Accordez l\'autorisation d\'afficher le moniteur par-dessus les autres applications.</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Le service de fenêtrage Android est indisponible.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android n\'a pas autorisé l\'affichage du moniteur flottant.</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">Impossible de mettre à jour la position du moniteur.</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">L\'autorisation du moniteur flottant a été révoquée.</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">Impossible de mettre à jour le moniteur. Réactivez-le. %1$s</string>
+</resources>

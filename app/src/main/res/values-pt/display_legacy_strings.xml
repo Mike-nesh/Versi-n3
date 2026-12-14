@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="display_lock_none">Nenhum bloqueio de taxa de atualização detectado.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">A economia de bateria está ativa. A tela está funcionando a %1$s Hz e suporta até %2$s Hz.</string>
+    <string name="display_lock_battery_active">A economia de bateria está ativa. Alguns fabricantes limitam a taxa de atualização nesse modo.</string>
+    <string name="display_lock_thermal">O estado térmico do sistema é %1$s (moderado ou superior). O Android ou o fabricante pode reduzir a taxa de atualização para resfriar o dispositivo.</string>
+    <string name="display_lock_peak">Settings.System.%1$s é %2$s Hz, abaixo do máximo da tela (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s é %2$s Hz, acima da menor taxa de atualização suportada (%3$s Hz).</string>
+    <string name="display_lock_oem">Encontrada a configuração %2$s = %3$s de %1$s. Seu significado depende do fabricante. A taxa atual é %4$s Hz e o máximo é %5$s Hz.</string>
+    <string name="display_lock_variable">A tela pode suportar taxas de atualização variáveis, então isso pode ser normal.</string>
+    <string name="display_lock_adaptive">Isso pode ser normal quando o conteúdo não exige uma taxa de quadros maior.</string>
+    <string name="display_lock_below">A taxa atual (%1$s Hz) está abaixo do máximo suportado (%2$s Hz). %3$s</string>
+</resources>

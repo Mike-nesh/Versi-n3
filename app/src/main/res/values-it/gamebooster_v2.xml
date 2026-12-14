@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gb2_show_advanced">Mostra impostazioni avanzate</string>
+    <string name="gb2_hide_advanced">Nascondi impostazioni avanzate</string>
+    <string name="gb2_mode_explanation">La modalità Normale non richiede canali privilegiati. ADB TLS e Root funzionano solo se autorizzati separatamente.</string>
+    <string name="gb2_permissions">Autorizzazioni facoltative</string>
+    <string name="gb2_assist_title">Controlli di accessibilità (facoltativi)</string>
+    <string name="gb2_assist_description">Pulsanti mobili Indietro, Home e Notifiche per assistenza motoria. Non migliorano gli FPS.</string>
+    <string name="gb2_access_enabled">Servizio di accessibilità attivato</string>
+    <string name="gb2_access_disabled">Servizio di accessibilità disattivato</string>
+    <string name="gb2_access_limitations">Questi controlli richiedono il tuo permesso e possono essere nascosti in qualsiasi momento. Nessuna funzione di prestazioni richiede questo accesso.</string>
+    <string name="gb2_access_review">Verifica permesso e consenso</string>
+    <string name="gb2_access_open_settings">Configura l\'accessibilità in Android</string>
+    <string name="gb2_assist_show_controls">Mostra pulsanti mobili</string>
+    <string name="gb2_access_revoke_consent">Revoca il consenso e nascondi i pulsanti</string>
+    <string name="gb2_access_disclosure_title">Consenso all\'accessibilità</string>
+    <string name="gb2_access_disclosure">GameBooster richiede l\'Accessibilità solo per mostrare pulsanti mobili di assistenza: Indietro, Home e Notifiche. Toccando un pulsante viene eseguita l\'azione Android corrispondente. L\'Accessibilità è sensibile e può consentire l\'accesso allo schermo, ma questo servizio non legge i contenuti di altre app, non registra testi né gesti e non condivide dati. Puoi rifiutare e continuare a usare GameBooster. Puoi nascondere i pulsanti qui e disattivare il permesso nelle Impostazioni Android in qualsiasi momento.</string>
+    <string name="gb2_access_accept">Accetto; apri impostazioni</string>
+    <string name="gb2_access_service_description">Controlli mobili di assistenza facoltativi: Indietro, Home e notifiche.</string>
+    <string name="common_back">Indietro</string>
+    <string name="gb2_assist_home">Inizio</string>
+    <string name="gb2_assist_notifications">Avvisi</string>
+    <string name="vpn_error_permission_required">È richiesto il permesso VPN. Concedilo da Impostazioni.</string>
+    <string name="vpn_error_other_vpn">È attiva un\'altra VPN. Disattivala prima di usare lo Scudo.</string>
+    <string name="vpn_error_establish_failed">Android ha rifiutato di avviare il tunnel del firewall.</string>
+    <string name="vpn_error_generic">Impossibile avviare il firewall.</string>
+</resources>

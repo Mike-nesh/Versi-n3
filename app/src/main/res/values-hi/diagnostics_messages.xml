@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_message_charging_38" formatted="false">चार्ज हो रहा है</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">डिस्चार्ज हो रहा है</string>
+    <string name="diagnostics_message_full_40" formatted="false">पूर्ण</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">चार्ज नहीं हो रहा</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">अज्ञात</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">अज्ञात</string>
+    <string name="diagnostics_message_unavailable_44" formatted="false">उपलब्ध नहीं</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager ने किसी डिस्प्ले मोड की रिपोर्ट नहीं की।</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"डिस्प्ले: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(अधिकतम %1$s Hz)।</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">रीफ़्रेश दर लॉक मिला: %1$s</string>
+</resources>

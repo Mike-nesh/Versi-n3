@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="platform_thermal_wait">다음 Thermal Headroom 샘플링 간격을 기다리는 중입니다.</string>
+    <string name="platform_adpf_title">이 앱의 ADPF</string>
+    <string name="platform_freezer_title">Freezer 감지</string>
+    <string name="platform_oem_title">OEM 충전 및 바이패스 감지</string>
+    <string name="platform_scope">채널 %1$s에서 관찰된 플랫폼 기능</string>
+    <string name="platform_game">GameBooster용 게임 모드: %1$s. 다른 패키지의 지원 여부는 게임별 확인이 필요합니다.</string>
+    <string name="platform_adpf">ADPF 기본 힌트 속도 (ns): %1$s. 이 API는 호출 앱을 대상으로 합니다.</string>
+    <string name="platform_thermal">Thermal headroom: %1$s. 발열 상태: %2$s</string>
+    <string name="platform_dns_freezer">개인 DNS 설정: %1$s. 캐시 앱 Freezer 설정: %2$s</string>
+    <string name="platform_candidates">커널 및 OEM 후보. 읽거나 쓸 수 있는 노드가 충전 바이패스나 변경 승인을 보장하지는 않습니다.</string>
+    <string name="platform_node">%1$s — %2$s. 읽은 값: %3$s. 보고된 쓰기 접근: %4$s</string>
+    <string name="platform_root">Root 구현체: %1$s. 버전 증거: %2$s</string>
+    <string name="compat_gate_title">호환성 확인</string>
+    <string name="compat_gate_unknown">작업 또는 기기 기능을 검증하지 못했습니다.</string>
+    <string name="compat_gate_channel">선택한 채널을 사용할 수 없거나 UID가 변경되었습니다. 다시 승인하세요.</string>
+    <string name="compat_gate_permission">적용하기 전에 이 기능에 필요한 권한을 허용하세요.</string>
+    <string name="compat_gate_selection">요청한 값이 이 기기에서 지원되지 않습니다.</string>
+</resources>

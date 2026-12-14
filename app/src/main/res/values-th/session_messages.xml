@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="session_message_no_reversible_method_is_enabled_for_this_operation_0" formatted="false">ไม่ได้เปิดใช้วิธีที่ย้อนกลับได้สำหรับการดำเนินการนี้</string>
+    <string name="session_message_confirm_the_manual_setting_warning_1" formatted="false">ยืนยันคำเตือนการตั้งค่าด้วยตนเอง</string>
+    <string name="session_message_select_a_valid_package_2" formatted="false">เลือกแพ็กเกจที่ถูกต้อง</string>
+    <string name="session_message_select_an_installed_game_to_apply_this_operation_3" formatted="false">เลือกเกมที่ติดตั้งอยู่เพื่อดำเนินการนี้</string>
+    <string name="session_message_restore_the_previous_session_before_switching_games_4" formatted="false">กู้คืนเซสชันก่อนหน้าก่อนสลับเกม</string>
+    <string name="session_message_the_session_stopped_due_to_temperature_or_battery_level_5" formatted="false">เซสชันหยุดลงเนื่องจากอุณหภูมิหรือระดับแบตเตอรี่ ตรวจสอบสถานะอุปกรณ์ก่อนดำเนินการต่อ</string>
+    <string name="session_message_select_or_authorize_shell_or_root_normal_mode_9" formatted="false">เชื่อมต่อและยืนยัน ADB Shell หรืออนุญาต Root โดยตรง โหมดปกติจะไม่แก้ไขการตั้งค่าเหล่านี้</string>
+    <string name="session_message_privileged_settings_are_not_applied_with_high_temperatu_10" formatted="false">จะไม่ปรับใช้การตั้งค่าที่มีสิทธิ์พิเศษเมื่ออุณหภูมิสูง แบตเตอรี่ 15% หรือต่ำกว่า หรือไม่สามารถอ่านค่าได้</string>
+    <string name="session_message_setting_1_s_11">การตั้งค่า #%1$s</string>
+    <string name="session_message_root_channel_12" formatted="false">ช่องทาง Root</string>
+    <string name="session_message_root_unavailable_13" formatted="false">Root ไม่พร้อมใช้งาน</string>
+    <string name="session_message_setting_1_s_14">การตั้งค่า #%1$s</string>
+    <string name="session_message_select_direct_root_to_adjust_the_kernel_17" formatted="false">เลือก Root โดยตรงเพื่อปรับแต่งเคอร์เนล</string>
+    <string name="session_message_setting_1_s_18">การตั้งค่า #%1$s</string>
+    <string name="session_message_setting_1_s_19">การตั้งค่า #%1$s</string>
+    <string name="session_message_application_or_recovery_incomplete_1_s_the_record_is_re_20">การปรับใช้หรือการกู้คืนไม่สมบูรณ์: %1$s เก็บบันทึกไว้แล้ว</string>
+    <string name="session_message_setting_1_s_21">การตั้งค่า #%1$s</string>
+    <string name="session_message_validation_or_application_22" formatted="false">การยืนยันหรือการปรับใช้</string>
+    <string name="session_message_the_setting_was_not_completed_23" formatted="false">การตั้งค่าไม่เสร็จสมบูรณ์</string>
+    <string name="session_message_setting_1_s_24">การตั้งค่า #%1$s</string>
+    <string name="session_message_application_timed_out_check_pending_recovery_before_try_25" formatted="false">หมดเวลาปรับใช้ ตรวจสอบรายการรอกู้คืนก่อนลองอีกครั้ง</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">เปิดใช้โปรไฟล์อัตโนมัติเมื่อเปิดจากแท็บเกมแล้ว</string>
+    <string name="session_message_automatic_profile_disabled_27" formatted="false">ปิดใช้โปรไฟล์อัตโนมัติแล้ว</string>
+    <string name="session_message_no_profile_is_saved_for_this_game_28" formatted="false">ยังไม่มีโปรไฟล์ที่บันทึกไว้สำหรับเกมนี้</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">ขีดจำกัด uclamp ไม่อนุญาตค่า 60%</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">การทำงาน #%1$s ไม่ได้เปิดใช้งานบนอุปกรณ์นี้</string>
+    <string name="session_message_restore_settings_31" formatted="false">กู้คืนการตั้งค่า</string>
+    <string name="session_message_restore_settings_32" formatted="false">กู้คืนการตั้งค่า</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33">กำลังรอกู้คืน ไม่สามารถรับสิทธิ์หรือกู้คืนให้เสร็จสิ้น: %1$s</string>
+    <string name="session_message_restore_the_previous_intervention_before_starting_the_c_34" formatted="false">กู้คืนการปรับแต่งก่อนหน้าก่อนเริ่มตัวควบคุม</string>
+    <string name="session_message_conservative_control_only_lowers_the_limit_with_recent_35" formatted="false">" การควบคุมแบบระมัดระวัง: จะลดขีดจำกัดเฉพาะเมื่อมีค่าล่าสุดหรืออุณหภูมิปานกลาง ไม่ได้การันตีว่าจะขจัดอาการกระตุก"</string>
+    <string name="session_message_adaptive_control_stopped_36" formatted="false">หยุดการควบคุมแบบปรับตัวแล้ว</string>
+    <string name="session_message_external_change_or_failed_read_no_overwrite_performed_37" formatted="false">มีการเปลี่ยนแปลงจากภายนอกหรืออ่านค่าล้มเหลว ไม่ได้เขียนทับ</string>
+    <string name="session_message_adaptive_control_recovery_pending_38" formatted="false">การควบคุมแบบปรับตัว: กำลังรอกู้คืน</string>
+    <string name="session_message_adaptive_limit_1_s_2_s_fps_39">ขีดจำกัดแบบปรับตัว: %1$s → %2$s FPS</string>
+    <string name="session_message_no_readable_cpu_policies_41" formatted="false">ไม่มีนโยบาย CPU ที่อ่านได้</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">คลัสเตอร์ไม่ได้ประกาศ %1$s</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">ไม่สามารถอ่านค่าความถี่ CPU สูงสุดได้</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">ไม่มีระดับความถี่ CPU ที่ตรวจสอบได้</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">ไม่สามารถระบุรอบการบูตเพื่อกู้คืนการตั้งค่า Root</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">ไม่พบนโยบาย CPU ที่เข้ากันได้</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">เคอร์เนลไม่ได้ประกาศ Governor \'%1$s\' ในคลัสเตอร์ CPU</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s ใช้ Governor \'%2$s\' กับคลัสเตอร์ที่เข้ากันได้ %3$s/%4$s แล้ว</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">ไม่สามารถระบุรอบการบูตเพื่อกู้คืนการตั้งค่า Root</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">ไม่พบนโยบาย CPU ที่เข้ากันได้</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">เคอร์เนลไม่ได้เปิดเผยระดับความถี่ที่เข้ากันได้สำหรับขีดจำกัด 85%</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s ใช้ขีดจำกัด 85%% กับคลัสเตอร์ %2$s/%3$s เพื่อพยายามลดการลดความเร็วจากความร้อน</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">ไม่สามารถยืนยันตัวตนของโหนด Adreno ได้</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">ไม่มีความถี่ GPU ที่ประกาศไว้</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">ไม่สามารถอ่านความถี่ GPU สูงสุดได้</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">ตัวควบคุมความร้อน Adreno ไม่พร้อมใช้งาน</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">ไม่สามารถระบุรอบการบูตเพื่อกู้คืนการตั้งค่า Root</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">ไม่พบโหนด devfreq ของ GPU ที่เข้ากันได้ ระบบคงตัวควบคุมเดิมไว้</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">หน้าจอไม่ได้ประกาศรองรับ %1$s Hz</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s อัตรารีเฟรชที่ร้องขอ: %2$s Hz; Android อาจปรับลดลง Hz ไม่ใช่ FPS</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">Android ไม่อนุญาตให้สอบถามโหมดเกม</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">เกมนี้ไม่ได้ประกาศโหมดที่ร้องขอ (%1$s) ในการกำหนดค่า</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">ขีดจำกัด FPS ที่ร้องขอไม่รองรับบนโปรไฟล์หรือหน้าจอนี้</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">ไม่สามารถอ่านการกำหนดค่า game_overlay สำหรับเกมนี้</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"บันทึกและยืนยันการกำหนดค่าแล้ว ผลลัพธ์จริงขึ้นอยู่กับเกมและผู้ผลิต โปรดรีสตาร์ทเกม "</string>
+    <string name="session_message_system_response_1_s_73">การตอบสนองของระบบ: %1$s</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">ระบบได้ปรับใช้โอเวอร์เลย์แล้ว</string>
+    <string name="session_message_could_not_identify_the_android_user_no_changes_are_appl_76" formatted="false">ไม่สามารถระบุผู้ใช้ Android ไม่มีการปรับใช้กับโปรไฟล์อื่น</string>
+    <string name="session_message_the_current_adapter_is_identified_only_for_poco_x6_2312_77" tools:ignore="Typos" formatted="false">อะแดปเตอร์ปัจจุบันรองรับเฉพาะ POCO X6 23122PCD1G/garnet ไม่มีการคาดเดาโหนด OEM</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">เชื่อมต่อสายชาร์จเพื่อจำกัดกระแสไฟ</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">ไม่สามารถอ่านกระแสไฟชาร์จในหน่วยไมโครแอมป์</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">ไม่ได้รับอนุญาตให้อ่านโซนความร้อน</string>
+    <string name="session_message_1_s_2_s_c_84">%1$s: %2$s °C</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">ไม่มีเซ็นเซอร์ที่อ่านได้พร้อมหน่วยที่ถูกต้อง</string>
+    <string name="session_message_accessible_zones_up_to_24_not_guaranteed_to_include_all_86" formatted="false">โซนที่เข้าถึงได้ (สูงสุด 24 โซน อาจไม่รวมทุกโซนของ OEM):\n</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">เปิดเกมเพื่ออ่านโปรเซสของเกม</string>
+    <string name="session_message_the_process_changed_or_is_unreadable_92" formatted="false">โปรเซสเปลี่ยนไปหรืออ่านค่าไม่ได้</string>
+    <string name="session_message_pid_1_s_nice_2_s_oom_score_adj_3_s_starttime_4_s_read_o_93">PID=%1$s; nice=%2$s; oom_score_adj=%3$s; starttime=%4$s อ่านอย่างเดียว</string>
+    <string name="session_message_diagnostics_1_s_94">การวินิจฉัย #%1$s</string>
+    <string name="session_message_privileged_reading_without_writes_95" formatted="false">การอ่านสิทธิ์พิเศษโดยไม่เขียนค่า</string>
+    <string name="session_message_read_persistent_journal_and_readback_97" formatted="false">อ่าน บันทึกถาวร และการอ่านตรวจสอบซ้ำ</string>
+    <string name="session_message_see_recorded_recovery_for_the_changes_made_98" formatted="false">ดูบันทึกการกู้คืนสำหรับการเปลี่ยนแปลงที่ทำไว้</string>
+    <string name="session_message_no_confirmed_change_99" formatted="false">ไม่มีการเปลี่ยนแปลงที่ยืนยันแล้ว</string>
+    <string name="session_message_setting_1_s_6">การตั้งค่า #%1$s</string>
+    <string name="session_message_vip_validation_7" formatted="false">การตรวจสอบ VIP</string>
+    <string name="session_message_active_vip_is_required_to_apply_privileged_settings_8" formatted="false">ต้องมี VIP ที่ใช้งานอยู่เพื่อใช้การตั้งค่าสิทธิ์พิเศษ</string>
+    <string name="session_adb_kernel_requires_root" formatted="false">ช่องทาง ADB (uid=2000) ไม่สามารถปรับตั้งค่าเคอร์เนลได้ โปรดเลือก Root โดยตรง</string>
+    <string name="session_adb_shell_not_verified" formatted="false">ADB Shell ยังไม่ได้รับการยืนยัน</string>
+    <string name="session_op_soc_no_big_prime" formatted="false">SoC ไม่มีคอร์ big/prime แบบอสมมาตร</string>
+    <string name="session_op_prev_mask_unreadable" formatted="false">ไม่สามารถอ่านมาสก์ CPU ก่อนหน้าได้</string>
+    <string name="session_op_app_uid_unavailable" formatted="false">ไม่พบ UID ของแอป &gt;= 10000</string>
+    <string name="session_op_android_10_wifi_low_latency" formatted="false">โหมด Wi-Fi ความหน่วงต่ำต้องใช้ Android 10 ขึ้นไป</string>
+    <string name="session_op_android_10_required" formatted="false">ต้องใช้ Android 10 ขึ้นไป</string>
+    <string name="session_op_gesture_nav_inactive" formatted="false">การนำทางด้วยท่าทางปิดอยู่ (ใช้ปุ่มนำทาง)</string>
+    <string name="session_op_play_store_unavailable" formatted="false">Google Play Store ไม่พร้อมใช้งาน</string>
+    <string name="session_adb_tls_title" formatted="false">ADB ไร้สาย TLS</string>
+    <string name="session_adb_tls_bridge_not_connected" formatted="false">บริดจ์ TLS uid=2000 ยังไม่ได้เชื่อมต่อหรือไม่ได้รับอนุญาต</string>
+    <string name="session_op_wifi_disabled_or_unsupported" formatted="false">Wi-Fi ปิดอยู่หรือไม่รองรับ</string>
+    <string name="session_op_user_app_not_installed" formatted="false">ไม่ได้ติดตั้งแอปผู้ใช้</string>
+    <string name="session_op_requires_xiaomi" formatted="false">ต้องใช้อุปกรณ์ Xiaomi/Redmi/POCO</string>
+    <string name="session_op_requires_samsung" formatted="false">ต้องใช้อุปกรณ์ Samsung One UI</string>
+    <string name="session_op_display_no_high_hz" formatted="false">หน้าจอไม่มีโหมด &gt;60 Hz</string>
+    <string name="session_op_requires_oplus" formatted="false">ต้องใช้อุปกรณ์ Realme, OnePlus หรือ OPPO</string>
+    <string name="session_op_requires_motorola" formatted="false">ต้องใช้อุปกรณ์ Motorola</string>
+    <string name="session_message_restore_needs_root">รอการกู้คืน: การตั้งค่านี้ต้องใช้ช่องทาง Root ซึ่งยังใช้งานไม่ได้ โปรดให้สิทธิ์ root แล้วปิดอีกครั้ง</string>
+    <string name="session_message_restore_needs_shell">รอการกู้คืน: การตั้งค่านี้ต้องใช้ช่องทาง Shell (ADB) ซึ่งยังไม่ได้เชื่อมต่อ โปรดเชื่อมต่อแล้วปิดอีกครั้ง</string>
+</resources>

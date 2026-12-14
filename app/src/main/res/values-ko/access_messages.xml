@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">방해 금지 모드를 사용할 수 없습니다.</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">권한 화면에서 방해 금지 접근 권한을 허용하세요.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: 집중 모드(알람만 허용)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: 게임 세션</string>
+    <string name="access_message_gaming_session_16" formatted="false">게임 세션</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">세션 방해 금지 규칙이 활성화 및 검증되었습니다. 세션이 끝나면 원래대로 복원됩니다.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">방해 금지 규칙을 검증하지 못했습니다. 복구가 대기 중입니다.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">복구 대기 중인 세션 규칙이 없습니다.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager를 사용할 수 없습니다.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">대기 중인 규칙을 제거하려면 방해 금지 접근 권한을 허용하세요.</string>
+    <string name="access_message_session_ended_22" formatted="false">세션 종료됨</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">세션 규칙을 제거했습니다. 다른 규칙은 그대로 유지되었습니다.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">방해 금지 복구 대기 중.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">게임이 설치되어 있지 않거나 열 수 없습니다.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">다른 세션을 시작하기 전에 대기 중인 설정을 복원하세요.</string>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android가 세션 서비스 시작을 허용하지 않았습니다.</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">복구 대기 중: %1$s. 기록을 유지했습니다.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">작업 완료를 기다리며 설정을 복원하는 중…</string>
+    <string name="access_message_recovery_pending_1_s_39">복구 대기 중. %1$s</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">중지 대기 중. 대기 또는 복원 중 제한 시간이 만료되었습니다. 기록을 유지했습니다. 다시 시도하세요.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">복구 대기 중: %1$s. 기록을 유지했습니다.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">방해 금지 또는 임시 VPN 복구가 아직 보류 중입니다.</string>
+</resources>

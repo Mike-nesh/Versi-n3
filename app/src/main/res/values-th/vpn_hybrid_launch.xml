@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vpn_hybrid_launch_title">VPN TCP/UDP ไฮบริด</string>
+    <string name="vpn_hybrid_launch_ready">การส่งผ่านไฮบริดในเครื่องผ่านเกณฑ์ตรวจสอบที่ตั้งไว้แล้ว โปรดเริ่มหลังอนุญาต VPN ใน Android เท่านั้น การสลับโหมดต้องหยุดอุโมงค์เดิมก่อน</string>
+    <string name="vpn_hybrid_launch_local_scope">เฉพาะในอุปกรณ์เครื่องนี้เท่านั้น: ทราฟฟิกของแอปที่เลือกจะถูกประมวลผลที่นี่และทราฟฟิกที่อนุญาตจะใช้เครือข่ายปัจจุบันของคุณ ไม่มีเซิร์ฟเวอร์ VPN ระยะไกล อุโมงค์เข้ารหัสระยะไกล หรือการเปลี่ยน IP สาธารณะ นี่คือฟีเจอร์ไฟร์วอลล์/ควบคุมทราฟฟิก ไม่ใช่ VPN ปกปิดตัวตน</string>
+    <string name="vpn_hybrid_launch_action">เริ่มโหมดไฮบริดในเครื่องที่ยืนยันแล้ว</string>
+    <string name="vpn_hybrid_stop_action">หยุด VPN ไฮบริด</string>
+    <string name="vpn_hybrid_active_badge">VPN ไฮบริดทำงานอยู่</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">ตรวจสอบอยู่: %1$d · บล็อกแล้ว: %2$d</string>
+    <string name="vpn_hybrid_prereq_rules">กำหนดค่ากฎแอปอย่างน้อย 1 รายการ (ALLOW, THROTTLE หรือ BLOCK) ก่อนเริ่ม VPN ไฮบริด</string>
+    <string name="vpn_hybrid_prereq_stop_other">หยุดอุโมงค์ VPN ที่ทำงานอยู่หรือจบเซสชันเกมก่อนสลับเป็นโหมดไฮบริด</string>
+    <string name="vpn_hybrid_stats_flows" tools:ignore="PluralsCandidate">การเชื่อมต่อสด: %1$d TCP · %2$d UDP · %3$d UID ที่จำกัดความเร็ว</string>
+    <string name="vpn_hybrid_stats_dns" tools:ignore="PluralsCandidate">DNS: %1$d แคชฮิต · %2$d โดเมนที่บล็อก</string>
+    <string name="vpn_hybrid_stats_shaping">ทราฟฟิกซ็อกเก็ตที่จำกัดโควตา: ↑ %1$s · ↓ %2$s</string>
+    <string name="vpn_hybrid_editing_locked">VPN ไฮบริดกำลังทำงาน: หยุดเซสชันไฮบริดเพื่อแก้ไขกฎรายแอป</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">บน Android 7–9 รอมบางรุ่นจำกัดการอ่าน /proc/net ต่อ UID เมื่อผสมกฎอนุญาตและบล็อก</string>
+    <string name="vpn_policy_summary_counts" tools:ignore="PluralsCandidate">บล็อก %1$d · จำกัด %2$d · อนุญาต %3$d</string>
+    <string name="vpn_hybrid_certified_badge">ผ่านการรับรอง</string>
+    <string name="vpn_hybrid_not_certified_notice">การตรวจสอบขณะทำงานไม่ผ่านบนเครือข่ายนี้ กฎจำกัดความเร็วจะปรับเป็นบล็อกหรืออนุญาตอย่างปลอดภัย</string>
+</resources>

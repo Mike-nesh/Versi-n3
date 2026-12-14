@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">Une demande de publicité est déjà en cours.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">Les publicités sont désactivées pendant un jeu.</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">Vérifiez le DNS ou les logiciels de blocage dans les paramètres du téléphone et réessayez. GameBooster ne modifie pas votre connexion pour les publicités.</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">Chargement de la publicité…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">Confirmation en attente. Appuyez sur Actualiser plus tard. Inutile de revoir la publicité.</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">Impossible de traiter la publicité. Réessayez depuis l\'écran VIP.</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">Une publicité est déjà en cours.</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">La publicité précédente est encore affichée.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">Les publicités sont désactivées pendant un jeu.</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">Aucune fenêtre active n\'est disponible pour afficher la publicité.</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">Le SDK de confidentialité n\'autorise pas encore les demandes de publicités.</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">Aucun bloc AdMob valide n\'a été configuré pour cette version.</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">Le chargement de la publicité a expiré.</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">La fenêtre, la session ou les paramètres de confidentialité ont changé pendant le chargement.</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">La récompense n\'a pas été autorisée.</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">La fenêtre ou la session de jeu a changé avant l\'affichage de la publicité.</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">La fenêtre a changé avant l\'affichage de la publicité.</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob n\'a pas pu s\'initialiser ou le consentement a changé.</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (code %2$s)</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">Impossible de charger la publicité AdMob.</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">Impossible d\'afficher la publicité.</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">Impossible de vérifier le cache VIP. Connectez-vous au réseau.</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare et Play Integrity nécessitent une configuration. Les publicités en direct sont désactivées.</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">Le service n\'a pas renvoyé d\'autorisation valide.</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">Le reçu signé est manquant.</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">Réponse d\'autorisation invalide.</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">Configurez d\'abord le service de récompenses.</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">Le service de récompenses a renvoyé une réponse invalide.</string>
+    <string name="rewards_message_vip_confirmed_in_memory_the_cache_could_not_be_saved_32" formatted="false">VIP confirmé en mémoire. Le cache n\'a pas pu être enregistré.</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">Le service a renvoyé un reçu incomplet ou mal formé. Le VIP n\'a pas été crédité.</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">L\'encodage du reçu est invalide. Le VIP n\'a pas été crédité.</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">Signature de récompense invalide.</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">La réponse de récompense ne correspond pas à cette demande.</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">La réponse de récompense a expiré.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">Une récompense est en attente. Appuyez sur Actualiser pour vérifier son état. Inutile de revoir la publicité.</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">Vous avez atteint le quota quotidien de 24 récompenses ou tentatives en attente (heure UTC).</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">Patientez une minute avant de réessayer.</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">Installez ou mettez à jour la version officielle depuis Google Play pour demander des récompenses.</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">Cet appareil ne satisfait pas à la politique d\'intégrité configurée pour les récompenses.</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">Le service de récompenses est indisponible dans cette version.</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">Impossible de confirmer la récompense pour le moment. Vérifiez votre connexion et appuyez sur Actualiser.</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">Connectez-vous à Internet pour vérifier votre solde VIP.</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">Récompense en attente de confirmation. Appuyez sur Actualiser. Inutile de revoir la publicité.</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">Impossible de vérifier le solde VIP.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">Les publicités sont désactivées pendant un jeu.</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">Impossible de joindre le service de récompenses.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">Une récompense est en attente. Appuyez sur Actualiser pour la récupérer.</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">Confirmation en attente. Rouvrez l\'écran VIP et appuyez sur Actualiser. La publicité ne sera pas relancée.</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58">Impossible de vérifier le VIP après le redémarrage. Connectez-vous à Internet pour confirmer votre solde.</string>
+</resources>
