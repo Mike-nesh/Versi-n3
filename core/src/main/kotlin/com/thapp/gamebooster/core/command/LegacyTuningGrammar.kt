@@ -21,7 +21,7 @@ internal object LegacyTuningGrammar {
             candidates += it.groupValues[2] to it.groupValues[1]
         }
         return candidates.any { (key, value) ->
-            isRoot(key) == root && validValue(key, value) && write(key, value) == command
+            isRoot(key) == root && validValue(key, value) && buildWriteCommand(key, value) == command
         }
     }
 
@@ -52,6 +52,6 @@ internal object LegacyTuningGrammar {
             command.startsWith("settings get ") -> command.substringAfterLast(' ')
             else -> return false
         }
-        return validKey(key) && !isRoot(key) && read(key) == command
+        return validKey(key) && !isRoot(key) && buildReadCommand(key) == command
     }
 }
