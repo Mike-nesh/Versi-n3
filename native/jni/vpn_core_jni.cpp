@@ -70,7 +70,7 @@ JNIEnv* environmentFor(JniTunContext& context) noexcept {
         return env;
     }
     if (state != JNI_EDETACHED ||
-        context.vm->AttachCurrentThread(reinterpret_cast<void**>(&env), nullptr) != JNI_OK) {
+        context.vm->AttachCurrentThread(&env, nullptr) != JNI_OK) {
         return nullptr;
     }
     readerEnvironment = ThreadJniEnvironment{context.vm, env, true};
