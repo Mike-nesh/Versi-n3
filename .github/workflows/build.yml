@@ -76,13 +76,36 @@ jobs:
       - name: Permiso de ejecución para gradlew
         run: chmod +x gradlew
 
+      - name: Script de Gradle con reintentos (errores 429/red de Maven)
+        run: |
+          cat > "$RUNNER_TEMP/gradle-retry.sh" <<'SCRIPT'
+          #!/usr/bin/env bash
+          set +e
+          for attempt in 1 2 3 4; do
+            ./gradlew "$@" --stacktrace --console=plain \
+              -Dorg.gradle.internal.repository.max.retries=6 \
+              -Dorg.gradle.internal.repository.initial.backoff=2000 \
+              2>&1 | tee "$RUNNER_TEMP/attempt.log"
+            status=${PIPESTATUS[0]}
+            cat "$RUNNER_TEMP/attempt.log" >> build.log
+            [ "$status" -eq 0 ] && exit 0
+            if ! grep -q -E "status code (429|50[0-9])|Could not (GET|HEAD)|Read timed out|Connection reset" "$RUNNER_TEMP/attempt.log"; then
+              exit "$status"
+            fi
+            echo "::warning::Fallo de red/Maven (intento $attempt). Reintentando en $((attempt * 30)) s..."
+            sleep $((attempt * 30))
+          done
+          exit "$status"
+          SCRIPT
+          chmod +x "$RUNNER_TEMP/gradle-retry.sh"
+
       # ---------- DEBUG (sin secretos) ----------
       - name: Compilar debug
         if: env.VARIANT == 'debug'
         env:
           # ID de prueba oficial de AdMob, solo para que el manifest se fusione en CI
           ORG_GRADLE_PROJECT_ADMOB_APPLICATION_ID: ca-app-pub-3940256099942544~3347511713
-        run: ./gradlew :app:assembleDebug --stacktrace --console=plain 2>&1 | tee build.log
+        run: bash "$RUNNER_TEMP/gradle-retry.sh" :app:assembleDebug
 
       # ---------- RELEASE (requiere secretos del repositorio) ----------
       - name: Preparar keystore de producción
@@ -105,7 +128,7 @@ jobs:
           ORG_GRADLE_PROJECT_REWARDS_API_BASE_URL: ${{ secrets.REWARDS_API_BASE_URL }}
           ORG_GRADLE_PROJECT_REWARDS_RECEIPT_PUBLIC_KEY: ${{ secrets.REWARDS_RECEIPT_PUBLIC_KEY }}
           ORG_GRADLE_PROJECT_PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER: ${{ secrets.PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER }}
-        run: ./gradlew :app:assembleRelease :app:bundleRelease --stacktrace --console=plain 2>&1 | tee build.log
+        run: bash "$RUNNER_TEMP/gradle-retry.sh" :app:assembleRelease :app:bundleRelease
 
       - name: Subir artefactos
         uses: actions/upload-artifact@v4
