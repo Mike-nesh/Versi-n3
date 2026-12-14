@@ -58,6 +58,7 @@ import com.thapp.gamebooster.ui.theme.BoosterGreen
 import com.thapp.gamebooster.ui.theme.Dimens
 import com.thapp.gamebooster.ui.theme.ModeNormalGreen
 import com.thapp.gamebooster.ui.theme.ModeRootRed
+import com.thapp.gamebooster.ui.theme.TextPrimaryDark
 import com.thapp.gamebooster.ui.theme.TextSecondary
 import java.util.concurrent.TimeUnit
 
