@@ -52,12 +52,12 @@ internal object ShellSystemAccess {
         val all = File("/sys/class/thermal").listFiles()?.asSequence()
             ?.filter { it.name.matches(Regex("thermal_zone[0-9]{1,3}")) }
             ?.sortedBy { it.name }?.take(128)?.toList() ?: emptyList()
-        return halTemperatures() + all.mapNotNull { zone ->
+        return (halTemperatures() + all.mapNotNull { zone ->
             val temp = firstLine(File(zone, "temp").path, 32)
             if (temp == null) null
             else zone.name + ":" + (firstLine(File(zone, "type").path, 64) ?: "unknown") +
                 "=" + temp
-        }.toTypedArray()
+        }).toTypedArray()
     }
 
     private fun halTemperatures(): List<String> {
