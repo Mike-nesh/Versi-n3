@@ -1,4 +1,4 @@
-use crate::ffi;
+use crate::ffi::ffi;
 use crate::qos_throttle;
 use crate::refuser;
 use std::ffi::c_void;

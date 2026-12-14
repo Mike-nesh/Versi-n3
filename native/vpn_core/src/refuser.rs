@@ -54,7 +54,7 @@ fn refuse_v4(input: &[u8], output: &mut [u8]) -> usize {
             write_ipv4_header(output, input, 40, TCP);
             write_tcp_reset(output, 20, input, ihl, total - ihl - tcp_header_bytes);
             let pseudo = checksum_sum(output, 12, 8, 0) + u64::from(TCP) + 20;
-            write16(output, 36, checksum_fold(checksum_sum(output, 20, 20, pseudo)));
+            write16(output, 36, usize::from(checksum_fold(checksum_sum(output, 20, 20, pseudo))));
             40
         }
         UDP => {
@@ -76,7 +76,7 @@ fn refuse_v4(input: &[u8], output: &mut [u8]) -> usize {
             write16(output, 22, 0);
             write32(output, 24, 0);
             output[28..28 + quote].copy_from_slice(&input[..quote]);
-            write16(output, 22, checksum_fold(checksum_sum(output, 20, 8 + quote, 0)));
+            write16(output, 22, usize::from(checksum_fold(checksum_sum(output, 20, 8 + quote, 0))));
             reply_size
         }
         _ => 0,
@@ -104,7 +104,7 @@ fn refuse_v6(input: &[u8], output: &mut [u8]) -> usize {
             write_ipv6_header(output, input, 20, TCP);
             write_tcp_reset(output, 40, input, 40, payload - tcp_header_bytes);
             let pseudo = checksum_sum(output, 8, 32, 0) + 20 + u64::from(TCP);
-            write16(output, 56, checksum_fold(checksum_sum(output, 40, 20, pseudo)));
+            write16(output, 56, usize::from(checksum_fold(checksum_sum(output, 40, 20, pseudo))));
             60
         }
         UDP => {
@@ -127,7 +127,7 @@ fn refuse_v6(input: &[u8], output: &mut [u8]) -> usize {
             write32(output, 44, 0);
             output[48..48 + quote].copy_from_slice(&input[..quote]);
             let pseudo = checksum_sum(output, 8, 32, 0) + icmp_len as u64 + u64::from(ICMPV6);
-            write16(output, 42, checksum_fold(checksum_sum(output, 40, icmp_len, pseudo)));
+            write16(output, 42, usize::from(checksum_fold(checksum_sum(output, 40, icmp_len, pseudo))));
             40 + icmp_len
         }
         _ => 0,
@@ -227,13 +227,13 @@ fn dns_nxdomain_v4(input: &[u8], ihl: usize, total: usize, output: &mut [u8]) ->
     }
     write_ipv4_header(output, input, reply_len, UDP);
     write16(output, 20, 53);
-    write16(output, 22, read16(input, ihl));
+    write16(output, 22, usize::from(read16(input, ihl)));
     write16(output, 24, reply_udp_len);
     write16(output, 26, 0);
     write_dns_answer(input, dns_at, question_len, output, 28);
     let pseudo = checksum_sum(output, 12, 8, 0) + u64::from(UDP) + reply_udp_len as u64;
     let checksum = checksum_fold(checksum_sum(output, 20, reply_udp_len, pseudo));
-    write16(output, 26, if checksum == 0 { 0xffff } else { checksum });
+    write16(output, 26, if checksum == 0 { 0xffff } else { usize::from(checksum) });
     reply_len
 }
 
@@ -255,13 +255,13 @@ fn dns_nxdomain_v6(input: &[u8], payload: usize, output: &mut [u8]) -> usize {
     }
     write_ipv6_header(output, input, reply_udp_len, UDP);
     write16(output, 40, 53);
-    write16(output, 42, read16(input, 40));
+    write16(output, 42, usize::from(read16(input, 40)));
     write16(output, 44, reply_udp_len);
     write16(output, 46, 0);
     write_dns_answer(input, 48, question_len, output, 48);
     let pseudo = checksum_sum(output, 8, 32, 0) + reply_udp_len as u64 + u64::from(UDP);
     let checksum = checksum_fold(checksum_sum(output, 40, reply_udp_len, pseudo));
-    write16(output, 46, if checksum == 0 { 0xffff } else { checksum });
+    write16(output, 46, if checksum == 0 { 0xffff } else { usize::from(checksum) });
     reply_len
 }
 
@@ -278,7 +278,7 @@ fn write_ipv4_header(output: &mut [u8], input: &[u8], len: usize, proto: u8) {
         output[12 + i] = input[16 + i];
         output[16 + i] = input[12 + i];
     }
-    write16(output, 10, checksum_fold(checksum_sum(output, 0, 20, 0)));
+    write16(output, 10, usize::from(checksum_fold(checksum_sum(output, 0, 20, 0))));
 }
 
 fn write_ipv6_header(output: &mut [u8], input: &[u8], payload: usize, next: u8) {
@@ -302,8 +302,8 @@ fn write_tcp_reset(
     input_at: usize,
     payload_bytes: usize,
 ) {
-    write16(output, at, read16(input, input_at + 2));
-    write16(output, at + 2, read16(input, input_at));
+    write16(output, at, usize::from(read16(input, input_at + 2)));
+    write16(output, at + 2, usize::from(read16(input, input_at)));
     let sequence = u32::from_be_bytes([
         input[input_at + 4], input[input_at + 5], input[input_at + 6], input[input_at + 7],
     ]);
