@@ -2,87 +2,35 @@ package com.thapp.gamebooster.engines.vpn.relay
 
 import android.net.Network
 import android.net.VpnService
-import com.thapp.gamebooster.core.net.UnderlayMtuEpoch
-import java.net.DatagramSocket
-import java.net.Socket
+import android.os.ParcelFileDescriptor
+import java.util.concurrent.atomic.AtomicReference
 
+/**
+ * Mandatory Android SDK bridge for outbound socket protection and physical underlay binding.
+ * Invoked exclusively from Rust when creating a new protected socket (never per packet).
+ */
 class VerifiedUnderlaySocketBinder(
-    private val vpn: VpnService,
-    private val network: Network,
-    private val underlayEpoch: UnderlayMtuEpoch,
-    private val expectedGeneration: Long,
+    private val service: VpnService,
 ) {
-    init { require(expectedGeneration >= 0L) }
+    private val activeUnderlay = AtomicReference<Network?>(null)
 
-    @Volatile var lastTcpProtectionFailure: String? = null
-        private set
-
-    fun protectTcp(socket: Socket): Boolean {
-
-        if (socket.isClosed || socket.isConnected || !epochStillVerified()) {
-            lastTcpProtectionFailure = "precondition_or_epoch"
-            runCatching { socket.close() }
-            return false
-        }
-        return try {
-            if (!vpn.protect(socket)) {
-                lastTcpProtectionFailure = "vpn_protect_denied"
-                socket.close()
-                false
-            } else {
-                try {
-                    network.bindSocket(socket)
-                } catch (error: Exception) {
-                    lastTcpProtectionFailure =
-                        "network_bind_" + error.javaClass.simpleName
-                    throw error
-                }
-                if (epochStillVerified()) {
-                    lastTcpProtectionFailure = null
-                    true
-                } else {
-                    lastTcpProtectionFailure = "epoch_revoked_after_binding"
-                    socket.close()
-                    false
-                }
-            }
-        } catch (error: Exception) {
-            if (lastTcpProtectionFailure == null)
-                lastTcpProtectionFailure =
-                    "socket_" + error.javaClass.simpleName
-            runCatching { socket.close() }
-            false
-        }
+    fun updateUnderlayNetwork(network: Network?) {
+        activeUnderlay.set(network)
     }
 
-    fun protectUdp(socket: DatagramSocket): Boolean {
-        if (socket.isClosed || socket.isConnected || !epochStillVerified()) {
-            runCatching { socket.close() }
-            return false
-        }
-        return try {
-            if (!vpn.protect(socket)) {
-                socket.close()
-                false
-            } else {
-                network.bindSocket(socket)
-                if (epochStillVerified()) true
-                else {
-                    socket.close()
-                    false
-                }
-            }
-        } catch (_: Exception) {
-            runCatching { socket.close() }
-            false
-        }
-    }
+    fun currentUnderlayHandle(): Long? = activeUnderlay.get()?.networkHandle
 
-    private fun epochStillVerified(): Boolean {
-        val current = underlayEpoch.readUnderlayMtuState()
-        return current.validated &&
-            current.generation == expectedGeneration &&
-            current.networkHandle == network.networkHandle &&
-            current.effectiveTunMtu != null
+    fun protectAndBind(rawFd: Int): Boolean {
+        if (rawFd < 0) return false
+        if (!service.protect(rawFd)) return false
+        val network = activeUnderlay.get() ?: return true
+        return runCatching {
+            // ParcelFileDescriptor.fromFd duplicates rawFd so closing `dup` preserves Rust's fd
+            // while keeping the kernel struct sock fwmark applied by Network.bindSocket.
+            ParcelFileDescriptor.fromFd(rawFd).use { dup ->
+                network.bindSocket(dup.fileDescriptor)
+            }
+            true
+        }.getOrDefault(false)
     }
 }

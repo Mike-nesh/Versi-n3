@@ -24,7 +24,6 @@ import dagger.hilt.android.qualifiers.ApplicationContext
 import java.net.ConnectException
 import java.net.SocketTimeoutException
 import javax.inject.Inject
-import javax.net.ssl.SSLHandshakeException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -414,7 +413,6 @@ class AdbWirelessSetupViewModel @Inject constructor(
                         when (error) {
                             is ConnectException -> R.string.adb_ui_vm_connect_err_refused
                             is SocketTimeoutException -> R.string.adb_ui_vm_connect_err_timeout
-                            is SSLHandshakeException -> R.string.adb_ui_vm_connect_err_tls
                             is SecurityException -> R.string.adb_ui_vm_connect_err_security
                             else -> R.string.adb_ui_vm_connect_err_generic
                         },

@@ -1,136 +1,178 @@
 #![deny(unsafe_op_in_unsafe_fn)]
 
-mod ffi;
-mod qos_throttle;
-mod refuser;
-mod tun_loop;
+pub(crate) mod adb;
+pub(crate) mod config;
+pub(crate) mod dns_proxy;
+pub(crate) mod ipc;
+pub(crate) mod metrics;
+pub(crate) mod owner_cache;
+pub(crate) mod packet;
+pub(crate) mod persistence;
+pub(crate) mod qos_throttle;
+pub(crate) mod refuser;
+pub(crate) mod tcp_proxy;
+mod tun_engine;
+pub(crate) mod udp_relay;
 
+pub use crate::adb::c_api::{
+    gb_adb_active_generation, gb_adb_active_is_tls, gb_adb_active_port, gb_adb_bytes_free,
+    gb_adb_can_auto_reconnect, gb_adb_connect_legacy, gb_adb_connect_tls,
+    gb_adb_connection_blocker, gb_adb_deploy_daemon, gb_adb_disconnect, gb_adb_engine_destroy,
+    gb_adb_engine_open, gb_adb_exec_shell, gb_adb_has_saved_pairing, gb_adb_is_connected,
+    gb_adb_last_verified_port, gb_adb_pair, gb_adb_probe_daemon, gb_adb_verify_connection,
+    GbAdbBytes, GbAdbShellOutput,
+};
+
+pub use crate::ipc::c_api::{
+    gb_codec_extended_journal_open_base64, gb_codec_extended_journal_seal_base64,
+    gb_codec_profile_open_base64, gb_codec_profile_seal_base64, gb_codec_profile_snapshot_open,
+    gb_codec_profile_snapshot_seal, gb_codec_tuning_journal_open, gb_codec_tuning_journal_seal,
+    gb_codec_validate_tuning_transaction, gb_ipc_legacy_control, gb_ipc_probe_daemon,
+    gb_ipc_read_all_diagnostics, gb_ipc_read_diagnostics, gb_ipc_send_command,
+    gb_ipc_update_session,
+};
+
+use crate::metrics::METRICS_FIELD_COUNT;
+use crate::owner_cache::{EngineFailureCallback, ProtectSocketCallback, ResolveOwnerUidCallback};
 use std::ffi::c_void;
 
 #[no_mangle]
-pub unsafe extern "C" fn gb_vpn_refusal(
-    input: *const u8,
-    length: usize,
-    output: *mut u8,
-    capacity: usize,
-) -> usize {
-    if input.is_null() || output.is_null() || length == 0 || capacity == 0 {
-        return 0;
-    }
-    // SAFETY: the JNI wrapper validates direct-buffer addresses and capacities.
-    let input = unsafe { std::slice::from_raw_parts(input, length) };
-    // SAFETY: the JNI wrapper validates direct-buffer addresses and capacities.
-    let output = unsafe { std::slice::from_raw_parts_mut(output, capacity) };
-    refuser::refusal(input, output)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_configure(uid: i32, bytes_per_second: i32) -> bool {
-    qos_throttle::configure(uid, bytes_per_second)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_remove(uid: i32) {
-    qos_throttle::remove(uid);
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_clear() {
-    qos_throttle::clear();
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_has_limit(uid: i32) -> bool {
-    qos_throttle::has_limit(uid)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_available(uid: i32, direction: i32) -> i32 {
-    qos_throttle::available(uid, direction)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_reserve(uid: i32, direction: i32, wanted: i32) -> i32 {
-    qos_throttle::reserve(uid, direction, wanted)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_reserve_datagram(uid: i32, direction: i32, length: i32) -> bool {
-    qos_throttle::reserve_datagram(uid, direction, length)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_settle(
-    uid: i32,
-    direction: i32,
-    reserved: i32,
-    actual: i32,
-) -> bool {
-    qos_throttle::settle(uid, direction, reserved, actual)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_commit_datagram(uid: i32, direction: i32, bytes: i32) -> bool {
-    qos_throttle::commit_datagram(uid, direction, bytes)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_refund_datagram(uid: i32, direction: i32, bytes: i32) {
-    qos_throttle::refund_datagram(uid, direction, bytes);
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_suggested_window(uid: i32, maximum: i32) -> i32 {
-    qos_throttle::suggested_window(uid, maximum)
-}
-
-#[no_mangle]
-pub extern "C" fn gb_qos_stats(output: *mut u64, capacity: usize) -> bool {
-    if output.is_null() || capacity < 4 {
-        return false;
-    }
-    let snapshot = qos_throttle::stats();
-    // SAFETY: JNI supplies a four-element stack-backed output buffer.
-    let target = unsafe { std::slice::from_raw_parts_mut(output, 4) };
-    target.copy_from_slice(&snapshot);
-    true
-}
-
-pub type TunReadyCallback = extern "C" fn(*mut c_void) -> bool;
-pub type TunPacketCallback = extern "C" fn(*mut c_void, usize) -> bool;
-pub type TunFailureCallback = extern "C" fn(*mut c_void, i32);
-pub type TunFinishCallback = extern "C" fn(*mut c_void);
-
-#[no_mangle]
-pub unsafe extern "C" fn gb_tun_start(
+pub unsafe extern "C" fn gb_vpn_engine_start(
     source_fd: i32,
-    mtu: u32,
-    packet_buffer: *mut u8,
-    packet_capacity: usize,
+    mode: u8,
+    mtu: u16,
+    ipv4_ptr: *const u8,
+    ipv6_ptr: *const u8,
     context: *mut c_void,
-    ready: Option<TunReadyCallback>,
-    packet: Option<TunPacketCallback>,
-    failure: Option<TunFailureCallback>,
-    finish: Option<TunFinishCallback>,
+    protect_cb: Option<ProtectSocketCallback>,
+    resolve_uid_cb: Option<ResolveOwnerUidCallback>,
+    failure_cb: Option<EngineFailureCallback>,
 ) -> *mut c_void {
-    // SAFETY: forwarded unchanged; tun_loop validates all pointer/length arguments.
+    if ipv4_ptr.is_null() || ipv6_ptr.is_null() {
+        return std::ptr::null_mut();
+    }
+    let mut ipv4 = [0u8; 4];
+    let mut ipv6 = [0u8; 16];
+    // SAFETY: JNI validates exact 4-byte IPv4 and 16-byte IPv6 buffers before calling.
     unsafe {
-        tun_loop::start(
+        std::ptr::copy_nonoverlapping(ipv4_ptr, ipv4.as_mut_ptr(), 4);
+        std::ptr::copy_nonoverlapping(ipv6_ptr, ipv6.as_mut_ptr(), 16);
+        tun_engine::start(
             source_fd,
+            mode,
             mtu,
-            packet_buffer,
-            packet_capacity,
+            ipv4,
+            ipv6,
             context,
-            ready,
-            packet,
-            failure,
-            finish,
+            protect_cb,
+            resolve_uid_cb,
+            failure_cb,
         )
     }
 }
 
 #[no_mangle]
-pub unsafe extern "C" fn gb_tun_stop(handle: *mut c_void) {
-    // SAFETY: the handle is created and owned by gb_tun_start and stopped once by JNI.
-    unsafe { tun_loop::stop(handle) };
+pub unsafe extern "C" fn gb_vpn_engine_stop(handle: *mut c_void) {
+    // SAFETY: handle is created by gb_vpn_engine_start and stopped once by JNI.
+    unsafe { tun_engine::stop(handle) };
+}
+
+#[no_mangle]
+pub unsafe extern "C" fn gb_vpn_engine_is_running(handle: *const c_void) -> bool {
+    // SAFETY: handle lifetime is guarded by the JNI caller.
+    unsafe { tun_engine::is_running(handle) }
+}
+
+#[no_mangle]
+pub unsafe extern "C" fn gb_vpn_engine_read_metrics(
+    handle: *const c_void,
+    output: *mut u64,
+    capacity: usize,
+) -> bool {
+    if output.is_null() || capacity < METRICS_FIELD_COUNT {
+        return false;
+    }
+    // SAFETY: handle lifetime and output buffer length are validated by JNI.
+    let Some(snapshot) = (unsafe { tun_engine::read_metrics(handle) }) else {
+        return false;
+    };
+    let values = snapshot.to_array();
+    // SAFETY: output has at least METRICS_FIELD_COUNT writable u64 elements.
+    let target = unsafe { std::slice::from_raw_parts_mut(output, METRICS_FIELD_COUNT) };
+    target.copy_from_slice(&values);
+    true
+}
+
+#[no_mangle]
+pub unsafe extern "C" fn gb_vpn_engine_update_policies(
+    handle: *const c_void,
+    uids_ptr: *const i32,
+    policies_ptr: *const u8,
+    rates_ptr: *const u32,
+    count: usize,
+) -> i32 {
+    if handle.is_null() {
+        return -1;
+    }
+    if count == 0 {
+        // SAFETY: empty slices do not dereference pointers.
+        return unsafe { tun_engine::update_policies(handle, &[], &[], &[]) };
+    }
+    if uids_ptr.is_null() || policies_ptr.is_null() || rates_ptr.is_null() {
+        return -1;
+    }
+    // SAFETY: JNI pins valid arrays of length `count` for this call.
+    unsafe {
+        let uids = std::slice::from_raw_parts(uids_ptr, count);
+        let policies = std::slice::from_raw_parts(policies_ptr, count);
+        let rates = std::slice::from_raw_parts(rates_ptr, count);
+        tun_engine::update_policies(handle, uids, policies, rates)
+    }
+}
+
+#[no_mangle]
+pub unsafe extern "C" fn gb_vpn_engine_update_dns(
+    handle: *const c_void,
+    enabled: bool,
+    domains_ptr: *const u8,
+    domains_len: usize,
+) -> i32 {
+    if handle.is_null() {
+        return -1;
+    }
+    let joined = if domains_len == 0 || domains_ptr.is_null() {
+        ""
+    } else {
+        // SAFETY: JNI supplies valid UTF-8 bytes of length `domains_len`.
+        let raw = unsafe { std::slice::from_raw_parts(domains_ptr, domains_len) };
+        let Ok(text) = std::str::from_utf8(raw) else {
+            return -1;
+        };
+        text
+    };
+    // SAFETY: handle lifetime is guarded by the JNI caller.
+    unsafe { tun_engine::update_dns_filter(handle, enabled, joined) }
+}
+
+#[no_mangle]
+pub unsafe extern "C" fn gb_vpn_engine_update_underlay(
+    handle: *const c_void,
+    has_network: bool,
+    network_handle: u64,
+    observed_mtu: i32,
+    validated: bool,
+    dscp_opt_in: bool,
+) -> bool {
+    let net = if has_network && network_handle != 0 {
+        Some(network_handle)
+    } else {
+        None
+    };
+    let mtu = if (1280..=9000).contains(&observed_mtu) {
+        Some(observed_mtu as u16)
+    } else {
+        None
+    };
+    // SAFETY: handle lifetime is guarded by the JNI caller.
+    unsafe { tun_engine::update_underlay(handle, net, mtu, validated, dscp_opt_in) }
 }

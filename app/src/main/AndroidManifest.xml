@@ -166,13 +166,6 @@
             android:value="User-initiated wireless debugging pairing while Android developer settings are visible" />
     </service>
 
-    <provider
-        android:name=".infrastructure.adb_wireless.handoff.AdbShellHandoffProvider"
-        android:authorities="com.thapp.gamebooster.shell.handoff"
-        android:exported="true"
-        android:grantUriPermissions="false"
-        tools:ignore="ExportedContentProvider" />
-
     <service android:name=".privileged.ipc.TypedRootService" android:exported="false" />
 
     <service

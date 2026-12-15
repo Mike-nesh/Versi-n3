@@ -31,6 +31,7 @@ import com.thapp.gamebooster.monitor.overlay.OverlayPermissionHelper
 import com.thapp.gamebooster.monitor.overlay.OverlayService
 import com.thapp.gamebooster.session.profile.CatalogPresets
 import com.thapp.gamebooster.session.profile.GameProfileRepository
+import com.thapp.gamebooster.session.profile.GameProfileStore
 import com.thapp.gamebooster.engines.whitelist.NeverOptimizeList
 import com.thapp.gamebooster.engines.session.SessionTuningEngine
 import com.thapp.gamebooster.engines.session.TuningJournalStore
@@ -38,7 +39,6 @@ import com.thapp.gamebooster.engines.dnd.DndEngine
 import com.thapp.gamebooster.engines.recording.RecordingGuard
 import com.thapp.gamebooster.engines.dnd.DndResult
 import com.thapp.gamebooster.infrastructure.persistence.normal.NormalPreferencesStore
-import com.thapp.gamebooster.infrastructure.persistence.profile.GameProfileBinaryCodec
 import com.thapp.gamebooster.ui.profiles.ActiveProfileBus
 import com.thapp.gamebooster.ui.settings.AppearancePreferences
 
@@ -108,7 +108,7 @@ class CatalogNormalActions @Inject constructor(
                 ).maxOrNull()?.toInt() ?: FALLBACK_DISPLAY_HZ, thermal) { context.getString(R.string.preset_unknown) }
             val previousKey = previousProfileKey(pkg)
             val hadPrevious = prefsStore.getString(previousKey) != null
-            check(hadPrevious || prefsStore.putStringAndVerify(previousKey, GameProfileBinaryCodec.encode(previous))) {
+            check(hadPrevious || prefsStore.putStringAndVerify(previousKey, GameProfileStore.encodeProfileToBase64(previous))) {
                 context.getString(R.string.profiles_message_could_not_save_the_profile_1)
             }
             val result = ActiveProfileBus.saveAndSelect(profile)

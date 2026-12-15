@@ -1,10 +1,13 @@
 package com.thapp.gamebooster.engines.session
 
+import android.os.Process
 import com.thapp.gamebooster.R
-import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.core.command.TuningSpec
+import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
+import com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge
+import com.thapp.gamebooster.infrastructure.ipc.SubsystemCommandReply
 import com.thapp.gamebooster.privileged.command.CommandParser
 import com.thapp.gamebooster.privileged.command.CommandResult
 import com.thapp.gamebooster.privileged.command.ExecutionChannel
@@ -12,6 +15,66 @@ import com.thapp.gamebooster.privileged.command.RecoveryCommands
 import com.thapp.gamebooster.privileged.command.SettingKey
 import com.thapp.gamebooster.privileged.command.SettingValue
 import com.thapp.gamebooster.privileged.command.SystemCommand
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+/**
+ * Lightweight JNI helper backed by preallocated arrays/direct buffers in [NativeIpcBridge]
+ * for dispatching commands to `gb_masterd` and polling telemetry without GC pressure.
+ */
+internal object SessionNativeIpc {
+    private val singleDiagBuffer = ThreadLocal.withInitial {
+        LongArray(NativeIpcBridge.DIAG_FIELDS_PER_SUBSYSTEM)
+    }
+    private val allDiagBuffer = ThreadLocal.withInitial {
+        LongArray(NativeIpcBridge.ALL_DIAG_FIELD_COUNT)
+    }
+
+    suspend fun sendDaemonCommand(
+        subsystemId: Int,
+        opcode: Int,
+        payload: ByteArray = EMPTY_PAYLOAD,
+        timeoutMs: Long = NativeIpcBridge.DEFAULT_TIMEOUT_MS,
+    ): SubsystemCommandReply = withContext(Dispatchers.IO) {
+        NativeIpcBridge.sendCommand(
+            clientUid = Process.myUid(),
+            subsystemId = subsystemId,
+            opcode = opcode,
+            payload = payload,
+            timeoutMs = timeoutMs,
+        )
+    }
+
+    /**
+     * Reads a subsystem's 6 diagnostic fields into [target] (`size >= 6`) or a reusable
+     * thread-local buffer, returning `NativeIpcBridge.ERR_OK` on success.
+     */
+    fun readSubsystemMetricsInto(
+        subsystemId: Int,
+        target: LongArray = singleDiagBuffer.get()!!,
+        timeoutMs: Long = NativeIpcBridge.DEFAULT_TIMEOUT_MS,
+    ): Int = NativeIpcBridge.readDiagnosticsInto(
+        clientUid = Process.myUid(),
+        subsystemId = subsystemId,
+        outFields = target,
+        timeoutMs = timeoutMs,
+    )
+
+    /**
+     * Reads all 17 subsystems' diagnostic fields in one native call into [target] (`size >= 102`)
+     * with zero JVM heap allocations.
+     */
+    fun readAllSubsystemMetricsInto(
+        target: LongArray = allDiagBuffer.get()!!,
+        timeoutMs: Long = NativeIpcBridge.DEFAULT_TIMEOUT_MS,
+    ): Int = NativeIpcBridge.readAllDiagnosticsInto(
+        clientUid = Process.myUid(),
+        outFields = target,
+        timeoutMs = timeoutMs,
+    )
+
+    private val EMPTY_PAYLOAD = ByteArray(0)
+}
 
 internal suspend fun SessionTuningEngine.command(text: String, rootOnly: Boolean): CommandResult =
     executeTyped(

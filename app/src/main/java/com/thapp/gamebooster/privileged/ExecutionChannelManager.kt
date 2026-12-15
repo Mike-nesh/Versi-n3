@@ -3,7 +3,7 @@ package com.thapp.gamebooster.privileged
 import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
 import com.thapp.gamebooster.privileged.root.RootEngine
 import com.thapp.gamebooster.privileged.root.RootProbeResult
@@ -15,7 +15,7 @@ import kotlinx.coroutines.CancellationException
 class ExecutionChannelManager @Inject constructor(
     private val rootEngine: RootEngine,
     private val pairing: RemoteInputPairingService,
-    private val tunnel: AdbTunnelCommandTransport,
+    private val tunnel: AdbTunnelOrchestrator,
 ) {
     data class Resolution(
         val mode: AuthorizationMode,
@@ -64,12 +64,10 @@ class ExecutionChannelManager @Inject constructor(
     private suspend fun rootEvidence(shouldProbe: Boolean): RootProbeResult? {
         if (!shouldProbe) return rootEngine.cachedVerifiedAuthorization()
         return try {
-
             rootEngine.probe(forceRefresh = false)
         } catch (cancelled: CancellationException) {
             throw cancelled
         } catch (_: Exception) {
-
             null
         }
     }

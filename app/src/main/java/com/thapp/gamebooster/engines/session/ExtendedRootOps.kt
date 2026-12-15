@@ -11,8 +11,8 @@ import com.thapp.gamebooster.core.root.NodeMutationRequest
 import com.thapp.gamebooster.core.root.RootNineStepExecutor
 import com.thapp.gamebooster.core.root.RootNodeDriver
 import com.thapp.gamebooster.engines.whitelist.NeverOptimizeList
-import com.thapp.gamebooster.infrastructure.ipc.GbmdCodec
 import com.thapp.gamebooster.infrastructure.ipc.LocalSocketClientAdapter
+import com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge
 import com.thapp.gamebooster.infrastructure.ipc.NativeProtocolSupport
 import com.thapp.gamebooster.privileged.command.CommandValidator
 import com.thapp.gamebooster.privileged.command.NodePath
@@ -360,7 +360,7 @@ class ExtendedRootOps @Inject constructor(
         }
         val reply = if (support is NativeProtocolSupport.GbmdV2) {
             try {
-                socket.sendCommand(subsystemId, GbmdCodec.APPLY_TUNING, payload)
+                socket.sendCommand(subsystemId, NativeIpcBridge.APPLY_TUNING, payload)
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (_: Exception) {

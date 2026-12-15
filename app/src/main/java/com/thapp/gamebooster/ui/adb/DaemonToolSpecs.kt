@@ -2,7 +2,7 @@ package com.thapp.gamebooster.ui.adb
 
 import androidx.annotation.StringRes
 import com.thapp.gamebooster.R
-import com.thapp.gamebooster.infrastructure.ipc.GbmdCodec
+import com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge
 
 internal data class DaemonField(val key: String, val default: String = "")
 
@@ -29,7 +29,7 @@ private const val EVENT_NODE = "/dev/input/event0"
 private const val UINPUT_NODE = "/dev/uinput"
 
 private fun query(id: String, @StringRes title: Int, subsystem: Int, vararg fields: DaemonField) =
-    DaemonTool(id, title, subsystem, GbmdCodec.QUERY, fields = fields.toList())
+    DaemonTool(id, title, subsystem, NativeIpcBridge.QUERY, fields = fields.toList())
 
 private fun control(
     id: String,
@@ -37,7 +37,7 @@ private fun control(
     fixed: List<Pair<String, String>> = emptyList(),
     fields: List<DaemonField> = emptyList(),
     subsystem: Int = INPUT,
-) = DaemonTool(id, title, subsystem, GbmdCodec.CONTROL, fixed, fields)
+) = DaemonTool(id, title, subsystem, NativeIpcBridge.CONTROL, fixed, fields)
 
 internal val daemonTools: List<DaemonTool> = listOf(
     query("cpu_cgroup", R.string.daemon_tool_cpu_cgroup, CPU, DaemonField("pid")),
@@ -87,7 +87,7 @@ internal val daemonTools: List<DaemonTool> = listOf(
         DaemonField("layer"), DaemonField("present"), DaemonField("hz", "60"),
     ),
     DaemonTool(
-        "tel_forget", R.string.daemon_tool_tel_forget, TELEMETRY, GbmdCodec.QUERY,
+        "tel_forget", R.string.daemon_tool_tel_forget, TELEMETRY, NativeIpcBridge.QUERY,
         fixed = listOf("forget" to "1"), fields = listOf(DaemonField("layer")),
     ),
     query(
@@ -95,7 +95,7 @@ internal val daemonTools: List<DaemonTool> = listOf(
         DaemonField("temperatures", "40,41,42,43"),
     ),
     DaemonTool(
-        "isolation_probe", R.string.daemon_tool_isolation_probe, ISOLATION, GbmdCodec.QUERY,
+        "isolation_probe", R.string.daemon_tool_isolation_probe, ISOLATION, NativeIpcBridge.QUERY,
         fixed = listOf("probe" to "namespaces"),
     ),
     query(
@@ -128,7 +128,7 @@ internal val daemonTools: List<DaemonTool> = listOf(
     ),
     control("input_filter_off", R.string.daemon_tool_input_filter_off, fixed = listOf("filter" to "off")),
     DaemonTool(
-        "input_filter_status", R.string.daemon_tool_input_filter_status, INPUT, GbmdCodec.QUERY,
+        "input_filter_status", R.string.daemon_tool_input_filter_status, INPUT, NativeIpcBridge.QUERY,
         fixed = listOf("filter" to "status"),
     ),
     control(

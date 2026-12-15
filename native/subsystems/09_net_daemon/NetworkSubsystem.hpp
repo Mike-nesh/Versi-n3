@@ -47,6 +47,12 @@ private:
         std::uint64_t refused{};
         std::uint64_t uploadBytes{};
         std::uint64_t downloadBytes{};
+        std::uint64_t activeTcp{};
+        std::uint64_t activeUdp{};
+        std::uint64_t dnsHits{};
+        std::uint64_t dnsBlocked{};
+        std::uint64_t ipv4Packets{};
+        std::uint64_t ipv6Packets{};
     };
 
     [[nodiscard]] bool acceptable(const NetworkObservation&) const override;

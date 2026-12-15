@@ -3,16 +3,13 @@ package com.thapp.gamebooster.engines.authorization
 import android.os.Build
 import com.thapp.gamebooster.R
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbLocalTransport
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelState
 import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
-import com.thapp.gamebooster.privileged.command.SystemCommand
-import java.io.IOException
+import com.thapp.gamebooster.privileged.adb.NativeAdbCore
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
-import kotlinx.coroutines.TimeoutCancellationException
 
 private const val IDENTITY_TIMEOUT_MS = 5_000L
 
@@ -32,7 +29,7 @@ internal fun hasExactShellIdentity(output: String): Boolean =
 
 class AdbShellConnectionUseCase @Inject constructor(
     private val pairing: RemoteInputPairingService,
-    private val transport: AdbLocalTransport,
+    private val nativeAdb: NativeAdbCore,
     private val tunnel: AdbTunnelOrchestrator,
 ) {
     suspend operator fun invoke(port: Int): AdbShellConnectionResult {
@@ -86,32 +83,36 @@ class AdbShellConnectionUseCase @Inject constructor(
     }
 
     private suspend fun verifyShellIdentity(port: Int): String? = try {
-        val result = transport.executeReadOnly(port, SystemCommand.Identity, IDENTITY_TIMEOUT_MS)
-        if (result.exitCode == 0 && hasExactShellIdentity(result.output)) {
-            null
-        } else {
-            pairing.invalidateVerifiedConnection(
-                port,
-                tunnel.getString(R.string.adb_usecase_uid_not_confirmed_reason),
-                authorizationRevoked = true,
-            )
-            tunnel.getString(R.string.adb_usecase_uid_not_confirmed)
+        val result = nativeAdb.execShell("id", IDENTITY_TIMEOUT_MS, 1024)
+        when {
+            result.isSuccess && hasExactShellIdentity(result.stdout) -> null
+            result.timedOut -> {
+                val msg = tunnel.getString(R.string.adb_usecase_channel_interrupted)
+                pairing.invalidateVerifiedConnection(port, msg)
+                msg
+            }
+            result.statusCode == NativeAdbCore.ERR_AUTH_REJECTED ||
+                result.statusCode == NativeAdbCore.ERR_SERVER_IDENTITY_CHANGED -> {
+                val msg = tunnel.getString(R.string.adb_usecase_shell_identity_denied)
+                pairing.invalidateVerifiedConnection(port, msg, authorizationRevoked = true)
+                msg
+            }
+            !result.isTransportOk -> {
+                val msg = tunnel.getString(R.string.adb_usecase_channel_interrupted)
+                pairing.invalidateVerifiedConnection(port, msg)
+                msg
+            }
+            else -> {
+                pairing.invalidateVerifiedConnection(
+                    port,
+                    tunnel.getString(R.string.adb_usecase_uid_not_confirmed_reason),
+                    authorizationRevoked = true,
+                )
+                tunnel.getString(R.string.adb_usecase_uid_not_confirmed)
+            }
         }
-    } catch (_: TimeoutCancellationException) {
-        pairing.invalidateVerifiedConnection(port, tunnel.getString(R.string.adb_usecase_channel_interrupted))
-        tunnel.getString(R.string.adb_usecase_channel_interrupted)
     } catch (cancelled: CancellationException) {
         throw cancelled
-    } catch (_: SecurityException) {
-        pairing.invalidateVerifiedConnection(
-            port,
-            tunnel.getString(R.string.adb_usecase_shell_identity_denied),
-            authorizationRevoked = true,
-        )
-        tunnel.getString(R.string.adb_usecase_shell_identity_denied)
-    } catch (_: IOException) {
-        pairing.invalidateVerifiedConnection(port, tunnel.getString(R.string.adb_usecase_channel_interrupted))
-        tunnel.getString(R.string.adb_usecase_channel_interrupted)
     } catch (error: Exception) {
         val reason = tunnel.getString(R.string.adb_usecase_verification_failed, error.javaClass.simpleName)
         pairing.invalidateVerifiedConnection(port, reason)

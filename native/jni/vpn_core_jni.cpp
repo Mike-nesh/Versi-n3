@@ -1,281 +1,396 @@
+#include "jni/adb_core_jni.hpp"
+#include "jni/ipc_codec_jni.hpp"
+
 #include <jni.h>
+#include <pthread.h>
 
 #include <cstddef>
 #include <cstdint>
-#include <climits>
+#include <cstring>
+#include <mutex>
 #include <new>
-#include <utility>
 #include <vector>
 
 extern "C" {
-std::size_t gb_vpn_refusal(const std::uint8_t*, std::size_t,
-                           std::uint8_t*, std::size_t) noexcept;
-bool gb_qos_configure(std::int32_t, std::int32_t) noexcept;
-void gb_qos_remove(std::int32_t) noexcept;
-void gb_qos_clear() noexcept;
-bool gb_qos_has_limit(std::int32_t) noexcept;
-std::int32_t gb_qos_available(std::int32_t, std::int32_t) noexcept;
-std::int32_t gb_qos_reserve(std::int32_t, std::int32_t, std::int32_t) noexcept;
-bool gb_qos_reserve_datagram(std::int32_t, std::int32_t, std::int32_t) noexcept;
-bool gb_qos_settle(std::int32_t, std::int32_t, std::int32_t, std::int32_t) noexcept;
-bool gb_qos_commit_datagram(std::int32_t, std::int32_t, std::int32_t) noexcept;
-void gb_qos_refund_datagram(std::int32_t, std::int32_t, std::int32_t) noexcept;
-std::int32_t gb_qos_suggested_window(std::int32_t, std::int32_t) noexcept;
-bool gb_qos_stats(std::uint64_t*, std::size_t) noexcept;
+using GbProtectSocketCallback = bool (*)(void*, std::int32_t);
+using GbResolveOwnerUidCallback = std::int32_t (*)(void*,
+                                                   std::uint8_t,
+                                                   const std::uint8_t*,
+                                                   std::size_t,
+                                                   std::uint16_t,
+                                                   const std::uint8_t*,
+                                                   std::size_t,
+                                                   std::uint16_t);
+using GbEngineFailureCallback = void (*)(void*, std::int32_t);
 
-using GbTunReadyCallback = bool (*)(void*);
-using GbTunPacketCallback = bool (*)(void*, std::size_t);
-using GbTunFailureCallback = void (*)(void*, std::int32_t);
-using GbTunFinishCallback = void (*)(void*);
-void* gb_tun_start(std::int32_t, std::uint32_t, std::uint8_t*, std::size_t,
-                   void*, GbTunReadyCallback, GbTunPacketCallback,
-                   GbTunFailureCallback, GbTunFinishCallback) noexcept;
-void gb_tun_stop(void*) noexcept;
+void* gb_vpn_engine_start(std::int32_t source_fd,
+                          std::uint8_t mode,
+                          std::uint16_t mtu,
+                          const std::uint8_t* ipv4_ptr,
+                          const std::uint8_t* ipv6_ptr,
+                          void* context,
+                          GbProtectSocketCallback protect_cb,
+                          GbResolveOwnerUidCallback resolve_uid_cb,
+                          GbEngineFailureCallback failure_cb) noexcept;
+void gb_vpn_engine_stop(void* handle) noexcept;
+bool gb_vpn_engine_is_running(const void* handle) noexcept;
+bool gb_vpn_engine_read_metrics(const void* handle,
+                                std::uint64_t* output,
+                                std::size_t capacity) noexcept;
+std::int32_t gb_vpn_engine_update_policies(const void* handle,
+                                           const std::int32_t* uids_ptr,
+                                           const std::uint8_t* policies_ptr,
+                                           const std::uint32_t* rates_ptr,
+                                           std::size_t count) noexcept;
+std::int32_t gb_vpn_engine_update_dns(const void* handle,
+                                      bool enabled,
+                                      const std::uint8_t* domains_ptr,
+                                      std::size_t domains_len) noexcept;
+bool gb_vpn_engine_update_underlay(const void* handle,
+                                   bool has_network,
+                                   std::uint64_t network_handle,
+                                   std::int32_t observed_mtu,
+                                   bool validated,
+                                   bool dscp_opt_in) noexcept;
 }
 
 namespace {
 
-struct JniTunContext {
-    JavaVM* vm{};
-    jobject callbacks{};
-    jobject packetBuffer{};
-    jmethodID readyMethod{};
-    jmethodID packetMethod{};
-    jmethodID failureMethod{};
-    std::vector<std::uint8_t> packetStorage;
-};
+constexpr std::size_t kEngineMetricsCount = 15;
 
-struct JniTunHandle {
-    void* rustHandle{};
-    JniTunContext* context{};
-};
+std::once_flag gDetachKeyOnce;
+pthread_key_t gDetachKey{};
+bool gDetachKeyReady = false;
 
-struct ThreadJniEnvironment {
-    JavaVM* vm{};
-    JNIEnv* env{};
-    bool attachedByReader{};
-};
-
-thread_local ThreadJniEnvironment readerEnvironment;
-
-JNIEnv* environmentFor(JniTunContext& context) noexcept {
-    if (readerEnvironment.vm == context.vm && readerEnvironment.env != nullptr) {
-        return readerEnvironment.env;
+void detachJniThreadOnExit(void* arg) noexcept {
+    auto* vm = static_cast<JavaVM*>(arg);
+    if (vm != nullptr) {
+        static_cast<void>(vm->DetachCurrentThread());
     }
+}
 
+void ensureDetachKey() noexcept {
+    std::call_once(gDetachKeyOnce, [] {
+        gDetachKeyReady = (::pthread_key_create(&gDetachKey, detachJniThreadOnExit) == 0);
+    });
+}
+
+JNIEnv* attachOrGetEnv(JavaVM* vm) noexcept {
+    if (vm == nullptr) return nullptr;
     JNIEnv* env = nullptr;
-    const jint state = context.vm->GetEnv(reinterpret_cast<void**>(&env), JNI_VERSION_1_6);
-    if (state == JNI_OK) {
-        readerEnvironment = ThreadJniEnvironment{context.vm, env, false};
-        return env;
-    }
-    if (state != JNI_EDETACHED ||
-        context.vm->AttachCurrentThread(&env, nullptr) != JNI_OK) {
+    const jint state = vm->GetEnv(reinterpret_cast<void**>(&env), JNI_VERSION_1_6);
+    if (state == JNI_OK) return env;
+    if (state != JNI_EDETACHED) return nullptr;
+    ensureDetachKey();
+    if (!gDetachKeyReady) return nullptr;
+    if (vm->AttachCurrentThread(&env, nullptr) != JNI_OK || env == nullptr) {
         return nullptr;
     }
-    readerEnvironment = ThreadJniEnvironment{context.vm, env, true};
+    static_cast<void>(::pthread_setspecific(gDetachKey, vm));
     return env;
 }
 
-void finishReaderEnvironment(JniTunContext& context) noexcept {
-    if (readerEnvironment.vm == context.vm && readerEnvironment.attachedByReader) {
-        static_cast<void>(context.vm->DetachCurrentThread());
+struct JniEngineContext {
+    JavaVM* vm{};
+    jobject hostBridge{};
+    jmethodID protectMethod{};
+    jmethodID resolveUidMethod{};
+    jmethodID failureMethod{};
+};
+
+struct JniEngineHandle {
+    void* rustHandle{};
+    JniEngineContext* context{};
+};
+
+bool onEngineProtectSocket(void* opaque, std::int32_t fd) noexcept {
+    auto* context = static_cast<JniEngineContext*>(opaque);
+    if (context == nullptr || context->hostBridge == nullptr ||
+        context->protectMethod == nullptr || fd < 0) {
+        return false;
     }
-    readerEnvironment = ThreadJniEnvironment{};
-}
-
-bool onTunReady(void* opaque) noexcept {
-    auto* context = static_cast<JniTunContext*>(opaque);
-    if (context == nullptr) return false;
-    JNIEnv* env = environmentFor(*context);
+    JNIEnv* env = attachOrGetEnv(context->vm);
     if (env == nullptr) return false;
-    const jboolean ready = env->CallBooleanMethod(context->callbacks, context->readyMethod);
+    const jboolean ok = env->CallBooleanMethod(
+        context->hostBridge, context->protectMethod, static_cast<jint>(fd));
     const bool exceptional = env->ExceptionCheck();
     if (exceptional) env->ExceptionClear();
-    return !exceptional && ready == JNI_TRUE;
+    return !exceptional && ok == JNI_TRUE;
 }
 
-bool onTunPacket(void* opaque, std::size_t length) noexcept {
-    auto* context = static_cast<JniTunContext*>(opaque);
-    if (context == nullptr || length > context->packetStorage.size()) return false;
-    JNIEnv* env = environmentFor(*context);
-    if (env == nullptr) return false;
-    const jboolean accepted = env->CallBooleanMethod(
-        context->callbacks, context->packetMethod,
-        context->packetBuffer, static_cast<jint>(length));
-    const bool exceptional = env->ExceptionCheck();
-    if (exceptional) env->ExceptionClear();
-    return !exceptional && accepted == JNI_TRUE;
+std::int32_t onEngineResolveOwnerUid(void* opaque,
+                                     std::uint8_t protocol,
+                                     const std::uint8_t* srcIp,
+                                     std::size_t srcLen,
+                                     std::uint16_t srcPort,
+                                     const std::uint8_t* dstIp,
+                                     std::size_t dstLen,
+                                     std::uint16_t dstPort) noexcept {
+    auto* context = static_cast<JniEngineContext*>(opaque);
+    if (context == nullptr || context->hostBridge == nullptr ||
+        context->resolveUidMethod == nullptr ||
+        srcIp == nullptr || dstIp == nullptr ||
+        (srcLen != 4 && srcLen != 16) || srcLen != dstLen) {
+        return -1;
+    }
+    JNIEnv* env = attachOrGetEnv(context->vm);
+    if (env == nullptr) return -1;
+
+    const auto ipLen = static_cast<jsize>(srcLen);
+    jbyteArray srcArray = env->NewByteArray(ipLen);
+    jbyteArray dstArray = env->NewByteArray(ipLen);
+    if (srcArray == nullptr || dstArray == nullptr) {
+        if (srcArray != nullptr) env->DeleteLocalRef(srcArray);
+        if (dstArray != nullptr) env->DeleteLocalRef(dstArray);
+        if (env->ExceptionCheck()) env->ExceptionClear();
+        return -1;
+    }
+    env->SetByteArrayRegion(srcArray, 0, ipLen, reinterpret_cast<const jbyte*>(srcIp));
+    env->SetByteArrayRegion(dstArray, 0, ipLen, reinterpret_cast<const jbyte*>(dstIp));
+
+    const jint uid = env->CallIntMethod(
+        context->hostBridge,
+        context->resolveUidMethod,
+        static_cast<jint>(protocol),
+        srcArray,
+        static_cast<jint>(srcPort),
+        dstArray,
+        static_cast<jint>(dstPort));
+
+    env->DeleteLocalRef(srcArray);
+    env->DeleteLocalRef(dstArray);
+    if (env->ExceptionCheck()) {
+        env->ExceptionClear();
+        return -1;
+    }
+    return static_cast<std::int32_t>(uid);
 }
 
-void onTunFailure(void* opaque, std::int32_t code) noexcept {
-    auto* context = static_cast<JniTunContext*>(opaque);
-    if (context == nullptr) return;
-    JNIEnv* env = environmentFor(*context);
+void onEngineFailure(void* opaque, std::int32_t code) noexcept {
+    auto* context = static_cast<JniEngineContext*>(opaque);
+    if (context == nullptr || context->hostBridge == nullptr ||
+        context->failureMethod == nullptr) {
+        return;
+    }
+    JNIEnv* env = attachOrGetEnv(context->vm);
     if (env == nullptr) return;
-    env->CallVoidMethod(context->callbacks, context->failureMethod,
-                        static_cast<jint>(code));
+    env->CallVoidMethod(context->hostBridge, context->failureMethod, static_cast<jint>(code));
     if (env->ExceptionCheck()) env->ExceptionClear();
 }
 
-void onTunFinished(void* opaque) noexcept {
-    auto* context = static_cast<JniTunContext*>(opaque);
+void destroyEngineContext(JNIEnv* env, JniEngineContext* context) noexcept {
     if (context == nullptr) return;
-    finishReaderEnvironment(*context);
-}
-
-void destroyContext(JNIEnv* env, JniTunContext* context) noexcept {
-    if (context == nullptr) return;
-    if (context->callbacks != nullptr) env->DeleteGlobalRef(context->callbacks);
-    if (context->packetBuffer != nullptr) env->DeleteGlobalRef(context->packetBuffer);
+    if (context->hostBridge != nullptr) env->DeleteGlobalRef(context->hostBridge);
     delete context;
 }
 
-jint nativeRefusal(JNIEnv* env, jclass, jobject input, jint length, jobject output) {
-    if (input == nullptr || output == nullptr || length <= 0) return 0;
-    auto* inputData = static_cast<const std::uint8_t*>(env->GetDirectBufferAddress(input));
-    auto* outputData = static_cast<std::uint8_t*>(env->GetDirectBufferAddress(output));
-    const jlong inputCapacity = env->GetDirectBufferCapacity(input);
-    const jlong outputCapacity = env->GetDirectBufferCapacity(output);
-    if (inputData == nullptr || outputData == nullptr || inputCapacity < length ||
-        outputCapacity <= 0) return 0;
-    const auto result = gb_vpn_refusal(
-        inputData, static_cast<std::size_t>(length), outputData,
-        static_cast<std::size_t>(outputCapacity));
-    if (result > static_cast<std::size_t>(INT32_MAX)) return 0;
-    return static_cast<jint>(result);
-}
-
-jlong nativeStartTun(JNIEnv* env, jclass, jint sourceFd, jint mtu, jobject callbacks) {
-    if (sourceFd < 0 || mtu < 1280 || mtu > 1500 || callbacks == nullptr) return 0;
-    auto context = new (std::nothrow) JniTunContext();
-    if (context == nullptr) return 0;
-    if (env->GetJavaVM(&context->vm) != JNI_OK) {
-        delete context;
+jlong nativeStartEngine(JNIEnv* env,
+                        jclass,
+                        jint sourceFd,
+                        jint mode,
+                        jint mtu,
+                        jbyteArray ipv4Array,
+                        jbyteArray ipv6Array,
+                        jobject hostBridge) {
+    if (sourceFd < 0 || mode < 0 || mode > 1 || mtu < 1280 || mtu > 1500 ||
+        ipv4Array == nullptr || ipv6Array == nullptr) {
+        return 0;
+    }
+    if (env->GetArrayLength(ipv4Array) != 4 || env->GetArrayLength(ipv6Array) != 16) {
         return 0;
     }
 
-    jclass callbackClass = env->GetObjectClass(callbacks);
-    if (callbackClass == nullptr) {
-        delete context;
-        return 0;
-    }
-    context->readyMethod = env->GetMethodID(callbackClass, "onNativeTunReady", "()Z");
-    context->packetMethod = env->GetMethodID(
-        callbackClass, "onNativeTunPacket", "(Ljava/nio/ByteBuffer;I)Z");
-    context->failureMethod = env->GetMethodID(callbackClass, "onNativeTunFailure", "(I)V");
-    env->DeleteLocalRef(callbackClass);
-    if (context->readyMethod == nullptr || context->packetMethod == nullptr ||
-        context->failureMethod == nullptr || env->ExceptionCheck()) {
-        if (env->ExceptionCheck()) env->ExceptionClear();
-        delete context;
+    std::uint8_t ipv4[4]{};
+    std::uint8_t ipv6[16]{};
+    env->GetByteArrayRegion(ipv4Array, 0, 4, reinterpret_cast<jbyte*>(ipv4));
+    env->GetByteArrayRegion(ipv6Array, 0, 16, reinterpret_cast<jbyte*>(ipv6));
+    if (env->ExceptionCheck()) {
+        env->ExceptionClear();
         return 0;
     }
 
-    context->callbacks = env->NewGlobalRef(callbacks);
-    try {
-        context->packetStorage.resize(static_cast<std::size_t>(mtu) + 1);
-    } catch (...) {
-        destroyContext(env, context);
-        return 0;
-    }
-    jobject localBuffer = env->NewDirectByteBuffer(
-        context->packetStorage.data(), static_cast<jlong>(context->packetStorage.size()));
-    if (context->callbacks == nullptr || localBuffer == nullptr) {
-        if (localBuffer != nullptr) env->DeleteLocalRef(localBuffer);
-        destroyContext(env, context);
-        return 0;
-    }
-    context->packetBuffer = env->NewGlobalRef(localBuffer);
-    env->DeleteLocalRef(localBuffer);
-    if (context->packetBuffer == nullptr) {
-        destroyContext(env, context);
-        return 0;
+    JniEngineContext* context = nullptr;
+    GbProtectSocketCallback protectCb = nullptr;
+    GbResolveOwnerUidCallback resolveUidCb = nullptr;
+    GbEngineFailureCallback failureCb = nullptr;
+
+    if (hostBridge != nullptr) {
+        context = new (std::nothrow) JniEngineContext();
+        if (context == nullptr) return 0;
+        if (env->GetJavaVM(&context->vm) != JNI_OK) {
+            delete context;
+            return 0;
+        }
+        jclass bridgeClass = env->GetObjectClass(hostBridge);
+        if (bridgeClass == nullptr) {
+            delete context;
+            return 0;
+        }
+        context->protectMethod = env->GetMethodID(bridgeClass, "onNativeProtectSocket", "(I)Z");
+        context->resolveUidMethod =
+            env->GetMethodID(bridgeClass, "onNativeResolveOwnerUid", "(I[BI[BI)I");
+        context->failureMethod = env->GetMethodID(bridgeClass, "onNativeEngineFailure", "(I)V");
+        env->DeleteLocalRef(bridgeClass);
+        if (context->protectMethod == nullptr || context->resolveUidMethod == nullptr ||
+            context->failureMethod == nullptr || env->ExceptionCheck()) {
+            if (env->ExceptionCheck()) env->ExceptionClear();
+            delete context;
+            return 0;
+        }
+        context->hostBridge = env->NewGlobalRef(hostBridge);
+        if (context->hostBridge == nullptr) {
+            destroyEngineContext(env, context);
+            return 0;
+        }
+        protectCb = onEngineProtectSocket;
+        resolveUidCb = onEngineResolveOwnerUid;
+        failureCb = onEngineFailure;
     }
 
-    void* rustHandle = gb_tun_start(
-        sourceFd, static_cast<std::uint32_t>(mtu),
-        context->packetStorage.data(), context->packetStorage.size(),
-        context, onTunReady, onTunPacket, onTunFailure, onTunFinished);
+    void* rustHandle = gb_vpn_engine_start(
+        sourceFd,
+        static_cast<std::uint8_t>(mode),
+        static_cast<std::uint16_t>(mtu),
+        ipv4,
+        ipv6,
+        context,
+        protectCb,
+        resolveUidCb,
+        failureCb);
     if (rustHandle == nullptr) {
-        destroyContext(env, context);
+        destroyEngineContext(env, context);
         return 0;
     }
 
-    auto* handle = new (std::nothrow) JniTunHandle{rustHandle, context};
+    auto* handle = new (std::nothrow) JniEngineHandle{rustHandle, context};
     if (handle == nullptr) {
-        gb_tun_stop(rustHandle);
-        destroyContext(env, context);
+        gb_vpn_engine_stop(rustHandle);
+        destroyEngineContext(env, context);
         return 0;
     }
     return reinterpret_cast<jlong>(handle);
 }
 
-void nativeStopTun(JNIEnv* env, jclass, jlong opaque) {
-    auto* handle = reinterpret_cast<JniTunHandle*>(opaque);
+void nativeStopEngine(JNIEnv* env, jclass, jlong opaque) {
+    auto* handle = reinterpret_cast<JniEngineHandle*>(opaque);
     if (handle == nullptr) return;
-    gb_tun_stop(handle->rustHandle);
-    destroyContext(env, handle->context);
+    gb_vpn_engine_stop(handle->rustHandle);
+    destroyEngineContext(env, handle->context);
     delete handle;
 }
 
-jboolean nativeQosConfigure(JNIEnv*, jclass, jint uid, jint rate) {
-    return gb_qos_configure(uid, rate) ? JNI_TRUE : JNI_FALSE;
+jboolean nativeIsEngineRunning(JNIEnv*, jclass, jlong opaque) {
+    auto* handle = reinterpret_cast<const JniEngineHandle*>(opaque);
+    if (handle == nullptr) return JNI_FALSE;
+    return gb_vpn_engine_is_running(handle->rustHandle) ? JNI_TRUE : JNI_FALSE;
 }
-void nativeQosRemove(JNIEnv*, jclass, jint uid) { gb_qos_remove(uid); }
-void nativeQosClear(JNIEnv*, jclass) { gb_qos_clear(); }
-jboolean nativeQosHasLimit(JNIEnv*, jclass, jint uid) {
-    return gb_qos_has_limit(uid) ? JNI_TRUE : JNI_FALSE;
+
+jboolean nativeReadEngineMetricsInto(JNIEnv* env, jclass, jlong opaque, jlongArray outMetrics) {
+    auto* handle = reinterpret_cast<const JniEngineHandle*>(opaque);
+    if (handle == nullptr || outMetrics == nullptr ||
+        env->GetArrayLength(outMetrics) < static_cast<jsize>(kEngineMetricsCount)) {
+        return JNI_FALSE;
+    }
+    std::uint64_t values[kEngineMetricsCount]{};
+    if (!gb_vpn_engine_read_metrics(handle->rustHandle, values, kEngineMetricsCount)) {
+        return JNI_FALSE;
+    }
+    jlong converted[kEngineMetricsCount]{};
+    for (std::size_t i = 0; i < kEngineMetricsCount; ++i) {
+        converted[i] = static_cast<jlong>(values[i]);
+    }
+    env->SetLongArrayRegion(outMetrics, 0, static_cast<jsize>(kEngineMetricsCount), converted);
+    if (env->ExceptionCheck()) {
+        env->ExceptionClear();
+        return JNI_FALSE;
+    }
+    return JNI_TRUE;
 }
-jint nativeQosAvailable(JNIEnv*, jclass, jint uid, jint direction) {
-    return gb_qos_available(uid, direction);
+
+jint nativeUpdatePolicies(JNIEnv* env,
+                          jclass,
+                          jlong opaque,
+                          jintArray uidsArray,
+                          jbyteArray policiesArray,
+                          jintArray ratesArray) {
+    auto* handle = reinterpret_cast<const JniEngineHandle*>(opaque);
+    if (handle == nullptr || uidsArray == nullptr || policiesArray == nullptr ||
+        ratesArray == nullptr) {
+        return -1;
+    }
+    const jsize count = env->GetArrayLength(uidsArray);
+    if (count < 0 || env->GetArrayLength(policiesArray) != count ||
+        env->GetArrayLength(ratesArray) != count) {
+        return -1;
+    }
+    if (count == 0) {
+        return gb_vpn_engine_update_policies(handle->rustHandle, nullptr, nullptr, nullptr, 0);
+    }
+    const auto n = static_cast<std::size_t>(count);
+    std::vector<std::int32_t> uids(n);
+    std::vector<std::uint8_t> policies(n);
+    std::vector<std::uint32_t> rates(n);
+    env->GetIntArrayRegion(uidsArray, 0, count, reinterpret_cast<jint*>(uids.data()));
+    env->GetByteArrayRegion(policiesArray, 0, count, reinterpret_cast<jbyte*>(policies.data()));
+    env->GetIntArrayRegion(ratesArray, 0, count, reinterpret_cast<jint*>(rates.data()));
+    if (env->ExceptionCheck()) {
+        env->ExceptionClear();
+        return -1;
+    }
+    return gb_vpn_engine_update_policies(
+        handle->rustHandle, uids.data(), policies.data(), rates.data(), n);
 }
-jint nativeQosReserve(JNIEnv*, jclass, jint uid, jint direction, jint wanted) {
-    return gb_qos_reserve(uid, direction, wanted);
+
+jint nativeUpdateDnsRules(JNIEnv* env,
+                          jclass,
+                          jlong opaque,
+                          jboolean enabled,
+                          jstring joinedDomains) {
+    auto* handle = reinterpret_cast<const JniEngineHandle*>(opaque);
+    if (handle == nullptr) return -1;
+    if (joinedDomains == nullptr) {
+        return gb_vpn_engine_update_dns(handle->rustHandle, enabled == JNI_TRUE, nullptr, 0);
+    }
+    const char* utf = env->GetStringUTFChars(joinedDomains, nullptr);
+    if (utf == nullptr) return -1;
+    const std::size_t len = std::strlen(utf);
+    const std::int32_t stored = gb_vpn_engine_update_dns(
+        handle->rustHandle,
+        enabled == JNI_TRUE,
+        reinterpret_cast<const std::uint8_t*>(utf),
+        len);
+    env->ReleaseStringUTFChars(joinedDomains, utf);
+    return stored;
 }
-jboolean nativeQosReserveDatagram(JNIEnv*, jclass, jint uid, jint direction, jint length) {
-    return gb_qos_reserve_datagram(uid, direction, length) ? JNI_TRUE : JNI_FALSE;
-}
-jboolean nativeQosSettle(JNIEnv*, jclass, jint uid, jint direction,
-                         jint reserved, jint actual) {
-    return gb_qos_settle(uid, direction, reserved, actual) ? JNI_TRUE : JNI_FALSE;
-}
-jboolean nativeQosCommitDatagram(JNIEnv*, jclass, jint uid, jint direction, jint bytes) {
-    return gb_qos_commit_datagram(uid, direction, bytes) ? JNI_TRUE : JNI_FALSE;
-}
-void nativeQosRefundDatagram(JNIEnv*, jclass, jint uid, jint direction, jint bytes) {
-    gb_qos_refund_datagram(uid, direction, bytes);
-}
-jint nativeQosSuggestedWindow(JNIEnv*, jclass, jint uid, jint maximum) {
-    return gb_qos_suggested_window(uid, maximum);
-}
-jlongArray nativeQosStats(JNIEnv* env, jclass) {
-    std::uint64_t values[4]{};
-    if (!gb_qos_stats(values, 4)) return nullptr;
-    jlong converted[4] = {
-        static_cast<jlong>(values[0]), static_cast<jlong>(values[1]),
-        static_cast<jlong>(values[2]), static_cast<jlong>(values[3])};
-    jlongArray result = env->NewLongArray(4);
-    if (result != nullptr) env->SetLongArrayRegion(result, 0, 4, converted);
-    return result;
+
+jboolean nativeUpdateUnderlay(JNIEnv*,
+                              jclass,
+                              jlong opaque,
+                              jboolean hasNetwork,
+                              jlong networkHandle,
+                              jint observedMtu,
+                              jboolean validated,
+                              jboolean dscpOptIn) {
+    auto* handle = reinterpret_cast<const JniEngineHandle*>(opaque);
+    if (handle == nullptr) return JNI_FALSE;
+    const bool updated = gb_vpn_engine_update_underlay(
+        handle->rustHandle,
+        hasNetwork == JNI_TRUE,
+        static_cast<std::uint64_t>(networkHandle),
+        static_cast<std::int32_t>(observedMtu),
+        validated == JNI_TRUE,
+        dscpOptIn == JNI_TRUE);
+    return updated ? JNI_TRUE : JNI_FALSE;
 }
 
 JNINativeMethod methods[] = {
-    {const_cast<char*>("nativeRefusal"), const_cast<char*>("(Ljava/nio/ByteBuffer;ILjava/nio/ByteBuffer;)I"), reinterpret_cast<void*>(nativeRefusal)},
-    {const_cast<char*>("nativeStartTun"), const_cast<char*>("(IILcom/thapp/gamebooster/engines/vpn/relay/NativeTunCallbacks;)J"), reinterpret_cast<void*>(nativeStartTun)},
-    {const_cast<char*>("nativeStopTun"), const_cast<char*>("(J)V"), reinterpret_cast<void*>(nativeStopTun)},
-    {const_cast<char*>("nativeQosConfigure"), const_cast<char*>("(II)Z"), reinterpret_cast<void*>(nativeQosConfigure)},
-    {const_cast<char*>("nativeQosRemove"), const_cast<char*>("(I)V"), reinterpret_cast<void*>(nativeQosRemove)},
-    {const_cast<char*>("nativeQosClear"), const_cast<char*>("()V"), reinterpret_cast<void*>(nativeQosClear)},
-    {const_cast<char*>("nativeQosHasLimit"), const_cast<char*>("(I)Z"), reinterpret_cast<void*>(nativeQosHasLimit)},
-    {const_cast<char*>("nativeQosAvailable"), const_cast<char*>("(II)I"), reinterpret_cast<void*>(nativeQosAvailable)},
-    {const_cast<char*>("nativeQosReserve"), const_cast<char*>("(III)I"), reinterpret_cast<void*>(nativeQosReserve)},
-    {const_cast<char*>("nativeQosReserveDatagram"), const_cast<char*>("(III)Z"), reinterpret_cast<void*>(nativeQosReserveDatagram)},
-    {const_cast<char*>("nativeQosSettle"), const_cast<char*>("(IIII)Z"), reinterpret_cast<void*>(nativeQosSettle)},
-    {const_cast<char*>("nativeQosCommitDatagram"), const_cast<char*>("(III)Z"), reinterpret_cast<void*>(nativeQosCommitDatagram)},
-    {const_cast<char*>("nativeQosRefundDatagram"), const_cast<char*>("(III)V"), reinterpret_cast<void*>(nativeQosRefundDatagram)},
-    {const_cast<char*>("nativeQosSuggestedWindow"), const_cast<char*>("(II)I"), reinterpret_cast<void*>(nativeQosSuggestedWindow)},
-    {const_cast<char*>("nativeQosStats"), const_cast<char*>("()[J"), reinterpret_cast<void*>(nativeQosStats)},
+    {const_cast<char*>("nativeStartEngine"), const_cast<char*>("(III[B[BLcom/thapp/gamebooster/engines/vpn/relay/NativeVpnHostBridge;)J"), reinterpret_cast<void*>(nativeStartEngine)},
+    {const_cast<char*>("nativeStopEngine"), const_cast<char*>("(J)V"), reinterpret_cast<void*>(nativeStopEngine)},
+    {const_cast<char*>("nativeIsEngineRunning"), const_cast<char*>("(J)Z"), reinterpret_cast<void*>(nativeIsEngineRunning)},
+    {const_cast<char*>("nativeReadEngineMetricsInto"), const_cast<char*>("(J[J)Z"), reinterpret_cast<void*>(nativeReadEngineMetricsInto)},
+    {const_cast<char*>("nativeUpdatePolicies"), const_cast<char*>("(J[I[B[I)I"), reinterpret_cast<void*>(nativeUpdatePolicies)},
+    {const_cast<char*>("nativeUpdateDnsRules"), const_cast<char*>("(JZLjava/lang/String;)I"), reinterpret_cast<void*>(nativeUpdateDnsRules)},
+    {const_cast<char*>("nativeUpdateUnderlay"), const_cast<char*>("(JZJIZZ)Z"), reinterpret_cast<void*>(nativeUpdateUnderlay)},
 };
 
 }  // namespace
@@ -291,5 +406,14 @@ extern "C" JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM* vm, void*) {
     const jint registered = env->RegisterNatives(
         nativeClass, methods, static_cast<jint>(sizeof(methods) / sizeof(methods[0])));
     env->DeleteLocalRef(nativeClass);
-    return registered == JNI_OK ? JNI_VERSION_1_6 : JNI_ERR;
+    if (registered != JNI_OK) {
+        return JNI_ERR;
+    }
+    if (!gb::jni::registerAdbCoreNatives(env)) {
+        return JNI_ERR;
+    }
+    if (!gb::jni::registerIpcCodecNatives(env)) {
+        return JNI_ERR;
+    }
+    return JNI_VERSION_1_6;
 }

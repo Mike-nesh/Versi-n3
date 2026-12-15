@@ -4,8 +4,8 @@ import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.thapp.gamebooster.R
-import com.thapp.gamebooster.infrastructure.ipc.GbmdCodec
 import com.thapp.gamebooster.infrastructure.ipc.LocalSocketClientAdapter
+import com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import java.io.IOException
@@ -72,7 +72,7 @@ class DaemonToolsViewModel @Inject constructor(
         val pairs = tool.fixed + entered
         val clean = pairs.none { (_, value) -> value.any { it == ';' || it == '=' || it.code < SPACE } }
         val payload = pairs.joinToString(";") { (key, value) -> "$key=$value" }
-        val fits = payload.toByteArray(Charsets.UTF_8).size <= GbmdCodec.MAX_CONTROL_PAYLOAD_BYTES
+        val fits = payload.toByteArray(Charsets.UTF_8).size <= NativeIpcBridge.MAX_CONTROL_PAYLOAD_BYTES
         return payload.takeIf { pairs.isNotEmpty() && clean && fits }
     }
 

@@ -1,7 +1,7 @@
 package com.thapp.gamebooster.infrastructure.telemetry
 
 import android.os.SystemClock
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.system_apis.HardwarePropsAdapter
 import com.thapp.gamebooster.privileged.command.CommandParser
 import com.thapp.gamebooster.privileged.root.RootEngine
@@ -20,7 +20,7 @@ data class TemperatureReadings(val cpu: List<Float>? = null, val gpu: List<Float
 @Singleton
 class TemperatureSensorReader @Inject constructor(
     private val system: HardwarePropsAdapter,
-    private val adbTunnel: AdbTunnelCommandTransport,
+    private val adbTunnel: AdbTunnelOrchestrator,
     private val root: RootEngine,
 ) {
     @Volatile var latest = TemperatureReadings()
@@ -54,8 +54,8 @@ class TemperatureSensorReader @Inject constructor(
             }
     }.getOrDefault(emptyList())
 
-    private fun readThroughBridge(): List<String> =
-        runCatching { adbTunnel.bridgeOrNull()?.readThermalSnapshot()?.toList() }.getOrNull().orEmpty()
+    private suspend fun readThroughBridge(): List<String> =
+        runCatching { adbTunnel.readThermalSnapshot() }.getOrNull().orEmpty()
 
     private suspend fun readThroughRoot(): List<String> {
         val zones = rootZones ?: discoverRootZones().also { if (it.isNotEmpty()) rootZones = it }

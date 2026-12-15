@@ -3,14 +3,9 @@ package com.thapp.gamebooster.infrastructure.adb_wireless
 import android.os.Build
 import android.util.Log
 import com.thapp.gamebooster.privileged.R
-import com.thapp.gamebooster.privileged.adb.hasChangedAdbServerIdentity
-import java.io.EOFException
-import java.io.IOException
-import java.net.ConnectException
-import java.net.SocketTimeoutException
+import com.thapp.gamebooster.privileged.adb.NativeAdbCore
 import javax.inject.Inject
 import javax.inject.Singleton
-import javax.net.ssl.SSLHandshakeException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -41,23 +36,20 @@ internal fun stateAfterProcessRestart(savedIdentity: Boolean): AdbPairingState =
 
 @Singleton
 class RemoteInputPairingService @Inject constructor(
-    private val handshake: AdbTls13Handshake,
-    private val vault: AdbKeyStoreVault,
+    private val nativeAdb: NativeAdbCore,
 ) {
     private val operationMutex = Mutex()
 
     private val state = MutableStateFlow<AdbPairingState>(
-        stateAfterProcessRestart(!vault.pairedGuid().isNullOrBlank()),
+        stateAfterProcessRestart(nativeAdb.hasSavedPairing()),
     )
     val pairingState = state.asStateFlow()
 
-    fun hasSavedPairing(): Boolean = !vault.pairedGuid().isNullOrBlank()
+    fun hasSavedPairing(): Boolean = nativeAdb.hasSavedPairing()
 
-    fun canAutomaticallyReconnect(): Boolean =
-        hasSavedPairing() &&
-            (vault.pinnedServerFingerprint() != null || vault.isInitialEnrollmentWindowOpen())
+    fun canAutomaticallyReconnect(): Boolean = nativeAdb.canAutoReconnect()
 
-    fun lastVerifiedPort(): Int? = vault.lastVerifiedConnectionPort()
+    fun lastVerifiedPort(): Int? = nativeAdb.lastVerifiedPort()
 
     fun markWirelessUnavailable() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) return
@@ -65,6 +57,7 @@ class RemoteInputPairingService @Inject constructor(
         val isLiveTls = current is AdbPairingState.Connected &&
             current.transport == AdbConnectionTransport.TLS
         if (isLiveTls || current == AdbPairingState.Connecting) {
+            nativeAdb.disconnect()
             state.value = stateAfterProcessRestart(hasSavedPairing())
         }
     }
@@ -86,61 +79,30 @@ class RemoteInputPairingService @Inject constructor(
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
             oneTimeCode.fill('\u0000')
             state.value = AdbPairingState.Unsupported(
-                vault.getString(R.string.adb_pairing_requires_android_11),
+                nativeAdb.getString(R.string.adb_pairing_requires_android_11),
             )
             return false
         }
         state.value = AdbPairingState.Pairing
         return try {
-            if (handshake.pairWithCode(pairingPort, oneTimeCode)) {
+            val result = nativeAdb.pair(pairingPort, oneTimeCode)
+            if (result.isSuccess) {
                 state.value = AdbPairingState.PairedAwaitingConnection
                 true
             } else {
-                state.value = AdbPairingState.Failure(
-                    vault.getString(R.string.adb_pairing_rejected),
-                )
+                val explanation = mapPairingError(result.statusCode)
+                Log.w("GameBoosterAdbPairing", "Native Rust pairing failed: code=${result.statusCode}")
+                state.value = AdbPairingState.Failure(explanation)
                 false
             }
         } catch (cancelled: CancellationException) {
             state.value = stateAfterProcessRestart(hasSavedPairing())
             throw cancelled
         } catch (error: Exception) {
-
-            val explanation = when (error) {
-                is ConnectException ->
-                    vault.getString(R.string.adb_pairing_error_port_closed)
-                is SocketTimeoutException ->
-                    vault.getString(R.string.adb_pairing_error_timeout)
-                is SSLHandshakeException ->
-                    vault.getString(R.string.adb_pairing_error_tls_handshake)
-                is EOFException ->
-                    vault.getString(R.string.adb_pairing_error_eof)
-                is IOException -> if (
-                    error.message?.contains("SPAKE2") == true ||
-                    error.message?.contains("decrypt", ignoreCase = true) == true
-                ) {
-                    vault.getString(R.string.adb_pairing_error_code_mismatch)
-                } else {
-                    vault.getString(
-                        R.string.adb_pairing_error_exchange_failed,
-                        error.javaClass.simpleName,
-                    )
-                }
-                is IllegalStateException -> if (
-                    error.message?.contains("rate-limited") == true
-                ) {
-                    vault.getString(R.string.adb_pairing_error_rate_limited)
-                } else {
-                    vault.getString(R.string.adb_pairing_error_identity_prep)
-                }
-                else -> vault.getString(
-                    R.string.adb_pairing_error_generic,
-                    error.javaClass.simpleName,
-                )
-            }
-
-            Log.w("GameBoosterAdbPairing", "Native pairing failed: ${error.javaClass.simpleName}")
-            state.value = AdbPairingState.Failure(explanation)
+            Log.w("GameBoosterAdbPairing", "Native Rust pairing exception: ${error.javaClass.simpleName}")
+            state.value = AdbPairingState.Failure(
+                nativeAdb.getString(R.string.adb_pairing_error_generic, error.javaClass.simpleName),
+            )
             false
         } finally {
             oneTimeCode.fill('\u0000')
@@ -159,11 +121,11 @@ class RemoteInputPairingService @Inject constructor(
     private suspend fun connectExplicitlyLocked(connectPort: Int): Boolean {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
             state.value = AdbPairingState.Unsupported(
-                vault.getString(R.string.adb_connect_requires_android_11),
+                nativeAdb.getString(R.string.adb_connect_requires_android_11),
             )
             return false
         }
-        handshake.connectionBlocker()?.let { reason ->
+        connectionBlockerMessage()?.let { reason ->
             state.value = AdbPairingState.Failure(reason)
             return false
         }
@@ -171,46 +133,28 @@ class RemoteInputPairingService @Inject constructor(
             state.value = AdbPairingState.Connecting
         }
         return try {
-            val verified = handshake.verifiedShellConnection(connectPort)
-            if (verified) {
-
-                vault.rememberVerifiedConnectionPort(connectPort)
-            }
-            state.value = if (verified) {
-                AdbPairingState.Connected(connectPort, AdbConnectionTransport.TLS)
+            val result = nativeAdb.connectTls(connectPort)
+            if (result.isSuccess) {
+                state.value = AdbPairingState.Connected(connectPort, AdbConnectionTransport.TLS)
+                true
             } else {
-                AdbPairingState.Failure(
-                    vault.getString(R.string.adb_connect_shell_uid_unconfirmed),
-                )
+                val revoked = result.statusCode == NativeAdbCore.ERR_SERVER_IDENTITY_CHANGED ||
+                    result.statusCode == NativeAdbCore.ERR_AUTH_REJECTED
+                val explanation = mapTlsConnectError(result.statusCode)
+                state.value = if (revoked) {
+                    AdbPairingState.AuthorizationRevoked(explanation)
+                } else {
+                    AdbPairingState.Failure(explanation)
+                }
+                false
             }
-            verified
         } catch (cancelled: CancellationException) {
             state.value = stateAfterProcessRestart(hasSavedPairing())
             throw cancelled
-        } catch (error: Exception) {
-            val explanation = when (error) {
-                is ConnectException ->
-                    vault.getString(R.string.adb_connect_error_port_closed)
-                is SocketTimeoutException ->
-                    vault.getString(R.string.adb_connect_error_timeout)
-                is SSLHandshakeException -> if (error.hasChangedAdbServerIdentity()) {
-                    vault.getString(R.string.adb_connect_error_server_identity_changed)
-                } else {
-                    vault.getString(R.string.adb_connect_error_tls_rejected)
-                }
-                is SecurityException ->
-                    vault.getString(R.string.adb_connect_error_security)
-                else ->
-                    vault.getString(R.string.adb_connect_error_generic)
-            }
-            state.value = if (
-                error is SecurityException ||
-                (error is SSLHandshakeException && error.hasChangedAdbServerIdentity())
-            ) {
-                AdbPairingState.AuthorizationRevoked(explanation)
-            } else {
-                AdbPairingState.Failure(explanation)
-            }
+        } catch (_: Exception) {
+            state.value = AdbPairingState.Failure(
+                nativeAdb.getString(R.string.adb_connect_error_generic),
+            )
             false
         }
     }
@@ -227,7 +171,7 @@ class RemoteInputPairingService @Inject constructor(
     private suspend fun connectLegacyExplicitlyLocked(connectPort: Int): Boolean {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             state.value = AdbPairingState.Unsupported(
-                vault.getString(R.string.adb_legacy_only_android_7_10),
+                nativeAdb.getString(R.string.adb_legacy_only_android_7_10),
             )
             return false
         }
@@ -236,36 +180,27 @@ class RemoteInputPairingService @Inject constructor(
             state.value = AdbPairingState.Connecting
         }
         return try {
-            val verified = handshake.verifiedLegacyShellConnection(connectPort)
-            state.value = if (verified) {
-                AdbPairingState.Connected(connectPort, AdbConnectionTransport.LEGACY_RSA)
+            val result = nativeAdb.connectLegacy(connectPort)
+            if (result.isSuccess) {
+                state.value = AdbPairingState.Connected(connectPort, AdbConnectionTransport.LEGACY_RSA)
+                true
             } else {
-                AdbPairingState.Failure(
-                    vault.getString(R.string.adb_legacy_shell_uid_unconfirmed),
-                )
+                val revoked = result.statusCode == NativeAdbCore.ERR_AUTH_REJECTED
+                val reason = mapLegacyConnectError(result.statusCode)
+                state.value = if (revoked) {
+                    AdbPairingState.AuthorizationRevoked(reason)
+                } else {
+                    AdbPairingState.Failure(reason)
+                }
+                false
             }
-            verified
         } catch (cancelled: CancellationException) {
             state.value = stateAfterProcessRestart(hasSavedPairing())
             throw cancelled
         } catch (error: Exception) {
-            val reason = when (error) {
-                is ConnectException ->
-                    vault.getString(R.string.adb_legacy_error_port_unavailable)
-                is SocketTimeoutException ->
-                    vault.getString(R.string.adb_legacy_error_timeout)
-                is SecurityException ->
-                    vault.getString(R.string.adb_legacy_error_rsa_denied)
-                else -> vault.getString(
-                    R.string.adb_legacy_error_generic,
-                    error.javaClass.simpleName,
-                )
-            }
-            state.value = if (error is SecurityException) {
-                AdbPairingState.AuthorizationRevoked(reason)
-            } else {
-                AdbPairingState.Failure(reason)
-            }
+            state.value = AdbPairingState.Failure(
+                nativeAdb.getString(R.string.adb_legacy_error_generic, error.javaClass.simpleName),
+            )
             false
         }
     }
@@ -277,6 +212,7 @@ class RemoteInputPairingService @Inject constructor(
     ) {
         val current = state.value as? AdbPairingState.Connected ?: return
         if (current.port != expectedPort) return
+        nativeAdb.disconnect()
         state.compareAndSet(
             current,
             if (authorizationRevoked) {
@@ -300,42 +236,109 @@ class RemoteInputPairingService @Inject constructor(
     private suspend fun recheckExistingConnectionLocked(): Boolean {
         val current = state.value as? AdbPairingState.Connected ?: return false
         return try {
-            val verified = if (current.transport == AdbConnectionTransport.TLS) {
-                handshake.verifiedShellConnection(current.port)
+            val probe = nativeAdb.verifyConnection()
+            if (probe.verified) return true
+
+            val reconnected = if (current.transport == AdbConnectionTransport.TLS) {
+                nativeAdb.connectTls(current.port)
             } else {
-                handshake.verifiedLegacyShellConnection(current.port)
+                nativeAdb.connectLegacy(current.port)
             }
-            if (!verified) {
+            if (reconnected.isSuccess) {
+                true
+            } else {
+                val revoked = reconnected.statusCode == NativeAdbCore.ERR_AUTH_REJECTED ||
+                    reconnected.statusCode == NativeAdbCore.ERR_SERVER_IDENTITY_CHANGED
                 invalidateVerifiedConnection(
                     current.port,
-                    vault.getString(R.string.adb_recheck_shell_uid_lost),
-                    authorizationRevoked = true,
+                    if (revoked) nativeAdb.getString(R.string.adb_recheck_identity_changed)
+                    else nativeAdb.getString(R.string.adb_recheck_channel_lost),
+                    authorizationRevoked = revoked,
                 )
+                false
             }
-            verified
         } catch (cancelled: CancellationException) {
             throw cancelled
-        } catch (error: Exception) {
-            val revoked = error is SecurityException ||
-                (error is SSLHandshakeException && error.hasChangedAdbServerIdentity())
+        } catch (_: Exception) {
             invalidateVerifiedConnection(
                 current.port,
-                if (revoked) vault.getString(R.string.adb_recheck_identity_changed)
-                else vault.getString(R.string.adb_recheck_channel_lost),
-                authorizationRevoked = revoked,
+                nativeAdb.getString(R.string.adb_recheck_channel_lost),
+                authorizationRevoked = false,
             )
             false
         }
     }
 
     fun disconnect() {
-        state.value = AdbPairingState.Unpaired
+        nativeAdb.disconnect()
+        state.value = stateAfterProcessRestart(hasSavedPairing())
     }
 
     fun isOperationInProgress(): Boolean =
         operationMutex.isLocked ||
             state.value is AdbPairingState.Pairing ||
             state.value is AdbPairingState.Connecting
+
+    private fun connectionBlockerMessage(): String? = when (nativeAdb.connectionBlocker()) {
+        NativeAdbCore.BLOCKER_NO_PAIRING ->
+            nativeAdb.getString(R.string.adb_blocker_no_validated_pairing)
+        NativeAdbCore.BLOCKER_ENROLLMENT_EXPIRED ->
+            nativeAdb.getString(R.string.adb_blocker_enrollment_window_expired)
+        else -> null
+    }
+
+    private fun mapPairingError(code: Int): String = when (code) {
+        NativeAdbCore.ERR_CONNECT_REFUSED ->
+            nativeAdb.getString(R.string.adb_pairing_error_port_closed)
+        NativeAdbCore.ERR_TIMEOUT ->
+            nativeAdb.getString(R.string.adb_pairing_error_timeout)
+        NativeAdbCore.ERR_TLS_HANDSHAKE, NativeAdbCore.ERR_TLS_EXPORTER ->
+            nativeAdb.getString(R.string.adb_pairing_error_tls_handshake)
+        NativeAdbCore.ERR_STREAM_CLOSED ->
+            nativeAdb.getString(R.string.adb_pairing_error_eof)
+        NativeAdbCore.ERR_SPAKE2_FAILED ->
+            nativeAdb.getString(R.string.adb_pairing_error_code_mismatch)
+        NativeAdbCore.ERR_RATE_LIMITED ->
+            nativeAdb.getString(R.string.adb_pairing_error_rate_limited)
+        NativeAdbCore.ERR_VAULT_CRYPTO, NativeAdbCore.ERR_VAULT_IO, NativeAdbCore.ERR_VAULT_CORRUPT ->
+            nativeAdb.getString(R.string.adb_pairing_error_identity_prep)
+        NativeAdbCore.ERR_PROTOCOL, NativeAdbCore.ERR_IO ->
+            nativeAdb.getString(R.string.adb_pairing_error_exchange_failed, "AdbNative($code)")
+        else ->
+            nativeAdb.getString(R.string.adb_pairing_rejected)
+    }
+
+    private fun mapTlsConnectError(code: Int): String = when (code) {
+        NativeAdbCore.ERR_CONNECT_REFUSED ->
+            nativeAdb.getString(R.string.adb_connect_error_port_closed)
+        NativeAdbCore.ERR_TIMEOUT ->
+            nativeAdb.getString(R.string.adb_connect_error_timeout)
+        NativeAdbCore.ERR_SERVER_IDENTITY_CHANGED ->
+            nativeAdb.getString(R.string.adb_connect_error_server_identity_changed)
+        NativeAdbCore.ERR_TLS_HANDSHAKE ->
+            nativeAdb.getString(R.string.adb_connect_error_tls_rejected)
+        NativeAdbCore.ERR_AUTH_REJECTED ->
+            nativeAdb.getString(R.string.adb_connect_shell_uid_unconfirmed)
+        NativeAdbCore.ERR_PAIRING_REQUIRED ->
+            nativeAdb.getString(R.string.adb_blocker_no_validated_pairing)
+        NativeAdbCore.ERR_ENROLLMENT_EXPIRED ->
+            nativeAdb.getString(R.string.adb_blocker_enrollment_window_expired)
+        NativeAdbCore.ERR_VAULT_CRYPTO, NativeAdbCore.ERR_VAULT_CORRUPT ->
+            nativeAdb.getString(R.string.adb_connect_error_security)
+        else ->
+            nativeAdb.getString(R.string.adb_connect_error_generic)
+    }
+
+    private fun mapLegacyConnectError(code: Int): String = when (code) {
+        NativeAdbCore.ERR_CONNECT_REFUSED ->
+            nativeAdb.getString(R.string.adb_legacy_error_port_unavailable)
+        NativeAdbCore.ERR_TIMEOUT ->
+            nativeAdb.getString(R.string.adb_legacy_error_timeout)
+        NativeAdbCore.ERR_AUTH_REJECTED ->
+            nativeAdb.getString(R.string.adb_legacy_error_rsa_denied)
+        else ->
+            nativeAdb.getString(R.string.adb_legacy_error_generic, "AdbNative($code)")
+    }
 
     private companion object {
         const val MIN_ADB_PORT = 1_024

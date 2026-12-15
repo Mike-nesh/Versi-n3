@@ -1,9 +1,8 @@
 package com.thapp.gamebooster.engines.session
-import com.thapp.gamebooster.infrastructure.adb_wireless.finishShellSession
-import com.thapp.gamebooster.R
 
-import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
+import com.thapp.gamebooster.R
 import com.thapp.gamebooster.core.result.OperationReport
+import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
 import kotlinx.coroutines.Dispatchers

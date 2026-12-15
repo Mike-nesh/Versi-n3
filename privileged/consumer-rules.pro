@@ -25,16 +25,7 @@
     public void destroy();
 }
 
-# app_process loads this main class by its literal FQCN from the authenticated
-# shell bootstrap command, even when the APK is optimized with R8.
--keep class com.thapp.gamebooster.privileged.shell.AdbShellServer {
-    public static void main(java.lang.String[]);
-}
-# AIDL descriptors are a cross-process wire ABI, not private implementation.
--keep class com.thapp.gamebooster.privileged.adb.IAdbPrivilegedService { *; }
--keep class com.thapp.gamebooster.privileged.adb.IAdbPrivilegedService$Stub { *; }
--keep class com.thapp.gamebooster.privileged.adb.IAdbPrivilegedService$Stub$Proxy { *; }
-
-# GBMD framing in GbmdCodec and LocalSocketClientAdapter is numerical wire
-# encoding without JNI or reflection; keeping their Kotlin names is
-# unnecessary. No third-party Shizuku service classes are retained.
+# Rust ADB + IPC/Codec JNI bindings are registered dynamically in libgb_vpn_core.so via
+# RegisterNatives against literal class and method signatures.
+-keep class com.thapp.gamebooster.privileged.adb.NativeAdbCore { *; }
+-keep class com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge { *; }

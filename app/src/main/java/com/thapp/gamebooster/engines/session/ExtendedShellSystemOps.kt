@@ -1,6 +1,5 @@
 package com.thapp.gamebooster.engines.session
 
-import com.thapp.gamebooster.infrastructure.adb_wireless.trimThroughBridge
 import android.os.Build
 import com.thapp.gamebooster.R
 import com.thapp.gamebooster.core.command.ExtendedCatalogSpec
@@ -91,7 +90,7 @@ internal suspend fun ExtendedShellOps.trimCachedMemory(
     val beforeKb = readMemAvailableKb(mode, runner)
     val cmd = SystemCommand.MaintenanceAction(SystemCommand.MaintenanceAction.Kind.TRIM_CACHED_MEM)
     val bridged = mode.usesShellBridge() && !adbTunnel.isTargetingBlocked(cmd) &&
-        adbTunnel.trimThroughBridge(TRIM_PRESSURE_LEVEL)
+        adbTunnel.trimBackgroundProcesses(TRIM_PRESSURE_LEVEL)
     if (!bridged) {
         val trim = runner.run(cmd, mode)
         if (!trim.isSuccess) return failed(mode, "am kill-all", trim.shortSummary(context))

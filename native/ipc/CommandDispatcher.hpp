@@ -1,6 +1,6 @@
 #pragma once
 #include "core/ISubsystem.hpp"
-#include "ipc/PacketFraming.hpp"
+#include "vpn_core/src/ipc/cxx_bridge.rs.h"
 #include <cstddef>
 #include <cstdint>
 #include <memory>
@@ -16,14 +16,11 @@ enum class Operation : std::uint8_t {
     Shutdown = 3
 };
 
-struct PeerCredentials {
-    std::int32_t pid{-1};
-    std::uint32_t uid{};
-    std::uint32_t gid{};
-};
+using PeerCredentials = rs::PeerCred;
+using V2Packet = rs::V2PacketData;
 
 struct DispatchResult {
-    std::vector<std::uint8_t> reply;
+    ::rust::Vec<std::uint8_t> reply;
     bool shutdown{false};
 };
 
@@ -40,7 +37,7 @@ public:
     [[nodiscard]] std::size_t registeredCount() const noexcept;
 
     [[nodiscard]] DispatchResult dispatchPacket(
-        const std::vector<std::uint8_t>& request,
+        ::rust::Slice<const std::uint8_t> request,
         std::uint64_t uptimeSeconds,
         const PeerCredentials& peer,
         std::uint32_t authorizedAppUid,

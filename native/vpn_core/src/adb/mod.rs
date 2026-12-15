@@ -1,0 +1,12 @@
+pub(crate) mod c_api;
+pub(crate) mod daemon_ops;
+pub(crate) mod error;
+pub(crate) mod identity;
+pub(crate) mod manager;
+pub(crate) mod pairing;
+pub(crate) mod session;
+pub(crate) mod shell_v2;
+pub(crate) mod spake2;
+pub(crate) mod sync;
+pub(crate) mod transport;
+pub(crate) mod wire;

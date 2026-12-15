@@ -10,13 +10,13 @@ import com.thapp.gamebooster.core.net.AppNetRule
 import com.thapp.gamebooster.engines.vpn.dns.DnsPrivacyPolicyRepository
 import com.thapp.gamebooster.engines.vpn.policy.AppNetPolicyRepository
 import com.thapp.gamebooster.engines.vpn.policy.HybridVpnRuntimeCertification
-import com.thapp.gamebooster.engines.vpn.policy.VpnForwardingPolicyVerifier
-import com.thapp.gamebooster.engines.vpn.relay.HybridVpnServiceAssembler
+import com.thapp.gamebooster.engines.vpn.relay.NativeVpnCore
+import com.thapp.gamebooster.engines.vpn.relay.NativeVpnMetrics
+import com.thapp.gamebooster.engines.vpn.relay.UnderlayConnectivityMonitor
 import com.thapp.gamebooster.session.GameSessionManager
 import dagger.hilt.android.AndroidEntryPoint
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicInteger
-import java.util.concurrent.atomic.AtomicLong
 import java.util.concurrent.atomic.AtomicReference
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
@@ -36,15 +36,12 @@ import kotlinx.coroutines.withTimeoutOrNull
 private const val LBVPN_MAX_AWAIT_TIMEOUT_MS = 15_000L
 private const val LBVPN_DEFAULT_STOP_AWAIT_MS = 5_000L
 private const val MAX_INTENT_PACKAGES = 200
-private const val LBVPN_IP_VERSION_V4 = 4
-private const val LBVPN_IP_VERSION_V6 = 6
 private const val SHUTDOWN_PAIR_JOIN_COUNT = 2
 
 @AndroidEntryPoint
 @android.annotation.SuppressLint("UseKtx")
 open class LoopbackVpnFirewallService : VpnService() {
     @Inject lateinit var sessions: GameSessionManager
-    @Inject lateinit var forwardingVerifier: VpnForwardingPolicyVerifier
     @Inject lateinit var dnsPrivacyPolicies: DnsPrivacyPolicyRepository
     @Inject lateinit var networkPolicies: AppNetPolicyRepository
     @Inject lateinit var runtimeCertification: HybridVpnRuntimeCertification
@@ -52,16 +49,15 @@ open class LoopbackVpnFirewallService : VpnService() {
     internal val lifetime = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     internal var sessionEndMonitor: Job? = null
     internal var hybridLaunch: Job? = null
-    internal var hybridStatistics: Job? = null
-    internal var hybridSession: HybridVpnServiceAssembler.Session? = null
+    internal var metricsJob: Job? = null
+    internal var underlayMonitor: UnderlayConnectivityMonitor? = null
     internal var hybridStarting = false
+    internal var hybridModeActive = false
     internal var vpnInterface: ParcelFileDescriptor? = null
     internal var activeBlockedPackages: Set<String> = emptySet()
+    internal var activeCapturedPackages: Set<String> = emptySet()
     @Volatile internal var generation = 0
-    @Volatile internal var sinkActive = false
-    internal var sinkInput: ParcelFileDescriptor? = null
-    internal var sinkOutput: ParcelFileDescriptor? = null
-    internal var sinkThread: Thread? = null
+    @Volatile internal var nativeEngineHandle: Long = 0L
     internal var commandRevision = 0L
 
     internal fun createVpnBuilder(): Builder = Builder()
@@ -70,39 +66,22 @@ open class LoopbackVpnFirewallService : VpnService() {
         mutableStatus.update(transform)
     }
 
-    internal fun resetVpnTrafficCounters() {
-        refusedCounter.set(0L)
-        droppedCounter.set(0L)
-        inspectedCounter.set(0L)
-        ipv4Counter.set(0L)
-        ipv6Counter.set(0L)
-    }
-
-    internal fun recordInspectedTunFrame(length: Int, ipVersion: Int) {
-        inspectedCounter.addAndGet(length.toLong())
-        when (ipVersion) {
-            LBVPN_IP_VERSION_V4 -> ipv4Counter.incrementAndGet()
-            LBVPN_IP_VERSION_V6 -> ipv6Counter.incrementAndGet()
-        }
-    }
-
-    internal fun incrementRefusedTunFrame() {
-        refusedCounter.incrementAndGet()
-    }
-
-    internal fun incrementDroppedTunFrame() {
-        droppedCounter.incrementAndGet()
-    }
-
-    internal fun publishSinkCounters(myGeneration: Int) {
+    internal fun publishEngineMetrics(myGeneration: Int, metrics: NativeVpnMetrics) {
         if (myGeneration != generation) return
         mutableStatus.update {
             if (!it.running) it else it.copy(
-                refusedConnections = refusedCounter.get(),
-                droppedPackets = droppedCounter.get(),
-                inspectedBytes = inspectedCounter.get(),
-                ipv4Packets = ipv4Counter.get(),
-                ipv6Packets = ipv6Counter.get(),
+                refusedConnections = metrics.refusedPackets,
+                droppedPackets = metrics.droppedPackets,
+                inspectedBytes = metrics.tunBytes,
+                ipv4Packets = metrics.ipv4Packets,
+                ipv6Packets = metrics.ipv6Packets,
+                activeTcpConnections = metrics.activeTcpFlows,
+                activeUdpFlows = metrics.activeUdpFlows,
+                dnsCacheHits = metrics.dnsCacheHits,
+                dnsBlockedDomains = metrics.dnsBlockedDomains,
+                shapedUploadBytes = metrics.uploadBytes,
+                shapedDownloadBytes = metrics.downloadBytes,
+                limitedUidCount = metrics.limitedUidCount,
             )
         }
     }
@@ -133,6 +112,19 @@ open class LoopbackVpnFirewallService : VpnService() {
 
     @Suppress("ReturnCount", "CyclomaticComplexMethod")
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        if (intent?.action == ACTION_RELOAD_POLICIES) {
+            if (hybridModeActive && nativeEngineHandle != 0L) {
+                reloadHybridPoliciesAsync()
+            }
+            return START_NOT_STICKY
+        }
+        if (intent?.action == ACTION_RELOAD_DNS) {
+            if (hybridModeActive && nativeEngineHandle != 0L) {
+                reloadHybridDnsAsync()
+            }
+            return START_NOT_STICKY
+        }
+
         val commandTicket = ++commandRevision
         if (intent != null && (intent.action == ACTION_STOP || intent.action == ACTION_STOP_TEMPORARY)) {
             handleStopIntent(intent, startId)
@@ -146,7 +138,7 @@ open class LoopbackVpnFirewallService : VpnService() {
         if (intent?.action == ACTION_START_HYBRID) {
             return startHybridTunnel()
         }
-        if (hybridStarting || hybridSession != null) {
+        if (hybridStarting || hybridModeActive) {
             mutableStatus.update { it.copy(error = getString(R.string.vpn_service_error_stop_hybrid_first)) }
             return START_NOT_STICKY
         }
@@ -229,51 +221,52 @@ open class LoopbackVpnFirewallService : VpnService() {
             trackHybridShutdown(completion)
             pendingLaunch.invokeOnCompletion { completion.complete(Unit) }
         }
-        hybridStatistics?.cancel()
-        hybridStatistics = null
-        val endingHybrid = hybridSession
-        hybridSession = null
+        metricsJob?.cancel()
+        metricsJob = null
+        sessionEndMonitor?.cancel()
+        sessionEndMonitor = null
+        runCatching { underlayMonitor?.close() }
+        underlayMonitor = null
         hybridStarting = false
-        if (endingHybrid != null) {
-            runCatching { endingHybrid.tunnel.close() }
+        hybridModeActive = false
+        generation++
+
+        val activeEngine = nativeEngineHandle
+        nativeEngineHandle = 0L
+        val activeTun = vpnInterface
+        vpnInterface = null
+        activeBlockedPackages = emptySet()
+        activeCapturedPackages = emptySet()
+
+        if (activeEngine != 0L) {
             val completion = CompletableDeferred<Unit>()
             trackHybridShutdown(completion)
             val teardown = Runnable {
                 try {
-                    endingHybrid.close()
+                    runCatching { NativeVpnCore.stopEngine(activeEngine) }
+                    runCatching { activeTun?.close() }
                     completion.complete(Unit)
                 } catch (error: Throwable) {
+                    runCatching { activeTun?.close() }
                     completion.completeExceptionally(error)
                 }
             }
             try {
-                Thread(teardown, "gb-vpn-hybrid-shutdown").apply {
+                Thread(teardown, "gb-vpn-native-shutdown").apply {
                     isDaemon = true
                     start()
                 }
             } catch (_: RuntimeException) {
                 teardown.run()
             }
+        } else {
+            runCatching { activeTun?.close() }
         }
-        sessionEndMonitor?.cancel()
-        sessionEndMonitor = null
-        sinkActive = false
-        generation++
-        runCatching { sinkInput?.close() }
-        runCatching { sinkOutput?.close() }
-        sinkInput = null
-        sinkOutput = null
-        sinkThread?.interrupt()
-        sinkThread = null
-        runCatching { vpnInterface?.close() }
-        vpnInterface = null
-        activeBlockedPackages = emptySet()
     }
 
     internal fun cleanupAndStop(): Boolean {
         ++commandRevision
         closeInterface()
-        resetVpnTrafficCounters()
         mutableStatus.update {
             it.copy(
                 running = false,
@@ -341,6 +334,8 @@ open class LoopbackVpnFirewallService : VpnService() {
         const val ACTION_START = "com.thapp.gamebooster.vpn.START"
         const val ACTION_START_HYBRID = "com.thapp.gamebooster.vpn.START_HYBRID"
         const val ACTION_STOP = "com.thapp.gamebooster.vpn.STOP"
+        const val ACTION_RELOAD_POLICIES = "com.thapp.gamebooster.vpn.RELOAD_POLICIES"
+        const val ACTION_RELOAD_DNS = "com.thapp.gamebooster.vpn.RELOAD_DNS"
         private const val ACTION_STOP_TEMPORARY = "com.thapp.gamebooster.vpn.STOP_TEMPORARY"
         private const val EXTRA_STOP_TOKEN = "stop_ack_token"
         private const val EXTRA_READ_FROM_REPO = "read_blocked_from_repo"
@@ -358,11 +353,6 @@ open class LoopbackVpnFirewallService : VpnService() {
 
         private val mutableStatus = MutableStateFlow(VpnFirewallStatus())
         val status = mutableStatus.asStateFlow()
-        private val refusedCounter = AtomicLong()
-        private val droppedCounter = AtomicLong()
-        private val inspectedCounter = AtomicLong()
-        private val ipv4Counter = AtomicLong()
-        private val ipv6Counter = AtomicLong()
 
         private fun prefs(context: Context) = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
@@ -395,6 +385,26 @@ open class LoopbackVpnFirewallService : VpnService() {
                 Intent(context, LoopbackVpnFirewallService::class.java)
                     .setAction(ACTION_START_HYBRID),
             )
+        }
+
+        fun reloadHybridPolicies(context: Context) {
+            if (!status.value.running || !status.value.forwardingSupported) return
+            runCatching {
+                context.startService(
+                    Intent(context, LoopbackVpnFirewallService::class.java)
+                        .setAction(ACTION_RELOAD_POLICIES),
+                )
+            }
+        }
+
+        fun reloadHybridDns(context: Context) {
+            if (!status.value.running || !status.value.forwardingSupported) return
+            runCatching {
+                context.startService(
+                    Intent(context, LoopbackVpnFirewallService::class.java)
+                        .setAction(ACTION_RELOAD_DNS),
+                )
+            }
         }
 
         fun startOrUpdate(context: Context, blocked: Set<String>) {

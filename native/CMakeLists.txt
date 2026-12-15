@@ -1,6 +1,53 @@
 cmake_minimum_required(VERSION 3.22)
 project(GameboosterMasterDaemon LANGUAGES CXX)
 
+# Rust vpn_core staticlib (.a) is the single source of truth for IPC framing,
+# SO_PEERCRED validation, subsystem policy, VPN data-plane, and ADB wireless.
+# Both gb_masterd (PIE daemon) and libgb_vpn_core.so (single JNI DSO) link it.
+option(GB_VPN_USE_CORROSION "Build vpn_core through Corrosion instead of a prebuilt archive" OFF)
+set(VPN_CORE_ARCHIVE "" CACHE FILEPATH "cargo-ndk output: libvpn_core.a")
+set(VPN_CORE_CXX_INCLUDE_DIR "" CACHE PATH "Exported cxxbridge include directory from vpn_core")
+
+if(GB_VPN_USE_CORROSION)
+    include(FetchContent)
+    FetchContent_Declare(
+        Corrosion
+        GIT_REPOSITORY https://github.com/corrosion-rs/corrosion.git
+        GIT_TAG v0.6
+    )
+    FetchContent_MakeAvailable(Corrosion)
+    if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+        set(GB_VPN_CORROSION_PROFILE "dev")
+    else()
+        set(GB_VPN_CORROSION_PROFILE "release")
+    endif()
+    set(GB_VPN_CXX_INCLUDE_DIR "${CMAKE_CURRENT_BINARY_DIR}/gb_cxx_include")
+    file(MAKE_DIRECTORY "${GB_VPN_CXX_INCLUDE_DIR}")
+    corrosion_import_crate(
+        MANIFEST_PATH "${CMAKE_CURRENT_SOURCE_DIR}/vpn_core/Cargo.toml"
+        CRATES vpn_core
+        CRATE_TYPES staticlib
+        PROFILE "${GB_VPN_CORROSION_PROFILE}"
+    )
+    corrosion_set_env_vars(vpn_core "GB_VPN_CXX_EXPORT_DIR=${GB_VPN_CXX_INCLUDE_DIR}")
+    set(GB_VPN_RUST_TARGET vpn_core)
+else()
+    if(NOT VPN_CORE_ARCHIVE OR NOT EXISTS "${VPN_CORE_ARCHIVE}")
+        message(FATAL_ERROR
+            "Set VPN_CORE_ARCHIVE to the cargo-ndk libvpn_core.a, or enable GB_VPN_USE_CORROSION.")
+    endif()
+    if(NOT VPN_CORE_CXX_INCLUDE_DIR OR NOT EXISTS "${VPN_CORE_CXX_INCLUDE_DIR}/vpn_core/src/ipc/cxx_bridge.rs.h")
+        message(FATAL_ERROR
+            "Set VPN_CORE_CXX_INCLUDE_DIR to the exported cxxbridge include directory from vpn_core.")
+    endif()
+    add_library(vpn_core_archive STATIC IMPORTED GLOBAL)
+    set_target_properties(vpn_core_archive PROPERTIES
+        IMPORTED_LOCATION "${VPN_CORE_ARCHIVE}"
+    )
+    set(GB_VPN_RUST_TARGET vpn_core_archive)
+    set(GB_VPN_CXX_INCLUDE_DIR "${VPN_CORE_CXX_INCLUDE_DIR}")
+endif()
+
 add_executable(gb_masterd
     main.cpp
     core/EpollReactor.cpp
@@ -11,7 +58,6 @@ add_executable(gb_masterd
     core/HardwareTopologyProbe.cpp
     core/NodeSafetyValidator.cpp
     ipc/LocalSocketServer.cpp
-    ipc/PacketFraming.cpp
     ipc/CommandDispatcher.cpp
     ipc/SubsystemCommandPolicy.cpp
     subsystems/01_cpu_daemon/CpuSubsystem.cpp
@@ -77,8 +123,15 @@ set_target_properties(gb_masterd PROPERTIES
     POSITION_INDEPENDENT_CODE ON
 )
 target_compile_features(gb_masterd PRIVATE cxx_std_20)
-target_compile_options(gb_masterd PRIVATE -Wall -Wextra -Wpedantic)
-target_include_directories(gb_masterd PRIVATE ".")
+target_compile_options(gb_masterd PRIVATE
+    -Wall -Wextra -Wpedantic
+    -ffunction-sections -fdata-sections
+)
+target_include_directories(gb_masterd PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}"
+    "${GB_VPN_CXX_INCLUDE_DIR}"
+)
+target_link_libraries(gb_masterd PRIVATE ${GB_VPN_RUST_TARGET})
 
 if(ANDROID)
     # Android requires PIE. Explicitly align both 32-bit and 64-bit
@@ -86,55 +139,31 @@ if(ANDROID)
     # NDK r28 defaults differ by ABI; do not rely on linker defaults.
     target_link_options(gb_masterd PRIVATE
         "-pie" "-Wl,-z,relro" "-Wl,-z,now"
+        "-Wl,--gc-sections"
         "-Wl,-z,max-page-size=16384"
         "-Wl,-z,common-page-size=16384")
+    target_link_libraries(gb_masterd PRIVATE log dl c++_static)
+else()
+    target_link_options(gb_masterd PRIVATE "-Wl,--gc-sections")
+    target_link_libraries(gb_masterd PRIVATE pthread dl m)
 endif()
 
+# Single JNI shared object (libgb_vpn_core.so) linking the same Rust staticlib (.a).
 if(ANDROID)
-    target_link_libraries(gb_masterd PRIVATE log dl)
-endif()
-
-
-# Rust vpn_core is linked into a real JNI shared object. A Rust staticlib (.a)
-# cannot be loaded directly by System.loadLibrary(). Gradle supplies the
-# cargo-ndk archive; Corrosion is an alternative for standalone CMake builds.
-if(ANDROID)
-    option(GB_VPN_USE_CORROSION "Build vpn_core through Corrosion instead of a prebuilt archive" OFF)
-    set(VPN_CORE_ARCHIVE "" CACHE FILEPATH "cargo-ndk output: libvpn_core.a")
-
-    if(GB_VPN_USE_CORROSION)
-        include(FetchContent)
-        FetchContent_Declare(
-            Corrosion
-            GIT_REPOSITORY https://github.com/corrosion-rs/corrosion.git
-            GIT_TAG v0.6
-        )
-        FetchContent_MakeAvailable(Corrosion)
-        corrosion_import_crate(
-            MANIFEST_PATH "${CMAKE_CURRENT_SOURCE_DIR}/vpn_core/Cargo.toml"
-            CRATES vpn_core
-            CRATE_TYPES staticlib
-            PROFILE release
-        )
-        set(GB_VPN_RUST_TARGET vpn_core)
-    else()
-        if(NOT VPN_CORE_ARCHIVE OR NOT EXISTS "${VPN_CORE_ARCHIVE}")
-            message(FATAL_ERROR
-                "Set VPN_CORE_ARCHIVE to the cargo-ndk libvpn_core.a, or enable GB_VPN_USE_CORROSION.")
-        endif()
-        add_library(vpn_core_archive STATIC IMPORTED GLOBAL)
-        set_target_properties(vpn_core_archive PROPERTIES
-            IMPORTED_LOCATION "${VPN_CORE_ARCHIVE}"
-        )
-        set(GB_VPN_RUST_TARGET vpn_core_archive)
-    endif()
-
     add_library(gb_vpn_core SHARED
         jni/vpn_core_jni.cpp
+        jni/adb_core_jni.cpp
+        jni/ipc_codec_jni.cpp
     )
     target_compile_features(gb_vpn_core PRIVATE cxx_std_20)
-    target_compile_options(gb_vpn_core PRIVATE -Wall -Wextra -Wpedantic)
-    target_include_directories(gb_vpn_core PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
+    target_compile_options(gb_vpn_core PRIVATE
+        -Wall -Wextra -Wpedantic
+        -ffunction-sections -fdata-sections
+    )
+    target_include_directories(gb_vpn_core PRIVATE
+        "${CMAKE_CURRENT_SOURCE_DIR}"
+        "${GB_VPN_CXX_INCLUDE_DIR}"
+    )
     target_link_libraries(gb_vpn_core PRIVATE
         ${GB_VPN_RUST_TARGET}
         log
@@ -148,6 +177,7 @@ if(ANDROID)
     )
     target_link_options(gb_vpn_core PRIVATE
         "-Wl,-z,relro" "-Wl,-z,now"
+        "-Wl,--gc-sections"
         "-Wl,-z,max-page-size=16384"
         "-Wl,-z,common-page-size=16384"
     )

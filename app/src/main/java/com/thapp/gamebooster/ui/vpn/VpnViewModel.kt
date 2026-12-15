@@ -342,7 +342,8 @@ class VpnViewModel @Inject constructor(
             setState { copy(statusMessage = context.getString(R.string.vpn_status_block_ineligible)) }
             return
         }
-        editPolicies {
+        val canHotReload = app.policy != AppNetPolicy.BYPASS && policy != AppNetPolicy.BYPASS
+        editPolicies(allowHybridHotReload = canHotReload) {
             val stored = policies.readAppNetRules()[packageName]
             if (policy == AppNetPolicy.BYPASS && stored?.customBytesPerSecond == null) {
                 policies.removeRule(packageName)
@@ -365,7 +366,8 @@ class VpnViewModel @Inject constructor(
             setState { copy(statusMessage = context.getString(R.string.vpn_status_block_ineligible)) }
             return
         }
-        editPolicies {
+        val canHotReload = app.policy != AppNetPolicy.BYPASS
+        editPolicies(allowHybridHotReload = canHotReload) {
             val stored = policies.readAppNetRules()[packageName]
             val custom = stored?.customBytesPerSecond ?: ThrottlePreset.KB64.bytesPerSecond
             policies.setRule(
@@ -396,7 +398,8 @@ class VpnViewModel @Inject constructor(
             setState { copy(statusMessage = context.getString(R.string.vpn_status_custom_rate_range)) }
             return
         }
-        editPolicies {
+        val canHotReload = app.policy != AppNetPolicy.BYPASS
+        editPolicies(allowHybridHotReload = canHotReload) {
             policies.setRule(
                 AppNetRule(
                     packageName = packageName,
@@ -419,10 +422,13 @@ class VpnViewModel @Inject constructor(
         editPolicies { policies.setPoliciesForPackages(selected, policy) }
     }
 
-    private fun editPolicies(persist: suspend () -> Unit) {
+    private fun editPolicies(
+        allowHybridHotReload: Boolean = false,
+        persist: suspend () -> Unit,
+    ) {
         viewModelScope.launch(dispatchers.io) {
             policyMutation.withLock {
-                val guardMessage = activePolicyLockReason()
+                val guardMessage = activePolicyLockReason(allowHybridHotReload)
                 if (guardMessage != null) {
                     setState { copy(statusMessage = guardMessage) }
                     return@withLock
@@ -432,8 +438,13 @@ class VpnViewModel @Inject constructor(
                     persist()
                     val blocked = policies.blockedPackages()
                     LoopbackVpnFirewallService.saveBlocked(context, blocked)
-                    if (LoopbackVpnFirewallService.status.value.running) {
-                        LoopbackVpnFirewallService.startOrUpdate(context, blocked)
+                    val currentStatus = LoopbackVpnFirewallService.status.value
+                    if (currentStatus.running) {
+                        if (currentStatus.forwardingSupported) {
+                            LoopbackVpnFirewallService.reloadHybridPolicies(context)
+                        } else {
+                            LoopbackVpnFirewallService.startOrUpdate(context, blocked)
+                        }
                     }
                     setState {
                         copy(
@@ -454,8 +465,8 @@ class VpnViewModel @Inject constructor(
         }
     }
 
-    private fun activePolicyLockReason(): String? = when {
-        LoopbackVpnFirewallService.status.value.forwardingSupported ->
+    private fun activePolicyLockReason(allowHybridHotReload: Boolean = false): String? = when {
+        LoopbackVpnFirewallService.status.value.forwardingSupported && !allowHybridHotReload ->
             context.getString(R.string.vpn_status_stop_hybrid_first)
         LoopbackVpnFirewallService.isTemporary(context) ->
             context.getString(R.string.vpn_status_temp_session_active)
@@ -475,6 +486,9 @@ class VpnViewModel @Inject constructor(
                         .toSet()
                     dns.replace(enabledByUser = enabled, suffixes = suffixes)
                     val hybridRunning = currentState.vpnActive && currentState.forwardingAvailable
+                    if (hybridRunning) {
+                        LoopbackVpnFirewallService.reloadHybridDns(context)
+                    }
                     val activeFilter = enabled && suffixes.isNotEmpty()
                     val messageRes = if (hybridRunning && activeFilter) {
                         R.string.vpn_status_dns_saved_active

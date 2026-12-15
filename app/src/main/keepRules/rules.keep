@@ -6,14 +6,14 @@
 -keepattributes Signature,InnerClasses,EnclosingMethod,*Annotation*
 
 # AIDL/Root entry points are shipped by :privileged and declared in its
-# consumer-rules.pro. No custom rules are required for GBMD: its 20-byte
-# fields/CRC are manually encoded as integers, not reflected class names.
+# consumer-rules.pro.
 #
 # AdMob, UMP, Play Integrity, Hilt and Room ship library consumer rules.
 # JSON payloads for Cloudflare use explicit JSONObject string keys, not
 # reflection on obfuscatable property names.
 
-# Rust VPN JNI bindings are resolved by RegisterNatives/GetMethodID string names.
+# Rust VPN + ADB + IPC/Codec JNI bindings are resolved by RegisterNatives/GetMethodID string names.
 -keep class com.thapp.gamebooster.engines.vpn.relay.NativeVpnCore { *; }
--keep interface com.thapp.gamebooster.engines.vpn.relay.NativeTunCallbacks { *; }
--keep class com.thapp.gamebooster.engines.vpn.relay.HybridTunPacketReader { *; }
+-keep interface com.thapp.gamebooster.engines.vpn.relay.NativeVpnHostBridge { *; }
+-keep class com.thapp.gamebooster.privileged.adb.NativeAdbCore { *; }
+-keep class com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge { *; }

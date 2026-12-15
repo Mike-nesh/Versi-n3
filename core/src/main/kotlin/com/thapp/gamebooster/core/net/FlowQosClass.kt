@@ -8,7 +8,7 @@ sealed interface FlowQosClass {
 
     data class Limited(val uid: Int) : FlowQosClass {
         init {
-            require(uid >= UidBandwidthLimiter.FIRST_APP_UID)
+            require(uid >= VpnFlowAdmission.FIRST_APPLICATION_UID)
         }
     }
 }

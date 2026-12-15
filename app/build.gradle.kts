@@ -226,6 +226,8 @@ abstract class GenerateGbDaemonAssets @Inject constructor(
             "Cannot reset generated daemon jniLibs directory."
         }
         require(jniOutput.mkdirs()) { "Cannot create generated daemon jniLibs." }
+        val isReleaseBuild = nativeBuildType.get().equals("Release", ignoreCase = true)
+        val rustProfileDir = if (isReleaseBuild) "release" else "debug"
         val manifest = StringBuilder("format=GBD1\nminSdk=${minAndroidApi.get()}\n")
         for (abi in listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86")) {
             val rustTriple = when (abi) {
@@ -237,26 +239,41 @@ abstract class GenerateGbDaemonAssets @Inject constructor(
             }
             val rustProject = File(nativeSource.get().asFile, "vpn_core")
             val rustTargetDir = File(cmakeWorkDirectory.get().asFile, "cargo/$abi")
+            val cxxIncludeDir = File(rustTargetDir, "gb_cxx_include")
             require(rustProject.resolve("Cargo.toml").isFile) {
                 "Rust vpn_core Cargo.toml is missing."
             }
             require(rustTargetDir.isDirectory || rustTargetDir.mkdirs()) {
                 "Cannot create Cargo target directory for $abi."
             }
+            val cargoArgs = mutableListOf(
+                "cargo", "ndk", "-t", abi, "--platform", minAndroidApi.get().toString(),
+                "build",
+            )
+            if (isReleaseBuild) {
+                cargoArgs += "--release"
+            }
+            cargoArgs += listOf(
+                "--manifest-path",
+                rustProject.resolve("Cargo.toml").absolutePath,
+            )
             commands.exec {
                 workingDir(rustProject)
                 environment("CARGO_TARGET_DIR", rustTargetDir.absolutePath)
                 environment("ANDROID_NDK_HOME", File(sdk, "ndk/${pinnedNdkVersion.get()}").absolutePath)
-                commandLine(
-                    "cargo", "ndk", "-t", abi, "--platform", minAndroidApi.get().toString(),
-                    "build", "--release", "--manifest-path",
-                    rustProject.resolve("Cargo.toml").absolutePath,
-                )
+                environment("GB_VPN_CXX_EXPORT_DIR", cxxIncludeDir.absolutePath)
+                commandLine(cargoArgs)
             }
             val rustArchive = File(
-                rustTargetDir, "$rustTriple/release/libvpn_core.a")
+                rustTargetDir, "$rustTriple/$rustProfileDir/libvpn_core.a")
             require(rustArchive.isFile && rustArchive.length() > 0L) {
-                "cargo-ndk did not emit libvpn_core.a for $abi."
+                "cargo-ndk did not emit $rustProfileDir libvpn_core.a for $abi."
+            }
+            require(
+                File(cxxIncludeDir, "rust/cxx.h").isFile &&
+                    File(cxxIncludeDir, "vpn_core/src/ipc/cxx_bridge.rs.h").isFile,
+            ) {
+                "vpn_core build.rs did not export cxxbridge headers for $abi."
             }
 
             val buildFolder = File(cmakeWorkDirectory.get().asFile, abi)
@@ -277,6 +294,7 @@ abstract class GenerateGbDaemonAssets @Inject constructor(
                     "-DCMAKE_BUILD_TYPE=${nativeBuildType.get()}",
                     "-DCMAKE_POSITION_INDEPENDENT_CODE=ON",
                     "-DVPN_CORE_ARCHIVE=${rustArchive.absolutePath}",
+                    "-DVPN_CORE_CXX_INCLUDE_DIR=${cxxIncludeDir.absolutePath}",
                     "-DGB_VPN_USE_CORROSION=OFF",
                 )
             }
@@ -471,6 +489,9 @@ val validateReleaseBoundaries by tasks.registering {
             !manifest.contains("moe.shizuku.privileged.api")) {
             "Release must not expose a Shizuku provider or package query."
         }
+        require(!manifest.contains("AdbShellHandoffProvider")) {
+            "Release manifest must not declare the legacy AdbShellHandoffProvider."
+        }
 
         val bannedDependency = "implementation(" + "libs.shizuku."
         require(!appScript.contains(bannedDependency) &&
@@ -478,10 +499,112 @@ val validateReleaseBoundaries by tasks.registering {
             !catalog.contains("dev.rikka.shizuku")) {
             "Shizuku SDK dependency is not permitted in the production APK."
         }
+        require(!privilegedScript.contains("conscrypt") &&
+            !privilegedScript.contains("okhttp.tls") &&
+            !privilegedScript.contains("com.squareup.okio")) {
+            "Legacy JVM TLS/Conscrypt dependencies are not permitted in :privileged; ADB TLS runs in Rust."
+        }
         val appRules = file("src/main/keepRules/rules.keep")
         val privilegedRules = project(":privileged").file("consumer-rules.pro")
         require(appRules.isFile && privilegedRules.isFile) {
             "Scoped R8 rules for app and privileged AIDL are required."
+        }
+        val appRulesText = appRules.readText(Charsets.UTF_8)
+        require(appRulesText.contains("NativeVpnCore") &&
+            appRulesText.contains("NativeVpnHostBridge") &&
+            appRulesText.contains("NativeAdbCore") &&
+            appRulesText.contains("NativeIpcBridge") &&
+            !appRulesText.contains("NativeTunCallbacks") &&
+            !appRulesText.contains("HybridTunPacketReader") &&
+            !appRulesText.contains("AdbShellServer") &&
+            !appRulesText.contains("IAdbPrivilegedService") &&
+            !appRulesText.contains("GbmdCodec") &&
+            !appRulesText.contains("BinaryProtocolCodec")) {
+            "R8 keep rules must protect NativeVpnCore, NativeVpnHostBridge, NativeAdbCore, and NativeIpcBridge without legacy JNI/ADB/IPC entries."
+        }
+        val privilegedRulesText = privilegedRules.readText(Charsets.UTF_8)
+        require(privilegedRulesText.contains("ICommandService") &&
+            privilegedRulesText.contains("TypedRootService") &&
+            privilegedRulesText.contains("NativeAdbCore") &&
+            privilegedRulesText.contains("NativeIpcBridge") &&
+            !privilegedRulesText.contains("AdbShellServer") &&
+            !privilegedRulesText.contains("IAdbPrivilegedService") &&
+            !privilegedRulesText.contains("GbmdCodec") &&
+            !privilegedRulesText.contains("BinaryProtocolCodec")) {
+            "Privileged consumer rules must protect Root Binder + NativeAdbCore + NativeIpcBridge and exclude legacy ADB/IPC entries."
+        }
+        val bannedLegacyVpnFiles = listOf(
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/PacketRefuser.java"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/system_apis/VpnBlockLoopRunner.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/HybridTunPacketReader.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/HybridVpnTransportCoordinator.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/HybridVpnServiceAssembler.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedTcpFlowManager.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedTcpRelay.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedTcpQuota.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedUdpRelay.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/DnsPacketGateway.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/TcpFlowMachine.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/TcpPacketCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/UdpPacketCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/DnsWireCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/DnsResponseCache.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/IcmpTooBigCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/UidBandwidthLimiter.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/VpnIngressPreflight.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/VpnTunSourceGuard.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/NetworkByteOrder.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/PacketDestinationRules.kt"),
+            rootProject.file("native/vpn_core/src/tun_loop.rs"),
+        )
+        val presentLegacyVpn = bannedLegacyVpnFiles.filter { it.exists() }
+        require(presentLegacyVpn.isEmpty()) {
+            "Legacy JVM/loopback VPN data-plane files must not exist: ${presentLegacyVpn.joinToString()}"
+        }
+        val bannedLegacyAdbFiles = listOf(
+            file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbTunnelCommandTransport.kt"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbTunnelMutations.kt"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/handoff"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/shell/AdbShellHandoffProtocol.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbLocalTransport.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbKeyStoreVault.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbTls13Handshake.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbShellBootstrapper.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbClientEngine.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbWire.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbPairingProtocol.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/Spake2Ed25519.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbPublicKeyCodec.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbRsaIdentity.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbTlsIdentity.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbTlsServerIdentity.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/EncryptedAdbTlsCredential.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbShellV2.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbSyncClient.kt"),
+            project(":privileged").file("src/main/aidl/com/thapp/gamebooster/privileged/adb/IAdbPrivilegedService.aidl"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/shell"),
+        )
+        val presentLegacyAdb = bannedLegacyAdbFiles.filter { it.exists() }
+        require(presentLegacyAdb.isEmpty()) {
+            "Legacy Kotlin/AIDL ADB protocol files must not exist: ${presentLegacyAdb.joinToString()}"
+        }
+        val bannedLegacyIpcFiles = listOf(
+            rootProject.file("native/ipc/PacketFraming.cpp"),
+            rootProject.file("native/ipc/PacketFraming.hpp"),
+            rootProject.file("native/ipc/VpnMetricsClient.cpp"),
+            rootProject.file("native/ipc/VpnMetricsClient.hpp"),
+            rootProject.file("native/ipc/AdbDaemonProbe.cpp"),
+            rootProject.file("native/ipc/AdbDaemonProbe.hpp"),
+            rootProject.file("native/vpn_core/src/ffi.rs"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/ipc/BinaryProtocolCodec.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/ipc/GbmdCodec.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/DaemonEndpointContract.kt"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/persistence/profile"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/persistence/rollback"),
+        )
+        val presentLegacyIpc = bannedLegacyIpcFiles.filter { it.exists() }
+        require(presentLegacyIpc.isEmpty()) {
+            "Legacy C++/Kotlin IPC framing and persistence codec files must not exist: ${presentLegacyIpc.joinToString()}"
         }
         require(!file("src/main/assets/licenses").exists()) {
             "Bundled third-party license assets must not be packaged."
@@ -489,10 +612,6 @@ val validateReleaseBoundaries by tasks.registering {
         require(!file("src/main/java/hev").exists() &&
             fileTree("src/main/jniLibs") { include("**/libhev-socks5-tunnel.so") }.files.isEmpty()) {
             "Bundled third-party native VPN binaries must not be packaged."
-        }
-        require(privilegedRules.readText().contains("ICommandService") &&
-            privilegedRules.readText().contains("TypedRootService")) {
-            "Root Binder contract was not protected by consumer rules."
         }
         require(!propertiesText.contains("android.enableR8.fullMode=false") &&
             !propertiesText.contains("android.r8.optimizedResourceShrinking=false") &&
@@ -511,10 +630,12 @@ val validateReleaseBoundaries by tasks.registering {
             .filter { f ->
                 val source = f.readText(Charsets.UTF_8)
                 source.contains("import rikka.shizuku.") ||
-                    source.contains("import moe.shizuku.")
+                    source.contains("import moe.shizuku.") ||
+                    source.contains("import org.conscrypt.") ||
+                    source.contains("import okhttp3.tls.")
             }.map { it.path }.toList()
         require(leaked.isEmpty()) {
-            "Direct Shizuku SDK imports remain: ${leaked.joinToString()}"
+            "Forbidden Shizuku or legacy JVM TLS imports remain: ${leaked.joinToString()}"
         }
     }
 }

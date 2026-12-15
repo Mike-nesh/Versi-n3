@@ -2,8 +2,8 @@ package com.thapp.gamebooster.session
 
 import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.engines.session.SessionTuningEngine
-import com.thapp.gamebooster.infrastructure.ipc.GbmdCodec
 import com.thapp.gamebooster.infrastructure.ipc.LocalSocketClientAdapter
+import com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge
 import com.thapp.gamebooster.infrastructure.ipc.NativeProtocolSupport
 import com.thapp.gamebooster.monitor.SystemMonitor
 import com.thapp.gamebooster.privileged.AuthorizationManager
@@ -143,7 +143,7 @@ class SessionRuntimeObserver @Inject constructor(
             socket.updateSessionTarget(active = false)
             for (subsystemId in TUNABLE_SUBSYSTEMS) {
                 try {
-                    socket.sendCommand(subsystemId, GbmdCodec.RESTORE_TUNING)
+                    socket.sendCommand(subsystemId, NativeIpcBridge.RESTORE_TUNING)
                 } catch (cancelled: CancellationException) {
                     throw cancelled
                 } catch (_: Exception) {
@@ -236,7 +236,7 @@ private suspend fun queryPidSafe(
 
 private suspend fun sendDaemonCommandSafe(socket: LocalSocketClientAdapter, subsystemId: Int, payload: String) {
     try {
-        socket.sendCommand(subsystemId, GbmdCodec.APPLY_TUNING, payload)
+        socket.sendCommand(subsystemId, NativeIpcBridge.APPLY_TUNING, payload)
     } catch (cancelled: CancellationException) {
         throw cancelled
     } catch (_: Exception) {

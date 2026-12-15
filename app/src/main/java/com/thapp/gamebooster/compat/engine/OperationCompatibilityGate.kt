@@ -3,26 +3,26 @@ package com.thapp.gamebooster.compat.engine
 import android.app.NotificationManager
 import android.content.Context
 import android.hardware.display.DisplayManager
-import android.provider.Settings
-import android.os.SystemClock
 import android.os.Build
+import android.os.SystemClock
+import android.provider.Settings
 import com.thapp.gamebooster.R
-import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
-import com.thapp.gamebooster.domain.policies.compat.CompatibilityPolicy
 import com.thapp.gamebooster.core.operation.CatalogExecutionPolicy
 import com.thapp.gamebooster.core.operation.OperationId
 import com.thapp.gamebooster.core.operation.OperationRegistry
 import com.thapp.gamebooster.core.result.OperationReport
 import com.thapp.gamebooster.core.result.VerificationStatus
+import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
+import com.thapp.gamebooster.domain.policies.compat.CompatibilityPolicy
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
-import com.thapp.gamebooster.privileged.root.RootValidator
-import com.thapp.gamebooster.privileged.root.RootEngine
+import com.thapp.gamebooster.presentation.catalog.catalogText
 import com.thapp.gamebooster.privileged.command.ExecutionChannel
 import com.thapp.gamebooster.privileged.command.SystemCommand
-import com.thapp.gamebooster.presentation.catalog.catalogText
+import com.thapp.gamebooster.privileged.root.RootEngine
+import com.thapp.gamebooster.privileged.root.RootValidator
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
@@ -32,7 +32,7 @@ import kotlinx.coroutines.withContext
 class OperationCompatibilityGate @Inject constructor(
     @ApplicationContext private val context: Context,
     private val root: RootEngine,
-    private val adbTunnel: AdbTunnelCommandTransport,
+    private val adbTunnel: AdbTunnelOrchestrator,
     private val pairing: RemoteInputPairingService,
 ) {
     @Volatile private var verifiedChannelMode: AuthorizationMode? = null
@@ -176,7 +176,6 @@ class OperationCompatibilityGate @Inject constructor(
     )
 
     private companion object {
-
         const val HIGH_REFRESH_HZ = 120f
         const val BALANCED_REFRESH_HZ = 90f
         const val LOW_POWER_REFRESH_HZ = 60f

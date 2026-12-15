@@ -1,22 +1,21 @@
 package com.thapp.gamebooster.monitor
 
-import com.thapp.gamebooster.R
-
+import android.content.Context
 import android.os.SystemClock
-import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
+import com.thapp.gamebooster.R
 import com.thapp.gamebooster.core.command.SurfaceFrameParser
+import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.engines.session.SessionTuningEngine
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
+import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
 import com.thapp.gamebooster.privileged.command.CommandParser
 import com.thapp.gamebooster.privileged.command.ExecutionChannel
 import com.thapp.gamebooster.privileged.root.RootEngine
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport
-import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
 import com.thapp.gamebooster.session.GameSessionManager
 import com.thapp.gamebooster.session.SessionState
 import com.thapp.gamebooster.session.detection.UsageStatsReader
-import android.content.Context
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -49,7 +48,7 @@ class GameSurfaceMonitor @Inject constructor(
     private val sessions: GameSessionManager,
     private val tuning: SessionTuningEngine,
     private val root: RootEngine,
-    private val adbTunnel: AdbTunnelCommandTransport,
+    private val adbTunnel: AdbTunnelOrchestrator,
     private val pairing: RemoteInputPairingService,
     private val usage: UsageStatsReader,
 ) {

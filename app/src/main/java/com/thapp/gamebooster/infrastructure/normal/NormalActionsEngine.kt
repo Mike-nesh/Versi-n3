@@ -8,7 +8,6 @@ import com.thapp.gamebooster.engines.dnd.DndEngine
 import com.thapp.gamebooster.engines.dnd.DndResult
 import com.thapp.gamebooster.engines.whitelist.NeverOptimizeList
 import com.thapp.gamebooster.infrastructure.persistence.normal.NormalPreferencesStore
-import com.thapp.gamebooster.infrastructure.persistence.profile.GameProfileBinaryCodec
 import com.thapp.gamebooster.infrastructure.normal.actions.NormalDeviceControllers
 import com.thapp.gamebooster.infrastructure.normal.actions.NormalPowerActions
 import com.thapp.gamebooster.infrastructure.normal.actions.NormalSessionActions
@@ -16,6 +15,7 @@ import com.thapp.gamebooster.engines.vpn.policy.GameTrafficQosController
 import com.thapp.gamebooster.monitor.overlay.OverlayConfigStore
 import com.thapp.gamebooster.monitor.overlay.OverlayService
 import com.thapp.gamebooster.session.profile.GameProfileRepository
+import com.thapp.gamebooster.session.profile.GameProfileStore
 import com.thapp.gamebooster.infrastructure.normal.actions.NormalFocusControllers
 import com.thapp.gamebooster.ui.profiles.ActiveProfileBus
 import com.thapp.gamebooster.ui.settings.AppearancePreferences
@@ -201,7 +201,7 @@ class NormalActionsEngine @Inject constructor(
     private fun restoreProfile(packageName: String): Boolean {
         val key = previousProfileKey(packageName)
         val encoded = prefsStore.getString(key) ?: return true
-        val previous = GameProfileBinaryCodec.decode(encoded)
+        val previous = GameProfileStore.decodeProfileFromBase64(encoded)
         if (previous == null) {
             prefsStore.removeKeyAndVerify(key)
             return false

@@ -3,10 +3,10 @@ package com.thapp.gamebooster.engines.session
 import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
-import com.thapp.gamebooster.infrastructure.ipc.GbmdCodec
 import com.thapp.gamebooster.infrastructure.ipc.LocalSocketClientAdapter
+import com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge
 import com.thapp.gamebooster.infrastructure.ipc.NativeProtocolSupport
 import com.thapp.gamebooster.infrastructure.system_apis.WifiLowLatencyAdapter
 import com.thapp.gamebooster.privileged.command.CommandResult
@@ -38,7 +38,7 @@ private val DAEMON_TUNABLE_SUBSYSTEMS = listOf(
 class ExtendedSessionCoordinator @Inject constructor(
     internal val journal: ExtendedRecoveryJournal,
     private val root: RootEngine,
-    private val adbTunnel: AdbTunnelCommandTransport,
+    private val adbTunnel: AdbTunnelOrchestrator,
     private val adbPairing: RemoteInputPairingService,
     private val wifiLowLatency: WifiLowLatencyAdapter,
     private val socket: LocalSocketClientAdapter,
@@ -205,7 +205,7 @@ private suspend fun sendDaemonRestore(socket: LocalSocketClientAdapter): Boolean
     var ok = true
     socket.updateSessionTarget(false, -1, 0)
     for (subsystemId in DAEMON_TUNABLE_SUBSYSTEMS) {
-        if (!socket.sendCommand(subsystemId, GbmdCodec.RESTORE_TUNING, "").successful) {
+        if (!socket.sendCommand(subsystemId, NativeIpcBridge.RESTORE_TUNING, "").successful) {
             ok = false
         }
     }

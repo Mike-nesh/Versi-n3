@@ -32,9 +32,4 @@ dependencies {
     ksp(libs.hilt.compiler)
     implementation("com.github.topjohnwu.libsu:core:6.0.0")
     implementation("com.github.topjohnwu.libsu:service:6.0.0")
-
-    implementation(libs.conscrypt.android)
-
-    implementation(libs.okhttp.tls)
-    implementation("com.squareup.okio:okio:3.17.0")
 }

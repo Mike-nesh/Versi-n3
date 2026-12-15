@@ -119,8 +119,6 @@ bool startsWithAny(std::string_view name,
     return false;
 }
 
-// Heuristica por interfaz activa (flag UP y operstate up/unknown). Prioridad igual que la
-// de Android: ethernet > wifi > celular. Unknown si no hay evidencia.
 Transport detectTransport(core::NodeSafetyValidator& validator) {
     std::unique_ptr<struct if_nameindex, decltype(&::if_freenameindex)> list(
         ::if_nameindex(), &::if_freenameindex);
@@ -135,8 +133,6 @@ Transport detectTransport(core::NodeSafetyValidator& validator) {
         const std::string base = "/sys/class/net/" + std::string(name) + "/";
         std::string flagsText;
         if (!validator.readNodeString(base + "flags", flagsText)) continue;
-        // sysfs no expone IFF_RUNNING; el estado operativo sale de operstate
-        // ("unknown" es normal en interfaces celulares punto a punto).
         const auto flags = std::strtoull(flagsText.c_str(), nullptr, 16);
         std::string state;
         if ((flags & IFF_UP) == 0 ||
@@ -162,9 +158,6 @@ struct QosOutcome {
     const char* reason{"none"};
 };
 
-// Calcula la clase con QosPacketRules y la APLICA como regla DSCP del uid.
-// Siempre retira antes la regla anterior, de modo que un cambio a "termico"
-// (dscp 0) deja al uid sin marcar.
 QosOutcome applyClassifiedQos(gamebooster::native::IptablesDriver& driver,
                               std::uint32_t uid, Transport transport,
                               bool metered, bool thermalConstrained) {
@@ -267,7 +260,13 @@ bool NetworkSubsystem::handleCommand(
             !parseMetric("dropped", next.dropped) ||
             !parseMetric("refused", next.refused) ||
             !parseMetric("upload_bytes", next.uploadBytes) ||
-            !parseMetric("download_bytes", next.downloadBytes)) {
+            !parseMetric("download_bytes", next.downloadBytes) ||
+            !parseMetric("active_tcp", next.activeTcp) ||
+            !parseMetric("active_udp", next.activeUdp) ||
+            !parseMetric("dns_hits", next.dnsHits) ||
+            !parseMetric("dns_blocked", next.dnsBlocked) ||
+            !parseMetric("ipv4", next.ipv4Packets) ||
+            !parseMetric("ipv6", next.ipv6Packets)) {
             return false;
         }
         vpnMetrics_ = next;
@@ -417,6 +416,12 @@ core::SubsystemDiagnostics NetworkSubsystem::diagnostics() const {
     result.summary += ";vpn_refused=" + std::to_string(vpnMetrics_.refused);
     result.summary += ";vpn_upload_bytes=" + std::to_string(vpnMetrics_.uploadBytes);
     result.summary += ";vpn_download_bytes=" + std::to_string(vpnMetrics_.downloadBytes);
+    result.summary += ";vpn_active_tcp=" + std::to_string(vpnMetrics_.activeTcp);
+    result.summary += ";vpn_active_udp=" + std::to_string(vpnMetrics_.activeUdp);
+    result.summary += ";vpn_dns_hits=" + std::to_string(vpnMetrics_.dnsHits);
+    result.summary += ";vpn_dns_blocked=" + std::to_string(vpnMetrics_.dnsBlocked);
+    result.summary += ";vpn_ipv4=" + std::to_string(vpnMetrics_.ipv4Packets);
+    result.summary += ";vpn_ipv6=" + std::to_string(vpnMetrics_.ipv6Packets);
     return result;
 }
 

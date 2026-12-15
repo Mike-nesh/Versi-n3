@@ -2,13 +2,13 @@ package com.thapp.gamebooster.engines.session
 
 import android.content.Context
 import android.content.SharedPreferences
-import androidx.core.content.edit
-import com.thapp.gamebooster.infrastructure.persistence.rollback.JournalLayout
-import com.thapp.gamebooster.infrastructure.persistence.rollback.RecoveryJournalCodec
+import com.thapp.gamebooster.infrastructure.ipc.NativeIpcBridge
 import dagger.hilt.android.qualifiers.ApplicationContext
+import java.io.ByteArrayOutputStream
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
 import javax.inject.Inject
 import javax.inject.Singleton
-import org.json.JSONObject
 
 data class ExtendedRecoveryRecord(
     val key: String,
@@ -74,10 +74,10 @@ class ExtendedRecoveryJournal @Inject constructor(
     private fun loadMap(): Map<String, ExtendedRecoveryRecord> {
         cachedMap?.let { return it }
         val raw = prefs.getString(KEY_RECORDS, null).orEmpty()
-        val records = when {
-            raw.isBlank() -> emptyList()
-            raw.startsWith(LEGACY_JSON_PREFIX) -> runCatching { decodeLegacyJson(raw) }.getOrDefault(emptyList())
-            else -> runCatching { decodeRows(raw) }.getOrDefault(emptyList())
+        val records = if (raw.isBlank()) {
+            emptyList()
+        } else {
+            runCatching { decodeRecords(raw) }.getOrDefault(emptyList())
         }
         val out = linkedMapOf<String, ExtendedRecoveryRecord>()
         records.forEach { out[it.key] = it }
@@ -85,30 +85,30 @@ class ExtendedRecoveryJournal @Inject constructor(
         return out
     }
 
-    private fun decodeRows(raw: String): List<ExtendedRecoveryRecord> =
-        RecoveryJournalCodec.decode(LAYOUT, raw).map { row ->
+    private fun decodeRecords(encoded: String): List<ExtendedRecoveryRecord> {
+        val body = NativeIpcBridge.codecTransform(
+            NativeIpcBridge.CODEC_EXTENDED_JOURNAL_OPEN_B64,
+            encoded.toByteArray(Charsets.US_ASCII),
+        )
+        val buf = ByteBuffer.wrap(body).order(ByteOrder.LITTLE_ENDIAN)
+        val count = buf.short.toInt() and 0xffff
+        val records = List(count) {
+            val key = readLenUtf8(buf)
+            val kind = readLenUtf8(buf)
+            val previousValue = readLenUtf8(buf)
+            val extra = readLenUtf8(buf)
+            val owner = buf.int
+            require(owner == NO_OWNER || owner > 0)
             ExtendedRecoveryRecord(
-                key = row[0],
-                kind = row[1],
-                previousValue = row[2],
-                extra = row[3],
-                ownerActionNumber = row[4].toInt().takeIf { it > 0 },
+                key = key,
+                kind = kind,
+                previousValue = previousValue,
+                extra = extra,
+                ownerActionNumber = owner.takeIf { it > 0 },
             )
         }
-
-    private fun decodeLegacyJson(raw: String): List<ExtendedRecoveryRecord> {
-        val obj = JSONObject(raw)
-        return obj.keys().asSequence().mapNotNull { k ->
-            obj.optJSONObject(k)?.let { item ->
-                ExtendedRecoveryRecord(
-                    key = k,
-                    kind = item.optString("kind"),
-                    previousValue = item.optString("prev"),
-                    extra = item.optString("extra"),
-                    ownerActionNumber = item.optInt("action", -1).takeIf { it > 0 },
-                )
-            }
-        }.toList()
+        require(!buf.hasRemaining()) { "Unexpected trailing bytes in extended journal body." }
+        return records
     }
 
     private fun saveMap(map: Map<String, ExtendedRecoveryRecord>): Boolean {
@@ -117,10 +117,12 @@ class ExtendedRecoveryJournal @Inject constructor(
             cachedMap = if (cleared) emptyMap() else null
             return cleared
         }
-        val encoded = RecoveryJournalCodec.encode(
-            LAYOUT,
-            map.map { (k, v) -> listOf(k, v.kind, v.previousValue, v.extra, (v.ownerActionNumber ?: -1).toString()) },
+        val rawBody = packRecords(map.values.toList())
+        val sealedBytes = NativeIpcBridge.codecTransform(
+            NativeIpcBridge.CODEC_EXTENDED_JOURNAL_SEAL_B64,
+            rawBody,
         )
+        val encoded = String(sealedBytes, Charsets.US_ASCII)
         val saved = prefs.edit().putString(KEY_RECORDS, encoded).commit() &&
             prefs.getString(KEY_RECORDS, null) == encoded
         cachedMap = if (saved) map.toMap() else null
@@ -135,8 +137,47 @@ class ExtendedRecoveryJournal @Inject constructor(
         const val KIND_AFFINITY = "affinity"
         const val KIND_PRIORITY = "priority"
         private const val PREFS_NAME = "gb_extended_recovery_v1"
-        private const val KEY_RECORDS = "records_json"
-        private const val LEGACY_JSON_PREFIX = "{"
-        private val LAYOUT = JournalLayout(header = "extended-journal-v1", columns = 5, numericColumns = setOf(4))
+        private const val KEY_RECORDS = "records_bin_v1"
+        private const val NO_OWNER = -1
+
+        private fun packRecords(records: List<ExtendedRecoveryRecord>): ByteArray {
+            val out = ByteArrayOutputStream(2 + records.size * 48)
+            writeU16Le(out, records.size)
+            for (record in records) {
+                writeLenUtf8(out, record.key)
+                writeLenUtf8(out, record.kind)
+                writeLenUtf8(out, record.previousValue)
+                writeLenUtf8(out, record.extra)
+                writeI32Le(out, record.ownerActionNumber ?: NO_OWNER)
+            }
+            return out.toByteArray()
+        }
+
+        private fun writeU16Le(out: ByteArrayOutputStream, value: Int) {
+            require(value in 0..0xffff)
+            out.write(value and 0xff)
+            out.write((value ushr 8) and 0xff)
+        }
+
+        private fun writeI32Le(out: ByteArrayOutputStream, value: Int) {
+            out.write(value and 0xff)
+            out.write((value ushr 8) and 0xff)
+            out.write((value ushr 16) and 0xff)
+            out.write((value ushr 24) and 0xff)
+        }
+
+        private fun writeLenUtf8(out: ByteArrayOutputStream, text: String) {
+            val bytes = text.toByteArray(Charsets.UTF_8)
+            writeU16Le(out, bytes.size)
+            out.write(bytes)
+        }
+
+        private fun readLenUtf8(buf: ByteBuffer): String {
+            val len = buf.short.toInt() and 0xffff
+            if (len == 0) return ""
+            val bytes = ByteArray(len)
+            buf.get(bytes)
+            return String(bytes, Charsets.UTF_8)
+        }
     }
 }

@@ -71,14 +71,14 @@ private fun LoopbackVpnFirewallService.buildVpnNotification(count: Int): Notific
         .setContentTitle(
             when {
                 hybridStarting -> getString(R.string.vpn_service_notif_hybrid_starting_title)
-                hybridSession != null -> getString(R.string.vpn_service_notif_hybrid_title)
+                hybridModeActive -> getString(R.string.vpn_service_notif_hybrid_title)
                 else -> getString(R.string.vpn_active_badge)
             },
         )
         .setContentText(
             when {
                 hybridStarting -> getString(R.string.vpn_service_notif_hybrid_starting_text)
-                hybridSession != null -> getString(R.string.vpn_service_notif_hybrid_text)
+                hybridModeActive -> getString(R.string.vpn_service_notif_hybrid_text)
                 else -> getString(R.string.vpn_notification_body, count)
             },
         )

@@ -1,20 +1,19 @@
 package com.thapp.gamebooster.engines.session
 
-import com.thapp.gamebooster.infrastructure.adb_wireless.hasPendingShellSession
 import android.content.Context
 import android.hardware.display.DisplayManager
 import android.os.BatteryManager
-import android.os.PowerManager
 import android.os.Build
+import android.os.PowerManager
 import android.provider.Settings
 import android.view.Display
 import com.thapp.gamebooster.ads.vip.VipManager
-import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.core.result.OperationReport
-import com.thapp.gamebooster.privileged.command.CommandValidator
-import com.thapp.gamebooster.privileged.AuthorizationChannelPolicy
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport
+import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
+import com.thapp.gamebooster.privileged.AuthorizationChannelPolicy
+import com.thapp.gamebooster.privileged.command.CommandValidator
 import com.thapp.gamebooster.privileged.root.RootEngine
 import com.thapp.gamebooster.session.profile.GameProfileRepository
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -30,7 +29,7 @@ class SessionTuningEngine @Inject constructor(
     internal val store: TuningJournalStore,
     internal val dnd: SessionDnd,
     internal val root: RootEngine,
-    internal val adbTunnel: AdbTunnelCommandTransport,
+    internal val adbTunnel: AdbTunnelOrchestrator,
     internal val adbPairing: RemoteInputPairingService,
     internal val vip: VipManager,
     internal val profiles: GameProfileRepository,

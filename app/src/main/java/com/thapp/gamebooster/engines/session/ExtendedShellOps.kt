@@ -9,6 +9,7 @@ import com.thapp.gamebooster.core.result.OperationReport
 import com.thapp.gamebooster.core.result.VerificationStatus
 import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.engines.whitelist.NeverOptimizeList
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.compat.detector.RomDetector
 import com.thapp.gamebooster.infrastructure.system_apis.WifiLowLatencyAdapter
 import com.thapp.gamebooster.privileged.command.CommandResult
@@ -39,7 +40,7 @@ class ExtendedShellOps @Inject constructor(
     internal val journal: ExtendedRecoveryJournal,
     internal val neverOptimize: NeverOptimizeList,
     internal val romDetector: RomDetector,
-    internal val adbTunnel: com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport,
+    internal val adbTunnel: AdbTunnelOrchestrator,
     internal val wifiLowLatency: WifiLowLatencyAdapter,
 ) {
     internal suspend fun executeExtendedShellAction(

@@ -2,22 +2,22 @@ package com.thapp.gamebooster.privileged
 
 import android.content.Context
 import com.thapp.gamebooster.R
-import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.core.dispatchers.DispatcherProvider
 import com.thapp.gamebooster.core.shell.ShellOutput
 import com.thapp.gamebooster.core.shell.ShellRunner
+import com.thapp.gamebooster.domain.models.compat.AuthorizationMode
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbConnectionTransport
 import com.thapp.gamebooster.infrastructure.adb_wireless.AdbPairingState
-import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelCommandTransport
+import com.thapp.gamebooster.infrastructure.adb_wireless.AdbTunnelOrchestrator
 import com.thapp.gamebooster.infrastructure.adb_wireless.RemoteInputPairingService
 import com.thapp.gamebooster.infrastructure.root.RootCatalogWhitelist
-import com.thapp.gamebooster.privileged.security.GameIntegrityGuard
-import com.thapp.gamebooster.privileged.security.GameIntegrityVerdict
-import com.thapp.gamebooster.privileged.command.SystemCommand
 import com.thapp.gamebooster.privileged.command.CommandParser
 import com.thapp.gamebooster.privileged.command.CommandResult
 import com.thapp.gamebooster.privileged.command.ExecutionChannel
+import com.thapp.gamebooster.privileged.command.SystemCommand
 import com.thapp.gamebooster.privileged.root.RootEngine
+import com.thapp.gamebooster.privileged.security.GameIntegrityGuard
+import com.thapp.gamebooster.privileged.security.GameIntegrityVerdict
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -29,7 +29,7 @@ class PrivilegedExecutor @Inject constructor(
     @ApplicationContext private val context: Context,
     private val authorizationStateProvider: AuthorizationStateProvider,
     private val gameIntegrityGuard: GameIntegrityGuard,
-    private val adbTunnel: AdbTunnelCommandTransport,
+    private val adbTunnel: AdbTunnelOrchestrator,
     private val adbPairing: RemoteInputPairingService,
     private val rootEngine: RootEngine,
     private val dispatcherProvider: DispatcherProvider,
