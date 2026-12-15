@@ -35,3 +35,11 @@ opt-level = 3
 lto = "thin"
 codegen-units = 1
 panic = "abort"
+
+# El perfil dev (builds debug de Gradle) debe producir un libgb_vpn_core.so
+# menor a 32 MiB: el build exige ese limite. Sin esto el .a trae ~150 MB de
+# informacion de depuracion y el .so lo excede.
+[profile.dev]
+opt-level = "s"
+debug = 0
+strip = "debuginfo"
