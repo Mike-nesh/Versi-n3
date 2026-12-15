@@ -42,8 +42,17 @@ impl IpAddrRaw {
     #[inline]
     pub const fn to_std(self) -> IpAddr {
         match self {
-            Self::V4(bytes) => IpAddr::V4(Ipv4Addr::from(bytes)),
-            Self::V6(bytes) => IpAddr::V6(Ipv6Addr::from(bytes)),
+            Self::V4(b) => IpAddr::V4(Ipv4Addr::new(b[0], b[1], b[2], b[3])),
+            Self::V6(b) => IpAddr::V6(Ipv6Addr::new(
+                u16::from_be_bytes([b[0], b[1]]),
+                u16::from_be_bytes([b[2], b[3]]),
+                u16::from_be_bytes([b[4], b[5]]),
+                u16::from_be_bytes([b[6], b[7]]),
+                u16::from_be_bytes([b[8], b[9]]),
+                u16::from_be_bytes([b[10], b[11]]),
+                u16::from_be_bytes([b[12], b[13]]),
+                u16::from_be_bytes([b[14], b[15]]),
+            )),
         }
     }
 }
